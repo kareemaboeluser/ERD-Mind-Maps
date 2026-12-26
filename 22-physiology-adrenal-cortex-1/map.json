@@ -38,19 +38,10 @@
               "m": [
                 "Epinephrine",
                 "Norepinephrine",
-                "Dopamine"
+                "Dopamine",
+                "Three Catecholamines: Three catecholamines come from the medulla, not two."
               ],
-              "k": [
-                {
-                  "t": "Three Catecholamines",
-                  "i": "•",
-                  "s": "Three catecholamines come from the medulla, not two.",
-                  "m": [
-                    "Three hormones",
-                    "Medullary output"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Cortex",
@@ -58,19 +49,10 @@
               "s": "The outer cortex is the steroid-secreting part.",
               "m": [
                 "Outer position",
-                "Steroid output"
+                "Steroid output",
+                "Steroid Gland: The cortex is the part that makes the steroid hormones."
               ],
-              "k": [
-                {
-                  "t": "Steroid Gland",
-                  "i": "•",
-                  "s": "The cortex is the part that makes the steroid hormones.",
-                  "m": [
-                    "Steroids",
-                    "Three zones"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -99,19 +81,10 @@
               "s": "Without adrenocortical secretion the person dies within 3 to 15 days.",
               "m": [
                 "3-15 days",
-                "Rapid decline"
+                "Rapid decline",
+                "Short Survival: The short window is what makes the cortex essential rather than merely important."
               ],
-              "k": [
-                {
-                  "t": "Short Survival",
-                  "i": "•",
-                  "s": "The short window is what makes the cortex essential rather than merely important.",
-                  "m": [
-                    "Days, not weeks",
-                    "Critical organ"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Rescue",
@@ -119,19 +92,10 @@
               "s": "Extensive salt therapy or mineralocorticoid injection prevents death.",
               "m": [
                 "Salt therapy",
-                "Mineralocorticoid injection"
+                "Mineralocorticoid injection",
+                "Sodium Is the Key: Either rescue replaces the sodium-retaining action, which is why it works."
               ],
-              "k": [
-                {
-                  "t": "Sodium Is the Key",
-                  "i": "•",
-                  "s": "Either rescue replaces the sodium-retaining action, which is why it works.",
-                  "m": [
-                    "Sodium retention",
-                    "Mineralocorticoid effect"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -152,19 +116,10 @@
               "m": [
                 "Outer zone",
                 "Aldosterone",
-                "Electrolytes and ECF volume"
+                "Electrolytes and ECF volume",
+                "Volume Control: Its hormones govern electrolytes and ECF volume rather than metabolism."
               ],
-              "k": [
-                {
-                  "t": "Volume Control",
-                  "i": "•",
-                  "s": "Its hormones govern electrolytes and ECF volume rather than metabolism.",
-                  "m": [
-                    "Electrolyte control",
-                    "ECF volume"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Zona Fasciculata",
@@ -173,19 +128,10 @@
               "m": [
                 "Middle zone",
                 "Cortisol and corticosterone",
-                "Carbohydrate, protein, fat metabolism"
+                "Carbohydrate, protein, fat metabolism",
+                "Metabolic Role: The glucocorticoids act on the metabolism of all three fuels."
               ],
-              "k": [
-                {
-                  "t": "Metabolic Role",
-                  "i": "•",
-                  "s": "The glucocorticoids act on the metabolism of all three fuels.",
-                  "m": [
-                    "Carbohydrate",
-                    "Protein and fat"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Zona Reticularis",
@@ -194,19 +140,10 @@
               "m": [
                 "Inner zone",
                 "DHEA and DHEAS",
-                "Androstenedione"
+                "Androstenedione",
+                "Small Androgen Output: The androgen output of this zone is small, which is why it is the minor cortical product."
               ],
-              "k": [
-                {
-                  "t": "Small Androgen Output",
-                  "i": "•",
-                  "s": "The androgen output of this zone is small, which is why it is the minor cortical product.",
-                  "m": [
-                    "Small amounts",
-                    "Androgens"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -223,77 +160,38 @@
       ],
       "k": [
         {
-          "t": "The Three Steroids",
-          "i": "💧",
-          "s": "Three steroids count as mineralocorticoids: aldosterone, desoxycorticosterone and corticosterone.",
+          "t": "Listed Steroids",
+          "i": "•",
+          "s": "The lecture lists exactly these three as mineralocorticoids.",
           "m": [
-            "Aldosterone",
-            "Desoxycorticosterone",
-            "Corticosterone"
+            "The Three Steroids: Three steroids count as mineralocorticoids: aldosterone, desoxycorticosterone and corticosterone.",
+            "Three names",
+            "Mineralocorticoid class",
+            "Class Members: Membership of the class is set by the sodium-retaining action, not by which zone makes them."
           ],
+          "k": [],
           "f": [
             {
               "q": "Name the mineralocorticoids.",
               "a": "Aldosterone, desoxycorticosterone and corticosterone."
             }
-          ],
-          "k": [
-            {
-              "t": "Listed Steroids",
-              "i": "•",
-              "s": "The lecture lists exactly these three as mineralocorticoids.",
-              "m": [
-                "Three names",
-                "Mineralocorticoid class"
-              ],
-              "k": [
-                {
-                  "t": "Class Members",
-                  "i": "•",
-                  "s": "Membership of the class is set by the sodium-retaining action, not by which zone makes them.",
-                  "m": [
-                    "Shared action",
-                    "Three members"
-                  ]
-                }
-              ]
-            }
           ]
         },
         {
-          "t": "Aldosterone Dominance",
-          "i": "👑",
-          "s": "Aldosterone exerts 90% of mineralocorticoid activity.",
+          "t": "Share of Activity",
+          "i": "•",
+          "s": "The 90% figure makes aldosterone the hormone that matters clinically.",
           "m": [
-            "90% of activity",
-            "Dominant mineralocorticoid"
+            "Aldosterone Dominance: Aldosterone exerts 90% of mineralocorticoid activity.",
+            "90% of effect",
+            "Dominant role",
+            "Practical Consequence: Because it carries almost all the activity, aldosterone is the target when mineralocorticoid effect is discussed."
           ],
+          "k": [],
           "v": [
             {
               "l": "Aldosterone share of activity",
               "v": "90%"
-            }
-          ],
-          "k": [
-            {
-              "t": "Share of Activity",
-              "i": "•",
-              "s": "The 90% figure makes aldosterone the hormone that matters clinically.",
-              "m": [
-                "90% of effect",
-                "Dominant role"
-              ],
-              "k": [
-                {
-                  "t": "Practical Consequence",
-                  "i": "•",
-                  "s": "Because it carries almost all the activity, aldosterone is the target when mineralocorticoid effect is discussed.",
-                  "m": [
-                    "Main target",
-                    "90% share"
-                  ]
-                }
-              ]
             }
           ]
         }
@@ -331,19 +229,10 @@
               "s": "Sodium is conserved in the extracellular fluid.",
               "m": [
                 "Sodium kept",
-                "ECF sodium"
+                "ECF sodium",
+                "Retention: Conserving sodium is the first half of the effect."
               ],
-              "k": [
-                {
-                  "t": "Retention",
-                  "i": "•",
-                  "s": "Conserving sodium is the first half of the effect.",
-                  "m": [
-                    "Sodium retained",
-                    "Volume support"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Potassium Loss",
@@ -351,19 +240,10 @@
               "s": "More potassium is excreted in the urine.",
               "m": [
                 "Potassium excreted",
-                "Urinary loss"
+                "Urinary loss",
+                "Hypokalemia Risk: The potassium loss is what produces hypokalemia when aldosterone is in excess."
               ],
-              "k": [
-                {
-                  "t": "Hypokalemia Risk",
-                  "i": "•",
-                  "s": "The potassium loss is what produces hypokalemia when aldosterone is in excess.",
-                  "m": [
-                    "Potassium falls",
-                    "Excess effect"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -382,19 +262,10 @@
               "s": "The collecting tubules are where most of the sodium reabsorption and potassium excretion happens.",
               "m": [
                 "Collecting tubules",
-                "Main effect"
+                "Main effect",
+                "Segment Specificity: Knowing the segment explains why the effect is fine-tuning rather than bulk reabsorption."
               ],
-              "k": [
-                {
-                  "t": "Segment Specificity",
-                  "i": "•",
-                  "s": "Knowing the segment explains why the effect is fine-tuning rather than bulk reabsorption.",
-                  "m": [
-                    "Fine tuning",
-                    "Late nephron"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Lesser Sites",
@@ -402,19 +273,10 @@
               "s": "The distal tubules and collecting ducts contribute to a lesser extent.",
               "m": [
                 "Distal tubules",
-                "Collecting ducts"
+                "Collecting ducts",
+                "Secondary Contribution: These segments add to the effect without carrying most of it."
               ],
-              "k": [
-                {
-                  "t": "Secondary Contribution",
-                  "i": "•",
-                  "s": "These segments add to the effect without carrying most of it.",
-                  "m": [
-                    "Smaller share",
-                    "Same direction"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -437,19 +299,10 @@
               "s": "Hydrogen is secreted in exchange for sodium reabsorption.",
               "m": [
                 "H+ for Na+",
-                "Exchange"
+                "Exchange",
+                "Acid Loss: Each hydrogen secreted is an acid lost from the body."
               ],
-              "k": [
-                {
-                  "t": "Acid Loss",
-                  "i": "•",
-                  "s": "Each hydrogen secreted is an acid lost from the body.",
-                  "m": [
-                    "Acid removed",
-                    "Urine acidified"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Consequences",
@@ -457,19 +310,10 @@
               "s": "Extracellular hydrogen concentration falls and urine acidity rises.",
               "m": [
                 "ECF alkalosis",
-                "Acidic urine"
+                "Acidic urine",
+                "Alkalosis Link: The fall in extracellular hydrogen is the direct route to metabolic alkalosis."
               ],
-              "k": [
-                {
-                  "t": "Alkalosis Link",
-                  "i": "•",
-                  "s": "The fall in extracellular hydrogen is the direct route to metabolic alkalosis.",
-                  "m": [
-                    "Alkalosis",
-                    "Acid shift"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -487,36 +331,16 @@
       ],
       "k": [
         {
-          "t": "Intestinal Action",
-          "i": "🫄",
-          "s": "Aldosterone increases sodium absorption by the intestine, mainly the colon, which prevents loss of sodium in stool.",
+          "t": "Colonic Site",
+          "i": "•",
+          "s": "The colon is the main intestinal site of the effect.",
           "m": [
-            "Intestinal sodium absorption",
-            "Mainly colon",
-            "Prevents stool sodium loss"
+            "Intestinal Action: Aldosterone increases sodium absorption by the intestine, mainly the colon, which prevents loss of sodium in stool.",
+            "Colon",
+            "Sodium absorbed",
+            "Stool Conservation: Absorbing sodium in the colon keeps it out of the stool."
           ],
-          "k": [
-            {
-              "t": "Colonic Site",
-              "i": "•",
-              "s": "The colon is the main intestinal site of the effect.",
-              "m": [
-                "Colon",
-                "Sodium absorbed"
-              ],
-              "k": [
-                {
-                  "t": "Stool Conservation",
-                  "i": "•",
-                  "s": "Absorbing sodium in the colon keeps it out of the stool.",
-                  "m": [
-                    "Less sodium in stool",
-                    "Conservation"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Sweat and Saliva",
@@ -534,19 +358,10 @@
               "s": "The effect is on the ducts of the sweat and salivary glands.",
               "m": [
                 "Ducts",
-                "NaCl reabsorbed"
+                "NaCl reabsorbed",
+                "Sodium Saving: Reabsorbing sodium chloride in duct fluid saves salt that would otherwise be lost."
               ],
-              "k": [
-                {
-                  "t": "Sodium Saving",
-                  "i": "•",
-                  "s": "Reabsorbing sodium chloride in duct fluid saves salt that would otherwise be lost.",
-                  "m": [
-                    "Salt saved",
-                    "Duct handling"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Potassium Secretion",
@@ -554,19 +369,10 @@
               "s": "Potassium is secreted into the duct fluid.",
               "m": [
                 "Potassium into duct",
-                "Paired with sodium"
+                "Paired with sodium",
+                "Paired Movement: Sodium in, potassium out is the same pairing seen in the kidney."
               ],
-              "k": [
-                {
-                  "t": "Paired Movement",
-                  "i": "•",
-                  "s": "Sodium in, potassium out is the same pairing seen in the kidney.",
-                  "m": [
-                    "Na in, K out",
-                    "Consistent pattern"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -592,19 +398,10 @@
               "s": "Water follows the reabsorbed sodium osmotically.",
               "m": [
                 "Osmosis",
-                "Water retained"
+                "Water retained",
+                "Volume Expansion: Retaining water with sodium expands the extracellular fluid."
               ],
-              "k": [
-                {
-                  "t": "Volume Expansion",
-                  "i": "•",
-                  "s": "Retaining water with sodium expands the extracellular fluid.",
-                  "m": [
-                    "ECF expands",
-                    "Volume up"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Pressure Rise",
@@ -612,19 +409,10 @@
               "s": "The expanded volume raises arterial blood pressure.",
               "m": [
                 "Pressure rises",
-                "Volume-dependent"
+                "Volume-dependent",
+                "Hypertension Link: This is the mechanism by which aldosterone excess produces hypertension."
               ],
-              "k": [
-                {
-                  "t": "Hypertension Link",
-                  "i": "•",
-                  "s": "This is the mechanism by which aldosterone excess produces hypertension.",
-                  "m": [
-                    "Hypertension",
-                    "Volume mechanism"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -643,37 +431,18 @@
       ],
       "k": [
         {
-          "t": "Potassium",
-          "i": "🍌",
-          "s": "Increased potassium concentration in the blood increases aldosterone secretion, and a small percentage rise can cause a several-fold increase.",
+          "t": "Sensitivity",
+          "i": "•",
+          "s": "A small percentage increase in potassium produces a several-fold increase in aldosterone.",
           "m": [
-            "Potassium up",
-            "Small rise, several-fold effect"
+            "Potassium: Increased potassium concentration in the blood increases aldosterone secretion, and a small percentage rise can cause a several-fold increase.",
+            "Small stimulus",
+            "Large response",
+            "Steep Response: The gain of this response is what makes potassium a powerful regulator."
           ],
+          "k": [],
           "c": [
             "The steepness of the potassium response makes it the most sensitive of the four inputs."
-          ],
-          "k": [
-            {
-              "t": "Sensitivity",
-              "i": "•",
-              "s": "A small percentage increase in potassium produces a several-fold increase in aldosterone.",
-              "m": [
-                "Small stimulus",
-                "Large response"
-              ],
-              "k": [
-                {
-                  "t": "Steep Response",
-                  "i": "•",
-                  "s": "The gain of this response is what makes potassium a powerful regulator.",
-                  "m": [
-                    "High gain",
-                    "Sensitive input"
-                  ]
-                }
-              ]
-            }
           ]
         },
         {
@@ -692,19 +461,10 @@
               "s": "The usual trigger is diminished blood flow to the kidneys.",
               "m": [
                 "Renal hypoperfusion",
-                "Renin release"
+                "Renin release",
+                "Renal Signal: The kidney senses poor flow and signals through renin."
               ],
-              "k": [
-                {
-                  "t": "Renal Signal",
-                  "i": "•",
-                  "s": "The kidney senses poor flow and signals through renin.",
-                  "m": [
-                    "Flow sensor",
-                    "Renin"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Magnitude",
@@ -712,52 +472,24 @@
               "s": "Activation can cause a several-fold increase in aldosterone secretion.",
               "m": [
                 "Several-fold",
-                "Large effect"
+                "Large effect",
+                "Amplification: The angiotensin route amplifies a small flow change into a large hormone change."
               ],
-              "k": [
-                {
-                  "t": "Amplification",
-                  "i": "•",
-                  "s": "The angiotensin route amplifies a small flow change into a large hormone change.",
-                  "m": [
-                    "Amplified",
-                    "Several-fold"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
         {
-          "t": "Sodium",
-          "i": "🧂",
-          "s": "A decreased sodium ion concentration in the blood increases aldosterone secretion.",
+          "t": "Inverse Relation",
+          "i": "•",
+          "s": "Sodium concentration and aldosterone move in opposite directions.",
           "m": [
-            "Sodium down",
-            "Aldosterone up"
+            "Sodium: A decreased sodium ion concentration in the blood increases aldosterone secretion.",
+            "Low sodium, high aldosterone",
+            "Inverse",
+            "Sodium Sensing: A fall in sodium is itself a signal for the gland to secrete more."
           ],
-          "k": [
-            {
-              "t": "Inverse Relation",
-              "i": "•",
-              "s": "Sodium concentration and aldosterone move in opposite directions.",
-              "m": [
-                "Low sodium, high aldosterone",
-                "Inverse"
-              ],
-              "k": [
-                {
-                  "t": "Sodium Sensing",
-                  "i": "•",
-                  "s": "A fall in sodium is itself a signal for the gland to secrete more.",
-                  "m": [
-                    "Sodium sensor",
-                    "Inverse response"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "ACTH",
@@ -775,19 +507,10 @@
               "s": "ACTH permits secretion rather than driving it: a small amount is enough.",
               "m": [
                 "Small amount enough",
-                "Permissive"
+                "Permissive",
+                "Not the Main Driver: Because a small amount suffices, ACTH is not the regulator that sets the rate."
               ],
-              "k": [
-                {
-                  "t": "Not the Main Driver",
-                  "i": "•",
-                  "s": "Because a small amount suffices, ACTH is not the regulator that sets the rate.",
-                  "m": [
-                    "Permissive only",
-                    "Minor driver"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Absence Effect",
@@ -795,19 +518,10 @@
               "s": "Total absence of ACTH can significantly reduce aldosterone secretion.",
               "m": [
                 "Absence reduces output",
-                "Dependence revealed"
+                "Dependence revealed",
+                "Dependence: The gland depends on ACTH being present at all, even if not at high levels."
               ],
-              "k": [
-                {
-                  "t": "Dependence",
-                  "i": "•",
-                  "s": "The gland depends on ACTH being present at all, even if not at high levels.",
-                  "m": [
-                    "Needs ACTH",
-                    "Baseline support"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -839,19 +553,10 @@
               "s": "The overproduction comes from the zona glomerulosa cells themselves.",
               "m": [
                 "Glomerulosa cells",
-                "Primary overproduction"
+                "Primary overproduction",
+                "Primary Meaning: Primary refers to the defect being in the gland, not in a stimulus upstream."
               ],
-              "k": [
-                {
-                  "t": "Primary Meaning",
-                  "i": "•",
-                  "s": "Primary refers to the defect being in the gland, not in a stimulus upstream.",
-                  "m": [
-                    "Gland-level defect",
-                    "Not secondary"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Tumours",
@@ -859,53 +564,24 @@
               "s": "The hyperactivity is caused by tumours in the lecture's account.",
               "m": [
                 "Tumours",
-                "Nodular overproduction"
+                "Nodular overproduction",
+                "Structural Cause: A tumour is the structural reason for the excess secretion."
               ],
-              "k": [
-                {
-                  "t": "Structural Cause",
-                  "i": "•",
-                  "s": "A tumour is the structural reason for the excess secretion.",
-                  "m": [
-                    "Tumour",
-                    "Autonomous output"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
         {
-          "t": "Sodium Retention",
-          "i": "📈",
-          "s": "Retention of sodium leads to hypertension from expansion of plasma volume that follows increased sodium and water reabsorption.",
+          "t": "Volume Expansion",
+          "i": "•",
+          "s": "Sodium retention expands plasma volume.",
           "m": [
+            "Sodium Retention: Retention of sodium leads to hypertension from expansion of plasma volume that follows increased sodium and water reabsorption.",
+            "Plasma volume up",
             "Sodium retained",
-            "Plasma volume expands",
-            "Hypertension"
+            "Pressure Effect: The expanded volume is what raises the blood pressure."
           ],
-          "k": [
-            {
-              "t": "Volume Expansion",
-              "i": "•",
-              "s": "Sodium retention expands plasma volume.",
-              "m": [
-                "Plasma volume up",
-                "Sodium retained"
-              ],
-              "k": [
-                {
-                  "t": "Pressure Effect",
-                  "i": "•",
-                  "s": "The expanded volume is what raises the blood pressure.",
-                  "m": [
-                    "Hypertension",
-                    "Volume-driven"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Potassium Loss",
@@ -930,19 +606,10 @@
               "s": "Muscle weakness results from depression of action potential transmission by the nerve fibres.",
               "m": [
                 "Depressed transmission",
-                "Muscle weakness"
+                "Muscle weakness",
+                "Nerve Mechanism: The weakness is a nerve conduction problem, not a muscle problem."
               ],
-              "k": [
-                {
-                  "t": "Nerve Mechanism",
-                  "i": "•",
-                  "s": "The weakness is a nerve conduction problem, not a muscle problem.",
-                  "m": [
-                    "Nerve conduction",
-                    "Weakness"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Arrhythmias",
@@ -950,19 +617,10 @@
               "s": "Hypokalemia also causes cardiac arrhythmias.",
               "m": [
                 "Arrhythmias",
-                "Cardiac effect"
+                "Cardiac effect",
+                "Cardiac Risk: The arrhythmia risk is the dangerous end of potassium loss."
               ],
-              "k": [
-                {
-                  "t": "Cardiac Risk",
-                  "i": "•",
-                  "s": "The arrhythmia risk is the dangerous end of potassium loss.",
-                  "m": [
-                    "Heart rhythm",
-                    "Potassium loss"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Glucose Intolerance",
@@ -971,118 +629,51 @@
               "m": [
                 "Insulin secretion impaired",
                 "Peripheral action impaired",
-                "Glucose intolerance"
+                "Glucose intolerance",
+                "Two Insulin Effects: Both limbs of insulin action are affected, which is why the intolerance appears."
               ],
-              "k": [
-                {
-                  "t": "Two Insulin Effects",
-                  "i": "•",
-                  "s": "Both limbs of insulin action are affected, which is why the intolerance appears.",
-                  "m": [
-                    "Secretion and action",
-                    "Glucose rises"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
         {
-          "t": "Metabolic Alkalosis",
-          "i": "🧫",
-          "s": "Metabolic alkalosis develops from loss of hydrogen ions in the urine.",
+          "t": "Acid Loss",
+          "i": "•",
+          "s": "Hydrogen lost in the urine raises the bicarbonate-to-acid balance.",
           "m": [
-            "Hydrogen loss in urine",
-            "Metabolic alkalosis"
+            "Metabolic Alkalosis: Metabolic alkalosis develops from loss of hydrogen ions in the urine.",
+            "H+ lost",
+            "Alkalosis",
+            "Urinary Route: The loss is renal, following the hydrogen-for-sodium exchange."
           ],
-          "k": [
-            {
-              "t": "Acid Loss",
-              "i": "•",
-              "s": "Hydrogen lost in the urine raises the bicarbonate-to-acid balance.",
-              "m": [
-                "H+ lost",
-                "Alkalosis"
-              ],
-              "k": [
-                {
-                  "t": "Urinary Route",
-                  "i": "•",
-                  "s": "The loss is renal, following the hydrogen-for-sodium exchange.",
-                  "m": [
-                    "Renal acid loss",
-                    "Alkalosis"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
-          "t": "No Oedema",
-          "i": "🚫",
-          "s": "Oedema does not develop because of the escape phenomenon: when extracellular fluid volume rises to a point, atrial natriuretic factor secretion increases and sodium is excreted despite continued mineralocorticoid action.",
+          "t": "Escape Phenomenon",
+          "i": "•",
+          "s": "At a certain extracellular fluid volume, atrial natriuretic factor secretion from the atria increases.",
           "m": [
-            "Escape phenomenon",
-            "Atrial natriuretic factor rises",
-            "Sodium excreted despite aldosterone"
+            "No Oedema: Oedema does not develop because of the escape phenomenon: when extracellular fluid volume rises to a point, atrial natriuretic factor secretion increases and sodium is excreted despite continued mineralocorticoid action.",
+            "ANF released",
+            "Volume-triggered",
+            "Natriuresis: The factor drives sodium excretion even though mineralocorticoid is still acting."
           ],
+          "k": [],
           "c": [
             "No oedema despite sodium retention is the clinical clue that separates primary hyperaldosteronism from the secondary form."
-          ],
-          "k": [
-            {
-              "t": "Escape Phenomenon",
-              "i": "•",
-              "s": "At a certain extracellular fluid volume, atrial natriuretic factor secretion from the atria increases.",
-              "m": [
-                "ANF released",
-                "Volume-triggered"
-              ],
-              "k": [
-                {
-                  "t": "Natriuresis",
-                  "i": "•",
-                  "s": "The factor drives sodium excretion even though mineralocorticoid is still acting.",
-                  "m": [
-                    "Sodium excreted",
-                    "Escape"
-                  ]
-                }
-              ]
-            }
           ]
         },
         {
-          "t": "Low Renin",
-          "i": "⬇️",
-          "s": "Plasma renin is low because excess aldosterone suppresses it by feedback.",
+          "t": "Suppression",
+          "i": "•",
+          "s": "The excess aldosterone feeds back to suppress renin.",
           "m": [
-            "Renin low",
-            "Feedback suppression"
+            "Low Renin: Plasma renin is low because excess aldosterone suppresses it by feedback.",
+            "Feedback",
+            "Renin falls",
+            "Diagnostic Value: Low renin is what distinguishes the primary from the secondary form."
           ],
-          "k": [
-            {
-              "t": "Suppression",
-              "i": "•",
-              "s": "The excess aldosterone feeds back to suppress renin.",
-              "m": [
-                "Feedback",
-                "Renin falls"
-              ],
-              "k": [
-                {
-                  "t": "Diagnostic Value",
-                  "i": "•",
-                  "s": "Low renin is what distinguishes the primary from the secondary form.",
-                  "m": [
-                    "Renin low",
-                    "Primary marker"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         }
       ]
     },
@@ -1098,41 +689,20 @@
       ],
       "k": [
         {
-          "t": "Causes",
-          "i": "🫀",
-          "s": "The causes are pathological states associated with oedema: chronic heart failure, nephrotic syndrome, toxemia of pregnancy and liver cirrhosis.",
+          "t": "Oedematous States",
+          "i": "•",
+          "s": "All four conditions share oedema, which is why they are grouped.",
           "m": [
-            "Chronic heart failure",
-            "Nephrotic syndrome",
-            "Toxemia of pregnancy",
-            "Liver cirrhosis"
+            "Causes: The causes are pathological states associated with oedema: chronic heart failure, nephrotic syndrome, toxemia of pregnancy and liver cirrhosis.",
+            "Oedema",
+            "Four conditions",
+            "Common Thread: Oedema is the feature that ties the four causes together."
           ],
+          "k": [],
           "f": [
             {
               "q": "Which conditions cause secondary hyperaldosteronism?",
               "a": "Chronic heart failure, nephrotic syndrome, toxemia of pregnancy and liver cirrhosis."
-            }
-          ],
-          "k": [
-            {
-              "t": "Oedematous States",
-              "i": "•",
-              "s": "All four conditions share oedema, which is why they are grouped.",
-              "m": [
-                "Oedema",
-                "Four conditions"
-              ],
-              "k": [
-                {
-                  "t": "Common Thread",
-                  "i": "•",
-                  "s": "Oedema is the feature that ties the four causes together.",
-                  "m": [
-                    "Fluid overload",
-                    "Shared feature"
-                  ]
-                }
-              ]
             }
           ]
         },
@@ -1151,19 +721,10 @@
               "s": "A failing liver inactivates less aldosterone, so more remains active.",
               "m": [
                 "Less hepatic inactivation",
-                "Cirrhosis route"
+                "Cirrhosis route",
+                "Inactivation Failure: This route raises the hormone by slowing its removal."
               ],
-              "k": [
-                {
-                  "t": "Inactivation Failure",
-                  "i": "•",
-                  "s": "This route raises the hormone by slowing its removal.",
-                  "m": [
-                    "Slower clearance",
-                    "Hormone accumulates"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Renal Route",
@@ -1171,85 +732,37 @@
               "s": "Renal ischemia raises renin secretion, which drives aldosterone up.",
               "m": [
                 "Renal ischemia",
-                "Renin up"
+                "Renin up",
+                "Ischemia Signal: Poor renal perfusion is the trigger for the renin route."
               ],
-              "k": [
-                {
-                  "t": "Ischemia Signal",
-                  "i": "•",
-                  "s": "Poor renal perfusion is the trigger for the renin route.",
-                  "m": [
-                    "Hypoperfusion",
-                    "Renin release"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
         {
-          "t": "Manifestations",
-          "i": "📋",
-          "s": "The manifestations are hypokalemia and sodium retention.",
+          "t": "Two Signs",
+          "i": "•",
+          "s": "The lecture gives hypokalemia and sodium retention as the manifestations.",
           "m": [
-            "Hypokalemia",
-            "Sodium retention"
+            "Low potassium",
+            "Sodium retained",
+            "Same Direction: The electrolyte changes run the same way as in the primary form."
           ],
-          "k": [
-            {
-              "t": "Two Signs",
-              "i": "•",
-              "s": "The lecture gives hypokalemia and sodium retention as the manifestations.",
-              "m": [
-                "Low potassium",
-                "Sodium retained"
-              ],
-              "k": [
-                {
-                  "t": "Same Direction",
-                  "i": "•",
-                  "s": "The electrolyte changes run the same way as in the primary form.",
-                  "m": [
-                    "Same pattern",
-                    "Potassium down"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
-          "t": "High Renin",
-          "i": "⬆️",
-          "s": "Plasma renin is high, which separates this form from primary hyperaldosteronism.",
+          "t": "Contrast",
+          "i": "•",
+          "s": "High renin contrasts with the low renin of Conn's syndrome.",
           "m": [
+            "High Renin: Plasma renin is high, which separates this form from primary hyperaldosteronism.",
             "Renin high",
-            "Contrast with primary"
+            "Not suppressed",
+            "Diagnostic Split: Measuring renin is how the two forms are told apart."
           ],
+          "k": [],
           "c": [
             "Renin is the discriminator: low in Conn's syndrome, high here."
-          ],
-          "k": [
-            {
-              "t": "Contrast",
-              "i": "•",
-              "s": "High renin contrasts with the low renin of Conn's syndrome.",
-              "m": [
-                "Renin high",
-                "Not suppressed"
-              ],
-              "k": [
-                {
-                  "t": "Diagnostic Split",
-                  "i": "•",
-                  "s": "Measuring renin is how the two forms are told apart.",
-                  "m": [
-                    "Renin decides",
-                    "Two forms"
-                  ]
-                }
-              ]
-            }
           ]
         }
       ]

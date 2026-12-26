@@ -38,19 +38,10 @@
               "m": [
                 "Mineralocorticoids",
                 "Glucocorticoids",
-                "Sex hormones"
+                "Sex hormones",
+                "Three Steroid Groups: Three groups of steroid come from the cortex, one group per cortical zone."
               ],
-              "k": [
-                {
-                  "t": "Three Steroid Groups",
-                  "i": "•",
-                  "s": "Three groups of steroid come from the cortex, one group per cortical zone.",
-                  "m": [
-                    "Steroid output",
-                    "Three groups"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Medulla Secretions",
@@ -58,52 +49,24 @@
               "s": "The medulla secretes epinephrine and norepinephrine.",
               "m": [
                 "Epinephrine",
-                "Norepinephrine"
+                "Norepinephrine",
+                "Catecholamine Output: Both medullary hormones are catecholamines."
               ],
-              "k": [
-                {
-                  "t": "Catecholamine Output",
-                  "i": "•",
-                  "s": "Both medullary hormones are catecholamines.",
-                  "m": [
-                    "Adrenaline and noradrenaline",
-                    "Neural-crest cells"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
         {
-          "t": "Site",
-          "i": "📍",
-          "s": "The glands sit on the upper poles of the kidneys.",
+          "t": "Upper Pole Position",
+          "i": "•",
+          "s": "Each gland caps the upper pole of its kidney.",
           "m": [
-            "Upper pole of each kidney",
-            "Paired organs"
+            "Site: The glands sit on the upper poles of the kidneys.",
+            "Right gland on right upper pole",
+            "Left gland on left upper pole",
+            "Paired Placement: One gland per kidney, placed at the upper pole."
           ],
-          "k": [
-            {
-              "t": "Upper Pole Position",
-              "i": "•",
-              "s": "Each gland caps the upper pole of its kidney.",
-              "m": [
-                "Right gland on right upper pole",
-                "Left gland on left upper pole"
-              ],
-              "k": [
-                {
-                  "t": "Paired Placement",
-                  "i": "•",
-                  "s": "One gland per kidney, placed at the upper pole.",
-                  "m": [
-                    "Bilateral",
-                    "Superior to the kidney"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Capsule and Fat",
@@ -123,19 +86,10 @@
               "s": "Renal fascia surrounds the gland.",
               "m": [
                 "Fascial envelope",
-                "Continuous with renal fascia"
+                "Continuous with renal fascia",
+                "Fascial Enclosure: The fascia wraps the gland as part of the renal fascial arrangement."
               ],
-              "k": [
-                {
-                  "t": "Fascial Enclosure",
-                  "i": "•",
-                  "s": "The fascia wraps the gland as part of the renal fascial arrangement.",
-                  "m": [
-                    "Enclosed in fascia",
-                    "Renal compartment"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Perirenal Fat",
@@ -143,19 +97,10 @@
               "s": "Perirenal fat lies between the gland and the kidney.",
               "m": [
                 "Fat plane between gland and kidney",
-                "Separation, not fusion"
+                "Separation, not fusion",
+                "Separation Plane: Because fat separates them, the gland is not fused to the kidney surface."
               ],
-              "k": [
-                {
-                  "t": "Separation Plane",
-                  "i": "•",
-                  "s": "Because fat separates them, the gland is not fused to the kidney surface.",
-                  "m": [
-                    "Distinct from kidney",
-                    "Fat interface"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -193,19 +138,10 @@
               "s": "The right suprarenal gland is pyramid shaped.",
               "m": [
                 "Pyramid outline",
-                "Right side"
+                "Right side",
+                "Pyramid Outline: The pyramid shape is the right gland's distinguishing form."
               ],
-              "k": [
-                {
-                  "t": "Pyramid Outline",
-                  "i": "•",
-                  "s": "The pyramid shape is the right gland's distinguishing form.",
-                  "m": [
-                    "Angular outline",
-                    "Right gland only"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Left Shape",
@@ -213,19 +149,10 @@
               "s": "The left suprarenal gland is crescentic.",
               "m": [
                 "Crescent outline",
-                "Left side"
+                "Left side",
+                "Crescent Outline: The crescent shape follows the left kidney's medial border."
               ],
-              "k": [
-                {
-                  "t": "Crescent Outline",
-                  "i": "•",
-                  "s": "The crescent shape follows the left kidney's medial border.",
-                  "m": [
-                    "Curved outline",
-                    "Left gland only"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -244,19 +171,10 @@
               "s": "The right gland caps the upper pole of the right kidney.",
               "m": [
                 "Upper pole contact",
-                "Right side"
+                "Right side",
+                "Capping Contact: The gland sits on the pole rather than beside it."
               ],
-              "k": [
-                {
-                  "t": "Capping Contact",
-                  "i": "•",
-                  "s": "The gland sits on the pole rather than beside it.",
-                  "m": [
-                    "On the pole",
-                    "Superior contact"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Left Renal Extension",
@@ -264,74 +182,34 @@
               "s": "The left gland extends along the medial border of the kidney to the hilus.",
               "m": [
                 "Medial border",
-                "Reaches the hilus"
-              ],
-              "k": [
-                {
-                  "t": "Hilar Extension",
-                  "i": "•",
-                  "s": "The extension to the hilus is what makes the left gland longer in its renal contact.",
-                  "m": [
-                    "Longer contact",
-                    "Reaches the hilum"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Anterior Relations",
-          "i": "🫀",
-          "s": "The right gland lies behind the right lobe of the liver; the left lies behind the pancreas, the lesser sac and the stomach.",
-          "m": [
-            "Right: behind the right lobe of the liver",
-            "Left: behind pancreas, lesser sac and stomach"
-          ],
-          "k": [
-            {
-              "t": "Right Anterior Relation",
-              "i": "•",
-              "s": "The right lobe of the liver lies in front of the right gland.",
-              "m": [
-                "Liver anteriorly",
-                "Right side"
-              ],
-              "k": []
-            },
-            {
-              "t": "Left Anterior Relations",
-              "i": "•",
-              "s": "The pancreas, lesser sac and stomach lie in front of the left gland.",
-              "m": [
-                "Pancreas",
-                "Lesser sac",
-                "Stomach"
+                "Reaches the hilus",
+                "Hilar Extension: The extension to the hilus is what makes the left gland longer in its renal contact."
               ],
               "k": []
             }
           ]
         },
         {
-          "t": "Posterior Relation",
-          "i": "🫁",
-          "s": "Both glands rest posteriorly on the diaphragm.",
+          "t": "Right Anterior Relation",
+          "i": "•",
+          "s": "The right lobe of the liver lies in front of the right gland.",
           "m": [
-            "Both rest on the diaphragm",
-            "Common posterior relation"
+            "Anterior Relations: The right gland lies behind the right lobe of the liver; the left lies behind the pancreas, the lesser sac and the stomach.",
+            "Liver anteriorly",
+            "Right side"
           ],
-          "k": [
-            {
-              "t": "Diaphragm Contact",
-              "i": "•",
-              "s": "The diaphragm is behind both glands, which is the one relation they share.",
-              "m": [
-                "Diaphragm posteriorly",
-                "Right and left alike"
-              ],
-              "k": []
-            }
-          ]
+          "k": []
+        },
+        {
+          "t": "Diaphragm Contact",
+          "i": "•",
+          "s": "The diaphragm is behind both glands, which is the one relation they share.",
+          "m": [
+            "Posterior Relation: Both glands rest posteriorly on the diaphragm.",
+            "Diaphragm posteriorly",
+            "Right and left alike"
+          ],
+          "k": []
         }
       ]
     },
@@ -369,19 +247,10 @@
               "s": "The superior suprarenal artery is a branch of the inferior phrenic artery.",
               "m": [
                 "From the inferior phrenic",
-                "Upper vessel"
+                "Upper vessel",
+                "Phrenic Origin: Its parent is the inferior phrenic artery."
               ],
-              "k": [
-                {
-                  "t": "Phrenic Origin",
-                  "i": "•",
-                  "s": "Its parent is the inferior phrenic artery.",
-                  "m": [
-                    "Inferior phrenic branch",
-                    "Superior position"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Middle Suprarenal",
@@ -389,19 +258,10 @@
               "s": "The middle suprarenal artery is a branch of the aorta.",
               "m": [
                 "From the aorta",
-                "Middle vessel"
+                "Middle vessel",
+                "Aortic Origin: Its parent is the abdominal aorta."
               ],
-              "k": [
-                {
-                  "t": "Aortic Origin",
-                  "i": "•",
-                  "s": "Its parent is the abdominal aorta.",
-                  "m": [
-                    "Direct aortic branch",
-                    "Middle position"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Inferior Suprarenal",
@@ -409,19 +269,10 @@
               "s": "The inferior suprarenal artery is a branch of the renal artery.",
               "m": [
                 "From the renal artery",
-                "Lower vessel"
+                "Lower vessel",
+                "Renal Origin: Its parent is the renal artery of the same side."
               ],
-              "k": [
-                {
-                  "t": "Renal Origin",
-                  "i": "•",
-                  "s": "Its parent is the renal artery of the same side.",
-                  "m": [
-                    "Renal branch",
-                    "Inferior position"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "SPAIR Order",
@@ -430,19 +281,10 @@
               "m": [
                 "Superior-phrenic",
                 "Middle-aorta",
-                "Inferior-renal"
+                "Inferior-renal",
+                "Mnemonic Use: The order is the way the three parents are recalled down the gland."
               ],
-              "k": [
-                {
-                  "t": "Mnemonic Use",
-                  "i": "•",
-                  "s": "The order is the way the three parents are recalled down the gland.",
-                  "m": [
-                    "Top to bottom",
-                    "Three parents"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -464,19 +306,10 @@
               "s": "The right suprarenal vein drains into the inferior vena cava.",
               "m": [
                 "To the IVC",
-                "Right side"
+                "Right side",
+                "Caval Drainage: On the right the vein goes straight to the cava."
               ],
-              "k": [
-                {
-                  "t": "Caval Drainage",
-                  "i": "•",
-                  "s": "On the right the vein goes straight to the cava.",
-                  "m": [
-                    "Direct to IVC",
-                    "Short vein"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Left Vein",
@@ -484,19 +317,10 @@
               "s": "The left suprarenal vein drains into the left renal vein.",
               "m": [
                 "To the left renal vein",
-                "Left side"
+                "Left side",
+                "Renal Vein Drainage: On the left the vein joins the renal vein rather than the cava."
               ],
-              "k": [
-                {
-                  "t": "Renal Vein Drainage",
-                  "i": "•",
-                  "s": "On the left the vein joins the renal vein rather than the cava.",
-                  "m": [
-                    "Via the renal vein",
-                    "Longer route"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -538,19 +362,10 @@
               "s": "The cortex arises from the mesothelium lining the posterior abdominal wall.",
               "m": [
                 "Mesothelial source",
-                "Posterior abdominal wall"
+                "Posterior abdominal wall",
+                "Proliferation: Growth begins as a proliferation of that mesothelium."
               ],
-              "k": [
-                {
-                  "t": "Proliferation",
-                  "i": "•",
-                  "s": "Growth begins as a proliferation of that mesothelium.",
-                  "m": [
-                    "Outward growth",
-                    "Mesodermal sheet"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Two Cortices",
@@ -558,19 +373,10 @@
               "s": "A primary fetal cortex forms first and is later covered by the second, final cortex.",
               "m": [
                 "Primary fetal cortex",
-                "Second final cortex"
+                "Second final cortex",
+                "Succession: The final cortex is added over the fetal one rather than replacing it at once."
               ],
-              "k": [
-                {
-                  "t": "Succession",
-                  "i": "•",
-                  "s": "The final cortex is added over the fetal one rather than replacing it at once.",
-                  "m": [
-                    "Layered cortex",
-                    "Two generations"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Postnatal Regression",
@@ -578,19 +384,10 @@
               "s": "After birth the fetal cortex retrogresses.",
               "m": [
                 "Fetal cortex regresses",
-                "After birth"
+                "After birth",
+                "Regression Timing: The regression happens after birth, leaving the adult cortex."
               ],
-              "k": [
-                {
-                  "t": "Regression Timing",
-                  "i": "•",
-                  "s": "The regression happens after birth, leaving the adult cortex.",
-                  "m": [
-                    "Neonatal change",
-                    "Fetal layer lost"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -610,19 +407,10 @@
               "s": "The medullary cells come from sympathochromaffin cells of the neural crest.",
               "m": [
                 "Sympathochromaffin cells",
-                "Neural crest origin"
+                "Neural crest origin",
+                "Shared Lineage: The same lineage gives rise to sympathetic ganglion cells."
               ],
-              "k": [
-                {
-                  "t": "Shared Lineage",
-                  "i": "•",
-                  "s": "The same lineage gives rise to sympathetic ganglion cells.",
-                  "m": [
-                    "Sympathetic relation",
-                    "Neural crest"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Medial Invasion",
@@ -630,19 +418,10 @@
               "s": "These cells invade the cortex on its medial side.",
               "m": [
                 "Medial entry",
-                "Into the cortex"
+                "Into the cortex",
+                "Entry Point: The medial side is where the migrating cells enter the cortical mass."
               ],
-              "k": [
-                {
-                  "t": "Entry Point",
-                  "i": "•",
-                  "s": "The medial side is where the migrating cells enter the cortical mass.",
-                  "m": [
-                    "Medial route",
-                    "Migration inward"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Cord Arrangement",
@@ -650,19 +429,10 @@
               "s": "Inside the medulla the cells are arranged in cords and clusters.",
               "m": [
                 "Cords",
-                "Clusters"
+                "Clusters",
+                "Histological Pattern: Cords and clusters are the arrangement the migrating cells take."
               ],
-              "k": [
-                {
-                  "t": "Histological Pattern",
-                  "i": "•",
-                  "s": "Cords and clusters are the arrangement the migrating cells take.",
-                  "m": [
-                    "Cord pattern",
-                    "Cluster pattern"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -682,19 +452,10 @@
               "s": "The gland may fail to form.",
               "m": [
                 "Absent gland",
-                "Failure of formation"
+                "Failure of formation",
+                "Absence: Agenesis means the gland is missing."
               ],
-              "k": [
-                {
-                  "t": "Absence",
-                  "i": "•",
-                  "s": "Agenesis means the gland is missing.",
-                  "m": [
-                    "No gland",
-                    "Developmental failure"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Ectopic Gland",
@@ -702,19 +463,10 @@
               "s": "The gland may develop in an abnormal position.",
               "m": [
                 "Ectopic position",
-                "Displaced gland"
+                "Displaced gland",
+                "Displacement: Ectopic means the gland forms away from its usual site."
               ],
-              "k": [
-                {
-                  "t": "Displacement",
-                  "i": "•",
-                  "s": "Ectopic means the gland forms away from its usual site.",
-                  "m": [
-                    "Wrong site",
-                    "Migratory error"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Accessory Tissue",
@@ -722,19 +474,10 @@
               "s": "Accessory cortical tissue may be present.",
               "m": [
                 "Extra cortical tissue",
-                "Additional focus"
+                "Additional focus",
+                "Supernumerary Focus: Accessory tissue is cortical tissue found in addition to the gland."
               ],
-              "k": [
-                {
-                  "t": "Supernumerary Focus",
-                  "i": "•",
-                  "s": "Accessory tissue is cortical tissue found in addition to the gland.",
-                  "m": [
-                    "Extra focus",
-                    "Cortical remnant"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -752,103 +495,46 @@
       ],
       "k": [
         {
-          "t": "Endocrine Function",
-          "i": "🧪",
-          "s": "The pancreatic islets are the endocrine portion and produce insulin and glucagon.",
+          "t": "Islet Output",
+          "i": "•",
+          "s": "The islets produce insulin and glucagon, the two hormones the lecture names.",
           "m": [
-            "Islets of Langerhans",
-            "Insulin and glucagon"
+            "Endocrine Function: The pancreatic islets are the endocrine portion and produce insulin and glucagon.",
+            "Insulin",
+            "Glucagon",
+            "Two Hormones: Insulin and glucagon are the paired endocrine products."
           ],
-          "k": [
-            {
-              "t": "Islet Output",
-              "i": "•",
-              "s": "The islets produce insulin and glucagon, the two hormones the lecture names.",
-              "m": [
-                "Insulin",
-                "Glucagon"
-              ],
-              "k": [
-                {
-                  "t": "Two Hormones",
-                  "i": "•",
-                  "s": "Insulin and glucagon are the paired endocrine products.",
-                  "m": [
-                    "Glucose control",
-                    "Islet cells"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
-          "t": "Site",
-          "i": "📍",
-          "s": "The gland lies on the posterior abdominal wall behind the peritoneum.",
+          "t": "Retroperitoneal Position",
+          "i": "•",
+          "s": "Being behind the peritoneum makes the gland retroperitoneal.",
           "m": [
-            "Posterior abdominal wall",
-            "Retroperitoneal"
+            "Site: The gland lies on the posterior abdominal wall behind the peritoneum.",
+            "Behind peritoneum",
+            "Posterior wall",
+            "Fixed Position: Its retroperitoneal site fixes it against the posterior wall."
           ],
-          "k": [
-            {
-              "t": "Retroperitoneal Position",
-              "i": "•",
-              "s": "Being behind the peritoneum makes the gland retroperitoneal.",
-              "m": [
-                "Behind peritoneum",
-                "Posterior wall"
-              ],
-              "k": [
-                {
-                  "t": "Fixed Position",
-                  "i": "•",
-                  "s": "Its retroperitoneal site fixes it against the posterior wall.",
-                  "m": [
-                    "Retroperitoneal",
-                    "Fixed organ"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
-          "t": "Shape",
-          "i": "🪝",
-          "s": "The pancreas is J-shaped and divided into head, neck, body and tail.",
+          "t": "Four Parts",
+          "i": "•",
+          "s": "The four named parts run head, neck, body and tail.",
           "m": [
-            "J-shaped",
-            "Head, neck, body, tail"
+            "Shape: The pancreas is J-shaped and divided into head, neck, body and tail.",
+            "Head",
+            "Neck",
+            "Body",
+            "Tail",
+            "Part Sequence: The sequence from head to tail follows the organ's J curve."
           ],
+          "k": [],
           "f": [
             {
               "q": "Name the four parts of the pancreas.",
               "a": "Head, neck, body and tail."
-            }
-          ],
-          "k": [
-            {
-              "t": "Four Parts",
-              "i": "•",
-              "s": "The four named parts run head, neck, body and tail.",
-              "m": [
-                "Head",
-                "Neck",
-                "Body",
-                "Tail"
-              ],
-              "k": [
-                {
-                  "t": "Part Sequence",
-                  "i": "•",
-                  "s": "The sequence from head to tail follows the organ's J curve.",
-                  "m": [
-                    "Head to tail",
-                    "J curve"
-                  ]
-                }
-              ]
             }
           ]
         },
@@ -891,19 +577,10 @@
                 "Portal vein",
                 "Splenic vein",
                 "IVC",
-                "Aorta"
+                "Aorta",
+                "Vascular Bed: This vascular bed is why the gland is described as lying on major vessels."
               ],
-              "k": [
-                {
-                  "t": "Vascular Bed",
-                  "i": "•",
-                  "s": "This vascular bed is why the gland is described as lying on major vessels.",
-                  "m": [
-                    "Major vessels",
-                    "Posterior bed"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Muscle and Gland Behind",
@@ -912,19 +589,10 @@
               "m": [
                 "Left psoas",
                 "Left suprarenal",
-                "Left kidney"
+                "Left kidney",
+                "Left-Sided Structures: These three are all left-sided, matching the body and tail's position."
               ],
-              "k": [
-                {
-                  "t": "Left-Sided Structures",
-                  "i": "•",
-                  "s": "These three are all left-sided, matching the body and tail's position.",
-                  "m": [
-                    "Left side",
-                    "Retroperitoneal"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Splenic Hilum",
@@ -932,19 +600,10 @@
               "s": "The hilum of the spleen is also a posterior relation.",
               "m": [
                 "Splenic hilum",
-                "Tail-related"
+                "Tail-related",
+                "Tail Relation: The hilum of the spleen relates to the pancreatic tail."
               ],
-              "k": [
-                {
-                  "t": "Tail Relation",
-                  "i": "•",
-                  "s": "The hilum of the spleen relates to the pancreatic tail.",
-                  "m": [
-                    "Tail toward spleen",
-                    "Hilar contact"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -977,19 +636,10 @@
               "s": "The splenic artery supplies the body and tail along its course.",
               "m": [
                 "Splenic artery",
-                "Body and tail"
+                "Body and tail",
+                "Axial Supply: Running along the gland, the splenic artery gives its axial supply."
               ],
-              "k": [
-                {
-                  "t": "Axial Supply",
-                  "i": "•",
-                  "s": "Running along the gland, the splenic artery gives its axial supply.",
-                  "m": [
-                    "Along the gland",
-                    "Body and tail"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Pancreaticoduodenal Arteries",
@@ -997,83 +647,36 @@
               "s": "The superior and inferior pancreaticoduodenal arteries supply the head region.",
               "m": [
                 "Superior pancreaticoduodenal",
-                "Inferior pancreaticoduodenal"
+                "Inferior pancreaticoduodenal",
+                "Head Supply: The paired pancreaticoduodenal arteries serve the head beside the duodenum."
               ],
-              "k": [
-                {
-                  "t": "Head Supply",
-                  "i": "•",
-                  "s": "The paired pancreaticoduodenal arteries serve the head beside the duodenum.",
-                  "m": [
-                    "Head region",
-                    "Duodenal arcade"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
         {
-          "t": "Venous Drainage",
-          "i": "💧",
-          "s": "The corresponding veins drain into the portal system.",
+          "t": "Portal Drainage",
+          "i": "•",
+          "s": "Venous blood from the gland enters the portal system.",
           "m": [
+            "Venous Drainage: The corresponding veins drain into the portal system.",
+            "Portal vein",
             "Corresponding veins",
-            "Portal system"
+            "Portal Route: Drainage follows the arteries back to the portal circulation."
           ],
-          "k": [
-            {
-              "t": "Portal Drainage",
-              "i": "•",
-              "s": "Venous blood from the gland enters the portal system.",
-              "m": [
-                "Portal vein",
-                "Corresponding veins"
-              ],
-              "k": [
-                {
-                  "t": "Portal Route",
-                  "i": "•",
-                  "s": "Drainage follows the arteries back to the portal circulation.",
-                  "m": [
-                    "Portal system",
-                    "Matches arterial pattern"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
-          "t": "Lymphatic Drainage",
-          "i": "🧫",
-          "s": "Lymph passes to the pancreaticoduodenal lymph nodes.",
+          "t": "Regional Nodes",
+          "i": "•",
+          "s": "The pancreaticoduodenal nodes are the named destination.",
           "m": [
+            "Lymphatic Drainage: Lymph passes to the pancreaticoduodenal lymph nodes.",
             "Pancreaticoduodenal nodes",
-            "Regional nodes"
+            "Regional chain",
+            "Node Position: These nodes sit with the pancreaticoduodenal vessels."
           ],
-          "k": [
-            {
-              "t": "Regional Nodes",
-              "i": "•",
-              "s": "The pancreaticoduodenal nodes are the named destination.",
-              "m": [
-                "Pancreaticoduodenal nodes",
-                "Regional chain"
-              ],
-              "k": [
-                {
-                  "t": "Node Position",
-                  "i": "•",
-                  "s": "These nodes sit with the pancreaticoduodenal vessels.",
-                  "m": [
-                    "Along the vessels",
-                    "Regional drainage"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         }
       ]
     },
@@ -1104,19 +707,10 @@
               "s": "The dorsal bud arises a short distance above the ventral bud.",
               "m": [
                 "Dorsal position",
-                "Above the ventral bud"
+                "Above the ventral bud",
+                "Higher Origin: The dorsal bud starts above the ventral bud, so rotation carries the ventral bud up to meet it."
               ],
-              "k": [
-                {
-                  "t": "Higher Origin",
-                  "i": "•",
-                  "s": "The dorsal bud starts above the ventral bud, so rotation carries the ventral bud up to meet it.",
-                  "m": [
-                    "Superior start",
-                    "Rotation-dependent"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Ventral Bud",
@@ -1126,17 +720,7 @@
                 "With the hepatic bud",
                 "Foregut-midgut junction"
               ],
-              "k": [
-                {
-                  "t": "Hepatic Company",
-                  "i": "•",
-                  "s": "The ventral bud arises in common with the hepatic bud, near the junction of the foregut with the midgut.",
-                  "m": [
-                    "Hepatic bud",
-                    "Foregut-midgut junction"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Separate Ducts",
@@ -1144,19 +728,10 @@
               "s": "Each bud carries its own duct at first.",
               "m": [
                 "Two ducts",
-                "One per bud"
+                "One per bud",
+                "Two Ducts Initially: Separate ducts are the starting arrangement before fusion."
               ],
-              "k": [
-                {
-                  "t": "Two Ducts Initially",
-                  "i": "•",
-                  "s": "Separate ducts are the starting arrangement before fusion.",
-                  "m": [
-                    "Pre-fusion state",
-                    "Duct per bud"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1176,19 +751,10 @@
               "s": "Rotation of the stomach and duodenum carries the ventral bud round to the dorsal side.",
               "m": [
                 "Stomach rotation",
-                "Duodenal rotation"
+                "Duodenal rotation",
+                "Movement Into Contact: The rotation is the mechanism that brings the buds together."
               ],
-              "k": [
-                {
-                  "t": "Movement Into Contact",
-                  "i": "•",
-                  "s": "The rotation is the mechanism that brings the buds together.",
-                  "m": [
-                    "Mechanical contact",
-                    "Rotation-driven"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Fusion",
@@ -1196,19 +762,10 @@
               "s": "Where the buds meet, they fuse into one gland.",
               "m": [
                 "Bud fusion",
-                "Single gland"
+                "Single gland",
+                "Duct Fusion: The ducts fuse too, which sets up the adult duct pattern."
               ],
-              "k": [
-                {
-                  "t": "Duct Fusion",
-                  "i": "•",
-                  "s": "The ducts fuse too, which sets up the adult duct pattern.",
-                  "m": [
-                    "Ducts join",
-                    "Adult pattern"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1238,19 +795,10 @@
               "s": "The main pancreatic duct is formed from the entire ventral duct and the distal part of the dorsal duct.",
               "m": [
                 "Ventral duct in full",
-                "Distal dorsal duct"
+                "Distal dorsal duct",
+                "Major Papilla: The main duct opens on the summit of the major duodenal papilla."
               ],
-              "k": [
-                {
-                  "t": "Major Papilla",
-                  "i": "•",
-                  "s": "The main duct opens on the summit of the major duodenal papilla.",
-                  "m": [
-                    "Major papilla",
-                    "Main outflow"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Accessory Duct",
@@ -1258,19 +806,10 @@
               "s": "The proximal part of the dorsal duct may persist as the accessory duct.",
               "m": [
                 "Proximal dorsal duct",
-                "May persist"
+                "May persist",
+                "Minor Papilla: The accessory duct opens on the summit of the minor duodenal papilla."
               ],
-              "k": [
-                {
-                  "t": "Minor Papilla",
-                  "i": "•",
-                  "s": "The accessory duct opens on the summit of the minor duodenal papilla.",
-                  "m": [
-                    "Minor papilla",
-                    "Accessory outflow"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1297,19 +836,10 @@
               "s": "Side branches canalize to become collecting ducts, with acini appearing at their ends.",
               "m": [
                 "Canalization",
-                "Acini at the ends"
+                "Acini at the ends",
+                "Acini Formation: Secretory acini appear at the ends of the ducts as they canalize."
               ],
-              "k": [
-                {
-                  "t": "Acini Formation",
-                  "i": "•",
-                  "s": "Secretory acini appear at the ends of the ducts as they canalize.",
-                  "m": [
-                    "End acini",
-                    "Exocrine tissue"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Islet Budding",
@@ -1317,19 +847,10 @@
               "s": "Pancreatic islets arise as small buds from the developing ducts.",
               "m": [
                 "Islet buds",
-                "From ducts"
+                "From ducts",
+                "Endocrine Origin: The islets come from duct buds rather than from the acini."
               ],
-              "k": [
-                {
-                  "t": "Endocrine Origin",
-                  "i": "•",
-                  "s": "The islets come from duct buds rather than from the acini.",
-                  "m": [
-                    "Duct-derived",
-                    "Endocrine islands"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Fifth-Month Secretion",
@@ -1337,19 +858,10 @@
               "s": "The islets start secreting insulin and glucagon at about the fifth month.",
               "m": [
                 "Insulin and glucagon",
-                "About month five"
+                "About month five",
+                "Functional Timing: Hormone secretion begins around the fifth month of development."
               ],
-              "k": [
-                {
-                  "t": "Functional Timing",
-                  "i": "•",
-                  "s": "Hormone secretion begins around the fifth month of development.",
-                  "m": [
-                    "Month five",
-                    "Functional islets"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1370,28 +882,11 @@
               "m": [
                 "Ventral bud fixed",
                 "Encircles the duodenum",
-                "Obstruction and neonatal vomiting"
+                "Obstruction and neonatal vomiting",
+                "Mechanism: The fixed ventral bud is dragged round the duodenum by rotation, producing a ring of pancreatic tissue.",
+                "Clinical Effect: The ring may obstruct the duodenum, so vomiting may start after birth."
               ],
-              "k": [
-                {
-                  "t": "Mechanism",
-                  "i": "•",
-                  "s": "The fixed ventral bud is dragged round the duodenum by rotation, producing a ring of pancreatic tissue.",
-                  "m": [
-                    "Ring of tissue",
-                    "Rotation-dependent"
-                  ]
-                },
-                {
-                  "t": "Clinical Effect",
-                  "i": "•",
-                  "s": "The ring may obstruct the duodenum, so vomiting may start after birth.",
-                  "m": [
-                    "Duodenal obstruction",
-                    "Vomiting after birth"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Ectopic Pancreas",
@@ -1400,19 +895,10 @@
               "m": [
                 "Stomach submucosa",
                 "Small intestine",
-                "Meckel's diverticulum"
+                "Meckel's diverticulum",
+                "Sites: The submucosa of the stomach and of the small intestine, including Meckel's diverticulum, are the named sites."
               ],
-              "k": [
-                {
-                  "t": "Sites",
-                  "i": "•",
-                  "s": "The submucosa of the stomach and of the small intestine, including Meckel's diverticulum, are the named sites.",
-                  "m": [
-                    "Submucosal tissue",
-                    "Meckel's diverticulum"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Fibrocystic Disease",
@@ -1421,19 +907,10 @@
               "m": [
                 "Abnormal mucus secretion",
                 "Viscid mucus obstructs the duct",
-                "Pancreatitis then fibrosis"
+                "Pancreatitis then fibrosis",
+                "Sequence: The obstruction leads to pancreatitis and then to fibrosis."
               ],
-              "k": [
-                {
-                  "t": "Sequence",
-                  "i": "•",
-                  "s": "The obstruction leads to pancreatitis and then to fibrosis.",
-                  "m": [
-                    "Obstruction first",
-                    "Fibrosis follows"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }

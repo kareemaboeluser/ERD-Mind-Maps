@@ -37,19 +37,10 @@
               "s": "Uptake is the reason the isotope acts on the thyroid and nowhere else in the same way.",
               "m": [
                 "Trapped rapidly within the gland",
-                "Enters the follicular cells"
+                "Enters the follicular cells",
+                "Same Route as Iodide: Radioiodine uses the gland's own iodide uptake, which is why the thyroid is the target organ."
               ],
-              "k": [
-                {
-                  "t": "Same Route as Iodide",
-                  "i": "•",
-                  "s": "Radioiodine uses the gland's own iodide uptake, which is why the thyroid is the target organ.",
-                  "m": [
-                    "Trapped by the gland's iodide uptake",
-                    "Uptake is selective for thyroid tissue"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Preparation",
@@ -57,19 +48,10 @@
               "s": "The therapeutic preparation is sodium iodide 131, given as the labelled salt.",
               "m": [
                 "Sodium iodide 131",
-                "Single labelled preparation in the handout"
+                "Single labelled preparation in the handout",
+                "Oral Salt Form: Sodium iodide 131 is the form the handout lists for treatment, given by mouth."
               ],
-              "k": [
-                {
-                  "t": "Oral Salt Form",
-                  "i": "•",
-                  "s": "Sodium iodide 131 is the form the handout lists for treatment, given by mouth.",
-                  "m": [
-                    "Sodium salt of 131I",
-                    "Taken orally"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -91,19 +73,10 @@
               "s": "The beta dose kills the cells that make thyroid hormone, so hormone output falls.",
               "m": [
                 "Cell death in the follicle",
-                "Fall in hormone production"
+                "Fall in hormone production",
+                "Selective Uptake: Only cells that concentrate iodide receive the dose, which is why the effect is confined to thyroid tissue."
               ],
-              "k": [
-                {
-                  "t": "Selective Uptake",
-                  "i": "•",
-                  "s": "Only cells that concentrate iodide receive the dose, which is why the effect is confined to thyroid tissue.",
-                  "m": [
-                    "Uptake-dependent killing",
-                    "Spares non-thyroid tissue"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Penetration Range",
@@ -111,19 +84,10 @@
               "s": "Beta particles travel only 0.4–2 mm in tissue, so the dose stays inside the gland.",
               "m": [
                 "0.4–2 mm range",
-                "Range set by beta energy"
+                "Range set by beta energy",
+                "Local Damage Only: Because the range is short, the dose is delivered to the gland itself rather than to distant tissue."
               ],
-              "k": [
-                {
-                  "t": "Local Damage Only",
-                  "i": "•",
-                  "s": "Because the range is short, the dose is delivered to the gland itself rather than to distant tissue.",
-                  "m": [
-                    "Short tissue path",
-                    "Concentrated local dose"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -142,19 +106,10 @@
               "s": "131I is the only isotope the lecture names for treating thyrotoxicosis.",
               "m": [
                 "Only therapeutic isotope",
-                "Beta emission does the work"
+                "Beta emission does the work",
+                "Beta Emitter: The therapeutic effect comes from beta rays, not from gamma emission."
               ],
-              "k": [
-                {
-                  "t": "Beta Emitter",
-                  "i": "•",
-                  "s": "The therapeutic effect comes from beta rays, not from gamma emission.",
-                  "m": [
-                    "Beta rays destroy cells",
-                    "Treatment isotope"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "123I for Diagnosis",
@@ -162,19 +117,10 @@
               "s": "123I is a gamma emitter used to test thyroid function because its half-life is short.",
               "m": [
                 "Gamma emitter",
-                "Used for diagnosis of thyroid function"
+                "Used for diagnosis of thyroid function",
+                "13-Hour Half-Life: A half-life of 13 hours keeps the diagnostic dose short-lived."
               ],
-              "k": [
-                {
-                  "t": "13-Hour Half-Life",
-                  "i": "•",
-                  "s": "A half-life of 13 hours keeps the diagnostic dose short-lived.",
-                  "m": [
-                    "13 h half-life",
-                    "Short exposure for imaging"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -203,19 +149,10 @@
               "s": "The effective half-life of 8 days combines radioactive decay with the gland's own release of the isotope.",
               "m": [
                 "8 days effective",
-                "Decay plus biological loss"
+                "Decay plus biological loss",
+                "Dosing Consequence: The 8-day figure sets how long a dose keeps acting inside the gland."
               ],
-              "k": [
-                {
-                  "t": "Dosing Consequence",
-                  "i": "•",
-                  "s": "The 8-day figure sets how long a dose keeps acting inside the gland.",
-                  "m": [
-                    "Prolonged effect",
-                    "Predictable timetable"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Ablation Window",
@@ -223,19 +160,10 @@
               "s": "Thyroid function is ablated over 6 to 18 weeks, not at once.",
               "m": [
                 "Ablation takes 6–18 weeks",
-                "Gradual loss of function"
+                "Gradual loss of function",
+                "Delayed Response: Because the effect is delayed, response is judged weeks later, not days later."
               ],
-              "k": [
-                {
-                  "t": "Delayed Response",
-                  "i": "•",
-                  "s": "Because the effect is delayed, response is judged weeks later, not days later.",
-                  "m": [
-                    "Reassess after weeks",
-                    "Slow onset by design"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -267,19 +195,10 @@
               "s": "In Graves' disease radioiodine ablates the overactive gland.",
               "m": [
                 "Definitive ablation",
-                "Used for thyrotoxicosis"
+                "Used for thyrotoxicosis",
+                "Definitive Option: Ablation removes the tissue that makes the excess hormone rather than blocking its synthesis."
               ],
-              "k": [
-                {
-                  "t": "Definitive Option",
-                  "i": "•",
-                  "s": "Ablation removes the tissue that makes the excess hormone rather than blocking its synthesis.",
-                  "m": [
-                    "Tissue removed by radiation",
-                    "Effect is permanent"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Inoperable Carcinoma",
@@ -287,19 +206,10 @@
               "s": "In primary inoperable thyroid carcinoma the isotope is used as primary treatment.",
               "m": [
                 "Primary treatment role",
-                "When surgery is not possible"
+                "When surgery is not possible",
+                "Uptake-Dependent: The tumour must concentrate iodide for the dose to reach it."
               ],
-              "k": [
-                {
-                  "t": "Uptake-Dependent",
-                  "i": "•",
-                  "s": "The tumour must concentrate iodide for the dose to reach it.",
-                  "m": [
-                    "Needs uptake",
-                    "Thyroid tissue target"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -321,19 +231,10 @@
               "s": "Radioiodine is not given during pregnancy.",
               "m": [
                 "No radioiodine in pregnancy",
-                "Fetal risk"
+                "Fetal risk",
+                "Fetal Thyroid at Risk: The fetal gland takes up iodide, so the maternal dose would reach it."
               ],
-              "k": [
-                {
-                  "t": "Fetal Thyroid at Risk",
-                  "i": "•",
-                  "s": "The fetal gland takes up iodide, so the maternal dose would reach it.",
-                  "m": [
-                    "Fetal uptake",
-                    "Avoid in pregnancy"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Nursing Mothers",
@@ -341,19 +242,10 @@
               "s": "Radioiodine is also withheld during breastfeeding.",
               "m": [
                 "Not during nursing",
-                "Excretion into milk"
+                "Excretion into milk",
+                "Milk Route: The isotope passes into milk, so nursing is a contraindication in the handout."
               ],
-              "k": [
-                {
-                  "t": "Milk Route",
-                  "i": "•",
-                  "s": "The isotope passes into milk, so nursing is a contraindication in the handout.",
-                  "m": [
-                    "Isotope in milk",
-                    "Stop nursing if given"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -372,19 +264,10 @@
               "s": "Pretreatment with a thioamide lowers the hormone load before ablation.",
               "m": [
                 "Started before radioiodine",
-                "Lowers hormone output"
+                "Lowers hormone output",
+                "Deplete the Gland: Blocking synthesis first reduces the store of hormone the gland holds."
               ],
-              "k": [
-                {
-                  "t": "Deplete the Gland",
-                  "i": "•",
-                  "s": "Blocking synthesis first reduces the store of hormone the gland holds.",
-                  "m": [
-                    "Reduced hormone store",
-                    "Safer starting point"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Stop Three Days Before",
@@ -392,54 +275,24 @@
               "s": "The thioamide is stopped three days before the radioiodine dose.",
               "m": [
                 "Three-day gap",
-                "Restores iodide uptake"
+                "Restores iodide uptake",
+                "Restore Uptake: A thioamide blocks synthesis and would blunt uptake, so the gap lets the gland trap the isotope again."
               ],
-              "k": [
-                {
-                  "t": "Restore Uptake",
-                  "i": "•",
-                  "s": "A thioamide blocks synthesis and would blunt uptake, so the gap lets the gland trap the isotope again.",
-                  "m": [
-                    "Uptake recovers",
-                    "Dose reaches the gland"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
         {
-          "t": "Advantages",
-          "i": "✅",
-          "s": "The lecture lists four practical advantages: easy administration, effectiveness, low expense and absence of pain.",
+          "t": "Practical Profile",
+          "i": "•",
+          "s": "Easy administration and low expense are two of the four advantages the handout lists.",
           "m": [
-            "Easy to administer",
-            "Effective",
-            "Low cost",
-            "Painless"
+            "Advantages: The lecture lists four practical advantages: easy administration, effectiveness, low expense and absence of pain.",
+            "Easy administration",
+            "Low expense",
+            "Painless: Absence of pain at administration is another of the four advantages."
           ],
-          "k": [
-            {
-              "t": "Practical Profile",
-              "i": "•",
-              "s": "Easy administration and low expense are two of the four advantages the handout lists.",
-              "m": [
-                "Easy administration",
-                "Low expense"
-              ],
-              "k": [
-                {
-                  "t": "Painless",
-                  "i": "•",
-                  "s": "Absence of pain at administration is another of the four advantages.",
-                  "m": [
-                    "Absence of pain",
-                    "Listed with the advantages"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Adverse Effects",
@@ -457,19 +310,10 @@
               "s": "Ablation usually leaves the patient hypothyroid for life.",
               "m": [
                 "Lifelong hypothyroidism",
-                "Expected consequence of ablation"
+                "Expected consequence of ablation",
+                "Lifelong Replacement: The patient then needs levothyroxine indefinitely."
               ],
-              "k": [
-                {
-                  "t": "Lifelong Replacement",
-                  "i": "•",
-                  "s": "The patient then needs levothyroxine indefinitely.",
-                  "m": [
-                    "Daily thyroxine",
-                    "Follow-up TSH"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Genetic Damage",
@@ -477,19 +321,10 @@
               "s": "The handout lists a potential for genetic damage as an adverse effect.",
               "m": [
                 "Genetic risk potential",
-                "Counselling point"
+                "Counselling point",
+                "Counselling: Because the risk is potential rather than measured, it is discussed before treatment."
               ],
-              "k": [
-                {
-                  "t": "Counselling",
-                  "i": "•",
-                  "s": "Because the risk is potential rather than measured, it is discussed before treatment.",
-                  "m": [
-                    "Discussed beforehand",
-                    "Part of consent"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Thyroid Crisis",
@@ -532,19 +367,10 @@
               "s": "Blocking beta receptors ameliorates many of the disturbing symptoms and signs of hyperthyroidism.",
               "m": [
                 "Beta receptors blocked",
-                "Symptom relief"
+                "Symptom relief",
+                "Symptom Control: Palpitations and tachycardia are among the hyperthyroid symptoms and signs the blockade relieves."
               ],
-              "k": [
-                {
-                  "t": "Symptom Control",
-                  "i": "•",
-                  "s": "Palpitations and tachycardia are among the hyperthyroid symptoms and signs the blockade relieves.",
-                  "m": [
-                    "Adrenergic symptoms eased",
-                    "Rapid relief"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Conversion Block",
@@ -552,19 +378,10 @@
               "s": "Beta blockers also inhibit the conversion of T4 to T3.",
               "m": [
                 "T4 to T3 conversion inhibited",
-                "Adds to receptor blockade"
+                "Adds to receptor blockade",
+                "Two Effects at Once: The drug class works on the receptor and on peripheral conversion, so it is more than symptom cover."
               ],
-              "k": [
-                {
-                  "t": "Two Effects at Once",
-                  "i": "•",
-                  "s": "The drug class works on the receptor and on peripheral conversion, so it is more than symptom cover.",
-                  "m": [
-                    "Receptor plus conversion",
-                    "Single agent, two actions"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Indications",
@@ -572,19 +389,10 @@
               "s": "The lecture gives Graves' disease and thyroid storm as the indications.",
               "m": [
                 "Graves' disease",
-                "Thyroid storm"
+                "Thyroid storm",
+                "Storm Cover: In storm, beta blockade is part of the emergency regimen as well as routine control."
               ],
-              "k": [
-                {
-                  "t": "Storm Cover",
-                  "i": "•",
-                  "s": "In storm, beta blockade is part of the emergency regimen as well as routine control.",
-                  "m": [
-                    "Part of storm regimen",
-                    "Rapid rate control"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -606,19 +414,10 @@
                 "Liver",
                 "Kidney",
                 "Brain",
-                "Pituitary"
+                "Pituitary",
+                "Four Tissue Sites: The handout names liver, kidney, brain and pituitary as the sites of inhibition."
               ],
-              "k": [
-                {
-                  "t": "Four Tissue Sites",
-                  "i": "•",
-                  "s": "The handout names liver, kidney, brain and pituitary as the sites of inhibition.",
-                  "m": [
-                    "Multi-tissue block",
-                    "Systemic effect on T3 supply"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Storm Role",
@@ -626,52 +425,24 @@
               "s": "The lecture places them as adjunctive therapy in thyroid storms.",
               "m": [
                 "Adjunctive only",
-                "Not first-line alone"
+                "Not first-line alone",
+                "Adjunct Not Standalone: They are added to the storm regimen rather than used alone."
               ],
-              "k": [
-                {
-                  "t": "Adjunct Not Standalone",
-                  "i": "•",
-                  "s": "They are added to the storm regimen rather than used alone.",
-                  "m": [
-                    "Added to other drugs",
-                    "Supports the regimen"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
         {
-          "t": "Corticosteroids",
-          "i": "💉",
-          "s": "Prednisone is given to patients with Graves' ophthalmopathy.",
+          "t": "Ophthalmopathy",
+          "i": "•",
+          "s": "The single corticosteroid indication in the lecture is Graves' ophthalmopathy.",
           "m": [
+            "Corticosteroids: Prednisone is given to patients with Graves' ophthalmopathy.",
+            "Graves' eye disease",
             "Prednisone",
-            "Indication: Graves' ophthalmopathy"
+            "Not for Thyrotoxicosis: The steroid is aimed at the eye disease, not at the thyroid hormone level itself."
           ],
-          "k": [
-            {
-              "t": "Ophthalmopathy",
-              "i": "•",
-              "s": "The single corticosteroid indication in the lecture is Graves' ophthalmopathy.",
-              "m": [
-                "Graves' eye disease",
-                "Prednisone"
-              ],
-              "k": [
-                {
-                  "t": "Not for Thyrotoxicosis",
-                  "i": "•",
-                  "s": "The steroid is aimed at the eye disease, not at the thyroid hormone level itself.",
-                  "m": [
-                    "Targets the orbit",
-                    "Separate from antithyroid drugs"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         }
       ]
     },
@@ -687,35 +458,16 @@
       ],
       "k": [
         {
-          "t": "Storm Definition",
-          "i": "🌩️",
-          "s": "A thyroid storm is a sudden exacerbation of thyrotoxic symptoms and is life-threatening.",
+          "t": "Severity",
+          "i": "•",
+          "s": "The condition is defined by abrupt worsening of thyrotoxic signs, not by a new disease process.",
           "m": [
-            "Sudden exacerbation",
-            "Life-threatening"
+            "Storm Definition: A thyroid storm is a sudden exacerbation of thyrotoxic symptoms and is life-threatening.",
+            "Abrupt worsening",
+            "Emergency presentation",
+            "Life-Threatening: The handout calls it life-threatening, which is why management is vigorous."
           ],
-          "k": [
-            {
-              "t": "Severity",
-              "i": "•",
-              "s": "The condition is defined by abrupt worsening of thyrotoxic signs, not by a new disease process.",
-              "m": [
-                "Abrupt worsening",
-                "Emergency presentation"
-              ],
-              "k": [
-                {
-                  "t": "Life-Threatening",
-                  "i": "•",
-                  "s": "The handout calls it life-threatening, which is why management is vigorous.",
-                  "m": [
-                    "Emergency care",
-                    "Vigorous management"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Drug Regimen",
@@ -741,19 +493,10 @@
               "s": "Propranolol and diltiazem are the two agents that control the heart rate.",
               "m": [
                 "Propranolol blocks beta receptors",
-                "Diltiazem is a calcium channel blocker"
+                "Diltiazem is a calcium channel blocker",
+                "Two Routes to Slower Rate: A beta blocker and a calcium channel blocker give two independent ways to slow the tachycardia."
               ],
-              "k": [
-                {
-                  "t": "Two Routes to Slower Rate",
-                  "i": "•",
-                  "s": "A beta blocker and a calcium channel blocker give two independent ways to slow the tachycardia.",
-                  "m": [
-                    "Beta blockade",
-                    "Calcium channel blockade"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Hormone Blockade",
@@ -761,19 +504,10 @@
               "s": "Propylthiouracil blocks synthesis and potassium iodide adds iodide load.",
               "m": [
                 "Propylthiouracil blocks synthesis",
-                "Potassium iodide"
+                "Potassium iodide",
+                "Iodide in Storm: Potassium iodide is part of the storm regimen in the lecture."
               ],
-              "k": [
-                {
-                  "t": "Iodide in Storm",
-                  "i": "•",
-                  "s": "Potassium iodide is part of the storm regimen in the lecture.",
-                  "m": [
-                    "Iodide included",
-                    "Alongside the thionamide"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Steroid Cover",
@@ -781,52 +515,24 @@
               "s": "Hydrocortisone is given as part of the regimen.",
               "m": [
                 "Hydrocortisone",
-                "Covers relative adrenal insufficiency"
+                "Covers relative adrenal insufficiency",
+                "Hydrocortisone Role: Hydrocortisone is the steroid in the storm regimen; the corticosteroid the handout names elsewhere is prednisone, for Graves' ophthalmopathy."
               ],
-              "k": [
-                {
-                  "t": "Hydrocortisone Role",
-                  "i": "•",
-                  "s": "Hydrocortisone is the steroid in the storm regimen; the corticosteroid the handout names elsewhere is prednisone, for Graves' ophthalmopathy.",
-                  "m": [
-                    "Hydrocortisone in the storm regimen",
-                    "Prednisone is listed for ophthalmopathy"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
         {
-          "t": "Supportive Care",
-          "i": "🏥",
-          "s": "Supportive therapy is added to the drugs, and extracorporeal removal is used when needed.",
+          "t": "Extracorporeal Removal",
+          "i": "•",
+          "s": "Plasmapheresis and peritoneal dialysis are named as ways to remove hormone.",
           "m": [
-            "Supportive therapy",
-            "Plasmapheresis or peritoneal dialysis"
+            "Supportive Care: Supportive therapy is added to the drugs, and extracorporeal removal is used when needed.",
+            "Plasmapheresis",
+            "Peritoneal dialysis",
+            "When Drugs Are Not Enough: The lecture lists these procedures as part of vigorous management, alongside the drugs."
           ],
-          "k": [
-            {
-              "t": "Extracorporeal Removal",
-              "i": "•",
-              "s": "Plasmapheresis and peritoneal dialysis are named as ways to remove hormone.",
-              "m": [
-                "Plasmapheresis",
-                "Peritoneal dialysis"
-              ],
-              "k": [
-                {
-                  "t": "When Drugs Are Not Enough",
-                  "i": "•",
-                  "s": "The lecture lists these procedures as part of vigorous management, alongside the drugs.",
-                  "m": [
-                    "Added to drugs",
-                    "Hormone removal"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Pregnancy Rules",
@@ -851,19 +557,10 @@
               "s": "The ideal situation is to treat the hyperthyroidism before pregnancy.",
               "m": [
                 "Treat first",
-                "Plan the pregnancy"
+                "Plan the pregnancy",
+                "Ideal Situation: The handout calls treating before pregnancy the ideal situation."
               ],
-              "k": [
-                {
-                  "t": "Ideal Situation",
-                  "i": "•",
-                  "s": "The handout calls treating before pregnancy the ideal situation.",
-                  "m": [
-                    "Pre-pregnancy control",
-                    "Avoids drugs in utero"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "No Radioiodine",
@@ -871,19 +568,10 @@
               "s": "Radioiodine is excluded in pregnancy.",
               "m": [
                 "No 131I",
-                "Fetal thyroid spared"
+                "Fetal thyroid spared",
+                "Fetal Thyroid: The fetal gland traps iodide, so the isotope is excluded."
               ],
-              "k": [
-                {
-                  "t": "Fetal Thyroid",
-                  "i": "•",
-                  "s": "The fetal gland traps iodide, so the isotope is excluded.",
-                  "m": [
-                    "Fetal uptake risk",
-                    "Absolute exclusion"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Propylthiouracil Limit",
@@ -891,19 +579,10 @@
               "s": "Propylthiouracil is used with a dose limitation of 300 mg per day or less.",
               "m": [
                 "Dose limit 300 mg/day",
-                "Preferred in pregnancy"
+                "Preferred in pregnancy",
+                "Dose Ceiling: The ceiling of 300 mg a day is the lecture's number."
               ],
-              "k": [
-                {
-                  "t": "Dose Ceiling",
-                  "i": "•",
-                  "s": "The ceiling of 300 mg a day is the lecture's number.",
-                  "m": [
-                    "300 mg per day",
-                    "Lower dose, lower fetal exposure"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Methimazole Alternative",
@@ -911,19 +590,10 @@
               "s": "Methimazole is the alternative but is associated with fetal scalp defects.",
               "m": [
                 "Methimazole alternative",
-                "Fetal scalp defects"
+                "Fetal scalp defects",
+                "Scalp Defect Risk: Fetal scalp defects are the reason methimazole is the second choice in pregnancy."
               ],
-              "k": [
-                {
-                  "t": "Scalp Defect Risk",
-                  "i": "•",
-                  "s": "Fetal scalp defects are the reason methimazole is the second choice in pregnancy.",
-                  "m": [
-                    "Fetal scalp defects (aplasia cutis)",
-                    "Alternative, not first"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -956,19 +626,10 @@
               "s": "Levothyroxine is the T4 preparation, the one whose long half-life shapes routine practice.",
               "m": [
                 "T4 preparation",
-                "Once-daily option"
+                "Once-daily option",
+                "L-T4 Label: The handout writes levothyroxine as L-T4, the levo isomer of thyroxine."
               ],
-              "k": [
-                {
-                  "t": "L-T4 Label",
-                  "i": "•",
-                  "s": "The handout writes levothyroxine as L-T4, the levo isomer of thyroxine.",
-                  "m": [
-                    "Levo isomer of T4",
-                    "Standard replacement"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Liothyronine",
@@ -976,19 +637,10 @@
               "s": "Liothyronine is the T3 preparation, with a half-life of 24 hours.",
               "m": [
                 "T3 preparation",
-                "Half-life 24 hours"
+                "Half-life 24 hours",
+                "T3 Label: Liothyronine is written as T3 in the lecture."
               ],
-              "k": [
-                {
-                  "t": "T3 Label",
-                  "i": "•",
-                  "s": "Liothyronine is written as T3 in the lecture.",
-                  "m": [
-                    "Triiodothyronine",
-                    "Shorter acting"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Liotrix",
@@ -996,19 +648,10 @@
               "s": "Liotrix combines T4 and T3 in one preparation.",
               "m": [
                 "Combination product",
-                "T4 plus T3"
+                "T4 plus T3",
+                "Fixed Combination: Both hormones come in a single tablet in liotrix."
               ],
-              "k": [
-                {
-                  "t": "Fixed Combination",
-                  "i": "•",
-                  "s": "Both hormones come in a single tablet in liotrix.",
-                  "m": [
-                    "Single tablet",
-                    "Two hormones"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1036,19 +679,10 @@
               "s": "The seven-day half-life is what permits once-daily administration.",
               "m": [
                 "7-day half-life",
-                "Once-daily dosing"
+                "Once-daily dosing",
+                "Once Daily: One dose a day keeps the level steady because the hormone clears slowly."
               ],
-              "k": [
-                {
-                  "t": "Once Daily",
-                  "i": "•",
-                  "s": "One dose a day keeps the level steady because the hormone clears slowly.",
-                  "m": [
-                    "Daily single dose",
-                    "Steady level"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Stability and Cost",
@@ -1056,19 +690,10 @@
               "s": "The preparation is more stable than T3 and costs less.",
               "m": [
                 "More stable",
-                "Low cost"
+                "Low cost",
+                "Practical Advantage: Stability and low cost are the reasons it dominates replacement therapy."
               ],
-              "k": [
-                {
-                  "t": "Practical Advantage",
-                  "i": "•",
-                  "s": "Stability and low cost are the reasons it dominates replacement therapy.",
-                  "m": [
-                    "Stable tablets",
-                    "Cheap therapy"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "No Foreign Protein",
@@ -1076,19 +701,10 @@
               "s": "Levothyroxine lacks allergenic foreign protein.",
               "m": [
                 "No foreign protein",
-                "Low allergenicity"
+                "Low allergenicity",
+                "Allergy Advantage: The absence of allergenic foreign protein is listed as an advantage over T3."
               ],
-              "k": [
-                {
-                  "t": "Allergy Advantage",
-                  "i": "•",
-                  "s": "The absence of allergenic foreign protein is listed as an advantage over T3.",
-                  "m": [
-                    "Fewer reactions",
-                    "Cleaner profile"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Easy Monitoring",
@@ -1096,19 +712,10 @@
               "s": "Laboratory monitoring is easier with levothyroxine than with liothyronine.",
               "m": [
                 "Easy lab monitoring",
-                "Steady levels"
+                "Steady levels",
+                "Monitoring Advantage: A steady level is simpler to interpret on blood tests."
               ],
-              "k": [
-                {
-                  "t": "Monitoring Advantage",
-                  "i": "•",
-                  "s": "A steady level is simpler to interpret on blood tests.",
-                  "m": [
-                    "Interpretable results",
-                    "Simple follow-up"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1136,19 +743,10 @@
               "s": "A 24-hour half-life requires multiple doses a day.",
               "m": [
                 "24-hour half-life",
-                "Multiple daily doses"
+                "Multiple daily doses",
+                "Multiple Doses: Levels swing between doses, which is why several doses are needed each day."
               ],
-              "k": [
-                {
-                  "t": "Multiple Doses",
-                  "i": "•",
-                  "s": "Levels swing between doses, which is why several doses are needed each day.",
-                  "m": [
-                    "Dosing several times daily",
-                    "Levels fluctuate"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Cost and Stability",
@@ -1156,19 +754,10 @@
               "s": "Liothyronine is less stable and more expensive.",
               "m": [
                 "Less stable",
-                "High cost"
+                "High cost",
+                "Cost Difference: High cost is listed as a disadvantage against levothyroxine's low cost."
               ],
-              "k": [
-                {
-                  "t": "Cost Difference",
-                  "i": "•",
-                  "s": "High cost is listed as a disadvantage against levothyroxine's low cost.",
-                  "m": [
-                    "Expensive",
-                    "Less stable"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Cardiotoxicity",
@@ -1176,19 +765,10 @@
               "s": "Liothyronine carries a greater risk of cardiotoxicity.",
               "m": [
                 "Greater cardiac risk",
-                "Compared with T4"
+                "Compared with T4",
+                "Cardiac Risk: The greater risk of cardiotoxicity is one reason T4 is preferred."
               ],
-              "k": [
-                {
-                  "t": "Cardiac Risk",
-                  "i": "•",
-                  "s": "The greater risk of cardiotoxicity is one reason T4 is preferred.",
-                  "m": [
-                    "Heart risk",
-                    "Prefer T4"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Monitoring Difficulty",
@@ -1196,19 +776,10 @@
               "s": "Monitoring is more difficult because levels move with each dose.",
               "m": [
                 "Harder to monitor",
-                "Peaks and troughs"
+                "Peaks and troughs",
+                "Swinging Levels: The difficulty comes from the swings between doses."
               ],
-              "k": [
-                {
-                  "t": "Swinging Levels",
-                  "i": "•",
-                  "s": "The difficulty comes from the swings between doses.",
-                  "m": [
-                    "Variable levels",
-                    "Hard interpretation"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1236,19 +807,10 @@
               "m": [
                 "Nervousness",
                 "Palpitations",
-                "Tachycardia"
+                "Tachycardia",
+                "Dose-Related: The toxicity follows the T4 level, so the dose is the lever."
               ],
-              "k": [
-                {
-                  "t": "Dose-Related",
-                  "i": "•",
-                  "s": "The toxicity follows the T4 level, so the dose is the lever.",
-                  "m": [
-                    "Tracks T4 level",
-                    "Dose adjustment"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Metabolic Signs",
@@ -1256,19 +818,10 @@
               "s": "Heat intolerance and unexplained weight loss are the metabolic features.",
               "m": [
                 "Heat intolerance",
-                "Unexplained weight loss"
+                "Unexplained weight loss",
+                "Hypermetabolic State: Both signs reflect a raised metabolic rate."
               ],
-              "k": [
-                {
-                  "t": "Hypermetabolic State",
-                  "i": "•",
-                  "s": "Both signs reflect a raised metabolic rate.",
-                  "m": [
-                    "Raised metabolism",
-                    "Weight falls"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -1300,19 +853,10 @@
               "s": "Young patients and those with mild disease start on full replacement therapy.",
               "m": [
                 "Full replacement",
-                "Young patients"
+                "Young patients",
+                "Full Dose Start: The lecture gives full replacement as the starting strategy in this group."
               ],
-              "k": [
-                {
-                  "t": "Full Dose Start",
-                  "i": "•",
-                  "s": "The lecture gives full replacement as the starting strategy in this group.",
-                  "m": [
-                    "Start at full dose",
-                    "Young or mild"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Older or Cardiac",
@@ -1321,83 +865,36 @@
               "m": [
                 "Reduced starting dose",
                 "Older patients",
-                "Cardiac disease"
+                "Cardiac disease",
+                "Gradual Start: A lower starting dose protects the heart in this group."
               ],
-              "k": [
-                {
-                  "t": "Gradual Start",
-                  "i": "•",
-                  "s": "A lower starting dose protects the heart in this group.",
-                  "m": [
-                    "Cardiac protection",
-                    "Slow start"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
         {
-          "t": "Emergencies",
-          "i": "🚑",
-          "s": "Myxedema coma is the emergency indication for thyroid hormone.",
+          "t": "Myxedema Coma",
+          "i": "•",
+          "s": "Myxedema coma is named as a medical emergency that requires hormone.",
           "m": [
-            "Myxedema coma",
-            "Medical emergency"
+            "Emergencies: Myxedema coma is the emergency indication for thyroid hormone.",
+            "Emergency indication",
+            "Needs prompt hormone",
+            "Emergency Use: The second listed use of synthetic hormone is this decompensated state."
           ],
-          "k": [
-            {
-              "t": "Myxedema Coma",
-              "i": "•",
-              "s": "Myxedema coma is named as a medical emergency that requires hormone.",
-              "m": [
-                "Emergency indication",
-                "Needs prompt hormone"
-              ],
-              "k": [
-                {
-                  "t": "Emergency Use",
-                  "i": "•",
-                  "s": "The second listed use of synthetic hormone is this decompensated state.",
-                  "m": [
-                    "Acute setting",
-                    "Urgent replacement"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
-          "t": "Pregnancy Use",
-          "i": "🤰",
-          "s": "In hypothyroidism during pregnancy, a daily dose that is adequate is the aim.",
+          "t": "Adequate Daily Dose",
+          "i": "•",
+          "s": "The lecture's rule for pregnancy is that the daily dose must be adequate.",
           "m": [
-            "Hypothyroidism in pregnancy",
-            "Adequate daily dose"
+            "Pregnancy Use: In hypothyroidism during pregnancy, a daily dose that is adequate is the aim.",
+            "Daily dose adequate",
+            "Continued through pregnancy",
+            "Adequacy Rule: The target in pregnancy is an adequate daily dose rather than a fixed number."
           ],
-          "k": [
-            {
-              "t": "Adequate Daily Dose",
-              "i": "•",
-              "s": "The lecture's rule for pregnancy is that the daily dose must be adequate.",
-              "m": [
-                "Daily dose adequate",
-                "Continued through pregnancy"
-              ],
-              "k": [
-                {
-                  "t": "Adequacy Rule",
-                  "i": "•",
-                  "s": "The target in pregnancy is an adequate daily dose rather than a fixed number.",
-                  "m": [
-                    "Judge adequacy",
-                    "Individual dose"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Causes",
@@ -1416,19 +913,10 @@
               "s": "More than 95% of hypothyroidism results from failure of the thyroid gland itself.",
               "m": [
                 "Over 95% of cases",
-                "Primary thyroid failure"
+                "Primary thyroid failure",
+                "Primary Cause: Because the gland itself fails, the problem is at the level of the thyroid."
               ],
-              "k": [
-                {
-                  "t": "Primary Cause",
-                  "i": "•",
-                  "s": "Because the gland itself fails, the problem is at the level of the thyroid.",
-                  "m": [
-                    "Thyroid origin",
-                    "Commonest mechanism"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Primary Profile",
@@ -1436,19 +924,10 @@
               "s": "Primary hypothyroidism is characterised by decreased T4 and elevated TSH.",
               "m": [
                 "Low T4",
-                "High TSH"
+                "High TSH",
+                "TSH Rises: TSH rises as a result of the low T4, which is the diagnostic pattern."
               ],
-              "k": [
-                {
-                  "t": "TSH Rises",
-                  "i": "•",
-                  "s": "TSH rises as a result of the low T4, which is the diagnostic pattern.",
-                  "m": [
-                    "TSH elevated",
-                    "T4 decreased"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Geographic Causes",
@@ -1456,19 +935,10 @@
               "s": "Hashimoto thyroiditis is the commonest cause in the United States, iodine deficiency in the developing world.",
               "m": [
                 "Hashimoto thyroiditis in the US",
-                "Iodine deficiency in the developing world"
+                "Iodine deficiency in the developing world",
+                "Two Settings: The lecture contrasts the developed and developing world causes."
               ],
-              "k": [
-                {
-                  "t": "Two Settings",
-                  "i": "•",
-                  "s": "The lecture contrasts the developed and developing world causes.",
-                  "m": [
-                    "US: Hashimoto",
-                    "Elsewhere: iodine deficiency"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -1502,19 +972,10 @@
               "s": "Three hormones share the job: PTH, vitamin D and calcitonin.",
               "m": [
                 "Three hormones",
-                "Coordinated action"
+                "Coordinated action",
+                "Division of Labour: Each hormone acts on some of the three target organs, and together they hold calcium steady."
               ],
-              "k": [
-                {
-                  "t": "Division of Labour",
-                  "i": "•",
-                  "s": "Each hormone acts on some of the three target organs, and together they hold calcium steady.",
-                  "m": [
-                    "Shared control",
-                    "Three targets"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Target Organs",
@@ -1523,20 +984,10 @@
               "m": [
                 "Bone",
                 "Intestine",
-                "Kidney"
+                "Kidney",
+                "Three Sites: The handout names bone, intestine and kidney as the organs these hormones act on."
               ],
-              "k": [
-                {
-                  "t": "Three Sites",
-                  "i": "•",
-                  "s": "The handout names bone, intestine and kidney as the organs these hormones act on.",
-                  "m": [
-                    "Bone resorption",
-                    "Intestinal uptake",
-                    "Renal handling"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1562,19 +1013,10 @@
               "s": "The kidney is one of the two organs PTH acts on.",
               "m": [
                 "Renal effect",
-                "Calcium conserved"
+                "Calcium conserved",
+                "Calcium Retention: The renal action keeps calcium in the body."
               ],
-              "k": [
-                {
-                  "t": "Calcium Retention",
-                  "i": "•",
-                  "s": "The renal action keeps calcium in the body.",
-                  "m": [
-                    "Less calcium lost",
-                    "Calcium rises"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Bone Action",
@@ -1582,19 +1024,10 @@
               "s": "PTH also acts on bone, the second target organ.",
               "m": [
                 "Bone effect",
-                "Calcium mobilised"
+                "Calcium mobilised",
+                "Bone Release: The bone action releases calcium into the blood."
               ],
-              "k": [
-                {
-                  "t": "Bone Release",
-                  "i": "•",
-                  "s": "The bone action releases calcium into the blood.",
-                  "m": [
-                    "Calcium from bone",
-                    "Serum calcium up"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Phosphate Falls",
@@ -1602,19 +1035,10 @@
               "s": "PTH decreases serum phosphate while raising calcium.",
               "m": [
                 "Phosphate down",
-                "Opposite to calcium"
+                "Opposite to calcium",
+                "Opposite Directions: Calcium and phosphate move in opposite directions under PTH."
               ],
-              "k": [
-                {
-                  "t": "Opposite Directions",
-                  "i": "•",
-                  "s": "Calcium and phosphate move in opposite directions under PTH.",
-                  "m": [
-                    "Ca up, PO4 down",
-                    "Paired effect"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1643,19 +1067,10 @@
               "s": "The extracellular fluid holds only 0.1% of total body calcium.",
               "m": [
                 "0.1% in ECF",
-                "Small but regulated pool"
+                "Small but regulated pool",
+                "Tightly Regulated Pool: That small extracellular fraction is the one kept within narrow limits."
               ],
-              "k": [
-                {
-                  "t": "Tightly Regulated Pool",
-                  "i": "•",
-                  "s": "That small extracellular fraction is the one kept within narrow limits.",
-                  "m": [
-                    "Narrow range",
-                    "Active pool"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Bone Reservoir",
@@ -1663,19 +1078,10 @@
               "s": "About 99% of body calcium is stored in bone.",
               "m": [
                 "99% in bone",
-                "Structural store"
+                "Structural store",
+                "Storage Function: Bone is the reservoir that buffers the extracellular pool."
               ],
-              "k": [
-                {
-                  "t": "Storage Function",
-                  "i": "•",
-                  "s": "Bone is the reservoir that buffers the extracellular pool.",
-                  "m": [
-                    "Buffer store",
-                    "Large capacity"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1715,19 +1121,10 @@
               "s": "Forty percent is bound to plasma proteins.",
               "m": [
                 "40% bound",
-                "Albumin and other proteins"
+                "Albumin and other proteins",
+                "Albumin Binding: Binding to albumin and other proteins is what makes this fraction unavailable."
               ],
-              "k": [
-                {
-                  "t": "Albumin Binding",
-                  "i": "•",
-                  "s": "Binding to albumin and other proteins is what makes this fraction unavailable.",
-                  "m": [
-                    "Protein-bound",
-                    "Not filterable"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Complexed",
@@ -1735,19 +1132,10 @@
               "s": "Ten percent is complexed with anions such as phosphate and citrate.",
               "m": [
                 "10% complexed",
-                "Phosphate and citrate"
+                "Phosphate and citrate",
+                "Anion Complexes: Phosphate and citrate are the anions named."
               ],
-              "k": [
-                {
-                  "t": "Anion Complexes",
-                  "i": "•",
-                  "s": "Phosphate and citrate are the anions named.",
-                  "m": [
-                    "Citrate",
-                    "Phosphate"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Free Ionized",
@@ -1755,118 +1143,51 @@
               "s": "Fifty percent is free and ionized, and only this fraction is biologically active.",
               "m": [
                 "50% free",
-                "Only free calcium acts"
+                "Only free calcium acts",
+                "Active Fraction: Only the free ionized form is biologically active."
               ],
-              "k": [
-                {
-                  "t": "Active Fraction",
-                  "i": "•",
-                  "s": "Only the free ionized form is biologically active.",
-                  "m": [
-                    "Biologically active",
-                    "Half of serum calcium"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
         {
-          "t": "pH and Binding",
-          "i": "🧫",
-          "s": "Hydrogen ions compete with calcium for binding sites on albumin, so a rise in pH increases calcium affinity.",
+          "t": "Competition",
+          "i": "•",
+          "s": "Hydrogen ions and calcium compete for the same binding sites on albumin and other proteins.",
           "m": [
-            "H+ competes with calcium",
-            "Higher pH increases calcium binding"
+            "pH and Binding: Hydrogen ions compete with calcium for binding sites on albumin, so a rise in pH increases calcium affinity.",
+            "Shared binding sites",
+            "Competition with H+",
+            "Alkalosis Effect: When pH rises, hydrogen ions leave the sites and calcium binds more tightly."
           ],
+          "k": [],
           "c": [
             "Alkalosis pushes more calcium onto albumin, so total calcium looks normal while the active free fraction falls."
-          ],
-          "k": [
-            {
-              "t": "Competition",
-              "i": "•",
-              "s": "Hydrogen ions and calcium compete for the same binding sites on albumin and other proteins.",
-              "m": [
-                "Shared binding sites",
-                "Competition with H+"
-              ],
-              "k": [
-                {
-                  "t": "Alkalosis Effect",
-                  "i": "•",
-                  "s": "When pH rises, hydrogen ions leave the sites and calcium binds more tightly.",
-                  "m": [
-                    "More binding at high pH",
-                    "Free fraction falls"
-                  ]
-                }
-              ]
-            }
           ]
         },
         {
-          "t": "Phosphate Distribution",
-          "i": "🧱",
-          "s": "Only 1% of total body phosphate is extracellular; most of it is in bone.",
+          "t": "Small Extracellular Pool",
+          "i": "•",
+          "s": "The extracellular space holds a very small quantity, 1% of total phosphate.",
           "m": [
-            "1% extracellular phosphate",
-            "Most phosphate in bone"
+            "Phosphate Distribution: Only 1% of total body phosphate is extracellular; most of it is in bone.",
+            "1% in ECF",
+            "Most in bone",
+            "Bone Majority: The remaining phosphate is stored in bone alongside calcium."
           ],
-          "k": [
-            {
-              "t": "Small Extracellular Pool",
-              "i": "•",
-              "s": "The extracellular space holds a very small quantity, 1% of total phosphate.",
-              "m": [
-                "1% in ECF",
-                "Most in bone"
-              ],
-              "k": [
-                {
-                  "t": "Bone Majority",
-                  "i": "•",
-                  "s": "The remaining phosphate is stored in bone alongside calcium.",
-                  "m": [
-                    "Skeletal store",
-                    "Small plasma pool"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
-          "t": "Why Calcium Matters",
-          "i": "⚡",
-          "s": "Calcium runs processes from muscle contraction to neuronal impulse transmission, so its extracellular level is tightly regulated.",
+          "t": "Excitation Roles",
+          "i": "•",
+          "s": "Muscle contraction and nerve impulse transmission are the two functions named.",
           "m": [
+            "Why Calcium Matters: Calcium runs processes from muscle contraction to neuronal impulse transmission, so its extracellular level is tightly regulated.",
             "Muscle contraction",
-            "Neuronal impulse transmission",
-            "Tightly regulated"
+            "Nerve transmission",
+            "Tight Regulation: Because these processes depend on it, extracellular calcium is protected from large fluctuations."
           ],
-          "k": [
-            {
-              "t": "Excitation Roles",
-              "i": "•",
-              "s": "Muscle contraction and nerve impulse transmission are the two functions named.",
-              "m": [
-                "Muscle contraction",
-                "Nerve transmission"
-              ],
-              "k": [
-                {
-                  "t": "Tight Regulation",
-                  "i": "•",
-                  "s": "Because these processes depend on it, extracellular calcium is protected from large fluctuations.",
-                  "m": [
-                    "Narrow limits",
-                    "Protected pool"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         }
       ]
     },
@@ -1897,19 +1218,10 @@
               "s": "The drug coats hydroxyapatite, which stops osteoclasts from resorbing bone.",
               "m": [
                 "Hydroxyapatite coating",
-                "Osteoclast blockade"
+                "Osteoclast blockade",
+                "Matrix Stabilisation: Coating the mineral surface stabilizes the matrix and blocks resorption."
               ],
-              "k": [
-                {
-                  "t": "Matrix Stabilisation",
-                  "i": "•",
-                  "s": "Coating the mineral surface stabilizes the matrix and blocks resorption.",
-                  "m": [
-                    "Mineral coating",
-                    "Resorption blocked"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Uses",
@@ -1918,28 +1230,11 @@
               "m": [
                 "Postmenopausal osteoporosis",
                 "Paget disease",
-                "Glucocorticoid-induced bone loss"
+                "Glucocorticoid-induced bone loss",
+                "Paget Disease: In Paget disease the aim is to reduce bone turnover.",
+                "Steroid Bone Loss: In patients on long-term high-dose glucocorticoids the drug prevents accelerated bone loss."
               ],
-              "k": [
-                {
-                  "t": "Paget Disease",
-                  "i": "•",
-                  "s": "In Paget disease the aim is to reduce bone turnover.",
-                  "m": [
-                    "Reduced turnover",
-                    "Paget indication"
-                  ]
-                },
-                {
-                  "t": "Steroid Bone Loss",
-                  "i": "•",
-                  "s": "In patients on long-term high-dose glucocorticoids the drug prevents accelerated bone loss.",
-                  "m": [
-                    "Prevention role",
-                    "Long-term steroid use"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Side Effects",
@@ -1948,28 +1243,11 @@
               "m": [
                 "Heartburn",
                 "Erosive esophagitis",
-                "Osteonecrosis of the jaw"
+                "Osteonecrosis of the jaw",
+                "Upper GI Injury: Heartburn, erosive esophagitis and stomach upset are the gastrointestinal effects.",
+                "Jaw Necrosis: Osteonecrosis of the jaw is the serious listed effect."
               ],
-              "k": [
-                {
-                  "t": "Upper GI Injury",
-                  "i": "•",
-                  "s": "Heartburn, erosive esophagitis and stomach upset are the gastrointestinal effects.",
-                  "m": [
-                    "Oesophagitis",
-                    "Take with care"
-                  ]
-                },
-                {
-                  "t": "Jaw Necrosis",
-                  "i": "•",
-                  "s": "Osteonecrosis of the jaw is the serious listed effect.",
-                  "m": [
-                    "Jaw bone death",
-                    "Dental review"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1989,19 +1267,10 @@
               "s": "The hormone lowers serum calcium and relieves bone pain mildly.",
               "m": [
                 "Calcium lowered",
-                "Analgesic effect on bone pain"
+                "Analgesic effect on bone pain",
+                "Bone Pain Relief: The mild analgesic property is specific to bone pain."
               ],
-              "k": [
-                {
-                  "t": "Bone Pain Relief",
-                  "i": "•",
-                  "s": "The mild analgesic property is specific to bone pain.",
-                  "m": [
-                    "Analgesia",
-                    "Bone pain only"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Administration",
@@ -2009,19 +1278,10 @@
               "s": "Calcitonin is given intranasally or subcutaneously.",
               "m": [
                 "Intranasal",
-                "Subcutaneous"
+                "Subcutaneous",
+                "Two Routes: Both the nasal spray and the injection are named in the lecture."
               ],
-              "k": [
-                {
-                  "t": "Two Routes",
-                  "i": "•",
-                  "s": "Both the nasal spray and the injection are named in the lecture.",
-                  "m": [
-                    "Nasal spray",
-                    "Injection"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Uses and Effects",
@@ -2030,19 +1290,10 @@
               "m": [
                 "Hypercalcemic states",
                 "Runny nose",
-                "Flushing"
+                "Flushing",
+                "Nasal Effects: Runny nose and nasal discomfort follow the intranasal route."
               ],
-              "k": [
-                {
-                  "t": "Nasal Effects",
-                  "i": "•",
-                  "s": "Runny nose and nasal discomfort follow the intranasal route.",
-                  "m": [
-                    "Local irritation",
-                    "Flushing too"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -2062,19 +1313,10 @@
               "s": "As activated vitamin D, calcitriol increases calcium absorption from the intestines.",
               "m": [
                 "Activated vitamin D",
-                "Intestinal absorption up"
+                "Intestinal absorption up",
+                "Absorption Route: The intestine is the organ through which calcitriol raises calcium."
               ],
-              "k": [
-                {
-                  "t": "Absorption Route",
-                  "i": "•",
-                  "s": "The intestine is the organ through which calcitriol raises calcium.",
-                  "m": [
-                    "Gut absorption",
-                    "Calcium enters"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Uses",
@@ -2082,19 +1324,10 @@
               "s": "The indications are hypocalcemia and vitamin D replacement in patients with end-stage renal disease.",
               "m": [
                 "Hypocalcemia",
-                "Vitamin D replacement in ESRD"
+                "Vitamin D replacement in ESRD",
+                "Renal Failure Use: In end-stage renal disease the kidney cannot activate vitamin D, so it is replaced."
               ],
-              "k": [
-                {
-                  "t": "Renal Failure Use",
-                  "i": "•",
-                  "s": "In end-stage renal disease the kidney cannot activate vitamin D, so it is replaced.",
-                  "m": [
-                    "ESRD replacement",
-                    "Activation bypassed"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Toxicity",
@@ -2104,19 +1337,10 @@
                 "Hypercalcemia",
                 "Polyuria",
                 "Weakness and somnolence",
-                "Constipation"
+                "Constipation",
+                "Intoxication Picture: Hypercalcemia with polyuria, weakness, headache, somnolence and constipation is the overdose picture."
               ],
-              "k": [
-                {
-                  "t": "Intoxication Picture",
-                  "i": "•",
-                  "s": "Hypercalcemia with polyuria, weakness, headache, somnolence and constipation is the overdose picture.",
-                  "m": [
-                    "Calcium too high",
-                    "Confusion and constipation"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -2137,19 +1361,10 @@
               "s": "Intermittent administration of PTH increases bone deposition rather than resorption.",
               "m": [
                 "Intermittent dosing builds bone",
-                "Anabolic pattern"
+                "Anabolic pattern",
+                "Anabolic Window: The bone-building effect depends on giving PTH intermittently."
               ],
-              "k": [
-                {
-                  "t": "Anabolic Window",
-                  "i": "•",
-                  "s": "The bone-building effect depends on giving PTH intermittently.",
-                  "m": [
-                    "Pulsed dosing",
-                    "Bone formation"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Indication",
@@ -2157,19 +1372,10 @@
               "s": "Teriparatide is injected for severe osteoporosis to increase bone formation.",
               "m": [
                 "Severe osteoporosis",
-                "Injectable form"
+                "Injectable form",
+                "Severe Cases: The indication is severe osteoporosis, where formation must be raised."
               ],
-              "k": [
-                {
-                  "t": "Severe Cases",
-                  "i": "•",
-                  "s": "The indication is severe osteoporosis, where formation must be raised.",
-                  "m": [
-                    "Severe disease",
-                    "Build bone"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Combination",
@@ -2177,19 +1383,10 @@
               "s": "Teriparatide with alendronate may synergistically increase efficacy.",
               "m": [
                 "Added to alendronate",
-                "Synergistic efficacy"
+                "Synergistic efficacy",
+                "Synergy: The combination is described as possibly synergistic in the lecture."
               ],
-              "k": [
-                {
-                  "t": "Synergy",
-                  "i": "•",
-                  "s": "The combination is described as possibly synergistic in the lecture.",
-                  "m": [
-                    "Two mechanisms",
-                    "Better effect"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Limitation",
@@ -2197,19 +1394,10 @@
               "s": "PTH has a very short half-life and is not useful for hypoparathyroidism.",
               "m": [
                 "Short half-life",
-                "Not for hypoparathyroidism"
+                "Not for hypoparathyroidism",
+                "Half-Life Problem: The short half-life is why PTH cannot serve as replacement in hypoparathyroidism."
               ],
-              "k": [
-                {
-                  "t": "Half-Life Problem",
-                  "i": "•",
-                  "s": "The short half-life is why PTH cannot serve as replacement in hypoparathyroidism.",
-                  "m": [
-                    "Cleared quickly",
-                    "No replacement role"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -2229,19 +1417,10 @@
               "s": "Estrogen prevents osteoporosis in postmenopausal women but may increase the risk of endometrial carcinoma.",
               "m": [
                 "Postmenopausal prevention",
-                "Endometrial carcinoma risk"
+                "Endometrial carcinoma risk",
+                "Progestin Cover: Combining estrogen with progestins decreases the endometrial risk."
               ],
-              "k": [
-                {
-                  "t": "Progestin Cover",
-                  "i": "•",
-                  "s": "Combining estrogen with progestins decreases the endometrial risk.",
-                  "m": [
-                    "Combined therapy",
-                    "Risk reduced"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Raloxifene",
@@ -2249,19 +1428,10 @@
               "s": "Raloxifene acts as an estrogen agonist in bone and an antagonist in breast and uterine tissue.",
               "m": [
                 "Agonist in bone",
-                "Antagonist in breast and uterus"
+                "Antagonist in breast and uterus",
+                "Selective Action: The selective pattern is what separates it from plain estrogen."
               ],
-              "k": [
-                {
-                  "t": "Selective Action",
-                  "i": "•",
-                  "s": "The selective pattern is what separates it from plain estrogen.",
-                  "m": [
-                    "Tissue-specific",
-                    "Bone benefit without uterine stimulation"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Thiazides",
@@ -2269,19 +1439,10 @@
               "s": "Thiazide diuretics reduce renal calcium excretion.",
               "m": [
                 "Reduced calcium excretion",
-                "Renal action"
+                "Renal action",
+                "Calcium Sparing: Keeping calcium in the body is the mechanism the lecture gives."
               ],
-              "k": [
-                {
-                  "t": "Calcium Sparing",
-                  "i": "•",
-                  "s": "Keeping calcium in the body is the mechanism the lecture gives.",
-                  "m": [
-                    "Less urinary calcium",
-                    "Indirect bone benefit"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }

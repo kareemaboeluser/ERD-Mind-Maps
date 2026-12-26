@@ -63,81 +63,24 @@
           "m": [
             "Midline",
             "Cystic neck mass",
-            "Young patient"
+            "Young patient",
+            "Midline Site: The mass sits in the midline of the neck.",
+            "Cystic Mass: It presents as a cystic swelling in the neck."
           ],
-          "k": [
-            {
-              "t": "Midline Site",
-              "i": "📍",
-              "s": "The mass sits in the midline of the neck.",
-              "m": [
-                "Midline"
-              ]
-            },
-            {
-              "t": "Cystic Mass",
-              "i": "🫧",
-              "s": "It presents as a cystic swelling in the neck.",
-              "m": [
-                "Cystic"
-              ]
-            },
-            {
-              "t": "Young Patient",
-              "i": "🧑",
-              "s": "It presents in a young patient.",
-              "m": [
-                "Young age"
-              ]
-            }
-          ]
+          "k": []
         },
         {
-          "t": "Lining",
-          "i": "🔬",
-          "s": "The lining epithelium varies, squamous or respiratory, in addition to thyroid tissue in the form of acini.",
+          "t": "Epithelial Lining",
+          "i": "🧱",
+          "s": "Squamous or respiratory epithelium lines the cyst.",
           "m": [
-            "Squamous epithelium",
-            "Respiratory epithelium",
-            "Thyroid acini"
+            "Lining: The lining epithelium varies, squamous or respiratory, in addition to thyroid tissue in the form of acini.",
+            "Squamous",
+            "Respiratory",
+            "Squamous Type: Squamous epithelium is one of the two linings.",
+            "Respiratory Type: Respiratory epithelium is the other lining."
           ],
-          "k": [
-            {
-              "t": "Epithelial Lining",
-              "i": "🧱",
-              "s": "Squamous or respiratory epithelium lines the cyst.",
-              "m": [
-                "Squamous",
-                "Respiratory"
-              ],
-              "k": [
-                {
-                  "t": "Squamous Type",
-                  "i": "🟦",
-                  "s": "Squamous epithelium is one of the two linings.",
-                  "m": [
-                    "Squamous"
-                  ]
-                },
-                {
-                  "t": "Respiratory Type",
-                  "i": "🟩",
-                  "s": "Respiratory epithelium is the other lining.",
-                  "m": [
-                    "Respiratory"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Thyroid Tissue",
-              "i": "🦋",
-              "s": "Thyroid tissue in the form of acini is also present in the cyst.",
-              "m": [
-                "Thyroid acini"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Complication",
@@ -176,7 +119,8 @@
           "m": [
             "Commonest cause where iodine is sufficient",
             "45-65 years",
-            "M:F 1:10"
+            "M:F 1:10",
+            "Sex: More common in women than in men, with an M:F ratio of 1:10."
           ],
           "k": [
             {
@@ -185,18 +129,10 @@
               "s": "The most common cause of hypothyroidism in areas of the world where iodine levels are sufficient.",
               "m": [
                 "Most common cause of hypothyroidism",
-                "Iodine-sufficient areas"
+                "Iodine-sufficient areas",
+                "Iodine Sufficient: The claim is limited to areas where iodine levels are sufficient."
               ],
-              "k": [
-                {
-                  "t": "Iodine Sufficient",
-                  "i": "🧂",
-                  "s": "The claim is limited to areas where iodine levels are sufficient.",
-                  "m": [
-                    "Iodine sufficient"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Age",
@@ -204,15 +140,6 @@
               "s": "Most prevalent between 45 and 65 years of age.",
               "m": [
                 "45-65 years"
-              ]
-            },
-            {
-              "t": "Sex",
-              "i": "♀️",
-              "s": "More common in women than in men, with an M:F ratio of 1:10.",
-              "m": [
-                "Women more common",
-                "M:F 1:10"
               ]
             }
           ]
@@ -229,31 +156,14 @@
           ],
           "k": [
             {
-              "t": "Autoimmunity",
-              "i": "🎯",
-              "s": "The immune system reacts against a variety of thyroid antigens.",
-              "m": [
-                "Multiple thyroid antigens"
-              ]
-            },
-            {
               "t": "Destruction",
               "i": "💥",
               "s": "Progressive destruction of thyroid epithelial cells is the overriding feature.",
               "m": [
-                "Progressive destruction"
+                "Progressive destruction",
+                "Replacement: Epithelial cells are gradually replaced by lymphocytes and fibrosis."
               ],
-              "k": [
-                {
-                  "t": "Replacement",
-                  "i": "🧵",
-                  "s": "Epithelial cells are gradually replaced by lymphocytes and fibrosis.",
-                  "m": [
-                    "Lymphocytes",
-                    "Fibrosis"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Genetic Basis",
@@ -270,35 +180,11 @@
               "m": [
                 "Antibody binding",
                 "CD8+ cytotoxic T cells",
-                "Cytokines such as interferon"
+                "Cytokines such as interferon",
+                "Antibody Binding: Anti-thyroid antibodies bind the epithelial cell surface, such as anti-TSH receptor and antithyroglobulin antibodies.",
+                "Cytokines: Cytokine-mediated cell death, for example interferon."
               ],
-              "k": [
-                {
-                  "t": "Antibody Binding",
-                  "i": "🔑",
-                  "s": "Anti-thyroid antibodies bind the epithelial cell surface, such as anti-TSH receptor and antithyroglobulin antibodies.",
-                  "m": [
-                    "Anti-TSH receptor antibodies",
-                    "Antithyroglobulin antibodies"
-                  ]
-                },
-                {
-                  "t": "CD8+ T Cells",
-                  "i": "⚔️",
-                  "s": "CD8+ cytotoxic T cell-mediated cell death.",
-                  "m": [
-                    "Cytotoxic T cells"
-                  ]
-                },
-                {
-                  "t": "Cytokines",
-                  "i": "🧪",
-                  "s": "Cytokine-mediated cell death, for example interferon.",
-                  "m": [
-                    "Interferon"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -333,26 +219,7 @@
             "Firm",
             "Greyish white"
           ],
-          "k": [
-            {
-              "t": "Size and Symmetry",
-              "i": "⚖️",
-              "s": "Diffuse enlargement, often asymmetrical.",
-              "m": [
-                "Diffuse",
-                "Often asymmetrical"
-              ]
-            },
-            {
-              "t": "Consistency and Colour",
-              "i": "🎨",
-              "s": "Firm in consistency, greyish white in colour.",
-              "m": [
-                "Firm",
-                "Greyish white"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Microscopic Picture",
@@ -363,7 +230,8 @@
             "Lymphoid follicles with germinal centers",
             "Follicle destruction",
             "Hürthle cells",
-            "Variable fibrosis"
+            "Variable fibrosis",
+            "Fibrosis: A variable degree of fibrosis is present."
           ],
           "k": [
             {
@@ -373,18 +241,10 @@
               "m": [
                 "Lymphoplasmacytic",
                 "Germinal centers",
-                "Follicle destruction"
+                "Follicle destruction",
+                "Lymphoid Follicles: Lymphoid follicles with germinal centers form inside the gland."
               ],
-              "k": [
-                {
-                  "t": "Lymphoid Follicles",
-                  "i": "⭕",
-                  "s": "Lymphoid follicles with germinal centers form inside the gland.",
-                  "m": [
-                    "Germinal centers"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Hürthle Cells",
@@ -394,25 +254,7 @@
                 "Residual follicles",
                 "Abundant eosinophilic granular cytoplasm"
               ],
-              "k": [
-                {
-                  "t": "Cytoplasm",
-                  "i": "🟥",
-                  "s": "The cytoplasm is abundant, eosinophilic and granular.",
-                  "m": [
-                    "Eosinophilic",
-                    "Granular"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Fibrosis",
-              "i": "🧵",
-              "s": "A variable degree of fibrosis is present.",
-              "m": [
-                "Variable fibrosis"
-              ]
+              "k": []
             }
           ]
         },
@@ -424,43 +266,12 @@
             "Painless enlargement",
             "Early transient hyperthyroidism or euthyroid",
             "Late hypothyroidism",
-            "Increased incidence of lymphoma"
+            "Increased incidence of lymphoma",
+            "Presentation: Painless enlargement of the gland.",
+            "Early Phase: Early in the disease there is transient hyperthyroidism or a normal, euthyroid hormone level.",
+            "Lymphoma Risk: Associated with an increased incidence of lymphoma."
           ],
-          "k": [
-            {
-              "t": "Presentation",
-              "i": "🤫",
-              "s": "Painless enlargement of the gland.",
-              "m": [
-                "Painless enlargement"
-              ]
-            },
-            {
-              "t": "Early Phase",
-              "i": "⏫",
-              "s": "Early in the disease there is transient hyperthyroidism or a normal, euthyroid hormone level.",
-              "m": [
-                "Transient hyperthyroidism",
-                "Or euthyroid"
-              ]
-            },
-            {
-              "t": "Late Phase",
-              "i": "⏬",
-              "s": "Late in the disease there is hypothyroidism.",
-              "m": [
-                "Hypothyroidism"
-              ]
-            },
-            {
-              "t": "Lymphoma Risk",
-              "i": "⚠️",
-              "s": "Associated with an increased incidence of lymphoma.",
-              "m": [
-                "Increased lymphoma incidence"
-              ]
-            }
-          ]
+          "k": []
         }
       ]
     },
@@ -492,24 +303,7 @@
             "Viral infection may be responsible",
             "Preceded by upper respiratory infection"
           ],
-          "k": [
-            {
-              "t": "Viral Theory",
-              "i": "🦠",
-              "s": "A viral infection may be responsible.",
-              "m": [
-                "Viral"
-              ]
-            },
-            {
-              "t": "URTI",
-              "i": "🤧",
-              "s": "It is usually preceded by an upper respiratory infection.",
-              "m": [
-                "Upper respiratory infection"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Gross",
@@ -520,85 +314,28 @@
           ]
         },
         {
-          "t": "Microscopic",
-          "i": "🔬",
-          "s": "Patchy affection with granuloma formation, chronic inflammatory cells and giant cells.",
+          "t": "Granulomas",
+          "i": "⭕",
+          "s": "Granuloma formation is the defining lesion.",
           "m": [
-            "Patchy affection",
-            "Granuloma formation",
-            "Chronic inflammatory cells",
-            "Giant cells"
+            "Microscopic: Patchy affection with granuloma formation, chronic inflammatory cells and giant cells.",
+            "Granuloma",
+            "Giant Cells: Giant cells are part of the granulomas."
           ],
-          "k": [
-            {
-              "t": "Granulomas",
-              "i": "⭕",
-              "s": "Granuloma formation is the defining lesion.",
-              "m": [
-                "Granuloma"
-              ],
-              "k": [
-                {
-                  "t": "Giant Cells",
-                  "i": "🔵",
-                  "s": "Giant cells are part of the granulomas.",
-                  "m": [
-                    "Giant cells"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Patchy Pattern",
-              "i": "🎯",
-              "s": "The affection is patchy rather than diffuse.",
-              "m": [
-                "Patchy"
-              ]
-            }
-          ]
+          "k": []
         },
         {
-          "t": "Clinical Picture",
-          "i": "🩺",
-          "s": "Painful enlargement of the gland with fever; transient hyperthyroidism from spilling of preformed hormones, then hypothyroidism.",
+          "t": "Thyroid Function",
+          "i": "📈",
+          "s": "Inflammation spills preformed thyroid hormones, giving transient hyperthyroidism and then hypothyroidism.",
           "m": [
-            "Painful enlargement",
-            "Fever",
+            "Clinical Picture: Painful enlargement of the gland with fever; transient hyperthyroidism from spilling of preformed hormones, then hypothyroidism.",
+            "Spilling of preformed hormones",
             "Transient hyperthyroidism",
-            "Then hypothyroidism"
+            "Then hypothyroidism",
+            "Spilling: Inflammation of the gland releases preformed hormone into the circulation."
           ],
-          "k": [
-            {
-              "t": "Pain and Fever",
-              "i": "🌡️",
-              "s": "Painful enlargement of the gland with fever.",
-              "m": [
-                "Pain",
-                "Fever"
-              ]
-            },
-            {
-              "t": "Thyroid Function",
-              "i": "📈",
-              "s": "Inflammation spills preformed thyroid hormones, giving transient hyperthyroidism and then hypothyroidism.",
-              "m": [
-                "Spilling of preformed hormones",
-                "Transient hyperthyroidism",
-                "Then hypothyroidism"
-              ],
-              "k": [
-                {
-                  "t": "Spilling",
-                  "i": "💧",
-                  "s": "Inflammation of the gland releases preformed hormone into the circulation.",
-                  "m": [
-                    "Preformed hormone release"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         }
       ]
     },
@@ -624,42 +361,15 @@
           ]
         },
         {
-          "t": "Pathology",
+          "t": "Fibrosis",
           "i": "🧵",
-          "s": "Thyroid tissue is chronically replaced by dense fibrosis that extends into adjacent neck structures.",
+          "s": "Dense fibrosis replaces the thyroid tissue.",
           "m": [
-            "Chronic replacement",
+            "Pathology: Thyroid tissue is chronically replaced by dense fibrosis that extends into adjacent neck structures.",
             "Dense fibrosis",
-            "Extension into adjacent neck structures"
+            "Extension: The fibrosis extends into adjacent neck structures."
           ],
-          "k": [
-            {
-              "t": "Fibrosis",
-              "i": "🧵",
-              "s": "Dense fibrosis replaces the thyroid tissue.",
-              "m": [
-                "Dense fibrosis"
-              ],
-              "k": [
-                {
-                  "t": "Extension",
-                  "i": "➡️",
-                  "s": "The fibrosis extends into adjacent neck structures.",
-                  "m": [
-                    "Adjacent neck structures"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Chronic Course",
-              "i": "⏳",
-              "s": "The replacement is chronic rather than acute.",
-              "m": [
-                "Chronic"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Examination",
@@ -669,27 +379,10 @@
             "Painless",
             "Enlarged",
             "Rock-hard",
-            "Fixed"
+            "Fixed",
+            "Palpation: Rock-hard and fixed on examination."
           ],
-          "k": [
-            {
-              "t": "Palpation",
-              "i": "🪨",
-              "s": "Rock-hard and fixed on examination.",
-              "m": [
-                "Rock-hard",
-                "Fixed"
-              ]
-            },
-            {
-              "t": "Pain",
-              "i": "🤫",
-              "s": "The gland is painless.",
-              "m": [
-                "Painless"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Clinical Consequences",
@@ -700,32 +393,7 @@
             "Pressure symptoms",
             "May be mistaken for malignancy"
           ],
-          "k": [
-            {
-              "t": "Function",
-              "i": "⏬",
-              "s": "Associated with hypothyroidism.",
-              "m": [
-                "Hypothyroidism"
-              ]
-            },
-            {
-              "t": "Pressure",
-              "i": "🗜️",
-              "s": "It produces pressure symptoms.",
-              "m": [
-                "Pressure symptoms"
-              ]
-            },
-            {
-              "t": "Mimicry",
-              "i": "🎭",
-              "s": "It may be mistaken for malignancy.",
-              "m": [
-                "Mistaken for malignancy"
-              ]
-            }
-          ]
+          "k": []
         }
       ]
     },
@@ -751,32 +419,7 @@
             "de Quervain: viral suggested",
             "Riedel: dense fibrosis"
           ],
-          "k": [
-            {
-              "t": "Hashimoto Cause",
-              "i": "🛡️",
-              "s": "Autoimmune.",
-              "m": [
-                "Autoimmune"
-              ]
-            },
-            {
-              "t": "de Quervain Cause",
-              "i": "🦠",
-              "s": "Unknown; viral suggested, after a URTI.",
-              "m": [
-                "Viral suggested"
-              ]
-            },
-            {
-              "t": "Riedel Cause",
-              "i": "🧵",
-              "s": "Rare; chronic dense fibrosis.",
-              "m": [
-                "Dense fibrosis"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Pain",
@@ -787,27 +430,7 @@
             "de Quervain: painful, tender, fever",
             "Riedel: painless, rock-hard, fixed"
           ],
-          "k": [
-            {
-              "t": "Painless",
-              "i": "🤫",
-              "s": "Hashimoto and Riedel are painless.",
-              "m": [
-                "Hashimoto painless",
-                "Riedel painless"
-              ]
-            },
-            {
-              "t": "Painful",
-              "i": "🔥",
-              "s": "de Quervain is painful and tender with fever.",
-              "m": [
-                "Painful",
-                "Tender",
-                "Fever"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Microscopy",
@@ -816,38 +439,10 @@
           "m": [
             "Hashimoto: infiltrate, germinal centers, Hürthle cells",
             "de Quervain: granuloma, giant cells",
-            "Riedel: fibrosis to neck structures"
+            "Riedel: fibrosis to neck structures",
+            "de Quervain Row: Granuloma plus giant cells, patchy."
           ],
-          "k": [
-            {
-              "t": "Hashimoto Row",
-              "i": "🧫",
-              "s": "Lymphoplasmacytic infiltrate, germinal centers, Hürthle cells.",
-              "m": [
-                "Infiltrate",
-                "Germinal centers",
-                "Hürthle cells"
-              ]
-            },
-            {
-              "t": "de Quervain Row",
-              "i": "🔵",
-              "s": "Granuloma plus giant cells, patchy.",
-              "m": [
-                "Granuloma",
-                "Giant cells",
-                "Patchy"
-              ]
-            },
-            {
-              "t": "Riedel Row",
-              "i": "🧵",
-              "s": "Fibrosis extending to neck structures.",
-              "m": [
-                "Fibrosis"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Function",
@@ -858,35 +453,7 @@
             "de Quervain: transient hyper then hypo",
             "Riedel: hypothyroidism with pressure"
           ],
-          "k": [
-            {
-              "t": "Hashimoto Course",
-              "i": "🔁",
-              "s": "Early transient hyper- or euthyroid, late hypothyroidism.",
-              "m": [
-                "Transient early",
-                "Hypothyroid late"
-              ]
-            },
-            {
-              "t": "de Quervain Course",
-              "i": "📈",
-              "s": "Transient hyperthyroidism then hypothyroidism.",
-              "m": [
-                "Transient hyper",
-                "Then hypo"
-              ]
-            },
-            {
-              "t": "Riedel Course",
-              "i": "📉",
-              "s": "Hypothyroidism with pressure symptoms.",
-              "m": [
-                "Hypothyroidism",
-                "Pressure"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Trap",
@@ -897,32 +464,7 @@
             "de Quervain: preformed hormone spill",
             "Riedel: malignancy mimic"
           ],
-          "k": [
-            {
-              "t": "Hashimoto Trap",
-              "i": "⚠️",
-              "s": "Increased incidence of lymphoma.",
-              "m": [
-                "Lymphoma"
-              ]
-            },
-            {
-              "t": "de Quervain Trap",
-              "i": "💧",
-              "s": "Spilling of preformed hormone.",
-              "m": [
-                "Preformed hormone"
-              ]
-            },
-            {
-              "t": "Riedel Trap",
-              "i": "🎭",
-              "s": "Mistaken for malignancy.",
-              "m": [
-                "Malignancy mimic"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Mnemonic",
@@ -962,24 +504,7 @@
             "Benign: follicular adenoma",
             "Malignant: thyroid carcinoma"
           ],
-          "k": [
-            {
-              "t": "Benign",
-              "i": "🟢",
-              "s": "Follicular adenoma.",
-              "m": [
-                "Adenoma"
-              ]
-            },
-            {
-              "t": "Malignant",
-              "i": "🔴",
-              "s": "Thyroid carcinoma.",
-              "m": [
-                "Carcinoma"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Epidemiology",
@@ -990,42 +515,13 @@
           ]
         },
         {
-          "t": "Gross Picture",
-          "i": "👁️",
-          "s": "Round or oval, firm, capsulated, solitary nodule, rarely exceeding 3 cm.",
+          "t": "Shape and Size",
+          "i": "📐",
+          "s": "Round or oval, rarely exceeding 3 cm.",
           "m": [
+            "Gross Picture: Round or oval, firm, capsulated, solitary nodule, rarely exceeding 3 cm.",
             "Round or oval",
-            "Firm",
-            "Capsulated",
-            "Solitary",
-            "Rarely exceeds 3 cm"
-          ],
-          "k": [
-            {
-              "t": "Shape and Size",
-              "i": "📐",
-              "s": "Round or oval, rarely exceeding 3 cm.",
-              "m": [
-                "Round or oval",
-                "Under 3 cm"
-              ]
-            },
-            {
-              "t": "Capsule",
-              "i": "🛡️",
-              "s": "It is capsulated.",
-              "m": [
-                "Capsulated"
-              ]
-            },
-            {
-              "t": "Solitary",
-              "i": "1️⃣",
-              "s": "It is a solitary nodule.",
-              "m": [
-                "Solitary"
-              ]
-            }
+            "Under 3 cm"
           ]
         },
         {
@@ -1038,39 +534,12 @@
           ]
         },
         {
-          "t": "Microscopic Picture",
-          "i": "🔬",
-          "s": "A single nodule with a complete capsule, surrounded by compressed normal thyroid tissue.",
+          "t": "Solitary Nodule",
+          "i": "1️⃣",
+          "s": "A single nodule, with absence of other nodules.",
           "m": [
-            "Single nodule",
-            "Complete capsule",
-            "Compressed normal thyroid tissue"
-          ],
-          "k": [
-            {
-              "t": "Solitary Nodule",
-              "i": "1️⃣",
-              "s": "A single nodule, with absence of other nodules.",
-              "m": [
-                "Absence of other nodules"
-              ]
-            },
-            {
-              "t": "Complete Capsule",
-              "i": "🛡️",
-              "s": "A complete capsule surrounds it.",
-              "m": [
-                "Complete capsule"
-              ]
-            },
-            {
-              "t": "Compressed Tissue",
-              "i": "🗜️",
-              "s": "It is surrounded by compressed normal thyroid tissue.",
-              "m": [
-                "Compressed normal tissue"
-              ]
-            }
+            "Microscopic Picture: A single nodule with a complete capsule, surrounded by compressed normal thyroid tissue.",
+            "Absence of other nodules"
           ]
         },
         {
@@ -1080,38 +549,11 @@
           "m": [
             "Follicular type",
             "Hürthle cell type",
-            "Secondary changes"
+            "Secondary changes",
+            "Follicular Type: Composed of follicles that may be small, well formed, or large sized containing colloid.",
+            "Hürthle Cell Type: Most of the cells are large with granular eosinophilic cytoplasm."
           ],
-          "k": [
-            {
-              "t": "Follicular Type",
-              "i": "⭕",
-              "s": "Composed of follicles that may be small, well formed, or large sized containing colloid.",
-              "m": [
-                "Small follicles",
-                "Well formed",
-                "Large with colloid"
-              ]
-            },
-            {
-              "t": "Hürthle Cell Type",
-              "i": "🟥",
-              "s": "Most of the cells are large with granular eosinophilic cytoplasm.",
-              "m": [
-                "Large cells",
-                "Granular eosinophilic cytoplasm"
-              ]
-            },
-            {
-              "t": "Secondary Changes",
-              "i": "🩸",
-              "s": "Cyst formation and hemorrhage.",
-              "m": [
-                "Cyst formation",
-                "Hemorrhage"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Complications",
@@ -1119,26 +561,10 @@
           "s": "Pressure symptoms, especially in large adenomas, and hyperthyroidism from a toxic adenoma.",
           "m": [
             "Pressure symptoms",
-            "Hyperthyroidism"
+            "Hyperthyroidism",
+            "Toxic Adenoma: Hyperthyroidism when the adenoma is functional."
           ],
-          "k": [
-            {
-              "t": "Pressure",
-              "i": "🗜️",
-              "s": "Pressure symptoms, especially in large adenomas.",
-              "m": [
-                "Large adenomas"
-              ]
-            },
-            {
-              "t": "Toxic Adenoma",
-              "i": "🔥",
-              "s": "Hyperthyroidism when the adenoma is functional.",
-              "m": [
-                "Hyperthyroidism"
-              ]
-            }
-          ]
+          "k": []
         }
       ]
     }
