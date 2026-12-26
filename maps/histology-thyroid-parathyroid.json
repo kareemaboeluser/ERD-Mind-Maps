@@ -1777,5 +1777,38 @@
         }
       ]
     }
-  ]
+  ],
+  "rootM": [
+    "Describe the architecture of the thyroid follicle",
+    "Contrast follicular cells in light and electron microscopy",
+    "Walk the four steps of thyroid hormone synthesis",
+    "Separate C cells from follicular cells on five features",
+    "Identify chief and oxyphil cells in the parathyroid",
+    "Match each cell to its secretion"
+  ],
+  "rootC": [
+    "The thyrocyte makes, stores, takes back and digests — the only cell in the body that stores its product outside itself.",
+    "C cells never reach the follicular lumen; that single positional fact separates them from thyrocytes."
+  ],
+  "rootV": [
+    {
+      "l": "Follicle lining",
+      "v": "2 cell types"
+    },
+    {
+      "l": "Parathyroid cells",
+      "v": "2 populations"
+    }
+  ],
+  "rootF": [
+    {
+      "q": "What is the main constituent of colloid?",
+      "a": "Thyroglobulin, the glycoprotein precursor of the thyroid hormones."
+    },
+    {
+      "q": "From which embryonic layer do C cells derive?",
+      "a": "The neural crest."
+    }
+  ],
+  "rootIcon": "🔬"
 }

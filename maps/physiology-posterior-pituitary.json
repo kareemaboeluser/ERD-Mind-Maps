@@ -1,0 +1,1529 @@
+{
+ "slug": "physiology-posterior-pituitary",
+ "title": "Posterior Pituitary: ADH and Oxytocin",
+ "kicker": "ERD-313 · Mind Map",
+ "lectureLine": "ERD-313 · LECTURE 06 · PHYSIOLOGY",
+ "subject": "Physiology",
+ "rootIcon": "💧",
+ "summary": "The posterior pituitary releases two hormones it does not make: antidiuretic hormone from the supraoptic nuclei and oxytocin from the paraventricular nuclei. ADH defends water balance through V2 receptors and aquaporins, and constricts vessels through V1 at high concentration; oxytocin contracts the uterus and ejects milk under positive feedback. Too little ADH gives diabetes insipidus, too much gives SIADH.",
+ "rootM": [
+  "Name the two posterior pituitary hormones and their nuclei of origin",
+  "Explain ADH action at V2 and V1 receptors",
+  "Describe the osmotic and volume control of ADH release",
+  "Contrast central and nephrogenic diabetes insipidus",
+  "Explain the hyponatraemia of SIADH",
+  "List oxytocin's effects and its positive feedback loops"
+ ],
+ "rootC": [
+  "Supraoptic saves water, paraventricular pushes baby and milk — the nuclei are the first question in the lecture.",
+  "Under physiological conditions the strongest ADH stimulus is raised plasma osmolarity, not blood volume."
+ ],
+ "rootV": [
+  {
+   "l": "Hormones",
+   "v": "2"
+  },
+  {
+   "l": "ADH receptors",
+   "v": "V1, V2"
+  },
+  {
+   "l": "DI urine volume",
+   "v": "10–15 L/day"
+  },
+  {
+   "l": "DI specific gravity",
+   "v": "1001–1004"
+  }
+ ],
+ "rootF": [
+  {
+   "q": "Where is ADH made?",
+   "a": "In the cell bodies of the supraoptic nuclei of the hypothalamus."
+  },
+  {
+   "q": "Which receptor mediates ADH vasoconstriction?",
+   "a": "The V1 receptor on vascular smooth muscle, at high ADH concentration."
+  }
+ ],
+ "banner": {
+  "text": "ادخل القناة و خليك متابع عشان تشوف كل حاجة مفيدة بإذن الله",
+  "url": "https://t.me/Makhzandata",
+  "cta": "انضم للقناة 🚀"
+ },
+ "branches": [
+  {
+   "t": "Posterior Hormones",
+   "i": "🧠",
+   "cat": "Physiology",
+   "s": "Two hormones are released from the posterior pituitary: antidiuretic hormone and oxytocin. Both are made in hypothalamic nuclei — ADH in the supraoptic and oxytocin in the paraventricular — and only released from the neurohypophysis.",
+   "m": [
+    "ADH produced in supraoptic nuclei",
+    "Oxytocin produced in paraventricular nuclei",
+    "Both released from the posterior pituitary, not made there"
+   ],
+   "c": [
+    "Made in the hypothalamus, released from the posterior pituitary — never synthesised in the neurohypophysis."
+   ],
+   "v": [
+    {
+     "l": "Hormones",
+     "v": "2"
+    }
+   ],
+   "f": [
+    {
+     "q": "Which nucleus makes oxytocin?",
+     "a": "The paraventricular nucleus."
+    }
+   ],
+   "k": [
+    {
+     "t": "Made vs Released",
+     "i": "🔀",
+     "cat": "Physiology",
+     "s": "The posterior pituitary is a release site, not a factory: the hormones are synthesised in hypothalamic nuclei and transported down the tract.",
+     "m": [
+      "Synthesis in hypothalamic nuclei",
+      "Transport down axons",
+      "Release from the neurohypophysis"
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "Hypothalamic Synthesis",
+       "i": "🏭",
+       "cat": "Physiology",
+       "s": "Cell bodies in the supraoptic and paraventricular nuclei make the hormones.",
+       "m": [
+        "Nuclear synthesis",
+        "Peptide production"
+       ],
+       "k": [
+        {
+         "t": "Magnocellular Neurons",
+         "i": "🧠",
+         "cat": "Physiology",
+         "s": "Large neurons in both nuclei synthesise the two nonapeptides.",
+         "m": [
+          "Large cells",
+          "Two nuclei"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Axonal Transport",
+       "i": "➡️",
+       "cat": "Physiology",
+       "s": "Vesicles travel down the hypothalamo-hypophyseal tract to the posterior lobe.",
+       "m": [
+        "Tract transport",
+        "Vesicle-bound"
+       ],
+       "k": [
+        {
+         "t": "Hypothalamo-hypophyseal Tract",
+         "i": "🔗",
+         "cat": "Physiology",
+         "s": "The axons form the tract that carries vesicles from the nuclei to the lobe.",
+         "m": [
+          "Nerve tract",
+          "Vesicle flow"
+         ]
+        },
+        {
+         "t": "Neurophysin Carrier",
+         "i": "📦",
+         "cat": "Physiology",
+         "s": "Each hormone travels bound to its carrier protein inside the vesicle.",
+         "m": [
+          "Carrier protein",
+          "Vesicular storage"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Release Site",
+       "i": "🩸",
+       "cat": "Physiology",
+       "s": "The posterior pituitary releases into the circulation on demand.",
+       "m": [
+        "Release only",
+        "Into capillaries"
+       ],
+       "k": [
+        {
+         "t": "No Synthesis Here",
+         "i": "🚫",
+         "cat": "Physiology",
+         "s": "The neurohypophysis has no secretory cell bodies of its own; it stores and releases.",
+         "m": [
+          "Storage only",
+          "No synthesis"
+         ]
+        },
+        {
+         "t": "Demand Release",
+         "i": "⚡",
+         "cat": "Physiology",
+         "s": "Vesicles are discharged into the capillary bed when the stimulus arrives.",
+         "m": [
+          "On demand",
+          "Capillary release"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Supraoptic Nucleus",
+     "i": "💧",
+     "cat": "Physiology",
+     "s": "The nucleus whose cell bodies produce antidiuretic hormone.",
+     "m": [
+      "ADH production",
+      "Osmoreceptor input"
+     ],
+     "c": [
+      "Supraoptic = saves water."
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "ADH Origin",
+       "i": "🧪",
+       "cat": "Physiology",
+       "s": "ADH is assembled in the supraoptic cell bodies, not in the posterior lobe.",
+       "m": [
+        "Peptide synthesis",
+        "Nuclear origin"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Paraventricular Nucleus",
+     "i": "🤱",
+     "cat": "Physiology",
+     "s": "The nucleus whose cell bodies produce oxytocin.",
+     "m": [
+      "Oxytocin production",
+      "Suckling and cervical input"
+     ],
+     "c": [
+      "Paraventricular = pushes baby and milk."
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "Oxytocin Origin",
+       "i": "🧪",
+       "cat": "Physiology",
+       "s": "Oxytocin is assembled in the paraventricular cell bodies.",
+       "m": [
+        "Peptide synthesis",
+        "Nuclear origin"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nucleus Mnemonic",
+     "i": "🧾",
+     "cat": "Physiology",
+     "s": "Supraoptic saves water (ADH); paraventricular pushes baby and milk (oxytocin).",
+     "m": [
+      "S = saves water",
+      "P = pushes baby and milk"
+     ],
+     "f": [
+      {
+       "q": "What does the mnemonic say for the paraventricular nucleus?",
+       "a": "It pushes baby and milk — oxytocin."
+      }
+     ],
+     "k": [
+      {
+       "t": "Supraoptic Rule",
+       "i": "💧",
+       "cat": "Physiology",
+       "s": "Supraoptic saves water — its cells make ADH.",
+       "m": [
+        "Supraoptic = ADH"
+       ]
+      },
+      {
+       "t": "Paraventricular Rule",
+       "i": "🍼",
+       "cat": "Physiology",
+       "s": "Paraventricular pushes baby and milk — its cells make oxytocin.",
+       "m": [
+        "Paraventricular = oxytocin"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "ADH Functions",
+   "i": "💧",
+   "cat": "Physiology",
+   "s": "At physiological concentration ADH raises facultative water reabsorption in the late distal and collecting tubules through V2 receptors, adenylate cyclase, cAMP and aquaporins, producing concentrated urine, and it also raises urea reabsorption. At high concentration it binds V1 receptors on vascular smooth muscle and raises blood pressure.",
+   "m": [
+    "V2 receptor on collecting duct cells",
+    "Adenylate cyclase makes cAMP",
+    "Aquaporins open, water permeability rises",
+    "Concentrated urine, less water excreted",
+    "High concentration: V1 receptor, vasoconstriction"
+   ],
+   "c": [
+    "V1 = vessels, V2 = volume of water kept."
+   ],
+   "v": [
+    {
+     "l": "Receptors",
+     "v": "V1, V2"
+    }
+   ],
+   "f": [
+    {
+     "q": "Which second messenger does the V2 receptor use?",
+     "a": "cAMP, made by adenylate cyclase."
+    }
+   ],
+   "k": [
+    {
+     "t": "Water Reabsorption",
+     "i": "💧",
+     "cat": "Physiology",
+     "s": "ADH increases facultative water reabsorption, decreasing water excretion, by raising the permeability of the late distal tubules and collecting tubules.",
+     "m": [
+      "Facultative reabsorption up",
+      "Water excretion down",
+      "Late distal and collecting tubules"
+     ],
+     "c": [
+      "Facultative means ADH-dependent — the examinable adjective."
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "Target Segments",
+       "i": "🎯",
+       "cat": "Physiology",
+       "s": "The late distal tubules and the collecting tubules are the responsive segments.",
+       "m": [
+        "Late distal tubule",
+        "Collecting tubule"
+       ],
+       "k": [
+        {
+         "t": "Late Distal Tubule",
+         "i": "🎯",
+         "cat": "Physiology",
+         "s": "The late distal tubule is one of the two responsive segments.",
+         "m": [
+          "Late distal"
+         ]
+        },
+        {
+         "t": "Collecting Tubule",
+         "i": "🎯",
+         "cat": "Physiology",
+         "s": "The collecting tubule is the second responsive segment.",
+         "m": [
+          "Collecting duct"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Concentrated Urine",
+       "i": "🧪",
+       "cat": "Physiology",
+       "s": "Water is retained, so urine becomes very concentrated.",
+       "m": [
+        "Small volume",
+        "High osmolality"
+       ],
+       "k": [
+        {
+         "t": "Small Volume",
+         "i": "🥃",
+         "cat": "Physiology",
+         "s": "Aggressive water reabsorption leaves very little concentrated urine.",
+         "m": [
+          "Oliguria",
+          "Concentrated"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "V2 Signalling",
+     "i": "🔑",
+     "cat": "Physiology",
+     "s": "ADH binds V2 receptors, activating adenylate cyclase and forming cAMP, which opens many water channels called aquaporins and raises collecting duct permeability.",
+     "m": [
+      "V2 receptor binding",
+      "Adenylate cyclase activation",
+      "cAMP formation",
+      "Aquaporin insertion"
+     ],
+     "c": [
+      "V2 works through cAMP — the same pathway as many peptide hormones."
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "Adenylate Cyclase",
+       "i": "⚙️",
+       "cat": "Physiology",
+       "s": "The enzyme activated downstream of V2.",
+       "m": [
+        "cAMP production",
+        "Enzyme cascade"
+       ],
+       "k": [
+        {
+         "t": "cAMP Second Messenger",
+         "i": "⚡",
+         "cat": "Physiology",
+         "s": "Activated adenylate cyclase raises cAMP, which drives the downstream response.",
+         "m": [
+          "cAMP up",
+          "Signalling cascade"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Aquaporins",
+       "i": "🕳️",
+       "cat": "Physiology",
+       "s": "Water channels inserted into the apical membrane let water cross.",
+       "m": [
+        "Channel opening",
+        "Permeability up"
+       ],
+       "k": [
+        {
+         "t": "Apical Insertion",
+         "i": "🚪",
+         "cat": "Physiology",
+         "s": "Water channels are inserted into the apical membrane facing the lumen.",
+         "m": [
+          "Apical membrane",
+          "Channel insertion"
+         ]
+        },
+        {
+         "t": "Permeability Rise",
+         "i": "💧",
+         "cat": "Physiology",
+         "s": "More channels mean higher water permeability and faster reabsorption.",
+         "m": [
+          "Permeability up"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Urea Reabsorption",
+     "i": "🧂",
+     "cat": "Physiology",
+     "s": "ADH also increases urea reabsorption in the medullary collecting tubules.",
+     "m": [
+      "Medullary collecting tubule",
+      "Urea reabsorption up"
+     ],
+     "c": [
+      "Water is not the only thing ADH conserves."
+     ],
+     "k": [
+      {
+       "t": "Medullary Collecting Tubule",
+       "i": "🧂",
+       "cat": "Physiology",
+       "s": "ADH raises urea reabsorption here as well as water reabsorption.",
+       "m": [
+        "Urea retained",
+        "Medullary segment"
+       ]
+      },
+      {
+       "t": "Countercurrent Contribution",
+       "i": "🔄",
+       "cat": "Physiology",
+       "s": "Retained urea thickens the medullary gradient that concentrates urine.",
+       "m": [
+        "Gradient strength",
+        "Concentration aid"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "V1 Vasoconstriction",
+     "i": "🩸",
+     "cat": "Physiology",
+     "s": "At high concentration ADH binds V1 receptors on vascular smooth muscle, causing contraction, raising peripheral resistance and therefore blood pressure — the reason for the name vasopressin.",
+     "m": [
+      "High concentration needed",
+      "V1 receptor",
+      "Smooth muscle contraction",
+      "Peripheral resistance and BP rise"
+     ],
+     "c": [
+      "Physiological water balance is V2; the vasopressor effect is V1 and needs high levels."
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "V1 Receptor",
+       "i": "🔑",
+       "cat": "Physiology",
+       "s": "The vascular smooth muscle receptor mediating constriction.",
+       "m": [
+        "Vascular location",
+        "Contraction"
+       ]
+      },
+      {
+       "t": "Vasopressin Name",
+       "i": "🏷️",
+       "cat": "Physiology",
+       "s": "The vasoconstrictor effect is why ADH is also called vasopressin.",
+       "m": [
+        "Name origin",
+        "Pressure effect"
+       ]
+      },
+      {
+       "t": "High Concentration Only",
+       "i": "⚠️",
+       "cat": "Physiology",
+       "s": "Vasoconstriction needs concentrations above the physiological range.",
+       "m": [
+        "Supraphysiological",
+        "Not the normal role"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "ADH Control",
+   "i": "📡",
+   "cat": "Physiology",
+   "s": "ADH release is driven chiefly by a rise in plasma osmolarity, sensed by osmoreceptors that shrink and signal the supraoptic nuclei, and secondarily by a fall in blood volume or pressure through baroreceptors. Water intake lowers ADH, and the whole system runs on negative feedback.",
+   "m": [
+    "Raised osmolarity is the most important stimulus",
+    "Osmoreceptors shrink and signal the supraoptic nuclei",
+    "Volume depletion removes baroreceptor inhibition",
+    "Water intake reduces ADH secretion",
+    "Negative feedback closes the loop"
+   ],
+   "c": [
+    "Osmolarity first, volume second — the order matters in the exam."
+   ],
+   "v": [
+    {
+     "l": "Primary stimulus",
+     "v": "plasma osmolarity"
+    }
+   ],
+   "f": [
+    {
+     "q": "What is the most important stimulus for ADH release?",
+     "a": "An increase in the osmotic concentration of the extracellular fluid."
+    }
+   ],
+   "k": [
+    {
+     "t": "Osmotic Control",
+     "i": "🧂",
+     "cat": "Physiology",
+     "s": "An increase in extracellular fluid osmotic concentration is the most important stimulus; a hypertonic electrolyte load or dehydration raises osmolarity, water leaves the osmoreceptors, they shrink and increase signalling to the supraoptic nuclei.",
+     "m": [
+      "Hypertonic solution raises osmolarity",
+      "Dehydration raises osmolarity",
+      "Osmoreceptors shrink",
+      "Supraoptic nuclei stimulated"
+     ],
+     "c": [
+      "Shrinkage of the osmoreceptor is the step that generates the signal."
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "Hypertonic Load",
+       "i": "🧪",
+       "cat": "Physiology",
+       "s": "Injection of a concentrated electrolyte solution raises osmolarity and triggers ADH.",
+       "m": [
+        "Hypertonic injection",
+        "Osmolarity up"
+       ]
+      },
+      {
+       "t": "Dehydration",
+       "i": "🏜️",
+       "cat": "Physiology",
+       "s": "Water loss raises osmolarity and pulls water out of the osmoreceptors.",
+       "m": [
+        "Osmolarity up",
+        "Cellular shrinkage"
+       ]
+      },
+      {
+       "t": "Osmoreceptor Shrinkage",
+       "i": "📉",
+       "cat": "Physiology",
+       "s": "Shrunken osmoreceptors increase their firing to the supraoptic nuclei.",
+       "m": [
+        "Cell shrinkage",
+        "Signal increase"
+       ]
+      },
+      {
+       "t": "Most Important Stimulus",
+       "i": "🥇",
+       "cat": "Physiology",
+       "s": "A rise in plasma osmolarity is the most important stimulus under physiological conditions.",
+       "m": [
+        "Osmolarity first",
+        "Not volume"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Volume Control",
+     "i": "🩸",
+     "cat": "Physiology",
+     "s": "A decrease in blood volume stimulates ADH through low-pressure atrial receptors and high-pressure baroreceptors: less firing means less inhibition of the hypothalamic nuclei, so ADH rises and water is retained until ECF volume returns to normal.",
+     "m": [
+      "Low-pressure atrial receptors",
+      "High-pressure baroreceptors",
+      "Reduced firing removes inhibition",
+      "Water reabsorption restores ECF volume"
+     ],
+     "c": [
+      "Volume control works by removing an inhibition, not by adding a stimulus."
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "Atrial Receptors",
+       "i": "❤️",
+       "cat": "Physiology",
+       "s": "Low-pressure receptors in the atria sense volume and normally inhibit ADH.",
+       "m": [
+        "Low-pressure",
+        "Tonic inhibition"
+       ]
+      },
+      {
+       "t": "Baroreceptors",
+       "i": "📈",
+       "cat": "Physiology",
+       "s": "High-pressure receptors sense arterial pressure and also inhibit ADH when stretched.",
+       "m": [
+        "High-pressure",
+        "Pressure sensing"
+       ]
+      },
+      {
+       "t": "Volume Restoration",
+       "i": "🔁",
+       "cat": "Physiology",
+       "s": "Water retention raises ECF volume back to normal, closing the loop.",
+       "m": [
+        "Water retained",
+        "Volume restored"
+       ]
+      },
+      {
+       "t": "Secondary Role",
+       "i": "🥈",
+       "cat": "Physiology",
+       "s": "Volume change matters, but it is secondary to osmolarity under physiological conditions.",
+       "m": [
+        "Volume second"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Water Intake",
+     "i": "🥤",
+     "cat": "Physiology",
+     "s": "Oral consumption of water decreases ADH secretion, and ADH is under negative feedback control.",
+     "m": [
+      "Water intake lowers osmolarity",
+      "ADH falls",
+      "Negative feedback"
+     ],
+     "k": [
+      {
+       "t": "Negative Feedback",
+       "i": "♻️",
+       "cat": "Physiology",
+       "s": "Restored osmolarity and volume switch off further ADH release.",
+       "m": [
+        "Loop closure",
+        "Self-limiting"
+       ],
+       "k": [
+        {
+         "t": "Restored Osmolarity",
+         "i": "↩️",
+         "cat": "Physiology",
+         "s": "Water retention returns osmolarity to set point and stops further release.",
+         "m": [
+          "Set point restored",
+          "Loop closed"
+         ]
+        },
+        {
+         "t": "Contrast With Oxytocin",
+         "i": "🔁",
+         "cat": "Physiology",
+         "s": "ADH runs on negative feedback; oxytocin on positive feedback.",
+         "m": [
+          "Negative vs positive"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Osmolarity Falls",
+       "i": "⬇️",
+       "cat": "Physiology",
+       "s": "Drinking water lowers plasma osmolarity and switches ADH off.",
+       "m": [
+        "Dilution",
+        "ADH suppressed"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Diabetes Insipidus",
+   "i": "🚰",
+   "cat": "Pathology",
+   "s": "Too little ADH action: central disease reduces ADH release and is the most common form, while nephrogenic disease leaves the kidney insensitive so ADH is high. Both produce polyuria with dilute urine, polydipsia and dehydration.",
+   "m": [
+    "Central: decreased ADH release, most common",
+    "Nephrogenic: renal insensitivity, ADH high",
+    "Both: reduced ADH action on the kidney",
+    "Polyuria 10–15 L/day, colourless, specific gravity 1001–1004",
+    "Polydipsia and dehydration follow"
+   ],
+   "c": [
+    "Nephrogenic DI has high ADH — the kidney, not the gland, is the problem."
+   ],
+   "v": [
+    {
+     "l": "Urine volume",
+     "v": "10–15 L/day"
+    },
+    {
+     "l": "Specific gravity",
+     "v": "1001–1004"
+    }
+   ],
+   "f": [
+    {
+     "q": "Which form of diabetes insipidus has high ADH?",
+     "a": "Nephrogenic, because the kidney is insensitive to ADH."
+    }
+   ],
+   "k": [
+    {
+     "t": "Central DI",
+     "i": "🧠",
+     "cat": "Pathology",
+     "s": "Neurogenic diabetes insipidus, the most common form, from a decrease in ADH release by the posterior pituitary.",
+     "m": [
+      "Reduced ADH release",
+      "Most common form"
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "Low ADH",
+       "i": "📉",
+       "cat": "Pathology",
+       "s": "The posterior pituitary releases too little ADH.",
+       "m": [
+        "Reduced release",
+        "Central defect"
+       ]
+      },
+      {
+       "t": "Most Common Form",
+       "i": "🥇",
+       "cat": "Pathology",
+       "s": "Central DI is the most common form of diabetes insipidus.",
+       "m": [
+        "Most common"
+       ]
+      },
+      {
+       "t": "Neurogenic Name",
+       "i": "🏷️",
+       "cat": "Pathology",
+       "s": "It is also called neurogenic diabetes insipidus because the defect is neural.",
+       "m": [
+        "Neurogenic"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nephrogenic DI",
+     "i": "🫘",
+     "cat": "Pathology",
+     "s": "Renal insensitivity to the antidiuretic effect of ADH, with high ADH levels.",
+     "m": [
+      "Renal insensitivity",
+      "ADH high",
+      "Same end result: little water reabsorption"
+     ],
+     "c": [
+      "Giving ADH does not help the nephrogenic form."
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "Renal Insensitivity",
+       "i": "🚫",
+       "cat": "Pathology",
+       "s": "The collecting duct does not respond to ADH.",
+       "m": [
+        "Receptor or signalling defect",
+        "Water not reabsorbed"
+       ]
+      },
+      {
+       "t": "High ADH",
+       "i": "⬆️",
+       "cat": "Pathology",
+       "s": "ADH levels are high, so low ADH describes only the central form.",
+       "m": [
+        "ADH high",
+        "Kidney at fault"
+       ]
+      },
+      {
+       "t": "Receptor or Channel Defect",
+       "i": "🚫",
+       "cat": "Pathology",
+       "s": "The collecting duct cannot respond to the hormone signal.",
+       "m": [
+        "Insensitivity"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "DI Manifestations",
+     "i": "📋",
+     "cat": "Pathology",
+     "s": "Polyuria with colourless low-gravity urine, polydipsia, dehydration of skin and mucous membranes, increased basal metabolic rate from drinking large volumes, and loss of water-soluble vitamins in urine.",
+     "m": [
+      "Polyuria 10–15 L/day",
+      "Polydipsia",
+      "Dehydration signs",
+      "Increased BMR",
+      "Water-soluble vitamin loss"
+     ],
+     "c": [
+      "Specific gravity 1001–1004 and 10–15 L/day are the numbers to quote."
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "Polyuria",
+       "i": "🚰",
+       "cat": "Pathology",
+       "s": "Daily urine volume rises to 10–15 litres; the urine is colourless with specific gravity 1001–1004.",
+       "m": [
+        "Large volume",
+        "Dilute urine"
+       ],
+       "k": [
+        {
+         "t": "10 to 15 Litres",
+         "i": "🔢",
+         "cat": "Pathology",
+         "s": "Daily urine volume rises to 10–15 litres.",
+         "m": [
+          "10–15 L/day"
+         ]
+        },
+        {
+         "t": "Specific Gravity",
+         "i": "📉",
+         "cat": "Pathology",
+         "s": "Urine is colourless with specific gravity 1001–1004.",
+         "m": [
+          "1001–1004"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Polydipsia",
+       "i": "🥤",
+       "cat": "Pathology",
+       "s": "The patient drinks large amounts of water to compensate for losses.",
+       "m": [
+        "Compensatory thirst",
+        "Large intake"
+       ]
+      },
+      {
+       "t": "Dehydration",
+       "i": "🏜️",
+       "cat": "Pathology",
+       "s": "Dryness of the skin and mucous membranes develops if intake lags.",
+       "m": [
+        "Dry mucous membranes",
+        "Water deficit"
+       ]
+      },
+      {
+       "t": "Increased BMR",
+       "i": "🔥",
+       "cat": "Pathology",
+       "s": "The basal metabolic rate rises because of the large volume of fluid ingested.",
+       "m": [
+        "High fluid intake",
+        "Energy cost"
+       ],
+       "k": [
+        {
+         "t": "Why It Rises",
+         "i": "🔥",
+         "cat": "Pathology",
+         "s": "The large volume of fluid ingested and handled raises basal metabolic rate.",
+         "m": [
+          "Fluid handling",
+          "Energy cost"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Vitamin Loss",
+       "i": "🧪",
+       "cat": "Pathology",
+       "s": "Water-soluble vitamins are lost in the urine.",
+       "m": [
+        "Urinary loss",
+        "Water-soluble vitamins"
+       ],
+       "k": [
+        {
+         "t": "Water-Soluble Loss",
+         "i": "💊",
+         "cat": "Pathology",
+         "s": "Water-soluble vitamins are washed out in the large urine volume.",
+         "m": [
+          "Water-soluble",
+          "Urinary loss"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Facultative Loss",
+       "i": "💧",
+       "cat": "Pathology",
+       "s": "Only the ADH-dependent facultative reabsorption is lost, which is why the volume is so large.",
+       "m": [
+        "Facultative only"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "SIADH",
+   "i": "🌊",
+   "cat": "Pathology",
+   "s": "Syndrome of inappropriate ADH secretion: too much ADH produces very small volumes of concentrated urine, water retention and increased ECF volume with water intoxication, and dilutional hyponatraemia worsened by urinary sodium loss from depressed aldosterone.",
+   "m": [
+    "ADH release increased inappropriately",
+    "Small volume of concentrated urine",
+    "Water retention and raised ECF volume",
+    "Hyponatraemia: dilution plus urinary sodium loss",
+    "Aldosterone suppressed by the expanded volume"
+   ],
+   "c": [
+    "SIADH hyponatraemia is dilutional plus urinary loss — not a sodium deficiency."
+   ],
+   "v": [
+    {
+     "l": "Urine",
+     "v": "small volume, concentrated"
+    }
+   ],
+   "f": [
+    {
+     "q": "Why is aldosterone low in SIADH?",
+     "a": "Because the expanded ECF volume suppresses its secretion, adding urinary sodium loss to the dilutional hyponatraemia."
+    }
+   ],
+   "k": [
+    {
+     "t": "SIADH Causes",
+     "i": "🧨",
+     "cat": "Pathology",
+     "s": "A tumour in the basal region of the brain producing ADH, or malignancies of other organs such as the lung producing high ADH levels.",
+     "m": [
+      "Basal brain tumour",
+      "Lung and other malignancies"
+     ],
+     "k": [
+      {
+       "t": "Brain Tumour",
+       "i": "🧠",
+       "cat": "Pathology",
+       "s": "A tumour in the basal region of the brain can produce ADH.",
+       "m": [
+        "Basal location",
+        "Ectopic ADH production"
+       ]
+      },
+      {
+       "t": "Lung Malignancy",
+       "i": "🫁",
+       "cat": "Pathology",
+       "s": "Lung cancers and other malignancies produce high levels of ADH.",
+       "m": [
+        "Ectopic production",
+        "High ADH"
+       ]
+      },
+      {
+       "t": "Ectopic Production",
+       "i": "🧨",
+       "cat": "Pathology",
+       "s": "Tumours produce ADH themselves, independent of the pituitary.",
+       "m": [
+        "Ectopic ADH"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "SIADH Manifestations",
+     "i": "🌊",
+     "cat": "Pathology",
+     "s": "Very small volumes of concentrated urine, water retention with increased ECF volume and water intoxication, and hyponatraemia from dilution plus sodium loss in urine because aldosterone secretion is depressed by the expanded volume.",
+     "m": [
+      "Small volume concentrated urine",
+      "Water retention",
+      "Increased ECF volume",
+      "Dilutional hyponatraemia",
+      "Urinary sodium loss"
+     ],
+     "c": [
+      "Two mechanisms make the sodium fall: dilution and aldosterone suppression."
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "Concentrated Urine",
+       "i": "🧪",
+       "cat": "Pathology",
+       "s": "ADH excess reabsorbs water aggressively, so little concentrated urine is produced.",
+       "m": [
+        "Small volume",
+        "High osmolality"
+       ],
+       "k": [
+        {
+         "t": "Small Volume",
+         "i": "🥃",
+         "cat": "Pathology",
+         "s": "Aggressive water reabsorption leaves very little concentrated urine.",
+         "m": [
+          "Oliguria",
+          "Concentrated"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Water Intoxication",
+       "i": "💧",
+       "cat": "Pathology",
+       "s": "Retained water expands the ECF volume.",
+       "m": [
+        "Expanded ECF",
+        "Intoxication risk"
+       ]
+      },
+      {
+       "t": "Hyponatraemia",
+       "i": "🧂",
+       "cat": "Pathology",
+       "s": "Sodium is diluted by retained water and lost in urine as aldosterone falls.",
+       "m": [
+        "Dilution",
+        "Urinary loss"
+       ],
+       "k": [
+        {
+         "t": "Two Mechanisms",
+         "i": "🧂",
+         "cat": "Pathology",
+         "s": "Dilution by retained water plus urinary sodium loss from suppressed aldosterone.",
+         "m": [
+          "Dilution",
+          "Urinary loss"
+         ]
+        },
+        {
+         "t": "Not Deficiency",
+         "i": "🚫",
+         "cat": "Pathology",
+         "s": "The sodium level falls without total body sodium deficiency.",
+         "m": [
+          "Dilutional"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Aldosterone Suppression",
+       "i": "🛑",
+       "cat": "Pathology",
+       "s": "The expanded volume suppresses aldosterone, so the kidney wastes sodium.",
+       "m": [
+        "Volume expansion",
+        "Sodium loss"
+       ],
+       "k": [
+        {
+         "t": "Volume Expansion",
+         "i": "📈",
+         "cat": "Pathology",
+         "s": "Expanded ECF volume suppresses aldosterone.",
+         "m": [
+          "Volume up",
+          "Aldosterone down"
+         ]
+        },
+        {
+         "t": "Sodium Wasting",
+         "i": "🚰",
+         "cat": "Pathology",
+         "s": "Less aldosterone means the kidney wastes sodium in the urine.",
+         "m": [
+          "Natriuresis"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "DI vs SIADH",
+     "i": "📊",
+     "cat": "Pathology",
+     "s": "Diabetes insipidus has decreased ADH action with polyuria, dilute urine and dehydration; SIADH has increased ADH release with small concentrated urine, water retention and hyponatraemia.",
+     "m": [
+      "ADH problem: low action versus high release",
+      "Urine: large dilute versus small concentrated",
+      "Water: deficit versus excess"
+     ],
+     "c": [
+      "The urine volume and the sodium move in opposite directions in the two diseases."
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "Urine Row",
+       "i": "🚰",
+       "cat": "Pathology",
+       "s": "Polyuria of 10–15 litres with gravity 1001–1004 against small volumes of concentrated urine.",
+       "m": [
+        "Dilute versus concentrated",
+        "Large versus small volume"
+       ]
+      },
+      {
+       "t": "Water Row",
+       "i": "💧",
+       "cat": "Pathology",
+       "s": "Dehydration and polydipsia against water retention and expanded ECF.",
+       "m": [
+        "Deficit versus excess",
+        "Thirst versus intoxication"
+       ]
+      },
+      {
+       "t": "Sodium Row",
+       "i": "🧂",
+       "cat": "Pathology",
+       "s": "Sodium is normal in DI and low in SIADH, by dilution plus urinary loss.",
+       "m": [
+        "Normal versus low",
+        "Dilution mechanism"
+       ]
+      },
+      {
+       "t": "ADH Row",
+       "i": "⬇️",
+       "cat": "Pathology",
+       "s": "Decreased ADH action in DI against excess ADH in SIADH.",
+       "m": [
+        "Action down",
+        "ADH up"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Oxytocin",
+   "i": "🤱",
+   "cat": "Physiology",
+   "s": "Oxytocin, made in the paraventricular nuclei and released from the posterior pituitary, contracts the pregnant and non-pregnant uterus, ejects milk by contracting myoepithelial cells, and acts on the vas deferens at ejaculation. Its release is driven by cervical dilatation and suckling, both positive feedback, and by conditioned reflexes needing an intact cortex.",
+   "m": [
+    "Pregnant uterus: rhythmic myometrial contraction, labour and involution",
+    "Non-pregnant uterus: contraction at coitus, sperm transfer",
+    "Breast: myoepithelial contraction, milk ejection",
+    "Male: vas deferens contraction at ejaculation",
+    "Control: cervical dilatation and suckling, plus conditioned reflexes"
+   ],
+   "c": [
+    "Oxytocin ejects milk, it does not make milk — that is prolactin's job."
+   ],
+   "v": [
+    {
+     "l": "Feedback",
+     "v": "positive"
+    }
+   ],
+   "f": [
+    {
+     "q": "Which cells does oxytocin contract to eject milk?",
+     "a": "The myoepithelial cells lining the alveoli and ducts of the mammary gland."
+    }
+   ],
+   "k": [
+    {
+     "t": "Uterine Effects",
+     "i": "🤰",
+     "cat": "Physiology",
+     "s": "In the pregnant uterus oxytocin produces rhythmic myometrial contractions that help expel the baby and promote uterine regression after delivery, preventing bleeding; clinically it is used in labour and postpartum.",
+     "m": [
+      "Rhythmic myometrial contraction",
+      "Expulsion of the baby",
+      "Uterine involution",
+      "Reduces postpartum bleeding"
+     ],
+     "c": [
+      "Two clinical uses: induction of labour and control of postpartum haemorrhage."
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "Labour Contractions",
+       "i": "💪",
+       "cat": "Physiology",
+       "s": "Rhythmic contractions of the myometrium help expel the fetus.",
+       "m": [
+        "Myometrial contraction",
+        "Fetal expulsion"
+       ]
+      },
+      {
+       "t": "Uterine Involution",
+       "i": "🔁",
+       "cat": "Physiology",
+       "s": "Contractions promote regression of the uterus after delivery.",
+       "m": [
+        "Involution",
+        "Reduced bleeding"
+       ]
+      },
+      {
+       "t": "Clinical Use",
+       "i": "💉",
+       "cat": "Physiology",
+       "s": "Oxytocin is given during labour and after delivery to contract the uterus and reduce bleeding.",
+       "m": [
+        "Labour induction",
+        "Postpartum haemostasis"
+       ]
+      },
+      {
+       "t": "Pregnant Myometrium",
+       "i": "🤰",
+       "cat": "Physiology",
+       "s": "The pregnant uterus is the responsive organ, with rhythmic contractions.",
+       "m": [
+        "Pregnancy",
+        "Rhythmic contraction"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Non-Pregnant Uterus",
+     "i": "🧬",
+     "cat": "Physiology",
+     "s": "In the non-pregnant uterus oxytocin causes contraction during coitus, aiding rapid transfer of sperm into the uterine cavity.",
+     "m": [
+      "Coital contraction",
+      "Sperm transport"
+     ],
+     "k": [
+      {
+       "t": "Coital Contraction",
+       "i": "❤️",
+       "cat": "Physiology",
+       "s": "In the non-pregnant uterus oxytocin contracts myometrium during coitus.",
+       "m": [
+        "Coitus",
+        "Sperm transport"
+       ]
+      },
+      {
+       "t": "Sperm Transfer",
+       "i": "🏃",
+       "cat": "Physiology",
+       "s": "The contraction aids rapid transfer of sperm toward the tube.",
+       "m": [
+        "Rapid transport"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Milk Ejection",
+     "i": "🍼",
+     "cat": "Physiology",
+     "s": "Oxytocin contracts the myoepithelial cells lining the alveoli and ducts of the mammary gland, ejecting milk, which makes it essential to lactation.",
+     "m": [
+      "Myoepithelial contraction",
+      "Milk ejection",
+      "Essential for lactation"
+     ],
+     "c": [
+      "Ejection, not production."
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "Myoepithelial Cells",
+       "i": "🔵",
+       "cat": "Physiology",
+       "s": "These contractile cells squeeze the alveoli and ducts to expel milk.",
+       "m": [
+        "Contraction",
+        "Milk expulsion"
+       ]
+      },
+      {
+       "t": "Not Production",
+       "i": "🚫",
+       "cat": "Physiology",
+       "s": "Oxytocin ejects milk; it does not make it — production is prolactin's job.",
+       "m": [
+        "Ejection only"
+       ]
+      },
+      {
+       "t": "Alveolar Squeeze",
+       "i": "🍼",
+       "cat": "Physiology",
+       "s": "Contraction of myoepithelial cells squeezes alveoli and ducts.",
+       "m": [
+        "Alveoli",
+        "Ducts"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Male Effect",
+     "i": "♂️",
+     "cat": "Physiology",
+     "s": "In males oxytocin rises at ejaculation and contracts the smooth muscle of the vas deferens to expel sperm into the urethra.",
+     "m": [
+      "Rises at ejaculation",
+      "Vas deferens contraction"
+     ],
+     "k": [
+      {
+       "t": "Ejaculation",
+       "i": "♂️",
+       "cat": "Physiology",
+       "s": "Oxytocin rises at ejaculation.",
+       "m": [
+        "Rise at ejaculation"
+       ]
+      },
+      {
+       "t": "Vas Deferens Contraction",
+       "i": "💪",
+       "cat": "Physiology",
+       "s": "It contracts the smooth muscle of the vas deferens.",
+       "m": [
+        "Vas deferens"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Oxytocin Control",
+     "i": "📡",
+     "cat": "Physiology",
+     "s": "Unconditioned reflexes are cervical dilatation by the fetal head during expulsion and suckling of the areola; conditioned reflexes, such as milk ejection on seeing or hearing the baby, need an intact cerebral cortex.",
+     "m": [
+      "Cervical dilatation: positive feedback",
+      "Suckling: tactile receptors to spinal cord to hypothalamus",
+      "Conditioned reflexes need the cortex"
+     ],
+     "c": [
+      "Both unconditioned stimuli are positive feedback loops."
+     ],
+     "hy": true,
+     "k": [
+      {
+       "t": "Cervical Dilatation",
+       "i": "👶",
+       "cat": "Physiology",
+       "s": "Dilatation of the cervix by the fetal head is the principal stimulus for oxytocin release, a neuroendocrine positive feedback reflex.",
+       "m": [
+        "Cervical stretch",
+        "Positive feedback"
+       ],
+       "k": [
+        {
+         "t": "Principal Stimulus",
+         "i": "🥇",
+         "cat": "Physiology",
+         "s": "Dilatation of the cervix by the fetal head is the principal stimulus for oxytocin release.",
+         "m": [
+          "Ferguson reflex",
+          "Principal stimulus"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Suckling Reflex",
+       "i": "🍼",
+       "cat": "Physiology",
+       "s": "Tactile receptors in the areola send impulses to the spinal cord and then to the oxytocin neurons, producing milk ejection.",
+       "m": [
+        "Areolar tactile receptors",
+        "Spinal cord to hypothalamus",
+        "Milk ejection"
+       ]
+      },
+      {
+       "t": "Conditioned Reflex",
+       "i": "🧠",
+       "cat": "Physiology",
+       "s": "Acquired reflexes develop by learning and need an intact cerebral cortex, as when milk ejection follows the sight or sound of the baby.",
+       "m": [
+        "Learned response",
+        "Intact cortex required"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "ADH vs Oxytocin",
+     "i": "📊",
+     "cat": "Physiology",
+     "s": "ADH comes from the supraoptic nuclei, acts on collecting ducts and vascular smooth muscle, and runs on negative feedback; oxytocin comes from the paraventricular nuclei, acts on myometrium, myoepithelial cells and vas deferens, and runs on positive feedback.",
+     "m": [
+      "Nuclei differ",
+      "Targets differ",
+      "Feedback direction differs",
+      "Too little and too much differs"
+     ],
+     "c": [
+      "The comparison table is four rows: origin, target, feedback and the too-little/too-much row."
+     ],
+     "k": [
+      {
+       "t": "Origin Row",
+       "i": "🧠",
+       "cat": "Physiology",
+       "s": "Supraoptic for ADH, paraventricular for oxytocin.",
+       "m": [
+        "Two different nuclei",
+        "No overlap"
+       ]
+      },
+      {
+       "t": "Target Row",
+       "i": "🎯",
+       "cat": "Physiology",
+       "s": "Kidney and vessels for ADH; uterus, breast and vas deferens for oxytocin.",
+       "m": [
+        "Renal and vascular",
+        "Reproductive"
+       ]
+      },
+      {
+       "t": "Feedback Row",
+       "i": "♻️",
+       "cat": "Physiology",
+       "s": "Negative for ADH, positive for oxytocin.",
+       "m": [
+        "Osmolarity and volume",
+        "Cervical dilatation and suckling"
+       ]
+      },
+      {
+       "t": "Feedback Trap",
+       "i": "🔁",
+       "cat": "Physiology",
+       "s": "Oxytocin feedback is positive; ADH is negative. Do not swap them.",
+       "m": [
+        "Positive vs negative"
+       ]
+      },
+      {
+       "t": "Too Little vs Too Much Row",
+       "i": "⚖️",
+       "cat": "Physiology",
+       "s": "ADH deficiency gives diabetes insipidus and ADH excess gives SIADH; oxytocin has no equivalent deficiency disease in the lecture.",
+       "m": [
+        "ADH: DI and SIADH",
+        "Oxytocin: none"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

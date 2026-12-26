@@ -96,10 +96,12 @@ const data = {
     side: 'right',
     isHighYield: true,
     summary: spec.summary || '',
-    mechanisms: [],
-    clinicalPearls: [],
-    values: [],
-    flashcards: [],
+    /* the root card can carry its own notes too; older maps shipped with them, so the spec may supply
+       them as rootM/rootC/rootV/rootF. Specs without those keys are unaffected. */
+    mechanisms: spec.rootM || [],
+    clinicalPearls: spec.rootC || [],
+    values: (spec.rootV || []).map((x) => ({ label: x.l, value: x.v })),
+    flashcards: spec.rootF || [],
     children: branches
   }
 };
