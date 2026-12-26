@@ -926,7 +926,6 @@
           "cat": "Pharmacology",
           "s": "Leuprolide, goserelin and nafarelin given continuously suppress gonadotropin production; implantable formulations provide convenient continuous delivery.",
           "m": [
-            "Leuprolide",
             "Goserelin",
             "Nafarelin",
             "Depot implants for continuous delivery",
@@ -1428,9 +1427,7 @@
             "Vasoconstriction, hypertension, pallor",
             "Hyponatraemia and water intoxication",
             "Coronary vasospasm and infarction",
-            "Caution: coronary disease, heart failure, epilepsy, migraine",
-            "Haemodynamic: Vasoconstriction",
-            "Coronary Risk: Vasospasm"
+            "Caution: coronary disease, heart failure, epilepsy, migraine"
           ],
           "k": [
             {

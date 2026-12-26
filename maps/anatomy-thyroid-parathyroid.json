@@ -113,7 +113,6 @@
               "cat": "Anatomy",
               "s": "C cells secrete thyrocalcitonin, lowering blood calcium.",
               "m": [
-                "Calcitonin",
                 "Calcium down",
                 "Opposite Direction: Calcitonin",
                 "Opposite Direction: Opposes PTH"
@@ -284,7 +283,6 @@
               "cat": "Anatomy",
               "s": "Skin, superficial fascia and the infrahyoid muscles lie in front.",
               "m": [
-                "Skin and fascia",
                 "Infrahyoid muscles",
                 "Strap Layer: Skin"
               ],
@@ -504,8 +502,7 @@
           "m": [
             "3–10% of people",
             "Brachiocephalic or aortic arch",
-            "Anterior to the trachea",
-            "Origin: Brachiocephalic"
+            "Anterior to the trachea"
           ],
           "c": [
             "The ima artery is the hazard in emergency tracheostomy."
@@ -575,7 +572,6 @@
           "cat": "Anatomy",
           "s": "Channels drain to prelaryngeal nodes superiorly and pretracheal and paratracheal nodes inferiorly, then to the deep cervical nodes.",
           "m": [
-            "Prelaryngeal nodes",
             "Pretracheal and paratracheal nodes",
             "Superior Route: Prelaryngeal",
             "Superior Route: Upper drainage",
@@ -699,7 +695,6 @@
               "cat": "Clinical Core",
               "s": "It runs anterior to the trachea, directly in the midline where the tracheostomy is made.",
               "m": [
-                "Midline position",
                 "Anterior to trachea",
                 "Midline Vessel: Midline"
               ],
@@ -756,8 +751,7 @@
             "Superior mediastinal extension",
             "Sternothyroid tether blocks upward growth",
             "Dyspnoea from tracheal compression",
-            "Dysphagia from oesophageal compression",
-            "Compression Signs: Dyspnoea"
+            "Dysphagia from oesophageal compression"
           ],
           "c": [
             "Downward growth is a mechanical consequence, not a separate disease."
@@ -894,7 +888,6 @@
                   "cat": "Embryology",
                   "s": "Normally the duct obliterates and degenerates, leaving no trace except sometimes the pyramidal lobe.",
                   "m": [
-                    "Obliterates",
                     "No residual tract",
                     "Normal Fate: Obliterates"
                   ],

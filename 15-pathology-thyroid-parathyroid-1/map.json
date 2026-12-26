@@ -586,12 +586,10 @@
           "s": "Tachycardia and palpitation, nervousness, excessive sweating, heat intolerance, tremors, diarrhea and weight loss in spite of good appetite.",
           "m": [
             "Tachycardia and palpitation",
-            "Nervousness",
             "Heat intolerance",
             "Tremors",
             "Diarrhea",
             "Weight loss with good appetite",
-            "Cardiac: Tachycardia",
             "Neurologic: Nervousness",
             "Thermoregulatory: Excessive sweating"
           ],
@@ -762,8 +760,7 @@
         "Elderly, especially women",
         "No exophthalmos",
         "Cardiovascular manifestations common",
-        "Background: Follows nodular goiter",
-        "Patient: Elderly"
+        "Background: Follows nodular goiter"
       ],
       "f": [
         {
@@ -928,8 +925,7 @@
           "m": [
             "Intrauterine iodine deficiency",
             "Endemic areas",
-            "Aplasia or hypoplasia of the gland",
-            "Gland Defect: Aplasia"
+            "Aplasia or hypoplasia of the gland"
           ],
           "k": []
         },

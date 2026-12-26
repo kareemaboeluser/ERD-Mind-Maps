@@ -334,7 +334,6 @@
               "i": "⚪",
               "s": "Round and centrally placed.",
               "m": [
-                "Round",
                 "Central",
                 "Central Round: Round nucleus"
               ],
@@ -490,8 +489,6 @@
               "i": "💧",
               "s": "Lipid droplets and colloid resorption droplets appear in the cytoplasm.",
               "m": [
-                "Resorption droplets",
-                "Lipid droplets",
                 "Resorption Evidence: Droplets",
                 "Resorption Evidence: Active resorption"
               ],
@@ -888,7 +885,6 @@
               "i": "📐",
               "s": "They are larger and paler than the surrounding thyrocytes.",
               "m": [
-                "Larger",
                 "Paler cytoplasm",
                 "Pale and Large: Larger"
               ],
@@ -1032,7 +1028,6 @@
           "i": "🎨",
           "s": "Basophilic cytoplasm with lipid and colloid resorption droplets against lightly stained cytoplasm with dense granules.",
           "m": [
-            "Basophilic",
             "Lightly stained",
             "Staining Difference: Basophilic",
             "Staining Difference: Pale"
@@ -1131,7 +1126,6 @@
               "i": "🧱",
               "s": "Cells are arranged in cords separated by fenestrated capillaries.",
               "m": [
-                "Cords",
                 "Fenestrated capillaries",
                 "Capillary Contact: Cords"
               ],

@@ -350,7 +350,6 @@
           "s": "Rare, in elderly patients, highly aggressive with a poor prognosis and death within a few months.",
           "m": [
             "Rare",
-            "Elderly",
             "Highly aggressive",
             "Death within a few months",
             "Age: Occurs in elderly patients."
@@ -544,7 +543,6 @@
           "s": "Chronic renal failure, vitamin D deficiency, or malabsorption.",
           "m": [
             "Secondary Hyperparathyroidism: Compensatory hyperplasia in response to a low blood calcium level, leading to increased PTH secretion.",
-            "Malabsorption",
             "Chronic Renal Failure: Chronic renal failure is one of the three causes.",
             "Vitamin D Deficiency: Vitamin D deficiency is another cause.",
             "Malabsorption: Malabsorption is the third cause."
