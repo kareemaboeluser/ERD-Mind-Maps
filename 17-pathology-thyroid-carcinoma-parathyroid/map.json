@@ -15,7 +15,7 @@
       "t": "Thyroid Carcinoma: Types",
       "i": "🔴",
       "cat": "Pathology",
-      "s": "Relatively uncommon, more common in females over 50. Papillary 75-85%, follicular 10-20%, medullary 5%, anaplastic rare. Irradiation in the first two decades and genetic abnormalities predispose.",
+      "s": "Relatively uncommon, more common in females over 50. Papillary 75-85% and the commonest, follicular 10-20%, medullary 5%, anaplastic rare. Irradiation in the first two decades and genetic abnormalities predispose.",
       "m": [
         "Relatively uncommon",
         "Females over 50",
@@ -32,80 +32,6 @@
       ],
       "k": [
         {
-          "t": "Epidemiology",
-          "i": "📊",
-          "s": "Relatively uncommon; more common in females over 50 years.",
-          "m": [
-            "Relatively uncommon",
-            "Females over 50"
-          ],
-          "k": [
-            {
-              "t": "Frequency",
-              "i": "📉",
-              "s": "Relatively uncommon as a tumour.",
-              "m": [
-                "Uncommon"
-              ]
-            },
-            {
-              "t": "Patient",
-              "i": "♀️",
-              "s": "More common in females over 50 years.",
-              "m": [
-                "Females",
-                "Over 50"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Types and Shares",
-          "i": "🗂️",
-          "s": "Papillary 75-85%, follicular 10-20%, medullary 5%, anaplastic rare.",
-          "m": [
-            "Papillary 75-85%",
-            "Follicular 10-20%",
-            "Medullary 5%",
-            "Anaplastic rare"
-          ],
-          "k": [
-            {
-              "t": "Papillary",
-              "i": "1️⃣",
-              "s": "75-85%, the commonest type.",
-              "m": [
-                "75-85%",
-                "Commonest"
-              ]
-            },
-            {
-              "t": "Follicular",
-              "i": "2️⃣",
-              "s": "10-20% of thyroid carcinoma.",
-              "m": [
-                "10-20%"
-              ]
-            },
-            {
-              "t": "Medullary",
-              "i": "3️⃣",
-              "s": "About 5%.",
-              "m": [
-                "5%"
-              ]
-            },
-            {
-              "t": "Anaplastic",
-              "i": "4️⃣",
-              "s": "Rare.",
-              "m": [
-                "Rare"
-              ]
-            }
-          ]
-        },
-        {
           "t": "Mnemonic",
           "i": "🧠",
           "s": "Please Find My Answer: Papillary, Follicular, Medullary, Anaplastic, in lecture order.",
@@ -114,33 +40,6 @@
             "Find: Follicular",
             "My: Medullary",
             "Answer: Anaplastic"
-          ]
-        },
-        {
-          "t": "Predisposing Factors",
-          "i": "⚠️",
-          "s": "Irradiation, especially in the first two decades of life, and genetic abnormalities.",
-          "m": [
-            "Irradiation in the first 2 decades",
-            "Genetic abnormalities"
-          ],
-          "k": [
-            {
-              "t": "Irradiation",
-              "i": "☢️",
-              "s": "Irradiation, especially in the first two decades of life.",
-              "m": [
-                "First 2 decades"
-              ]
-            },
-            {
-              "t": "Genetics",
-              "i": "🧬",
-              "s": "Genetic abnormalities predispose.",
-              "m": [
-                "Genetic abnormalities"
-              ]
-            }
           ]
         }
       ]
@@ -166,97 +65,12 @@
       ],
       "k": [
         {
-          "t": "Epidemiology & Prognosis",
-          "i": "📊",
-          "s": "Commonest type, more in females, at any age with two peaks: children and young adults, and the 3rd to 5th decades.",
-          "m": [
-            "Commonest type",
-            "More in females",
-            "Two age peaks"
-          ],
-          "k": [
-            {
-              "t": "Age Peaks",
-              "i": "🎯",
-              "s": "One peak in children and young adults, the other in the 3rd to 5th decades of life.",
-              "m": [
-                "Children and young adults",
-                "3rd-5th decades"
-              ]
-            },
-            {
-              "t": "Prognosis",
-              "i": "✅",
-              "s": "Excellent prognosis.",
-              "m": [
-                "Excellent"
-              ]
-            }
-          ]
-        },
-        {
           "t": "Gross",
           "i": "👁️",
           "s": "Small or large, from microscopic lesions up to 10 cm; single or multiple nodules.",
           "m": [
             "Microscopic to 10 cm",
             "Single or multiple nodules"
-          ],
-          "k": [
-            {
-              "t": "Size Range",
-              "i": "📏",
-              "s": "Lesions range from microscopic up to 10 cm.",
-              "m": [
-                "Microscopic lesions",
-                "Up to 10 cm"
-              ],
-              "k": [
-                {
-                  "t": "Microscopic Lesions",
-                  "i": "🔬",
-                  "s": "Some lesions are microscopic only.",
-                  "m": [
-                    "Microscopic"
-                  ]
-                },
-                {
-                  "t": "Up to 10 cm",
-                  "i": "📐",
-                  "s": "The largest lesions reach 10 cm.",
-                  "m": [
-                    "10 cm"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Nodularity",
-              "i": "🔢",
-              "s": "Single or multiple nodules.",
-              "m": [
-                "Single nodule",
-                "Multiple nodules"
-              ],
-              "k": [
-                {
-                  "t": "Single Nodule",
-                  "i": "1️⃣",
-                  "s": "A single nodule may be the whole lesion.",
-                  "m": [
-                    "Single"
-                  ]
-                },
-                {
-                  "t": "Multiple Nodules",
-                  "i": "🔢",
-                  "s": "Multiple nodules may be present.",
-                  "m": [
-                    "Multiple"
-                  ]
-                }
-              ]
-            }
           ]
         },
         {
@@ -273,16 +87,6 @@
           ],
           "k": [
             {
-              "t": "Architecture",
-              "i": "🌿",
-              "s": "Branched papillary projections with fibrovascular cores covered by cuboidal cells.",
-              "m": [
-                "Papillary projections",
-                "Fibrovascular cores",
-                "Cuboidal cells"
-              ]
-            },
-            {
               "t": "Nuclear Features",
               "i": "👁️",
               "s": "Nuclei are clear (Orphan Annie eye) with a ground-glass appearance, distinct nuclear membrane and pale chromatin, and show nuclear grooves.",
@@ -292,32 +96,6 @@
                 "Distinct nuclear membrane",
                 "Pale chromatin",
                 "Nuclear grooves"
-              ],
-              "k": [
-                {
-                  "t": "Orphan Annie Eye",
-                  "i": "👁️",
-                  "s": "Clear nuclei, the classic name for the appearance.",
-                  "m": [
-                    "Clear nuclei"
-                  ]
-                },
-                {
-                  "t": "Ground Glass",
-                  "i": "🫧",
-                  "s": "Distinct nuclear membrane with pale chromatin.",
-                  "m": [
-                    "Pale chromatin"
-                  ]
-                },
-                {
-                  "t": "Grooves",
-                  "i": "➖",
-                  "s": "Nuclear grooves are part of the picture.",
-                  "m": [
-                    "Nuclear grooves"
-                  ]
-                }
               ]
             },
             {
@@ -339,25 +117,6 @@
           "m": [
             "Lymphatic early to local nodes",
             "Blood spread rare"
-          ],
-          "k": [
-            {
-              "t": "Lymphatic Route",
-              "i": "🔗",
-              "s": "Papillary carcinoma spreads early by the lymphatic route to local lymph nodes.",
-              "m": [
-                "Early lymphatic spread",
-                "Local lymph nodes"
-              ]
-            },
-            {
-              "t": "Blood Spread Rare",
-              "i": "🩸",
-              "s": "Blood spread is rare in papillary carcinoma; the tumour spreads by lymphatics instead.",
-              "m": [
-                "Blood spread rare"
-              ]
-            }
           ]
         }
       ]
@@ -366,7 +125,7 @@
       "t": "Follicular Carcinoma",
       "i": "🟠",
       "cat": "Pathology",
-      "s": "Older age, 5th to 6th decades. A whitish infiltrative mass, early cases small and capsulated. Follicles of varying size with little or no colloid lined by large malignant cells; capsular or vascular invasion is necessary for diagnosis. Blood spread early to lung and bones.",
+      "s": "Older age, 5th to 6th decades. A whitish infiltrative mass, early cases small and capsulated. Follicles of varying size with little or no colloid lined by large malignant cells with hyperchromatic nuclei; capsular or vascular invasion is necessary for diagnosis. Blood spread early to lung and bones.",
       "m": [
         "5th-6th decades",
         "Whitish infiltrative mass",
@@ -380,85 +139,6 @@
         }
       ],
       "k": [
-        {
-          "t": "Age",
-          "i": "🎯",
-          "s": "More in older age, the 5th to 6th decades.",
-          "m": [
-            "5th-6th decades"
-          ]
-        },
-        {
-          "t": "Gross",
-          "i": "👁️",
-          "s": "A whitish infiltrative mass involving the thyroid and surrounding tissues; early cases appear small and capsulated.",
-          "m": [
-            "Whitish infiltrative mass",
-            "Thyroid and surrounding tissues",
-            "Early cases small and capsulated"
-          ],
-          "k": [
-            {
-              "t": "Infiltrative Mass",
-              "i": "🕳️",
-              "s": "A whitish infiltrative mass extending into surrounding tissue.",
-              "m": [
-                "Whitish",
-                "Infiltrative"
-              ]
-            },
-            {
-              "t": "Early Lesion",
-              "i": "🥚",
-              "s": "Early cases appear small and capsulated.",
-              "m": [
-                "Small",
-                "Capsulated"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Microscopic",
-          "i": "🔬",
-          "s": "Follicles of varying size with little or no colloid, lined by large malignant cells with hyperchromatic nuclei; capsular and/or vascular invasion are necessary for diagnosis.",
-          "m": [
-            "Follicles of varying size",
-            "Little or no colloid",
-            "Large malignant cells",
-            "Hyperchromatic nuclei",
-            "Capsular or vascular invasion required"
-          ],
-          "k": [
-            {
-              "t": "Follicles",
-              "i": "⭕",
-              "s": "Follicles vary in size and hold little or no colloid.",
-              "m": [
-                "Varying size",
-                "Little or no colloid"
-              ]
-            },
-            {
-              "t": "Cells",
-              "i": "🔵",
-              "s": "Large malignant cells with hyperchromatic nuclei line the follicles.",
-              "m": [
-                "Large cells",
-                "Hyperchromatic nuclei"
-              ]
-            },
-            {
-              "t": "Invasion",
-              "i": "➡️",
-              "s": "Capsular and/or vascular invasion are necessary for diagnosis.",
-              "m": [
-                "Capsular invasion",
-                "Vascular invasion"
-              ]
-            }
-          ]
-        },
         {
           "t": "Spread",
           "i": "🛣️",
@@ -488,62 +168,6 @@
           "q": "Which cell gives rise to medullary carcinoma, and what marker does it produce?",
           "a": "The parafollicular C cell, producing calcitonin, which serves as a tumour marker."
         }
-      ],
-      "k": [
-        {
-          "t": "Origin",
-          "i": "🦋",
-          "s": "Arises from the parafollicular C cells of the thyroid.",
-          "m": [
-            "Parafollicular C cells"
-          ]
-        },
-        {
-          "t": "Calcitonin",
-          "i": "🧪",
-          "s": "It produces calcitonin, which can be used as a tumour marker.",
-          "m": [
-            "Produces calcitonin",
-            "Tumour marker"
-          ],
-          "k": [
-            {
-              "t": "Marker Use",
-              "i": "📈",
-              "s": "Calcitonin serves as a tumour marker for this carcinoma.",
-              "m": [
-                "Tumour marker"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Amyloid",
-          "i": "🟫",
-          "s": "Amyloid deposits are a distinctive feature.",
-          "m": [
-            "Amyloid deposits"
-          ]
-        },
-        {
-          "t": "Familial Pattern",
-          "i": "🧬",
-          "s": "Most cases arise sporadically, but familial cases occur when associated with the MEN type 2 syndrome.",
-          "m": [
-            "Mostly sporadic",
-            "Familial with MEN type 2"
-          ],
-          "k": [
-            {
-              "t": "MEN Type 2",
-              "i": "🧬",
-              "s": "Familial cases occur in association with MEN type 2.",
-              "m": [
-                "MEN type 2"
-              ]
-            }
-          ]
-        }
       ]
     },
     {
@@ -557,36 +181,6 @@
         "Comparison across the four types"
       ],
       "k": [
-        {
-          "t": "Anaplastic Carcinoma",
-          "i": "⚫",
-          "s": "Rare, in elderly patients, highly aggressive with a poor prognosis and death within a few months.",
-          "m": [
-            "Rare",
-            "Elderly",
-            "Highly aggressive",
-            "Death within a few months"
-          ],
-          "k": [
-            {
-              "t": "Age",
-              "i": "🧓",
-              "s": "Occurs in elderly patients.",
-              "m": [
-                "Elderly"
-              ]
-            },
-            {
-              "t": "Prognosis",
-              "i": "⏳",
-              "s": "Highly aggressive with poor prognosis, death within a few months.",
-              "m": [
-                "Poor",
-                "Death in months"
-              ]
-            }
-          ]
-        },
         {
           "t": "Comparison",
           "i": "⚖️",
@@ -608,40 +202,6 @@
                 "10-20%",
                 "5%",
                 "Rare"
-              ],
-              "k": [
-                {
-                  "t": "Papillary Share",
-                  "i": "1️⃣",
-                  "s": "75-85%, the commonest.",
-                  "m": [
-                    "75-85%"
-                  ]
-                },
-                {
-                  "t": "Follicular Share",
-                  "i": "2️⃣",
-                  "s": "10-20%.",
-                  "m": [
-                    "10-20%"
-                  ]
-                },
-                {
-                  "t": "Medullary Share",
-                  "i": "3️⃣",
-                  "s": "5%.",
-                  "m": [
-                    "5%"
-                  ]
-                },
-                {
-                  "t": "Anaplastic Share",
-                  "i": "4️⃣",
-                  "s": "Rare.",
-                  "m": [
-                    "Rare"
-                  ]
-                }
               ]
             },
             {
@@ -652,35 +212,6 @@
                 "Orphan Annie nuclei",
                 "Invasion required",
                 "Amyloid"
-              ],
-              "k": [
-                {
-                  "t": "Papillary Key",
-                  "i": "👁️",
-                  "s": "Orphan Annie nuclei, nuclear grooves and psammoma bodies.",
-                  "m": [
-                    "Orphan Annie nuclei",
-                    "Grooves",
-                    "Psammoma bodies"
-                  ]
-                },
-                {
-                  "t": "Follicular Key",
-                  "i": "➡️",
-                  "s": "Capsular or vascular invasion required for diagnosis.",
-                  "m": [
-                    "Invasion required"
-                  ]
-                },
-                {
-                  "t": "Medullary Key",
-                  "i": "🟫",
-                  "s": "Amyloid deposits and C-cell origin.",
-                  "m": [
-                    "Amyloid",
-                    "C-cell origin"
-                  ]
-                }
               ]
             },
             {
@@ -691,34 +222,6 @@
                 "Lymphatic early",
                 "Blood early",
                 "Aggressive"
-              ],
-              "k": [
-                {
-                  "t": "Papillary Spread",
-                  "i": "🛣️",
-                  "s": "Lymphatic early, blood rare.",
-                  "m": [
-                    "Lymphatic early",
-                    "Blood rare"
-                  ]
-                },
-                {
-                  "t": "Follicular Spread",
-                  "i": "🩸",
-                  "s": "Blood early to lung and bones, lymphatic rare.",
-                  "m": [
-                    "Blood early",
-                    "Lymphatic rare"
-                  ]
-                },
-                {
-                  "t": "Anaplastic Spread",
-                  "i": "⚫",
-                  "s": "Highly aggressive.",
-                  "m": [
-                    "Highly aggressive"
-                  ]
-                }
               ]
             },
             {
@@ -730,42 +233,6 @@
                 "Older age",
                 "Calcitonin and MEN 2",
                 "Elderly"
-              ],
-              "k": [
-                {
-                  "t": "Papillary Link",
-                  "i": "☢️",
-                  "s": "Irradiation in the first two decades.",
-                  "m": [
-                    "Irradiation"
-                  ]
-                },
-                {
-                  "t": "Follicular Link",
-                  "i": "🎯",
-                  "s": "5th-6th decades.",
-                  "m": [
-                    "Older age"
-                  ]
-                },
-                {
-                  "t": "Medullary Link",
-                  "i": "🧪",
-                  "s": "Calcitonin and MEN type 2.",
-                  "m": [
-                    "Calcitonin",
-                    "MEN 2"
-                  ]
-                },
-                {
-                  "t": "Anaplastic Link",
-                  "i": "⏳",
-                  "s": "Elderly, death in months.",
-                  "m": [
-                    "Elderly",
-                    "Death in months"
-                  ]
-                }
               ]
             },
             {
@@ -801,63 +268,6 @@
       ],
       "k": [
         {
-          "t": "Definition",
-          "i": "📖",
-          "s": "Excess secretion of PTH with hypercalcemia.",
-          "m": [
-            "Excess PTH",
-            "Hypercalcemia"
-          ]
-        },
-        {
-          "t": "Causes",
-          "i": "🗂️",
-          "s": "Adenoma of one gland 80%, hyperplasia of four glands 20%, carcinoma very rare, and paraneoplastic syndrome of lung and renal cell carcinomas.",
-          "m": [
-            "Adenoma 80%",
-            "Hyperplasia 20%",
-            "Carcinoma very rare",
-            "Paraneoplastic"
-          ],
-          "k": [
-            {
-              "t": "Adenoma",
-              "i": "1️⃣",
-              "s": "One gland affected only, responsible for 80% of cases.",
-              "m": [
-                "One gland",
-                "80%"
-              ]
-            },
-            {
-              "t": "Hyperplasia",
-              "i": "2️⃣",
-              "s": "Four glands affected, the remaining 20% of cases.",
-              "m": [
-                "Four glands",
-                "20%"
-              ]
-            },
-            {
-              "t": "Carcinoma",
-              "i": "3️⃣",
-              "s": "Very rare as a cause.",
-              "m": [
-                "Very rare"
-              ]
-            },
-            {
-              "t": "Paraneoplastic",
-              "i": "4️⃣",
-              "s": "A paraneoplastic syndrome of lung and renal cell carcinomas.",
-              "m": [
-                "Lung carcinoma",
-                "Renal cell carcinoma"
-              ]
-            }
-          ]
-        },
-        {
           "t": "Presentation",
           "i": "🩺",
           "s": "Usually asymptomatic and found incidentally on an elevated calcium, or with renal calculi, nephrocalcinosis, bone changes, gut symptoms and neurologic changes.",
@@ -871,15 +281,6 @@
           ],
           "k": [
             {
-              "t": "Detection",
-              "i": "🔍",
-              "s": "Usually asymptomatic, discovered incidentally on an elevated calcium level.",
-              "m": [
-                "Asymptomatic",
-                "Incidental"
-              ]
-            },
-            {
               "t": "Renal Calculi",
               "i": "🪨",
               "s": "Calcium oxalate stones, with metastatic calcification of the kidney leading to nephrocalcinosis and eventually renal failure.",
@@ -887,25 +288,6 @@
                 "Calcium oxalate stones",
                 "Nephrocalcinosis",
                 "Renal failure"
-              ],
-              "k": [
-                {
-                  "t": "Calcium Oxalate",
-                  "i": "🪨",
-                  "s": "The stones are calcium oxalate.",
-                  "m": [
-                    "Calcium oxalate"
-                  ]
-                },
-                {
-                  "t": "Metastatic Calcification",
-                  "i": "🫘",
-                  "s": "Metastatic calcification of the kidney leads to nephrocalcinosis and eventually renal failure.",
-                  "m": [
-                    "Nephrocalcinosis",
-                    "Renal failure"
-                  ]
-                }
               ]
             },
             {
@@ -918,17 +300,6 @@
                 "Decreased bone mineral density",
                 "Osteitis fibrosa cystica",
                 "Brown tumour"
-              ],
-              "k": [
-                {
-                  "t": "Brown Tumour",
-                  "i": "🟤",
-                  "s": "Cystic spaces in bone filled with brown fibrous tissue.",
-                  "m": [
-                    "Cystic spaces",
-                    "Brown fibrous tissue"
-                  ]
-                }
               ]
             },
             {
@@ -942,14 +313,6 @@
                 "Peptic ulcer disease",
                 "Acute pancreatitis"
               ]
-            },
-            {
-              "t": "Neurologic",
-              "i": "🧠",
-              "s": "Neurologic changes.",
-              "m": [
-                "Neurologic changes"
-              ]
             }
           ]
         }
@@ -959,7 +322,7 @@
       "t": "Secondary & Hypoparathyroidism",
       "i": "🔵",
       "cat": "Pathology",
-      "s": "Secondary hyperparathyroidism is compensatory hyperplasia for a low blood calcium, from chronic renal failure, vitamin D deficiency or malabsorption. Hypoparathyroidism follows thyroid surgery, autoimmunity, PTH resistance or DiGeorge, giving hypocalcemia and tetany.",
+      "s": "Secondary hyperparathyroidism is compensatory hyperplasia for a low blood calcium, from chronic renal failure, vitamin D deficiency or malabsorption. Hypoparathyroidism follows thyroid surgery that removes or injures the glands, autoimmunity, PTH resistance, or DiGeorge with underdeveloped parathyroid glands, giving hypocalcemia and tetany.",
       "m": [
         "Secondary: compensatory hyperplasia",
         "Low calcium drives PTH",
@@ -967,63 +330,6 @@
         "Hypoparathyroidism: hypocalcemia and tetany"
       ],
       "k": [
-        {
-          "t": "Secondary Hyperparathyroidism",
-          "i": "🔁",
-          "s": "Compensatory hyperplasia in response to a low blood calcium level, leading to increased PTH secretion.",
-          "m": [
-            "Compensatory hyperplasia",
-            "Low blood calcium",
-            "Increased PTH"
-          ],
-          "k": [
-            {
-              "t": "Driver",
-              "i": "⬇️",
-              "s": "Low blood calcium drives the glands to compensate with more PTH.",
-              "m": [
-                "Low calcium",
-                "Compensatory"
-              ]
-            },
-            {
-              "t": "Causes",
-              "i": "🗂️",
-              "s": "Chronic renal failure, vitamin D deficiency, or malabsorption.",
-              "m": [
-                "Chronic renal failure",
-                "Vitamin D deficiency",
-                "Malabsorption"
-              ],
-              "k": [
-                {
-                  "t": "Chronic Renal Failure",
-                  "i": "🫘",
-                  "s": "Chronic renal failure is one of the three causes.",
-                  "m": [
-                    "Renal failure"
-                  ]
-                },
-                {
-                  "t": "Vitamin D Deficiency",
-                  "i": "☀️",
-                  "s": "Vitamin D deficiency is another cause.",
-                  "m": [
-                    "Vitamin D deficiency"
-                  ]
-                },
-                {
-                  "t": "Malabsorption",
-                  "i": "🚫",
-                  "s": "Malabsorption is the third cause.",
-                  "m": [
-                    "Malabsorption"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
         {
           "t": "Hypoparathyroidism",
           "i": "🔻",
@@ -1037,44 +343,6 @@
           ],
           "k": [
             {
-              "t": "Causes",
-              "i": "🗂️",
-              "s": "Thyroid surgery where the glands are removed or injured, autoimmune disease, pseudohypoparathyroidism and DiGeorge syndrome.",
-              "m": [
-                "Post-thyroid surgery",
-                "Autoimmune",
-                "Pseudohypoparathyroidism",
-                "DiGeorge syndrome"
-              ],
-              "k": [
-                {
-                  "t": "Surgical",
-                  "i": "⚕️",
-                  "s": "Following thyroid surgery, when the surgeon accidentally removes or injures the parathyroid glands.",
-                  "m": [
-                    "Accidental removal",
-                    "Injury"
-                  ]
-                },
-                {
-                  "t": "PTH Resistance",
-                  "i": "🚫",
-                  "s": "Pseudohypoparathyroidism is due to PTH end-organ resistance.",
-                  "m": [
-                    "End-organ resistance"
-                  ]
-                },
-                {
-                  "t": "DiGeorge",
-                  "i": "🧬",
-                  "s": "DiGeorge syndrome with underdeveloped parathyroid glands.",
-                  "m": [
-                    "Underdeveloped parathyroid"
-                  ]
-                }
-              ]
-            },
-            {
               "t": "Presentation",
               "i": "🩺",
               "s": "Hypocalcemia, neuromuscular excitability with tetany, numbness and tingling around the mouth, hands and feet, and cardiac arrhythmia.",
@@ -1083,33 +351,6 @@
                 "Tetany",
                 "Numbness and tingling",
                 "Cardiac arrhythmia"
-              ],
-              "k": [
-                {
-                  "t": "Tetany",
-                  "i": "⚡",
-                  "s": "Neuromuscular excitability due to hypocalcemia.",
-                  "m": [
-                    "Neuromuscular excitability"
-                  ]
-                },
-                {
-                  "t": "Sensory",
-                  "i": "👄",
-                  "s": "Numbness and tingling around the mouth, hands and feet.",
-                  "m": [
-                    "Around the mouth",
-                    "Hands and feet"
-                  ]
-                },
-                {
-                  "t": "Cardiac",
-                  "i": "❤️",
-                  "s": "Cardiac arrhythmia.",
-                  "m": [
-                    "Arrhythmia"
-                  ]
-                }
               ]
             }
           ]
