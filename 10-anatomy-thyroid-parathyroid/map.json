@@ -1,0 +1,806 @@
+{
+  "slug": "anatomy-thyroid-parathyroid",
+  "title": "Anatomy of the Thyroid and Parathyroid Glands",
+  "kicker": "ERD-313 · Mind Map",
+  "lectureLine": "ERD-313 · LECTURE 10 · ANATOMY",
+  "subject": "Anatomy",
+  "rootIcon": "🦋",
+  "summary": "The thyroid is a butterfly-shaped gland of the lower anterior neck with two capsules, five surface relations, three arteries, three veins and two lymph node groups, and a surgical anatomy built around two nerves. It develops from an endodermal diverticulum that descends from the tongue, leaving the thyroglossal duct behind. The four parathyroids lie on its posterior surface, arise from pouches III and IV, and carry their own anomalies.",
+  "rootM": [
+    "Describe the thyroid's structure, capsules and relations",
+    "Name the arteries, veins and lymph node groups",
+    "Apply the ligation rules and the retrosternal goitre mechanism",
+    "Trace thyroid development and its six anomalies",
+    "Locate the parathyroids and separate their pouch origins",
+    "List the parathyroid anomalies"
+  ],
+  "rootC": [
+    "Superior artery ligated close, inferior ligated far — one protects the external laryngeal nerve, the other the recurrent laryngeal nerve.",
+    "Inferior parathyroid from pouch III travels with the thymus; superior from pouch IV barely moves, so it is more constant."
+  ],
+  "rootV": [
+    {
+      "l": "Thyroid weight",
+      "v": "≈ 25 gm"
+    },
+    {
+      "l": "Lobe length",
+      "v": "≈ 5 cm"
+    },
+    {
+      "l": "Ima artery",
+      "v": "3–10% of people"
+    },
+    {
+      "l": "Parathyroids",
+      "v": "4 (III and IV)"
+    }
+  ],
+  "rootF": [
+    {
+      "q": "Which capsule moves the thyroid on swallowing?",
+      "a": "The false capsule from the pretracheal fascia, which attaches the gland to larynx and trachea."
+    },
+    {
+      "q": "From which pouch does the inferior parathyroid arise?",
+      "a": "The third pharyngeal pouch."
+    }
+  ],
+  "banner": {
+    "text": "ادخل القناة و خليك متابع عشان تشوف كل حاجة مفيدة بإذن الله",
+    "url": "https://t.me/Makhzandata",
+    "cta": "انضم للقناة 🚀"
+  },
+  "branches": [
+    {
+      "t": "Thyroid Structure",
+      "i": "🔬",
+      "cat": "Anatomy",
+      "s": "Follicular cells make thyroid hormones and parafollicular C cells make thyrocalcitonin. The gland lies in the lower anterior neck, butterfly-shaped, with two pear-shaped lobes about 5 cm long joined by an isthmus, averaging 25 gm, and wrapped in a true fibrous and a false pretracheal capsule.",
+      "m": [
+        "Follicular cells: thyroid hormones, raise metabolic rate",
+        "Parafollicular C cells: thyrocalcitonin, lower blood calcium",
+        "Butterfly shape, lobes 5 cm, weight about 25 gm",
+        "True capsule fibrous, false capsule from pretracheal fascia",
+        "Follicle — cells around a colloid-filled lumen — is the structural and functional unit"
+      ],
+      "c": [
+        "Two cell types, two hormones, opposite calcium directions."
+      ],
+      "v": [
+        {
+          "l": "Weight",
+          "v": "25 gm"
+        },
+        {
+          "l": "Lobe length",
+          "v": "5 cm"
+        }
+      ],
+      "f": [
+        {
+          "q": "Which thyroid cells secrete thyrocalcitonin?",
+          "a": "The parafollicular C cells."
+        }
+      ],
+      "k": [
+        {
+          "t": "Gross Anatomy",
+          "i": "🦋",
+          "cat": "Anatomy",
+          "s": "Located in the lower anterior neck, butterfly-shaped with right and left pear-shaped lobes about 5 cm long joined by an isthmus, averaging 25 gm.",
+          "m": [
+            "Lower anterior neck",
+            "Butterfly shape",
+            "Lobes 5 cm, weight 25 gm",
+            "Below the larynx, in front of the trachea"
+          ],
+          "c": [
+            "Three numbers: two lobes, 5 cm, 25 gm."
+          ],
+          "k": [
+            {
+              "t": "Lobe Extent",
+              "i": "↕️",
+              "cat": "Anatomy",
+              "s": "The apex points up to the oblique line of the thyroid cartilage; the base reaches the sixth tracheal ring.",
+              "m": [
+                "Apex at oblique line",
+                "Base at 6th tracheal ring"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Fascial Capsules",
+          "i": "🛡️",
+          "cat": "Anatomy",
+          "s": "A thin fibrous true capsule encloses the parenchyma; the false capsule is derived from the pretracheal layer of deep cervical fascia and attaches the gland to larynx and trachea, so it moves up and down on swallowing.",
+          "m": [
+            "True capsule: thin fibrous, inner",
+            "False capsule: pretracheal fascia",
+            "Attaches to larynx and trachea",
+            "Moves on swallowing"
+          ],
+          "c": [
+            "The false capsule is the reason a goitre moves with swallowing."
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Swallowing Sign",
+              "i": "🫁",
+              "cat": "Anatomy",
+              "s": "Because of the fascial attachment the gland rises and falls with swallowing, which is how a neck mass is identified as thyroid.",
+              "m": [
+                "Moves with swallowing",
+                "Clinical localisation"
+              ],
+              "k": [
+                {
+                  "t": "Clinical Test",
+                  "i": "🫁",
+                  "cat": "Anatomy",
+                  "s": "A neck mass that rises on swallowing is thyroid in origin.",
+                  "m": [
+                    "Rises on swallowing"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Thyroid Relations",
+      "i": "🧭",
+      "cat": "Anatomy",
+      "s": "The isthmus lies in front of the second and third tracheal rings, with skin, fascia and infrahyoid muscles in front. Each lobe has a medial surface facing the larynx and pharynx above and trachea and oesophagus below, an anterolateral surface under the strap muscles, and a posterolateral surface against the parathyroids and carotid sheath.",
+      "m": [
+        "Isthmus: anterior skin, fascia, sternohyoid and sternothyroid; posterior 2nd and 3rd tracheal rings",
+        "Medial superior: larynx and pharynx with the external laryngeal nerve between them",
+        "Medial inferior: trachea and oesophagus with the recurrent laryngeal nerve in the groove",
+        "Anterolateral: skin, fascia, sternocleidomastoid, sternohyoid, sternothyroid",
+        "Posterolateral: parathyroids and carotid sheath"
+      ],
+      "c": [
+        "Two tubes and one nerve on each part of the medial surface — the pattern to memorise."
+      ],
+      "f": [
+        {
+          "q": "Which nerve runs in the tracheo-oesophageal groove?",
+          "a": "The recurrent laryngeal nerve."
+        }
+      ],
+      "k": [
+        {
+          "t": "Medial Surface",
+          "i": "🎯",
+          "cat": "Anatomy",
+          "s": "Superiorly the larynx and pharynx with the external laryngeal nerve between them; inferiorly the trachea and oesophagus with the recurrent laryngeal nerve in the tracheo-oesophageal groove.",
+          "m": [
+            "Superior: larynx and pharynx + external laryngeal nerve",
+            "Inferior: trachea and oesophagus + recurrent laryngeal nerve"
+          ],
+          "c": [
+            "Two tubes and one nerve on each half — the examinable pattern."
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Nerve Significance",
+              "i": "⚠️",
+              "cat": "Anatomy",
+              "s": "Both nerves are at risk in thyroid surgery, which is why the ligation rules exist.",
+              "m": [
+                "Surgical risk",
+                "Voice change"
+              ],
+              "k": [
+                {
+                  "t": "Surgical Consequence",
+                  "i": "⚠️",
+                  "cat": "Anatomy",
+                  "s": "Voice change after thyroid surgery means one of these two nerves was injured.",
+                  "m": [
+                    "Hoarseness"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Posterolateral Surface",
+          "i": "🩸",
+          "cat": "Anatomy",
+          "s": "Related to the parathyroid glands and the carotid sheath, which contains the common carotid artery, internal jugular vein and vagus nerve.",
+          "m": [
+            "Parathyroids",
+            "Carotid sheath contents"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Blood and Lymph",
+      "i": "🩸",
+      "cat": "Anatomy",
+      "s": "Three arteries: superior thyroid from the external carotid, inferior thyroid from the thyrocervical trunk of the subclavian, and the inconstant thyroid ima from the brachiocephalic trunk or aortic arch in 3–10%. Three veins drain to the internal jugular or left brachiocephalic, and lymph flows through prelaryngeal, pretracheal and paratracheal nodes to the deep cervical chain.",
+      "m": [
+        "Superior thyroid artery from the external carotid",
+        "Inferior thyroid artery from the thyrocervical trunk",
+        "Thyroid ima artery in 3–10%, anterior to the trachea",
+        "Superior and middle veins to the internal jugular; inferior to the left brachiocephalic"
+      ],
+      "c": [
+        "The inferior thyroid artery comes from the thyrocervical trunk, not the carotid."
+      ],
+      "v": [
+        {
+          "l": "Ima artery",
+          "v": "3–10%"
+        }
+      ],
+      "f": [
+        {
+          "q": "From which trunk does the inferior thyroid artery arise?",
+          "a": "The thyrocervical trunk of the subclavian artery."
+        }
+      ],
+      "k": [
+        {
+          "t": "Superior Thyroid Artery",
+          "i": "⬆️",
+          "cat": "Anatomy",
+          "s": "A branch of the external carotid that descends to supply the upper poles.",
+          "m": [
+            "External carotid branch",
+            "Upper pole supply"
+          ],
+          "k": [
+            {
+              "t": "Upper Pole Supply",
+              "i": "🎯",
+              "cat": "Anatomy",
+              "s": "It descends to the upper pole, running with the external laryngeal nerve.",
+              "m": [
+                "Upper pole",
+                "Accompanies external laryngeal nerve"
+              ],
+              "k": [
+                {
+                  "t": "Nerve Companion",
+                  "i": "⚠️",
+                  "cat": "Anatomy",
+                  "s": "It runs with the external laryngeal nerve, which is why it is ligated close.",
+                  "m": [
+                    "External laryngeal nerve"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Inferior Thyroid Artery",
+          "i": "⬇️",
+          "cat": "Anatomy",
+          "s": "A branch of the thyrocervical trunk from the subclavian, supplying the lower poles and posterior surfaces.",
+          "m": [
+            "Thyrocervical trunk",
+            "Lower pole supply"
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Recurrent Nerve Relation",
+              "i": "⚠️",
+              "cat": "Anatomy",
+              "s": "It runs close to the recurrent laryngeal nerve, which is why it is ligated far from the gland.",
+              "m": [
+                "Nerve proximity",
+                "Ligate far"
+              ],
+              "k": [
+                {
+                  "t": "Ligate Far",
+                  "i": "⚠️",
+                  "cat": "Anatomy",
+                  "s": "Proximity to the recurrent laryngeal nerve is why the ligature is placed laterally.",
+                  "m": [
+                    "Ligate laterally"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Thyroid Ima Artery",
+          "i": "🔀",
+          "cat": "Anatomy",
+          "s": "Present in about 3–10% of individuals, arising from the brachiocephalic trunk or aortic arch and ascending anterior to the trachea to supply the lower gland and isthmus.",
+          "m": [
+            "3–10% of people",
+            "Brachiocephalic or aortic arch",
+            "Anterior to the trachea"
+          ],
+          "c": [
+            "The ima artery is the hazard in emergency tracheostomy."
+          ],
+          "v": [
+            {
+              "l": "Prevalence",
+              "v": "3–10%"
+            }
+          ],
+          "hy": true
+        },
+        {
+          "t": "Anastomotic Twigs",
+          "i": "🔗",
+          "cat": "Anatomy",
+          "s": "Small anastomotic branches arrive from the pharyngeal, oesophageal and laryngeal arteries.",
+          "m": [
+            "Pharyngeal",
+            "Oesophageal",
+            "Laryngeal"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Clinical and Surgical",
+      "i": "⚕️",
+      "cat": "Clinical Core",
+      "s": "In thyroidectomy the superior thyroid artery is ligated close to the upper pole to protect the external laryngeal nerve, and the inferior thyroid artery far from the gland to protect the recurrent laryngeal nerve. The ima artery is a haemorrhage hazard, and a retrosternal goitre grows downward because the sternothyroid tether blocks upward expansion.",
+      "m": [
+        "Superior artery: ligate close, protect the external laryngeal nerve",
+        "Inferior artery: ligate far, protect the recurrent laryngeal nerve",
+        "Ima artery: hazard at tracheostomy",
+        "Retrosternal goitre: downward growth with dyspnoea and dysphagia"
+      ],
+      "c": [
+        "Superior close, inferior far — the direction of the ligation is the whole question."
+      ],
+      "f": [
+        {
+          "q": "Why is the inferior thyroid artery ligated far from the gland?",
+          "a": "To protect the closely associated recurrent laryngeal nerve."
+        }
+      ],
+      "k": [
+        {
+          "t": "Superior Ligation",
+          "i": "⬆️",
+          "cat": "Clinical Core",
+          "s": "Ligated close to the upper pole to prevent injury to the closely accompanying external laryngeal nerve.",
+          "m": [
+            "Close to the pole",
+            "External laryngeal nerve protected"
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Nerve at Risk",
+              "i": "⚠️",
+              "cat": "Clinical Core",
+              "s": "The external laryngeal nerve runs with the superior thyroid artery, so it is the nerve this rule protects.",
+              "m": [
+                "External laryngeal nerve",
+                "Runs with the artery"
+              ],
+              "k": [
+                {
+                  "t": "Identify First",
+                  "i": "🔎",
+                  "cat": "Clinical Core",
+                  "s": "The nerve is identified before the ligature is placed, never after.",
+                  "m": [
+                    "Identify nerve",
+                    "Then ligate"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "Consequence of Injury",
+              "i": "🔇",
+              "cat": "Clinical Core",
+              "s": "Damage weakens the cricothyroid, so the voice loses pitch range and fatigues.",
+              "m": [
+                "Cricothyroid weakness",
+                "Loss of pitch range"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Inferior Ligation",
+          "i": "⬇️",
+          "cat": "Clinical Core",
+          "s": "Ligated far away from the gland to protect the closely associated recurrent laryngeal nerve.",
+          "m": [
+            "Far from the gland",
+            "Recurrent laryngeal nerve protected"
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Nerve at Risk",
+              "i": "⚠️",
+              "cat": "Clinical Core",
+              "s": "The recurrent laryngeal nerve passes close to the inferior thyroid artery, so the ligature is placed laterally, away from the gland.",
+              "m": [
+                "Recurrent laryngeal nerve",
+                "Ligate laterally"
+              ]
+            },
+            {
+              "t": "Consequence of Injury",
+              "i": "🔇",
+              "cat": "Clinical Core",
+              "s": "Unilateral damage causes hoarseness; bilateral damage causes laryngeal spasm and airway obstruction.",
+              "m": [
+                "Unilateral: hoarseness",
+                "Bilateral: stridor"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Ima Hazard",
+          "i": "⚠️",
+          "cat": "Clinical Core",
+          "s": "The thyroid ima artery is surgically vulnerable in emergency tracheostomy or lower neck surgery, and inadvertent laceration can cause severe haemorrhage.",
+          "m": [
+            "Emergency tracheostomy",
+            "Severe haemorrhage"
+          ]
+        },
+        {
+          "t": "Other Operative Risks",
+          "i": "⚕️",
+          "cat": "Clinical Core",
+          "s": "Beyond the nerves, thyroidectomy risks parathyroid devascularisation with hypocalcaemia, haematoma with airway compression, and thyroid storm in an uncontrolled thyrotoxic patient.",
+          "m": [
+            "Parathyroid devascularisation: hypocalcaemia",
+            "Post-operative haematoma: airway compression",
+            "Thyroid storm in uncontrolled thyrotoxicosis"
+          ],
+          "c": [
+            "Hypocalcaemia after thyroidectomy means the parathyroids lost their supply, not that they were removed."
+          ],
+          "k": [
+            {
+              "t": "Hypocalcaemia",
+              "i": "🦴",
+              "cat": "Clinical Core",
+              "s": "Disturbance of the parathyroid blood supply drops calcium, giving perioral tingling, carpopedal spasm and a positive Chvostek sign.",
+              "m": [
+                "Perioral tingling",
+                "Carpopedal spasm"
+              ]
+            },
+            {
+              "t": "Haematoma",
+              "i": "🫁",
+              "cat": "Clinical Core",
+              "s": "A closed neck haematoma compresses the trachea and needs immediate release.",
+              "m": [
+                "Tracheal compression",
+                "Immediate decompression"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Retrosternal Goitre",
+          "i": "📉",
+          "cat": "Clinical Core",
+          "s": "Enlargement extending into the superior mediastinum behind the sternum and below the clavicles, because the sternothyroid attachment to the thyroid cartilage restricts upward growth and directs it downward.",
+          "m": [
+            "Superior mediastinal extension",
+            "Sternothyroid tether blocks upward growth",
+            "Dyspnoea from tracheal compression",
+            "Dysphagia from oesophageal compression"
+          ],
+          "c": [
+            "Downward growth is a mechanical consequence, not a separate disease."
+          ],
+          "hy": true
+        }
+      ]
+    },
+    {
+      "t": "Development and Anomalies",
+      "i": "🧫",
+      "cat": "Embryology",
+      "s": "The thyroid is endodermal and the earliest endocrine gland to develop, descending from the tongue along the thyroglossal duct; six anomalies arise when that descent, obliteration or migration goes wrong.",
+      "m": [
+        "Endodermal origin, earliest endocrine gland",
+        "Descent from tongue along the thyroglossal duct",
+        "Six anomalies of development and migration"
+      ],
+      "c": [
+        "Descends from the tongue and drags a duct behind it — every anomaly is a failure along that path."
+      ],
+      "v": [
+        {
+          "l": "Anomalies",
+          "v": "6"
+        }
+      ],
+      "f": [
+        {
+          "q": "What is the most common site of ectopic thyroid tissue?",
+          "a": "The base of the tongue — lingual thyroid."
+        }
+      ],
+      "k": [
+        {
+          "t": "Normal Development",
+          "i": "⬇️",
+          "cat": "Embryology",
+          "s": "The thyroid is endodermal and the earliest endocrine gland to develop. It begins as a diverticulum between the tuberculum impar and copula, descends in front of the pharynx and hyoid still connected by the thyroglossal duct, then settles as the duct obliterates. The pyramidal lobe is the commonest remnant, follicles function by the third month, and C cells come from the ultimobranchial body.",
+          "m": [
+            "Endodermal, earliest endocrine gland to develop",
+            "Diverticulum between tuberculum impar and copula",
+            "Descends in front of pharynx and hyoid, connected by the thyroglossal duct",
+            "Duct obliterates; pyramidal lobe is the commonest remnant",
+            "Follicles function by the third month",
+            "C cells from the ultimobranchial body of the 5th pouch"
+          ],
+          "c": [
+            "Descends from the tongue and drags a duct behind it — every anomaly is a failure along that path."
+          ],
+          "k": [
+            {
+              "t": "Origin and Descent",
+              "i": "⬇️",
+              "cat": "Embryology",
+              "s": "A thyroid diverticulum appears between the tuberculum impar and copula and descends as a bilobed structure in front of the pharynx, sometimes behind or through the hyoid.",
+              "m": [
+                "Diverticulum origin",
+                "Descent in front of pharynx",
+                "Relation to hyoid",
+                "May descend behind or through the hyoid"
+              ],
+              "k": [
+                {
+                  "t": "Timing",
+                  "i": "⏱️",
+                  "cat": "Embryology",
+                  "s": "It is the earliest endocrine gland to develop, appearing in the fourth week.",
+                  "m": [
+                    "Earliest endocrine gland",
+                    "Fourth week"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "Thyroglossal Duct",
+              "i": "🔗",
+              "cat": "Embryology",
+              "s": "The gland remains connected to the tongue by a narrow canal which obliterates and degenerates once the final position is reached.",
+              "m": [
+                "Tongue connection",
+                "Obliterates normally"
+              ],
+              "k": [
+                {
+                  "t": "Foramen Caecum",
+                  "i": "🕳️",
+                  "cat": "Embryology",
+                  "s": "The upper end of the duct persists as the foramen caecum at the junction of the anterior two-thirds and posterior third of the tongue.",
+                  "m": [
+                    "Tongue surface pit",
+                    "Duct origin marker"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "Pyramidal Lobe",
+              "i": "🔺",
+              "cat": "Embryology",
+              "s": "A remnant of the thyroglossal duct and the most common variation, an upward extension from the isthmus.",
+              "m": [
+                "Commonest variation",
+                "Upward from isthmus"
+              ]
+            },
+            {
+              "t": "Follicle Function",
+              "i": "⏱️",
+              "cat": "Embryology",
+              "s": "Follicles containing colloid become visible and start to function by the third month; colloid is the source of thyroxine and triiodothyronine.",
+              "m": [
+                "Third month",
+                "Colloid appears"
+              ]
+            },
+            {
+              "t": "C Cell Origin",
+              "i": "🧫",
+              "cat": "Embryology",
+              "s": "Parafollicular C cells derive from the ultimobranchial body of the ventral fifth pharyngeal pouch.",
+              "m": [
+                "Ultimobranchial body",
+                "Fifth pouch"
+              ],
+              "f": [
+                {
+                  "q": "From which structure do the parafollicular C cells arise?",
+                  "a": "The ultimobranchial body, from the ventral part of the fifth pharyngeal pouch."
+                }
+              ],
+              "k": [
+                {
+                  "t": "Neural Crest Contribution",
+                  "i": "🧬",
+                  "cat": "Embryology",
+                  "s": "The ultimobranchial body delivers neural crest cells that become the calcitonin-secreting C cells.",
+                  "m": [
+                    "Neural crest cells",
+                    "Calcitonin secretion"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Anomalies",
+          "i": "🧨",
+          "cat": "Embryology",
+          "s": "Six anomalies: agenesis with congenital hypothyroidism, congenital hypofunction or cretinism, congenital hyperfunction from maternal TSI, thyroglossal cyst with its sinus and fistula complications, aberrant ectopic thyroid most often lingual, and accessory thyroid tissue alongside a normal gland.",
+          "m": [
+            "Agenesis: complete failure, congenital hypothyroidism",
+            "Cretinism: agenesis, dysgenesis, ectopic gland, dyshormonogenesis, iodine deficiency",
+            "Neonatal thyrotoxicosis: transplacental maternal TSI",
+            "Thyroglossal cyst: midline mass moving on swallowing and tongue protrusion",
+            "Ectopic thyroid: most often lingual",
+            "Accessory tissue alongside a normal gland"
+          ],
+          "c": [
+            "A midline neck mass that moves on tongue protrusion is a thyroglossal cyst until proven otherwise."
+          ],
+          "k": [
+            {
+              "t": "Cretinism",
+              "i": "🧒",
+              "cat": "Embryology",
+              "s": "Congenital hypofunction from thyroid agenesis or dysgenesis, ectopic thyroid, dyshormonogenesis or maternal iodine deficiency, with mental retardation, stunted growth, protruding tongue and a coarse face.",
+              "m": [
+                "Five causes",
+                "Mental retardation",
+                "Stunted growth",
+                "Protruding tongue and coarse face"
+              ],
+              "hy": true
+            },
+            {
+              "t": "Neonatal Thyrotoxicosis",
+              "i": "⚡",
+              "cat": "Embryology",
+              "s": "Congenital hyperfunction from transplacental transfer of maternal thyroid-stimulating immunoglobulins, IgG antibodies against the TSH receptor, from a mother with Graves' disease; it resolves in 1–3 months as maternal IgG clears.",
+              "m": [
+                "Maternal TSI transfer",
+                "TSH receptor antibodies",
+                "Resolves in 1–3 months"
+              ]
+            },
+            {
+              "t": "Thyroglossal Cyst",
+              "i": "🔵",
+              "cat": "Embryology",
+              "s": "A fluid-filled remnant along the path of descent, presenting as a smooth round painless midline cervical mass that moves upward on swallowing and tongue protrusion; infection or incomplete drainage can produce a thyroglossal sinus or fistula.",
+              "m": [
+                "Fluid-filled remnant",
+                "Midline, smooth, painless",
+                "Moves on swallowing and tongue protrusion",
+                "May become a sinus or fistula"
+              ],
+              "c": [
+                "Movement on tongue protrusion is the diagnostic sign."
+              ],
+              "hy": true,
+              "k": [
+                {
+                  "t": "Sinus and Fistula",
+                  "i": "🕳️",
+                  "cat": "Embryology",
+                  "s": "A blind-ending tract is a sinus; an epithelialised tract from skin to foramen caecum is a fistula.",
+                  "m": [
+                    "Sinus: blind tract",
+                    "Fistula: skin to foramen caecum"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "Ectopic Thyroid",
+              "i": "👅",
+              "cat": "Embryology",
+              "s": "Complete or partial failure of migration; the commonest site is lingual at the base of the tongue, then sublingual at or below the hyoid, and it may also lie in the neck or anterior mediastinum — often the only functioning thyroid tissue present.",
+              "m": [
+                "Lingual most common",
+                "Sublingual at hyoid",
+                "May be the only functioning tissue"
+              ]
+            },
+            {
+              "t": "Accessory Tissue",
+              "i": "🧩",
+              "cat": "Embryology",
+              "s": "Detached remnants along the path of descent coexisting with a normally developed gland in the neck.",
+              "m": [
+                "Detached remnants",
+                "Normal gland also present"
+              ],
+              "c": [
+                "Accessory means there is also a normal gland; ectopic means there is not."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Parathyroid Glands",
+      "i": "🦴",
+      "cat": "Anatomy",
+      "s": "Four small yellowish-brown ovoid bodies on the posterior surface of the thyroid lobes, inside the pretracheal fascial capsule but outside the true capsule; superior ones at the middle of the posterior surface, inferior ones near the lower poles. They are supplied mainly by the inferior thyroid arteries and arise from pouches IV and III respectively.",
+      "m": [
+        "Four glands, two superior and two inferior",
+        "On the posterior surface, inside the false capsule",
+        "Arterial supply chiefly from the inferior thyroid arteries",
+        "Superior from the 4th pouch, inferior from the 3rd with the thymus",
+        "Anomalies: agenesis, hypoplasia, ectopic, supernumerary"
+      ],
+      "c": [
+        "Pouch III travels with the thymus, so the inferior gland is the one that can end up in the mediastinum."
+      ],
+      "v": [
+        {
+          "l": "Number",
+          "v": "4"
+        }
+      ],
+      "f": [
+        {
+          "q": "Which artery supplies the parathyroids chiefly?",
+          "a": "Branches of the inferior thyroid arteries."
+        }
+      ],
+      "k": [
+        {
+          "t": "Vascular Supply",
+          "i": "🩸",
+          "cat": "Anatomy",
+          "s": "Supplied chiefly by branches of the inferior thyroid arteries with a secondary contribution from the superior thyroid arteries; drained by the thyroid veins and lymphatics to paratracheal and pretracheal nodes.",
+          "m": [
+            "Inferior thyroid arteries chief",
+            "Superior thyroid secondary"
+          ]
+        },
+        {
+          "t": "Parathyroid Anomalies",
+          "i": "🧨",
+          "cat": "Anatomy",
+          "s": "Agenesis from failure of the third or fourth pouch primordia gives severe neonatal hypocalcaemia and tetany; hypoplasia leaves small glands; ectopic glands follow abnormal migration; supernumerary glands number five or six and usually lie in the thymus or surrounding fat.",
+          "m": [
+            "Agenesis: neonatal hypocalcaemia and tetany",
+            "Hypoplasia: small, reduced tissue",
+            "Ectopic: abnormal migration",
+            "Supernumerary: five or six, in thymus or fat"
+          ]
+        }
+      ]
+    }
+  ]
+}

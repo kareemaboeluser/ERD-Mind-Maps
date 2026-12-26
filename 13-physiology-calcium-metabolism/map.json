@@ -37,20 +37,6 @@
       ],
       "k": [
         {
-          "t": "Total Plasma Calcium",
-          "i": "📏",
-          "s": "Normal total plasma calcium is about 9–11 mg/100 ml.",
-          "m": [
-            "Normal range 9–11 mg/100 ml"
-          ],
-          "v": [
-            {
-              "l": "Normal total plasma Ca++",
-              "v": "9–11 mg/100 ml"
-            }
-          ]
-        },
-        {
           "t": "Three Compartments",
           "i": "🗂️",
           "s": "Body calcium sits in an extracellular, an intracellular and a bone compartment of very unequal size.",
@@ -70,81 +56,18 @@
               "m": [
                 "0.9% of body calcium"
               ]
-            },
-            {
-              "t": "Bone Reservoir",
-              "i": "🦴",
-              "s": "The bone reservoir holds 99% of body calcium.",
-              "m": [
-                "99% of body calcium"
-              ]
             }
           ]
         },
         {
           "t": "Extracellular Split",
           "i": "🧪",
-          "s": "That small extracellular fraction is divided into three forms by how the calcium is carried.",
-          "k": [
-            {
-              "t": "Plasma Bound",
-              "i": "🔗",
-              "s": "40% of extracellular calcium is bound to plasma protein.",
-              "m": [
-                "40%"
-              ]
-            },
-            {
-              "t": "Free Ionized",
-              "i": "⚡",
-              "s": "50% is free and ionized.",
-              "m": [
-                "50%"
-              ]
-            },
-            {
-              "t": "Complexed to Anions",
-              "i": "🧷",
-              "s": "10% is complexed to anions.",
-              "m": [
-                "10%"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Only Ionized Is Active",
-          "i": "✅",
-          "s": "Of the three forms, only the free ionized calcium is biologically active.",
-          "m": [
-            "Free ionized = the active form"
-          ]
+          "s": "That small extracellular fraction is divided into three forms by how the calcium is carried."
         },
         {
           "t": "Bone Calcium Pools",
           "i": "♻️",
-          "s": "Skeletal calcium comes in two pools, one locked away and one that exchanges fast.",
-          "k": [
-            {
-              "t": "Stable Bone",
-              "i": "🧱",
-              "s": "About 99% of skeletal calcium is stable bone, not rapidly exchangeable with extracellular fluid.",
-              "m": [
-                "99% of skeletal Ca",
-                "Not rapidly exchangeable"
-              ]
-            },
-            {
-              "t": "Labile Pool",
-              "i": "🔄",
-              "s": "The remaining 1% is a rapidly exchangeable pool that acts as a buffer against changes in plasma calcium.",
-              "m": [
-                "1% of skeletal Ca",
-                "Rapidly exchangeable",
-                "Buffers plasma calcium"
-              ]
-            }
-          ]
+          "s": "Skeletal calcium comes in two pools, one locked away and one that exchanges fast."
         },
         {
           "t": "The Three Regulators",
@@ -179,16 +102,6 @@
               "m": [
                 "Absorption of calcium"
               ]
-            },
-            {
-              "t": "Mnemonic",
-              "i": "🧠",
-              "s": "Please Control Calcium: PTH, Calcitonin (thyrocalcitonin), Calcitriol (active vitamin D).",
-              "m": [
-                "P = PTH",
-                "C = Calcitonin",
-                "C = Calcitriol"
-              ]
             }
           ]
         }
@@ -216,104 +129,27 @@
       ],
       "k": [
         {
-          "t": "Where They Sit",
-          "i": "📍",
-          "s": "The glands are small, four in number, and embedded in the back of the lateral thyroid lobes.",
-          "k": [
-            {
-              "t": "Four Glands",
-              "i": "4️⃣",
-              "s": "There are four parathyroid glands.",
-              "m": [
-                "Four in number"
-              ]
-            },
-            {
-              "t": "Posterior Surfaces",
-              "i": "🔙",
-              "s": "They sit on the posterior surfaces of the thyroid.",
-              "m": [
-                "Posterior position"
-              ]
-            },
-            {
-              "t": "Lateral Lobes",
-              "i": "🦋",
-              "s": "They are embedded in the lateral lobes of the thyroid gland.",
-              "m": [
-                "Lateral lobes"
-              ]
-            },
-            {
-              "t": "Embedded",
-              "i": "🫂",
-              "s": "They are embedded in the gland rather than lying free beside it, which is why thyroid surgery can damage them.",
-              "m": [
-                "Embedded in thyroid tissue"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Chief Cells",
-          "i": "🧫",
-          "s": "Parathormone is produced by the chief cells.",
+          "t": "Embedded",
+          "i": "🫂",
+          "s": "They are embedded in the gland rather than lying free beside it, which is why thyroid surgery can damage them.",
           "m": [
-            "PTH source"
+            "Embedded in thyroid tissue"
           ]
         },
         {
-          "t": "Net Effect",
-          "i": "⚖️",
-          "s": "The hormone's two headline numbers move in opposite directions.",
-          "k": [
-            {
-              "t": "Calcium Up",
-              "i": "⬆️",
-              "s": "PTH increases the plasma level of ionized calcium.",
-              "m": [
-                "Ionized Ca++ ↑"
-              ]
-            },
-            {
-              "t": "Phosphate Down",
-              "i": "⬇️",
-              "s": "PTH reduces the plasma level of phosphate.",
-              "m": [
-                "Plasma PO4 ↓"
-              ]
-            }
+          "t": "Intestine",
+          "i": "🥛",
+          "s": "The gut responds indirectly, through vitamin D.",
+          "m": [
+            "Indirect effect"
           ]
         },
         {
-          "t": "Three Targets",
-          "i": "🎯",
-          "s": "PTH exerts its effects on the intestine, the kidneys and bone.",
-          "k": [
-            {
-              "t": "Intestine",
-              "i": "🥛",
-              "s": "The gut responds indirectly, through vitamin D.",
-              "m": [
-                "Indirect effect"
-              ]
-            },
-            {
-              "t": "Kidneys",
-              "i": "🫘",
-              "s": "The kidney adjusts both calcium and phosphate reabsorption.",
-              "m": [
-                "Tubular reabsorption"
-              ]
-            },
-            {
-              "t": "Bone",
-              "i": "🦴",
-              "s": "Bone releases calcium in a fast phase and a slow phase.",
-              "m": [
-                "Two phases"
-              ]
-            }
+          "t": "Bone",
+          "i": "🦴",
+          "s": "Bone releases calcium in a fast phase and a slow phase.",
+          "m": [
+            "Two phases"
           ]
         }
       ]
@@ -338,35 +174,11 @@
           "s": "The gut effect is indirect: PTH raises 1α-hydroxylase in the kidney, and the calcitriol that follows does the absorbing.",
           "k": [
             {
-              "t": "Indirect Route",
-              "i": "🔁",
-              "s": "PTH increases both calcium and phosphate absorption from the intestine indirectly.",
-              "m": [
-                "No direct gut action"
-              ]
-            },
-            {
               "t": "1α-Hydroxylase",
               "i": "⚗️",
               "s": "PTH increases the activity of 1α-hydroxylase in the kidney.",
               "m": [
                 "Kidney enzyme activity ↑"
-              ]
-            },
-            {
-              "t": "Calcitriol Rises",
-              "i": "☀️",
-              "s": "The result is increased levels of 1,25-dihydroxycholecalciferol.",
-              "m": [
-                "1,25-DHCC ↑"
-              ]
-            },
-            {
-              "t": "Calcium Absorption",
-              "i": "⬆️",
-              "s": "Intestinal absorption of calcium increases.",
-              "m": [
-                "Ca absorption ↑"
               ]
             },
             {
@@ -400,14 +212,6 @@
               "m": [
                 "Proximal tubules",
                 "PO4 reabsorption ↓"
-              ]
-            },
-            {
-              "t": "Vitamin D Activation",
-              "i": "🧬",
-              "s": "It increases the formation of 1,25-dihydroxycholecalciferol in the kidney.",
-              "m": [
-                "1,25-DHCC formation ↑"
               ]
             }
           ]
@@ -469,36 +273,12 @@
               "s": "Activation of osteoclasts, or formation of new ones, resorbs bone mineral over days to weeks.",
               "k": [
                 {
-                  "t": "Osteoclast Activation",
-                  "i": "🦠",
-                  "s": "Existing osteoclasts are activated.",
-                  "m": [
-                    "Activation"
-                  ]
-                },
-                {
-                  "t": "New Osteoclasts",
-                  "i": "🧫",
-                  "s": "New osteoclasts are formed.",
-                  "m": [
-                    "New formation"
-                  ]
-                },
-                {
                   "t": "Ca & PO4 Released",
                   "i": "📤",
                   "s": "Increased resorption of bone mineral releases both calcium and phosphate into the extracellular space.",
                   "m": [
                     "Calcium released",
                     "Phosphate released"
-                  ]
-                },
-                {
-                  "t": "Timing",
-                  "i": "⏳",
-                  "s": "The slow phase takes several days or weeks.",
-                  "m": [
-                    "Days to weeks"
                   ]
                 }
               ]
@@ -529,15 +309,6 @@
       ],
       "k": [
         {
-          "t": "Negative Feedback",
-          "i": "🔄",
-          "s": "Calcium is the major regulator of PTH secretion, and the loop runs in both directions.",
-          "m": [
-            "Calcium is the major regulator",
-            "Negative feedback"
-          ]
-        },
-        {
           "t": "Low Calcium",
           "i": "⬇️",
           "s": "A fall in plasma calcium ion concentration is the primary stimulus for PTH secretion.",
@@ -561,31 +332,6 @@
                 "Example of low Ca++"
               ]
             }
-          ]
-        },
-        {
-          "t": "High Calcium",
-          "i": "⬆️",
-          "s": "If calcium is high, PTH secretion is inhibited and calcium is deposited in bone.",
-          "m": [
-            "PTH inhibited",
-            "Ca deposited in bone"
-          ]
-        },
-        {
-          "t": "Phosphate",
-          "i": "🧪",
-          "s": "Increased plasma phosphate stimulates PTH secretion.",
-          "m": [
-            "PO4 ↑ → PTH ↑"
-          ]
-        },
-        {
-          "t": "Magnesium",
-          "i": "✨",
-          "s": "Mild decreases in magnesium stimulate PTH secretion.",
-          "m": [
-            "Mild Mg ↓ → PTH ↑"
           ]
         }
       ]
@@ -614,32 +360,6 @@
         }
       ],
       "k": [
-        {
-          "t": "Causes",
-          "i": "🔪",
-          "s": "Damage to or removal of the parathyroid glands, which may occur accidentally during thyroid surgery.",
-          "m": [
-            "Surgical damage",
-            "Accidental removal during thyroidectomy"
-          ]
-        },
-        {
-          "t": "Hypocalcemia",
-          "i": "📉",
-          "s": "Hypoparathyroidism is associated with hypocalcemia.",
-          "m": [
-            "Low plasma calcium"
-          ]
-        },
-        {
-          "t": "Tetany Defined",
-          "i": "⚡",
-          "s": "Tetany is increased neuromuscular excitability caused by a decrease in serum calcium ion concentration.",
-          "m": [
-            "Neuromuscular excitability ↑",
-            "Driven by low serum Ca++"
-          ]
-        },
         {
           "t": "Two Types",
           "i": "🔀",
@@ -693,31 +413,6 @@
                   "m": [
                     "Laryngeal muscle spasm"
                   ]
-                },
-                {
-                  "t": "Respiratory Distress",
-                  "i": "😮‍💨",
-                  "s": "The spasm causes respiratory distress and cyanosis.",
-                  "m": [
-                    "Distress",
-                    "Cyanosis"
-                  ]
-                },
-                {
-                  "t": "Laryngeal Stridor",
-                  "i": "🔊",
-                  "s": "The obstruction produces laryngeal stridor.",
-                  "m": [
-                    "Stridor"
-                  ]
-                },
-                {
-                  "t": "Death by Asphyxia",
-                  "i": "☠️",
-                  "s": "If severe or prolonged, the spasm kills by asphyxia.",
-                  "m": [
-                    "Asphyxia"
-                  ]
                 }
               ]
             },
@@ -727,40 +422,6 @@
               "s": "Plasma calcium above 7 and below 9 mg/100 ml: no tetanic symptoms at rest, but a tendency for them under stress such as emotions, pregnancy and lactation.",
               "m": [
                 "Ca above 7, below 9 mg/100 ml"
-              ],
-              "k": [
-                {
-                  "t": "Silent At Rest",
-                  "i": "🤫",
-                  "s": "No tetanic symptoms are present at rest.",
-                  "m": [
-                    "Asymptomatic"
-                  ]
-                },
-                {
-                  "t": "Emotions",
-                  "i": "😖",
-                  "s": "Emotional stress can bring out the signs.",
-                  "m": [
-                    "Emotional stress"
-                  ]
-                },
-                {
-                  "t": "Pregnancy",
-                  "i": "🤰",
-                  "s": "Pregnancy is one of the listed stress states.",
-                  "m": [
-                    "Pregnancy"
-                  ]
-                },
-                {
-                  "t": "Lactation",
-                  "i": "🍼",
-                  "s": "Lactation is the other listed stress state.",
-                  "m": [
-                    "Lactation"
-                  ]
-                }
               ]
             }
           ]
@@ -791,32 +452,6 @@
         }
       ],
       "k": [
-        {
-          "t": "Definition",
-          "i": "📖",
-          "s": "Increased production of parathormone, which raises the blood calcium level.",
-          "m": [
-            "PTH production ↑"
-          ],
-          "k": [
-            {
-              "t": "Calcium Level",
-              "i": "📏",
-              "s": "Blood calcium rises to 12–15 mg/100 ml.",
-              "m": [
-                "12–15 mg/100 ml"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Primary Cause",
-          "i": "🧫",
-          "s": "It is mostly caused by a tumour of the parathyroid gland, primary hyperparathyroidism.",
-          "m": [
-            "Parathyroid tumour"
-          ]
-        },
         {
           "t": "Hypercalcemia",
           "i": "🧠",
@@ -873,75 +508,9 @@
           ]
         },
         {
-          "t": "Bone Disease",
-          "i": "🦴",
-          "s": "X-rays show decalcification and cystic areas, and the weakened bones fracture on slight trauma.",
-          "k": [
-            {
-              "t": "Decalcification",
-              "i": "📷",
-              "s": "X-rays of bone show decalcification.",
-              "m": [
-                "X-ray finding"
-              ]
-            },
-            {
-              "t": "Cystic Areas",
-              "i": "⚪",
-              "s": "Cystic areas appear in the bone on X-ray.",
-              "m": [
-                "X-ray finding"
-              ]
-            },
-            {
-              "t": "Fractures",
-              "i": "💔",
-              "s": "Multiple fractures of the weakened bones can result from slight trauma.",
-              "m": [
-                "Slight trauma",
-                "Multiple fractures"
-              ]
-            },
-            {
-              "t": "Osteitis Fibrosa Cystica",
-              "i": "🧫",
-              "s": "The cystic bone disease of hyperparathyroidism carries this name.",
-              "m": [
-                "Cystic bone disease"
-              ]
-            }
-          ]
-        },
-        {
           "t": "Hypercalciuria",
           "i": "🪨",
-          "s": "Increased urinary calcium excretion leads to stone formation.",
-          "k": [
-            {
-              "t": "Urinary Calcium",
-              "i": "📈",
-              "s": "Urinary Ca++ excretion is increased.",
-              "m": [
-                "Ca++ excretion ↑"
-              ]
-            },
-            {
-              "t": "Stones",
-              "i": "🪨",
-              "s": "The concentrated calcium forms stones.",
-              "m": [
-                "Stone formation"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Secondary Form",
-          "i": "🫘",
-          "s": "Secondary hyperparathyroidism may be due to chronic kidney failure.",
-          "m": [
-            "Chronic kidney failure"
-          ]
+          "s": "Increased urinary calcium excretion leads to stone formation."
         }
       ]
     },
@@ -962,23 +531,6 @@
         }
       ],
       "k": [
-        {
-          "t": "Source",
-          "i": "🦋",
-          "s": "Calcitonin is secreted by the parafollicular cells of the thyroid gland.",
-          "m": [
-            "Parafollicular C cells",
-            "Thyroid gland"
-          ]
-        },
-        {
-          "t": "Stimulus",
-          "i": "📣",
-          "s": "The main stimulus for secretion is increased plasma calcium ion concentration.",
-          "m": [
-            "Plasma Ca++ ↑"
-          ]
-        },
         {
           "t": "On Osteoclasts",
           "i": "🛑",
@@ -1003,15 +555,6 @@
           ]
         },
         {
-          "t": "On Osteoblasts",
-          "i": "🧱",
-          "s": "It increases osteoblastic activity, which enhances calcium deposition in bone.",
-          "m": [
-            "Osteoblastic activity ↑",
-            "Ca deposition in bone ↑"
-          ]
-        },
-        {
           "t": "Minor Effects",
           "i": "🔹",
           "s": "Calcitonin also has minor effects on the intestines and renal tubules, all aimed at decreasing extracellular calcium.",
@@ -1019,14 +562,6 @@
             "Intestine",
             "Renal tubules",
             "Extracellular Ca ↓"
-          ]
-        },
-        {
-          "t": "Net Effect",
-          "i": "⚖️",
-          "s": "The hormone tends to decrease the calcium ion concentration in the blood.",
-          "m": [
-            "Plasma Ca++ ↓"
           ]
         }
       ]
@@ -1056,16 +591,6 @@
       ],
       "k": [
         {
-          "t": "What It Is",
-          "i": "🧬",
-          "s": "Vitamin D3, cholecalciferol, is a steroid compound that behaves as a hormone and helps regulate plasma calcium.",
-          "m": [
-            "Steroid compound",
-            "Behaves as a hormone",
-            "Regulates plasma calcium"
-          ]
-        },
-        {
           "t": "Sources",
           "i": "🐟",
           "s": "It is produced by animal sources, and endogenous production also takes place in the skin.",
@@ -1077,91 +602,6 @@
               "m": [
                 "Dietary animal origin"
               ]
-            },
-            {
-              "t": "Skin Production",
-              "i": "🌞",
-              "s": "Endogenous production takes place in the skin.",
-              "m": [
-                "Endogenous synthesis"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Skin Synthesis",
-          "i": "🌞",
-          "s": "Ultraviolet rays act on a cholesterol derivative that is normally present in the skin.",
-          "k": [
-            {
-              "t": "UV Rays",
-              "i": "🔆",
-              "s": "The reaction is driven by ultraviolet rays.",
-              "m": [
-                "Ultraviolet light"
-              ]
-            },
-            {
-              "t": "7-Dehydrocholesterol",
-              "i": "🧪",
-              "s": "The substrate is 7-dehydrocholesterol, normally present in the skin.",
-              "m": [
-                "Skin substrate"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Inactive As Made",
-          "i": "🔒",
-          "s": "It is not itself biologically active; it must undergo hydroxylation reactions to form the active hormones.",
-          "m": [
-            "Requires hydroxylation"
-          ]
-        },
-        {
-          "t": "Two Hydroxylations",
-          "i": "⚗️",
-          "s": "One hydroxyl is added in the liver and a further one in the kidney.",
-          "k": [
-            {
-              "t": "Liver",
-              "i": "🫀",
-              "s": "The first hydroxylation takes place in the liver, giving 25-hydroxycholecalciferol.",
-              "m": [
-                "25-hydroxycholecalciferol"
-              ]
-            },
-            {
-              "t": "Kidney",
-              "i": "🫘",
-              "s": "A further hydroxyl group is added in the kidney to give 1,25-dihydroxycholecalciferol.",
-              "m": [
-                "1,25-dihydroxycholecalciferol"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Target Shifts",
-          "i": "🎯",
-          "s": "The physiological role depends on calcium supply and calcium balance.",
-          "k": [
-            {
-              "t": "Normal Balance",
-              "i": "✅",
-              "s": "When the calcium balance is normal the major target is the intestine.",
-              "m": [
-                "Intestine dominant"
-              ]
-            },
-            {
-              "t": "Hypocalcemia",
-              "i": "⚠️",
-              "s": "During hypocalcemic states the bone effects become dominant.",
-              "m": [
-                "Bone effects dominant"
-              ]
             }
           ]
         },
@@ -1171,27 +611,11 @@
           "s": "Its main action is to stimulate calcium absorption by a direct effect on the intestinal mucosa.",
           "k": [
             {
-              "t": "Mucosal Effect",
-              "i": "🧱",
-              "s": "The effect is direct on the intestinal mucosa.",
-              "m": [
-                "Direct action"
-              ]
-            },
-            {
               "t": "Calcium-Binding Protein",
               "i": "🔗",
               "s": "It increases the rate of synthesis of the calcium-binding proteins.",
               "m": [
                 "CaBP synthesis ↑"
-              ]
-            },
-            {
-              "t": "Phosphate",
-              "i": "🧪",
-              "s": "Phosphate absorption is also enhanced.",
-              "m": [
-                "PO4 absorption ↑"
               ]
             }
           ]
@@ -1222,33 +646,7 @@
         {
           "t": "Kidney",
           "i": "🫘",
-          "s": "It increases calcium and phosphate reabsorption by the renal tubules and decreases their excretion, but this is a weak effect of little importance in regulating extracellular fluid.",
-          "k": [
-            {
-              "t": "Reabsorption Up",
-              "i": "🔒",
-              "s": "Calcium and phosphate reabsorption by the renal tubules increases.",
-              "m": [
-                "Ca & PO4 reabsorption ↑"
-              ]
-            },
-            {
-              "t": "Excretion Down",
-              "i": "⬇️",
-              "s": "Renal excretion of both falls.",
-              "m": [
-                "Excretion ↓"
-              ]
-            },
-            {
-              "t": "Weak Effect",
-              "i": "🔹",
-              "s": "The effect is weak and not of major importance for extracellular fluid concentration.",
-              "m": [
-                "Minor role"
-              ]
-            }
-          ]
+          "s": "It increases calcium and phosphate reabsorption by the renal tubules and decreases their excretion, but this is a weak effect of little importance in regulating extracellular fluid."
         },
         {
           "t": "Immune & Anti-Tumour",

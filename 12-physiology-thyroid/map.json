@@ -53,40 +53,13 @@
         {
           "t": "The C Cells",
           "i": "🫧",
-          "s": "Parafollicular cells sit between the follicles and are a separate endocrine population.",
-          "k": [
-            {
-              "t": "Position",
-              "i": "📍",
-              "s": "They lie between the follicles of the gland.",
-              "m": [
-                "Between follicles"
-              ]
-            },
-            {
-              "t": "Calcitonin",
-              "i": "🦴",
-              "s": "Their product is calcitonin, the calcium-lowering hormone.",
-              "m": [
-                "Secrete calcitonin",
-                "Discussed with calcium homeostasis"
-              ]
-            }
-          ]
+          "s": "Parafollicular cells sit between the follicles and are a separate endocrine population."
         },
         {
           "t": "Energy Homeostasis",
           "i": "🌡️",
           "s": "The hormones regulate how much energy the body spends at rest.",
           "k": [
-            {
-              "t": "Basal Metabolic Rate",
-              "i": "📊",
-              "s": "They regulate the basal metabolic rate, the resting energy expenditure.",
-              "m": [
-                "Regulate BMR"
-              ]
-            },
             {
               "t": "Metabolic Activity",
               "i": "🔥",
@@ -126,42 +99,6 @@
         "Bone growth is promoted more than soft tissue growth, which is why the cretin's proportions are distorted."
       ],
       "k": [
-        {
-          "t": "Growth & Bone",
-          "i": "🦴",
-          "s": "They are essential for normal growth and for the skeleton in particular.",
-          "m": [
-            "Essential for normal growth",
-            "Promote bone growth and skeletal development"
-          ],
-          "k": [
-            {
-              "t": "Bone Over Soft Tissue",
-              "i": "📐",
-              "s": "Bone growth is promoted more than soft tissue growth.",
-              "m": [
-                "Bone > soft tissue"
-              ]
-            },
-            {
-              "t": "Skeletal Development",
-              "i": "🦴",
-              "s": "Skeletal development depends on the hormone.",
-              "m": [
-                "Skeletal development"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Growth Hormone",
-          "i": "📈",
-          "s": "Normal synthesis and secretion of growth hormone require thyroid hormone.",
-          "m": [
-            "Required for GH synthesis",
-            "Required for GH secretion"
-          ]
-        },
         {
           "t": "Nervous System",
           "i": "🧠",
@@ -204,14 +141,6 @@
               ]
             }
           ]
-        },
-        {
-          "t": "Sexual Functions",
-          "i": "⚧",
-          "s": "They are essential for normal sexual functions, though the lecture gives no further detail.",
-          "m": [
-            "Essential for normal sexual function"
-          ]
         }
       ]
     },
@@ -237,30 +166,6 @@
           "i": "💓",
           "s": "Every cardiac property is increased, and the vascular response splits the two blood pressures in opposite directions.",
           "k": [
-            {
-              "t": "Heart Rate",
-              "i": "💓",
-              "s": "Heart rate is increased.",
-              "m": [
-                "Tachycardia"
-              ]
-            },
-            {
-              "t": "Contraction Strength",
-              "i": "💪",
-              "s": "The strength of myocardial contraction is increased.",
-              "m": [
-                "Contractility ↑"
-              ]
-            },
-            {
-              "t": "Cardiac Output",
-              "i": "🩸",
-              "s": "Cardiac output rises with the rate and the contractility.",
-              "m": [
-                "CO ↑"
-              ]
-            },
             {
               "t": "Why So Forceful",
               "i": "🔥",
@@ -301,25 +206,6 @@
                 "Erythropoietin ↑"
               ]
             }
-          ]
-        },
-        {
-          "t": "Respiration",
-          "i": "🫁",
-          "s": "They increase both the rate and the depth of respiration.",
-          "m": [
-            "Rate ↑",
-            "Depth ↑"
-          ]
-        },
-        {
-          "t": "Gastrointestinal Tract",
-          "i": "🍽️",
-          "s": "Appetite, motility and digestive secretion all increase.",
-          "m": [
-            "Appetite & food intake ↑",
-            "Motility ↑",
-            "Digestive juice secretion ↑"
           ]
         },
         {
@@ -377,14 +263,6 @@
           "s": "Absorption, cellular uptake and hepatic glucose release all increase, so blood glucose tends to rise.",
           "k": [
             {
-              "t": "Absorption",
-              "i": "⬆️",
-              "s": "The rate of carbohydrate absorption from the gastrointestinal tract is increased.",
-              "m": [
-                "GIT absorption ↑"
-              ]
-            },
-            {
               "t": "Cellular Uptake",
               "i": "🚪",
               "s": "They stimulate rapid uptake and utilization of glucose by the cells.",
@@ -410,15 +288,6 @@
                 "Blood glucose ↑"
               ]
             }
-          ]
-        },
-        {
-          "t": "Protein",
-          "i": "🥩",
-          "s": "The effect reverses with dose: anabolic at physiological levels, catabolic in excess.",
-          "m": [
-            "Physiological: anabolic",
-            "Excess: catabolic"
           ]
         },
         {
@@ -475,23 +344,6 @@
           "s": "They are needed for hepatic conversion of carotene to vitamin A, and they raise the vitamin requirement by increasing enzyme quantities.",
           "k": [
             {
-              "t": "Carotene to Vitamin A",
-              "i": "🥕",
-              "s": "Hepatic conversion of carotene into vitamin A requires thyroid hormone.",
-              "m": [
-                "Hepatic conversion"
-              ]
-            },
-            {
-              "t": "Vitamin Need",
-              "i": "📈",
-              "s": "More enzymes means more vitamin cofactors are needed.",
-              "m": [
-                "Enzyme quantities ↑",
-                "Vitamin requirement ↑"
-              ]
-            },
-            {
               "t": "Deficiency Risk",
               "i": "⚠️",
               "s": "Vitamin deficiency can therefore appear when excess hormone is secreted.",
@@ -530,14 +382,6 @@
           "s": "Thyrotropin comes from the anterior pituitary and is the direct trophic driver of the gland.",
           "k": [
             {
-              "t": "Source",
-              "i": "🧠",
-              "s": "Released from the anterior pituitary.",
-              "m": [
-                "Anterior pituitary"
-              ]
-            },
-            {
               "t": "Gland Growth",
               "i": "🌱",
               "s": "TSH is essential for growth of the thyroid gland.",
@@ -557,124 +401,14 @@
           ]
         },
         {
-          "t": "TRH",
-          "i": "🧠",
-          "s": "Thyrotropin releasing hormone from the hypothalamus controls TSH.",
-          "k": [
-            {
-              "t": "Source",
-              "i": "📍",
-              "s": "TRH comes from the hypothalamus.",
-              "m": [
-                "Hypothalamus"
-              ]
-            },
-            {
-              "t": "Cold Stimulus",
-              "i": "❄️",
-              "s": "TRH secretion is increased especially by cold.",
-              "m": [
-                "Cold → TRH ↑"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Negative Feedback",
-          "i": "🔄",
-          "s": "The axis is closed by thyroid hormone acting back on TSH release.",
-          "k": [
-            {
-              "t": "Hormone High",
-              "i": "⬆️",
-              "s": "Increased plasma thyroid hormone decreases TSH secretion.",
-              "m": [
-                "TH ↑ → TSH ↓"
-              ]
-            },
-            {
-              "t": "Hormone Low",
-              "i": "⬇️",
-              "s": "A drop in plasma thyroid hormone stimulates TSH secretion.",
-              "m": [
-                "TH ↓ → TSH ↑"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Cold",
-          "i": "❄️",
-          "s": "Cold is one of the best-known stimuli for the whole axis.",
-          "m": [
-            "TRH ↑",
-            "TSH ↑"
-          ]
-        },
-        {
           "t": "Fasting & Leptin",
           "i": "🍽️",
-          "s": "Prolonged fasting lowers plasma leptin, and the fall in leptin inhibits TRH, so TSH and thyroid hormone drop and metabolic rate falls to conserve energy.",
-          "k": [
-            {
-              "t": "Leptin Falls",
-              "i": "📉",
-              "s": "Prolonged fasting reduces plasma leptin levels.",
-              "m": [
-                "Prolonged fasting",
-                "Leptin ↓"
-              ]
-            },
-            {
-              "t": "TRH Inhibited",
-              "i": "🚫",
-              "s": "The fall in leptin inhibits TRH.",
-              "m": [
-                "Leptin ↓ → TRH ↓"
-              ]
-            },
-            {
-              "t": "Energy Saved",
-              "i": "🔋",
-              "s": "TSH and thyroid hormones fall, lowering metabolic rate and conserving energy when food is scarce.",
-              "m": [
-                "TSH ↓",
-                "TH ↓",
-                "Metabolic rate ↓"
-              ]
-            }
-          ]
+          "s": "Prolonged fasting lowers plasma leptin, and the fall in leptin inhibits TRH, so TSH and thyroid hormone drop and metabolic rate falls to conserve energy."
         },
         {
           "t": "Excitement & Anxiety",
           "i": "😰",
-          "s": "Strong sympathetic states suppress TSH, because the heat they generate feeds back on the heat control centre.",
-          "k": [
-            {
-              "t": "Sympathetic Surge",
-              "i": "⚡",
-              "s": "Excitement and anxiety greatly stimulate the sympathetic nervous system.",
-              "m": [
-                "Sympathetic stimulation"
-              ]
-            },
-            {
-              "t": "TSH Falls",
-              "i": "📉",
-              "s": "TSH secretion decreases in these states.",
-              "m": [
-                "TSH ↓"
-              ]
-            },
-            {
-              "t": "Heat Feedback",
-              "i": "🌡️",
-              "s": "The increased metabolic rate and body heat exert an inverse effect on the heat control centre.",
-              "m": [
-                "Heat ↑ → inverse effect"
-              ]
-            }
-          ]
+          "s": "Strong sympathetic states suppress TSH, because the heat they generate feeds back on the heat control centre."
         }
       ]
     },
@@ -703,42 +437,10 @@
       ],
       "k": [
         {
-          "t": "Iodine Deficiency",
-          "i": "🚫",
-          "s": "Below a threshold intake the gland simply cannot make enough hormone.",
-          "k": [
-            {
-              "t": "Threshold",
-              "i": "📏",
-              "s": "Synthesis and secretion decline when dietary iodine falls below 10 µg/day.",
-              "m": [
-                "< 10 µg/day",
-                "Synthesis & secretion ↓"
-              ]
-            }
-          ]
-        },
-        {
           "t": "Wolff–Chaikoff Effect",
           "i": "🧪",
           "s": "A high plasma iodide load temporarily switches the gland off.",
           "k": [
-            {
-              "t": "The Effect",
-              "i": "⬇️",
-              "s": "High plasma iodide decreases the activity of the thyroid gland.",
-              "m": [
-                "Iodide load → gland activity ↓"
-              ]
-            },
-            {
-              "t": "Duration",
-              "i": "⏳",
-              "s": "The suppression lasts only a few weeks, then the gland escapes.",
-              "m": [
-                "A few weeks only"
-              ]
-            },
             {
               "t": "In Thyrotoxicosis",
               "i": "🔥",
@@ -746,16 +448,6 @@
               "m": [
                 "Greater",
                 "More prolonged"
-              ]
-            },
-            {
-              "t": "Pre-Operative Use",
-              "i": "🔪",
-              "s": "Iodides are given for 2–3 weeks before surgery to reduce the size and vascularity of the gland.",
-              "m": [
-                "2–3 weeks pre-op",
-                "Size ↓",
-                "Vascularity ↓"
               ]
             }
           ]
@@ -765,32 +457,6 @@
           "i": "🧨",
           "s": "Drugs and food goitrogens inhibit thyroid function, and the resulting TSH rise produces the goitre.",
           "k": [
-            {
-              "t": "Definition",
-              "i": "📖",
-              "s": "They are drugs, or naturally occurring goitrogens in some foods, that inhibit thyroid function.",
-              "m": [
-                "Drugs",
-                "Food goitrogens"
-              ]
-            },
-            {
-              "t": "Goitre Mechanism",
-              "i": "🔁",
-              "s": "Inhibition lowers hormone, TSH rises, and TSH causes overgrowth of the gland.",
-              "m": [
-                "TSH ↑",
-                "Gland overgrowth = goitre"
-              ]
-            },
-            {
-              "t": "Antithyroid Drugs",
-              "i": "💊",
-              "s": "One of the two classes of antithyroid substance.",
-              "m": [
-                "Drug class"
-              ]
-            },
             {
               "t": "Naturally Occurring Goitrogens",
               "i": "🥬",
@@ -894,66 +560,17 @@
             {
               "t": "Delayed Physical Growth",
               "i": "📏",
-              "s": "Skeletal growth is inhibited more than soft tissue growth, so the child ends up obese and short.",
-              "k": [
-                {
-                  "t": "Disproportion",
-                  "i": "📐",
-                  "s": "Skeletal growth in a cretin is characteristically more inhibited than soft tissue growth.",
-                  "m": [
-                    "Bone < soft tissue growth"
-                  ]
-                },
-                {
-                  "t": "Dwarf Appearance",
-                  "i": "🧍",
-                  "s": "The disproportionate growth enlarges soft tissues excessively, giving an obese and short appearance.",
-                  "m": [
-                    "Obese",
-                    "Short (dwarf)"
-                  ]
-                }
-              ]
+              "s": "Skeletal growth is inhibited more than soft tissue growth, so the child ends up obese and short."
             },
             {
               "t": "Mental Retardation",
               "i": "🧠",
-              "s": "The cretin is an idiot, with speech defects and loss of sphincter control.",
-              "k": [
-                {
-                  "t": "Speech Defects",
-                  "i": "🗣️",
-                  "s": "Speech is defective.",
-                  "m": [
-                    "Impaired speech"
-                  ]
-                },
-                {
-                  "t": "Incontinence",
-                  "i": "🚽",
-                  "s": "Urine and feces incontinence occur.",
-                  "m": [
-                    "Urinary incontinence",
-                    "Fecal incontinence"
-                  ]
-                }
-              ]
+              "s": "The cretin is an idiot, with speech defects and loss of sphincter control."
             },
             {
               "t": "Delayed Sexual Growth",
               "i": "⚧",
-              "s": "Sexual maturation may be completely arrested and puberty delayed.",
-              "k": [
-                {
-                  "t": "Puberty Delayed",
-                  "i": "⏳",
-                  "s": "Maturation can be arrested outright, and puberty is delayed.",
-                  "m": [
-                    "Maturation arrested",
-                    "Puberty delayed"
-                  ]
-                }
-              ]
+              "s": "Sexual maturation may be completely arrested and puberty delayed."
             },
             {
               "t": "General Features",
@@ -979,45 +596,11 @@
               ]
             },
             {
-              "t": "Low Metabolic Rate",
-              "i": "📉",
-              "s": "The metabolic rate is low, and cholesterol is elevated.",
-              "m": [
-                "Low metabolic rate",
-                "Cholesterol ↑"
-              ]
-            },
-            {
               "t": "Constipation",
               "i": "🚻",
               "s": "Decreased intestinal movement produces constipation.",
               "m": [
                 "Intestinal movement ↓"
-              ]
-            },
-            {
-              "t": "Treatment Timing",
-              "i": "⏰",
-              "s": "Physical growth comes back at any age with iodine or thyroxine, but the brain does not.",
-              "k": [
-                {
-                  "t": "Physical Growth",
-                  "i": "✅",
-                  "s": "Treatment at any time with adequate iodine or thyroxine usually returns physical growth to normal.",
-                  "m": [
-                    "Iodine or thyroxine",
-                    "Physical growth normal"
-                  ]
-                },
-                {
-                  "t": "Mental Growth",
-                  "i": "❌",
-                  "s": "Unless treated within a few weeks after birth, mental growth remains permanently retarded.",
-                  "m": [
-                    "Treated within weeks of birth",
-                    "Otherwise permanent"
-                  ]
-                }
               ]
             }
           ]
@@ -1280,43 +863,7 @@
             {
               "t": "Graves' Disease",
               "i": "🛡️",
-              "s": "An autoimmune disease in which abnormal antibodies stimulate the gland.",
-              "k": [
-                {
-                  "t": "TSI",
-                  "i": "🧬",
-                  "s": "Thyroid stimulating immunoglobulin produces the same action as TSH.",
-                  "m": [
-                    "Mimics TSH action"
-                  ]
-                },
-                {
-                  "t": "Prolonged Effect",
-                  "i": "⏳",
-                  "s": "TSI has a prolonged stimulating effect on the gland.",
-                  "m": [
-                    "Long-lasting stimulation"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Thyroid Tumour",
-              "i": "🧫",
-              "s": "A tumour in the gland gives high T3 and T4 with low TSH.",
-              "m": [
-                "T3/T4 ↑",
-                "TSH ↓"
-              ]
-            },
-            {
-              "t": "Pituitary Tumour",
-              "i": "🧠",
-              "s": "A TSH-secreting pituitary tumour is the secondary cause, giving high TSH with high T3 and T4.",
-              "m": [
-                "TSH ↑",
-                "T3/T4 ↑"
-              ]
+              "s": "An autoimmune disease in which abnormal antibodies stimulate the gland."
             }
           ]
         },
@@ -1429,18 +976,6 @@
             "Edematous swelling of retro-orbital tissues",
             "Degenerative change in extraocular muscles",
             "Immunoglobulins react with eye muscles"
-          ],
-          "k": [
-            {
-              "t": "Eye Damage",
-              "i": "⚠️",
-              "s": "The lids do not close completely in blinking or sleep, so the epithelium dries, is irritated and infected, and the cornea ulcerates.",
-              "m": [
-                "Lids do not close",
-                "Dry irritated epithelium",
-                "Corneal ulceration"
-              ]
-            }
           ]
         },
         {
