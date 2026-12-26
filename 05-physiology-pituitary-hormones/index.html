@@ -125,8 +125,9 @@ html[data-theme="dark"] .seg button[aria-pressed="true"]{background:#1d2942;box-
 .node .ttl{
   font-size:12.4px;font-weight:580;letter-spacing:-.008em;line-height:1.22;color:var(--txt);
   flex:1 1 auto;min-width:0;overflow:hidden;white-space:normal;
-  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;
 }
+.node.tight .ttl{font-size:11.2px;letter-spacing:-.012em}
 .node .cnt{
   flex:none;font-size:10px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.01em;
   color:var(--bc);background:color-mix(in srgb,var(--bc) 13%,transparent);
@@ -350,9 +351,10 @@ body.ol-mode #hud,body.ol-mode #legend{display:none}
   .hdr-sep{display:none}
   #hud{right:9px;bottom:calc(70px + env(safe-area-inset-bottom))}
   .hud-group button{width:34px;height:33px}
-  #legend{display:flex;flex-direction:row;left:0;right:0;top:60px;bottom:auto;max-width:none;overflow-x:auto;overflow-y:hidden;padding:6px 10px 6px;gap:6px;scrollbar-width:none;-webkit-overflow-scrolling:touch;background:linear-gradient(to bottom,var(--bg),transparent)}
+  #legend{display:flex;flex-direction:row;flex-wrap:wrap;left:0;right:0;top:58px;bottom:auto;max-width:none;overflow:visible;padding:6px 8px 4px;gap:5px;background:linear-gradient(to bottom,var(--bg) 72%,transparent)}
   #legend::-webkit-scrollbar{display:none}
-  .legend-item{flex:none}
+  .legend-item{flex:none;font-size:10px;padding:2px 7px 2px 5px}
+  .legend-dot{width:6px;height:6px}
   #banner{gap:7px;padding:5px 5px 5px 6px}
   #banner .b-txt{font-size:10px;max-width:44vw}
   #banner a{font-size:10px;padding:5px 9px}
@@ -646,7 +648,23 @@ function place(n, depth, top, dir){
   for (var i=0;i<kids.length;i++){ place(kids[i], depth+1, cursor, dir); cursor += kids[i].__sh + SIB_GAP; }
 }
 
+function isMobileOverview(){
+  if (window.innerWidth > 640) return false;
+  if (!root.children.length) return false;
+  return root.children.every(function(b){ return !b.children.length || b.__collapsed; });
+}
 function computeLayout(){
+  if (isMobileOverview()){
+    var sz0 = sizeFor(0), sz1 = sizeFor(1);
+    root.__x = 0; root.__y = 0; root.__w = sz0.w; root.__h = sz0.h; root.__sh = sz0.h;
+    var y = sz0.h/2 + 54;
+    root.children.forEach(function(b){
+      b.__x = 16; b.__y = y + sz1.h/2; b.__w = sz1.w; b.__h = sz1.h; b.__sh = sz1.h;
+      y += sz1.h + 20;
+    });
+    computeBBox();
+    return;
+  }
   var right = [], left = [];
   root.children.forEach(function(b,i){ (i % 2 === 0 ? right : left).push(b); });
   var R = right.reduce(function(a,b){ return a + measure(b); }, 0) + BR_GAP*Math.max(0,right.length-1);
@@ -715,6 +733,22 @@ function render(animate){
 
 function drawEdges(vis){
   var parts = [];
+  if (isMobileOverview()){
+    var spineX = -root.__w/2 - 8;
+    var y0 = root.__y + root.__h/2 - 6;
+    var prev = y0;
+    root.children.forEach(function(b){
+      var col = branchColor(b.__branch);
+      var cy = b.__y;
+      parts.push('<path d="M '+spineX+' '+prev+' L '+spineX+' '+cy+'" stroke="'+col+'" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.55"/>');
+      parts.push('<path d="M '+spineX+' '+cy+' L '+(b.__x - b.__w/2)+' '+cy+'" stroke="'+col+'" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.55"/>');
+      prev = cy;
+    });
+    edgesEl.innerHTML = parts.join('');
+    edgesEl.setAttribute('width', (bbox.maxX-bbox.minX+200));
+    edgesEl.setAttribute('height', (bbox.maxY-bbox.minY+200));
+    return;
+  }
   vis.forEach(function(n){
     var kids = visibleChildren(n);
     if (!kids.length) return;
@@ -747,6 +781,9 @@ function fitScale(pad){
   return Math.min((r.width-(pad||70))/bw, (r.height-(pad||70))/bh);
 }
 function fitView(animate){
+  root.children.forEach(function(b){ if (b.children.length) b.__collapsed = true; });
+  computeLayout();
+  render(true);
   var r = vpRect();
   var b = bboxOf(function(n){ return n.__depth <= 1; });
   var bw = Math.max(1, b.maxX-b.minX), bh = Math.max(1, b.maxY-b.minY);
@@ -834,6 +871,7 @@ function startInteracting(){ document.body.classList.add('clean'); if (interactT
 function endInteracting(){ if (interactTimer) clearTimeout(interactTimer); interactTimer = setTimeout(function(){ document.body.classList.remove('clean'); }, 850); }
 var vp = $('#viewport');
 vp.addEventListener('pointerdown', function(e){
+  if (e.target && e.target.closest && e.target.closest('#legend, #hud')) return;
   if (animId) { cancelAnimationFrame(animId); animId = null; }
   startInteracting();
   pointers[e.pointerId] = {x:e.clientX, y:e.clientY};
@@ -943,12 +981,15 @@ BRANCHES.forEach(function(b){
 });
 var focusedBranch = null;
 function focusBranch(i, el){
-  if (focusedBranch === i){ focusedBranch = null; clearDim(); $('.legend-item').forEach(function(x){x.classList.remove('off')}); fitView(true); return; }
+  if (focusedBranch === i){ focusedBranch = null; clearDim(); $$('.legend-item').forEach(function(x){x.classList.remove('off')}); fitView(true); return; }
   focusedBranch = i;
-  $('.legend-item').forEach(function(x){ x.classList.toggle('off', Number(x.dataset.idx) !== i); });
+  $$('.legend-item').forEach(function(x){ x.classList.toggle('off', Number(x.dataset.idx) !== i); });
   dimExcept(function(n){ return n.__branch === i; });
   var b = BRANCHES[i];
-  if (b) goToBox(bboxOf(function(n){ return n.__branch === i; }), 70, 0.55, 1.0);
+  if (b){
+    if (b.node.__collapsed){ b.node.__collapsed = false; computeLayout(); render(true); }
+    goToBox(bboxOf(function(n){ return n.__branch === i; }), 70, 0.5, 1.0);
+  }
 }
 
 /* ── search ── */
@@ -1243,10 +1284,27 @@ function collapseToOverview(){
   render(false);
 }
 function applyInitialView(){
-  var s = workingScale(), r = vpRect();
-  view.s = s;
-  view.x = r.width / 2 - root.__x * s;
-  view.y = r.height / 2 - root.__y * s - 6;
+  var r = vpRect();
+  if (isMobileOverview()){
+    var b = bboxOf(function(){ return true; });
+    var bw = Math.max(1, b.maxX-b.minX), bh = Math.max(1, b.maxY-b.minY);
+    var legEl = document.getElementById('legend');
+    var legH = legEl ? legEl.getBoundingClientRect().height : 0;
+    var top = Math.max(70, 58 + legH + 16);
+    var bottom = 142;
+    var avail = Math.max(200, r.height - top - bottom);
+    var s = Math.min((r.width-26)/bw, avail/bh, 1.05);
+    s = Math.max(0.6, s);
+    view.s = s;
+    view.x = r.width/2 - b.cx*s;
+    view.y = top + avail/2 - b.cy*s;
+    applyView();
+    return;
+  }
+  var s2 = workingScale();
+  view.s = s2;
+  view.x = r.width / 2 - root.__x * s2;
+  view.y = r.height / 2 - root.__y * s2 - 6;
   applyView();
 }
 collapseToOverview();
