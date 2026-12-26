@@ -27,10 +27,13 @@ no CDN, no external request when a student opens it.
 
 - One lecture per map.
 - 6 to 8 top-level branches.
-- Depth to 4 levels.
-- Every node is a distinct, testable fact. A child that only restates its parent is deleted, not merged.
-- A full lecture carries about 148+ nodes. Never pad to reach a number: if a branch cannot carry its
-  weight, the content is thin and needs another pass over the lecture, not filler.
+- Every card carries a fact of its own: a mechanism step, a value, a distinction, a clinical point.
+- A card that only holds a word or two, or that restates the card above it, is merged into that card
+  instead of standing on its own.
+- A group of siblings that each hold a single short fact becomes one card holding all of them.
+- Depth follows the content. Some maps run three levels and some four; a level is never added to reach a
+  shape, and a thin card is never kept to fill one.
+- A merge never drops a fact: everything a merged card said moves into the card that absorbs it.
 - Card labels stay short enough to read at 390 px. The generator warns above 46 characters.
 - Every fact must be traceable to the lecture. Nothing invented, nothing from general knowledge that the
   lecture did not say.

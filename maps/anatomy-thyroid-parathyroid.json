@@ -1243,12 +1243,13 @@
               ],
               "k": [
                 {
-                  "t": "Congenital Hypothyroidism",
-                  "i": "🚫",
+                  "t": "Neonatal Hypocalcemic Tetany",
+                  "i": "⚡",
                   "cat": "Anatomy",
-                  "s": "Failure of the primordium leaves no gland, so congenital hypothyroidism follows.",
+                  "s": "With no parathyroid tissue the newborn cannot defend its calcium, so it presents with hypocalcaemia and tetany rather than with thyroid failure.",
                   "m": [
-                    "No gland"
+                    "Neonatal hypocalcaemia",
+                    "Tetany"
                   ]
                 }
               ]

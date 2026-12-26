@@ -76,7 +76,10 @@ const branches = (spec.branches || []).map((b, i) => {
   return r.node;
 });
 
-if (nodeCount < 100) notes.push(`only ${nodeCount} nodes — a full lecture should carry ~148`);
+/* no node-count target: a map carries the facts the lecture has, at the depth they need (STANDARD.md).
+   What is worth a note is a structural hole: a branch with no children at all. */
+if (branches.some((b) => !(b.children || []).length))
+  notes.push('a top-level branch has no children: ' + branches.filter((b) => !(b.children || []).length).map((b) => b.title).join(', '));
 if (problems.length) {
   console.error('Content check failed:\n  - ' + problems.join('\n  - '));
   process.exit(2);
