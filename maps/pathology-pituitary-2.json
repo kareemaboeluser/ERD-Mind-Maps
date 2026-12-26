@@ -75,34 +75,15 @@
      ],
      "k": [
       {
-       "t": "V2 Receptor Site",
-       "i": "🎯",
-       "cat": "Physiology",
-       "s": "ADH binds V2 receptors on the basolateral membrane of collecting duct cells.",
+       "t": "Mechanism Steps",
+       "s": "How ADH makes the duct leak water.",
        "m": [
-        "Basolateral V2",
-        "Principal cells"
-       ]
-      },
-      {
-       "t": "Aquaporin Insertion",
-       "i": "🚪",
+        "V2 receptors sit on the basolateral side of principal cells",
+        "Aquaporin-2 channels are inserted into the luminal membrane",
+        "Water then follows the medullary osmotic gradient"
+       ],
        "cat": "Physiology",
-       "s": "Receptor binding inserts aquaporin-2 water channels into the luminal membrane.",
-       "m": [
-        "Aquaporin-2",
-        "Luminal membrane"
-       ]
-      },
-      {
-       "t": "Osmotic Drive",
-       "i": "💧",
-       "cat": "Physiology",
-       "s": "Water then moves down the medullary osmotic gradient into the interstitium and blood.",
-       "m": [
-        "Medullary gradient",
-        "Water follows solute"
-       ]
+       "i": "🎯"
       }
      ]
     },
@@ -115,28 +96,7 @@
       "Concentrated urine",
       "Water retained"
      ],
-     "k": [
-      {
-       "t": "Concentrated Urine",
-       "i": "🌫️",
-       "cat": "Physiology",
-       "s": "Reabsorbed water leaves a small volume of concentrated urine.",
-       "m": [
-        "Small volume",
-        "High osmolality"
-       ]
-      },
-      {
-       "t": "Plasma Volume",
-       "i": "🩸",
-       "cat": "Physiology",
-       "s": "Conserved water holds plasma volume and osmolality within narrow limits.",
-       "m": [
-        "Volume preserved",
-        "Osmolarity steady"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Two Extremes",
@@ -147,28 +107,7 @@
       "Deficit",
       "Excess"
      ],
-     "k": [
-      {
-       "t": "Too Little ADH",
-       "i": "⬇️",
-       "cat": "Physiology",
-       "s": "Deficiency gives diabetes insipidus: dilute polyuria and hypernatraemia.",
-       "m": [
-        "DI",
-        "Water lost"
-       ]
-      },
-      {
-       "t": "Too Much ADH",
-       "i": "⬆️",
-       "cat": "Physiology",
-       "s": "Excess gives SIADH: concentrated oliguria and dilutional hyponatraemia.",
-       "m": [
-        "SIADH",
-        "Water retained"
-       ]
-      }
-     ]
+     "k": []
     }
    ]
   },
@@ -218,40 +157,10 @@
        "s": "The gland fails to release enough ADH rather than the kidney failing to respond.",
        "m": [
         "Central defect",
-        "Low ADH"
+        "Low ADH",
+        "Lobe destruction or stalk interruption both cause it"
        ],
-       "k": [
-        {
-         "t": "Pituitary vs Stalk",
-         "i": "🔗",
-         "cat": "Pathology",
-         "s": "The lesion may destroy the posterior lobe or interrupt the stalk that carries ADH down.",
-         "m": [
-          "Lobe destruction",
-          "Stalk interruption"
-         ]
-        },
-        {
-         "t": "Normal Kidney",
-         "i": "✅",
-         "cat": "Pathology",
-         "s": "The kidney itself responds normally — the defect is supply, not response.",
-         "m": [
-          "Responsive tubules",
-          "Hormone missing"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Posterior Pituitary Origin",
-       "i": "🧠",
-       "cat": "Pathology",
-       "s": "The syndrome is defined by where the failure sits, not by the urine output.",
-       "m": [
-        "Neurohypophyseal",
-        "Not renal"
-       ]
+       "k": []
       }
      ]
     },
@@ -260,14 +169,7 @@
      "i": "🧨",
      "cat": "Pathology",
      "s": "Idiopathic in 50%; the rest from destruction of the posterior pituitary by surgery, radiation, head injury, primary tumours such as craniopharyngioma, metastatic tumours such as breast cancer, granulomatous disease such as sarcoidosis, or infection such as tuberculosis.",
-     "m": [
-      "Idiopathic 50%",
-      "Surgery and radiation",
-      "Head injury",
-      "Primary tumour: craniopharyngioma",
-      "Metastasis: breast cancer",
-      "Sarcoidosis and tuberculosis"
-     ],
+     "m": [],
      "c": [
       "Two named tumours: craniopharyngioma primary, breast cancer metastatic."
      ],
@@ -280,84 +182,18 @@
      "hy": true,
      "k": [
       {
-       "t": "Idiopathic",
-       "i": "❓",
-       "cat": "Pathology",
-       "s": "Half of all cases have no identifiable cause.",
+       "t": "Cause List",
+       "s": "Why the ADH stops.",
        "m": [
-        "50% of cases",
-        "No lesion found"
-       ]
-      },
-      {
-       "t": "Surgical and Radiation",
-       "i": "⚕️",
+        "Idiopathic in 50% of cases, no lesion found",
+        "Surgery and radiation destroy the gland directly",
+        "Head injury damages the stalk",
+        "Primary tumour such as craniopharyngioma",
+        "Metastasis, breast cancer classically",
+        "Sarcoidosis and tuberculosis destroy it granulomatously"
+       ],
        "cat": "Pathology",
-       "s": "Ablation of the pituitary by surgery or radiation destroys ADH release.",
-       "m": [
-        "Iatrogenic",
-        "Direct destruction"
-       ]
-      },
-      {
-       "t": "Head Injury",
-       "i": "🤕",
-       "cat": "Pathology",
-       "s": "Trauma to the stalk or gland impairs release.",
-       "m": [
-        "Trauma",
-        "Stalk damage"
-       ]
-      },
-      {
-       "t": "Primary Tumour",
-       "i": "🧨",
-       "cat": "Pathology",
-       "s": "Craniopharyngioma is the primary tumour named in this lecture.",
-       "m": [
-        "Craniopharyngioma",
-        "Sellar mass"
-       ]
-      },
-      {
-       "t": "Metastatic Tumour",
-       "i": "🫁",
-       "cat": "Pathology",
-       "s": "Metastases such as breast cancer can destroy the posterior pituitary.",
-       "m": [
-        "Breast cancer",
-        "Metastatic deposit"
-       ]
-      },
-      {
-       "t": "Granulomatous Disease",
-       "i": "🫁",
-       "cat": "Pathology",
-       "s": "Sarcoidosis infiltrates and destroys the gland.",
-       "m": [
-        "Sarcoidosis",
-        "Granulomas"
-       ]
-      },
-      {
-       "t": "Infection",
-       "i": "🦠",
-       "cat": "Pathology",
-       "s": "Tuberculosis is the infection named in the lecture.",
-       "m": [
-        "Tuberculosis",
-        "Infective destruction"
-       ]
-      },
-      {
-       "t": "Destruction Pattern",
-       "i": "🧨",
-       "cat": "Pathology",
-       "s": "Every acquired cause works by destroying the posterior pituitary or its stalk.",
-       "m": [
-        "Destructive lesion",
-        "Stalk or lobe"
-       ]
+       "i": "❓"
       }
      ]
     },
@@ -366,76 +202,24 @@
      "i": "📋",
      "cat": "Pathology",
      "s": "Polyuria of large volumes of dilute urine with low specific gravity because the kidney cannot reabsorb water, and raised serum sodium and osmolality from excessive renal free water loss, producing dehydration, thirst and polydipsia.",
-     "m": [
-      "Polyuria: large volume, dilute, low specific gravity",
-      "Hypernatraemia from free water loss",
-      "Dehydration",
-      "Thirst and polydipsia"
-     ],
+     "m": [],
      "c": [
       "The sodium goes up because free water is lost, not because salt is added."
      ],
      "hy": true,
      "k": [
       {
-       "t": "Polyuria",
-       "i": "🚰",
-       "cat": "Pathology",
-       "s": "A large volume of dilute urine with low specific gravity is passed.",
+       "t": "Signs",
+       "s": "What the patient shows.",
        "m": [
-        "Large volume",
-        "Low specific gravity"
-       ]
-      },
-      {
-       "t": "Hypernatraemia",
-       "i": "🧂",
+        "Polyuria: large volume of dilute urine",
+        "Low specific gravity",
+        "Raised serum osmolality and hypernatraemia from free water loss",
+        "Dehydration with thirst and polydipsia",
+        "Nocturia with night waking"
+       ],
        "cat": "Pathology",
-       "s": "Serum sodium and osmolality rise as free water is lost in urine.",
-       "m": [
-        "Sodium up",
-        "Osmolality up"
-       ]
-      },
-      {
-       "t": "Dehydration and Thirst",
-       "i": "🏜️",
-       "cat": "Pathology",
-       "s": "Water loss produces dehydration with thirst and polydipsia.",
-       "m": [
-        "Dehydration",
-        "Compensatory drinking"
-       ]
-      },
-      {
-       "t": "Low Specific Gravity",
-       "i": "📉",
-       "cat": "Pathology",
-       "s": "Dilute urine has a low specific gravity, close to water.",
-       "m": [
-        "Specific gravity low",
-        "Dilute sample"
-       ]
-      },
-      {
-       "t": "Raised Serum Osmolality",
-       "i": "📈",
-       "cat": "Pathology",
-       "s": "Free water loss concentrates the serum, raising osmolality alongside sodium.",
-       "m": [
-        "Osmolality up",
-        "Hypernatraemia"
-       ]
-      },
-      {
-       "t": "Nocturia",
-       "i": "🌙",
-       "cat": "Pathology",
-       "s": "Large nocturnal volumes interrupt sleep and may present as enuresis in children.",
-       "m": [
-        "Night waking",
-        "Enuresis"
-       ]
+       "i": "🚰"
       }
      ]
     },
@@ -452,38 +236,7 @@
      "c": [
       "Nephrogenic means the hormone is fine and the kidney is not."
      ],
-     "k": [
-      {
-       "t": "Renal Resistance",
-       "i": "🚫",
-       "cat": "Pathology",
-       "s": "The collecting duct does not answer the ADH signal.",
-       "m": [
-        "Unresponsive kidney",
-        "Normal hormone"
-       ]
-      },
-      {
-       "t": "Normal ADH Secretion",
-       "i": "✅",
-       "cat": "Pathology",
-       "s": "ADH release is normal or even high; the defect lies in the tubule.",
-       "m": [
-        "ADH present",
-        "Supply intact"
-       ]
-      },
-      {
-       "t": "Tubular Unresponsiveness",
-       "i": "🚫",
-       "cat": "Pathology",
-       "s": "The collecting duct does not answer ADH, so water stays in the urine.",
-       "m": [
-        "No aquaporin response",
-        "Water lost"
-       ]
-      }
-     ]
+     "k": []
     }
    ]
   },
@@ -524,38 +277,7 @@
       "Small-cell lung carcinoma"
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Ectopic ADH",
-       "i": "🧪",
-       "cat": "Pathology",
-       "s": "The tumour itself makes ADH, independent of the pituitary.",
-       "m": [
-        "Tumour production",
-        "Not pituitary-driven"
-       ]
-      },
-      {
-       "t": "Small-Cell Lung Cancer",
-       "i": "🫁",
-       "cat": "Pathology",
-       "s": "Small-cell carcinoma of the lung is the classic ectopic ADH producer.",
-       "m": [
-        "Small-cell",
-        "Classic cause"
-       ]
-      },
-      {
-       "t": "Other Malignancies",
-       "i": "🧨",
-       "cat": "Pathology",
-       "s": "Other neoplasms can also produce ADH ectopically.",
-       "m": [
-        "Ectopic production",
-        "Tumour source"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "CNS Causes",
@@ -567,38 +289,7 @@
       "Brain abscess",
       "Subdural and subarachnoid haemorrhage"
      ],
-     "k": [
-      {
-       "t": "Infection and Abscess",
-       "i": "🦠",
-       "cat": "Pathology",
-       "s": "Meningitis, encephalitis and brain abscess all raise ADH release.",
-       "m": [
-        "Infection",
-        "Abscess"
-       ]
-      },
-      {
-       "t": "Haemorrhage",
-       "i": "🩸",
-       "cat": "Pathology",
-       "s": "Subdural and subarachnoid haemorrhage stimulate ADH release.",
-       "m": [
-        "Subdural",
-        "Subarachnoid"
-       ]
-      },
-      {
-       "t": "Release Enhancement",
-       "i": "⚡",
-       "cat": "Pathology",
-       "s": "CNS disorders enhance ADH release from the pituitary rather than making it ectopically.",
-       "m": [
-        "Enhanced release",
-        "Pituitary source"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Pulmonary Causes",
@@ -612,18 +303,7 @@
      "c": [
       "The mechanism here is hypoxia, not ectopic production."
      ],
-     "k": [
-      {
-       "t": "Hypoxic Mechanism",
-       "i": "📉",
-       "cat": "Pathology",
-       "s": "Low oxygen stimulates ADH release from the pituitary.",
-       "m": [
-        "Hypoxia",
-        "ADH release up"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Drug Cause",
@@ -637,28 +317,7 @@
      "c": [
       "Carbamazepine is the drug to remember."
      ],
-     "k": [
-      {
-       "t": "Carbamazepine",
-       "i": "💊",
-       "cat": "Pathology",
-       "s": "The named drug that raises ADH release.",
-       "m": [
-        "Drug-induced",
-        "Release stimulus"
-       ]
-      },
-      {
-       "t": "Release Stimulation",
-       "i": "⚡",
-       "cat": "Pathology",
-       "s": "The drug does not contain ADH; it stimulates pituitary release of it.",
-       "m": [
-        "Stimulates release",
-        "Not exogenous ADH"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "SIADH Manifestations",
@@ -672,48 +331,7 @@
       "Hyponatraemia by dilution"
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Oliguria",
-       "i": "🧪",
-       "cat": "Pathology",
-       "s": "Little urine is passed, and what is passed is concentrated.",
-       "m": [
-        "Small volume",
-        "Concentrated"
-       ]
-      },
-      {
-       "t": "Hyponatraemia",
-       "i": "🧂",
-       "cat": "Pathology",
-       "s": "Retained water dilutes serum sodium.",
-       "m": [
-        "Dilution",
-        "Sodium falls"
-       ]
-      },
-      {
-       "t": "Water Retention",
-       "i": "💧",
-       "cat": "Pathology",
-       "s": "Increased reabsorption holds free water in the body.",
-       "m": [
-        "Free water retained",
-        "Expanded volume"
-       ]
-      },
-      {
-       "t": "Dilutional Mechanism",
-       "i": "🧂",
-       "cat": "Pathology",
-       "s": "Sodium is not lost, it is diluted, which is why the serum level falls.",
-       "m": [
-        "Dilution not loss",
-        "Total body sodium normal"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "SIADH Mnemonic",
@@ -724,18 +342,7 @@
       "S = sodium",
       "D = decreased"
      ],
-     "k": [
-      {
-       "t": "Sodium Down",
-       "i": "⬇️",
-       "cat": "Pathology",
-       "s": "Sodium Is Always Decreased Here — the mnemonic fixes the direction of the sodium.",
-       "m": [
-        "Hyponatraemia",
-        "Direction fixed"
-       ]
-      }
-     ]
+     "k": []
     }
    ]
   },
@@ -755,127 +362,16 @@
    ],
    "k": [
     {
-     "t": "ADH Row",
-     "i": "⚖️",
-     "cat": "Pathology",
-     "s": "Absent or insufficient release in DI, excessive release in SIADH.",
+     "t": "Comparison Rows",
+     "s": "The four lines that separate the two.",
      "m": [
-      "Low versus high",
-      "Same hormone"
+      "ADH absent or insufficient against excessive",
+      "Urine polyuric and dilute against oliguric and concentrated",
+      "Sodium high against low, free water loss against retention",
+      "Cause idiopathic or destructive against paraneoplastic"
      ],
-     "k": [
-      {
-       "t": "DI Value",
-       "i": "⬇️",
-       "cat": "Pathology",
-       "s": "Absent or insufficient release of ADH.",
-       "m": [
-        "Low or absent"
-       ]
-      },
-      {
-       "t": "SIADH Value",
-       "i": "⬆️",
-       "cat": "Pathology",
-       "s": "Excessive release of ADH.",
-       "m": [
-        "Excess"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Urine Row",
-     "i": "🚰",
      "cat": "Pathology",
-     "s": "Large volume of dilute urine against a very small volume of concentrated urine.",
-     "m": [
-      "Polyuria versus oliguria",
-      "Dilute versus concentrated"
-     ],
-     "k": [
-      {
-       "t": "DI Urine",
-       "i": "🚰",
-       "cat": "Pathology",
-       "s": "Large volume, dilute, low specific gravity.",
-       "m": [
-        "Polyuria",
-        "Dilute"
-       ]
-      },
-      {
-       "t": "SIADH Urine",
-       "i": "🥃",
-       "cat": "Pathology",
-       "s": "Very small volume, concentrated.",
-       "m": [
-        "Oliguria",
-        "Concentrated"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Sodium Row",
-     "i": "🧂",
-     "cat": "Pathology",
-     "s": "Hypernatraemia with dehydration and thirst against hyponatraemia by dilution.",
-     "m": [
-      "Sodium up versus down",
-      "Free water loss versus retention"
-     ],
-     "k": [
-      {
-       "t": "DI Sodium",
-       "i": "📈",
-       "cat": "Pathology",
-       "s": "Hypernatraemia with dehydration, thirst and polydipsia.",
-       "m": [
-        "Hypernatraemia"
-       ]
-      },
-      {
-       "t": "SIADH Sodium",
-       "i": "📉",
-       "cat": "Pathology",
-       "s": "Hyponatraemia by dilution.",
-       "m": [
-        "Hyponatraemia"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Cause Row",
-     "i": "🎯",
-     "cat": "Pathology",
-     "s": "Idiopathic in half, or destruction of the posterior pituitary, against small-cell carcinoma of the lung.",
-     "m": [
-      "Idiopathic or destructive",
-      "Paraneoplastic"
-     ],
-     "k": [
-      {
-       "t": "DI Cause",
-       "i": "🎲",
-       "cat": "Pathology",
-       "s": "Idiopathic in half; the rest from destruction of the posterior pituitary.",
-       "m": [
-        "50% idiopathic",
-        "Destruction"
-       ]
-      },
-      {
-       "t": "SIADH Cause",
-       "i": "🫁",
-       "cat": "Pathology",
-       "s": "Small-cell carcinoma of the lung, paraneoplastic.",
-       "m": [
-        "Small-cell lung"
-       ]
-      }
-     ]
+     "i": "⚖️"
     }
    ]
   },
@@ -919,58 +415,7 @@
       "May extend down and destroy the gland"
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Rathke Remnants",
-       "i": "🧫",
-       "cat": "Pathology",
-       "s": "The tumour comes from the embryonic remnants of Rathke pouch, the source of the anterior lobe.",
-       "m": [
-        "Embryonic remnant",
-        "Oral ectoderm"
-       ]
-      },
-      {
-       "t": "Suprasellar Site",
-       "i": "📍",
-       "cat": "Pathology",
-       "s": "It usually sits above the sella, which is why the chiasm and hypothalamus are at risk.",
-       "m": [
-        "Above the sella",
-        "Chiasm and hypothalamus nearby"
-       ]
-      },
-      {
-       "t": "Oral Ectoderm",
-       "i": "🧫",
-       "cat": "Pathology",
-       "s": "Rathke pouch is oral ectoderm, so the tumour is epithelial in origin.",
-       "m": [
-        "Oral ectoderm",
-        "Epithelial tumour"
-       ]
-      },
-      {
-       "t": "Downward Extension",
-       "i": "⬇️",
-       "cat": "Pathology",
-       "s": "It can extend downward and destroy the pituitary in the sella.",
-       "m": [
-        "Destroys pituitary",
-        "Suprasellar to sellar"
-       ]
-      },
-      {
-       "t": "Benign Behaviour",
-       "i": "🕊️",
-       "cat": "Pathology",
-       "s": "The tumour is benign histologically, so its harm comes from pressure, not metastasis.",
-       "m": [
-        "No metastasis",
-        "Pressure effects"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Age Distribution",
@@ -986,47 +431,7 @@
       "Two peaks, two age groups — the histology follows the same split."
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Childhood Peak",
-       "i": "🧒",
-       "cat": "Pathology",
-       "s": "Between 5 and 15 years it is the commonest cause of hypopituitarism in children.",
-       "m": [
-        "5–15 years",
-        "Childhood hypopituitarism"
-       ]
-      },
-      {
-       "t": "Adult Peak",
-       "i": "🧓",
-       "cat": "Pathology",
-       "s": "A second peak occurs at 65 years or older.",
-       "m": [
-        "Older adults",
-        "Second mode"
-       ]
-      },
-      {
-       "t": "Bimodal Shape",
-       "i": "🔀",
-       "cat": "Pathology",
-       "s": "Two peaks, one in childhood and one in late adult life.",
-       "m": [
-        "Two peaks",
-        "Bimodal"
-       ]
-      },
-      {
-       "t": "Childhood Significance",
-       "i": "🧒",
-       "cat": "Pathology",
-       "s": "In the 5–15 year peak it is the commonest cause of hypopituitarism in children.",
-       "m": [
-        "Commonest cause in children"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Adamantinomatous Type",
@@ -1047,55 +452,25 @@
      "hy": true,
      "k": [
       {
-       "t": "Gross Picture",
-       "i": "🔵",
-       "cat": "Pathology",
-       "s": "A capsulated cystic tumour with thick brownish-yellow fluid and common calcification.",
+       "t": "Gross and Cyst Fluid",
+       "s": "What the surgeon finds.",
        "m": [
-        "Capsule",
-        "Cystic",
-        "Calcified"
-       ]
+        "Capsulated and cystic, calcification common",
+        "Machinery-oil fluid: cholesterol plus haemorrhage",
+        "Calcification is the imaging clue"
+       ],
+       "cat": "Pathology",
+       "i": "🔵"
       },
       {
-       "t": "Machinery Oil Fluid",
-       "i": "🛢️",
-       "cat": "Pathology",
-       "s": "The brownish-yellow fluid comes from cholesterol and haemorrhage.",
+       "t": "Microscopy",
+       "s": "The squamous nests of the adamantinomatous type.",
        "m": [
-        "Cholesterol",
-        "Haemorrhage"
-       ]
-      },
-      {
-       "t": "Microscopic Nests",
-       "i": "🔬",
+        "Keratinizing squamous nests with basal palisading",
+        "Loose stellate cells in the centre"
+       ],
        "cat": "Pathology",
-       "s": "Nests of keratinizing stratified squamous epithelium with basal palisading, often lining the cyst, with loose stellate cells centrally — resembling adamantinoma of the jaw.",
-       "m": [
-        "Keratinizing squamous nests",
-        "Basal palisading",
-        "Loose stellate cells"
-       ]
-      },
-      {
-       "t": "Age Group",
-       "i": "🧒",
-       "cat": "Pathology",
-       "s": "The adamantinomatous type occurs in children.",
-       "m": [
-        "Childhood"
-       ]
-      },
-      {
-       "t": "Calcification",
-       "i": "🪨",
-       "cat": "Pathology",
-       "s": "Calcification is common and is the radiological discriminator.",
-       "m": [
-        "Common calcification",
-        "Imaging clue"
-       ]
+       "i": "🔬"
       }
      ]
     },
@@ -1106,9 +481,7 @@
      "s": "The adult type: commonly solid with no calcification; microscopically papillary structures lined by stratified squamous epithelium with central fibrovascular cores.",
      "m": [
       "Adults",
-      "Commonly solid",
-      "No calcification",
-      "Papillae with fibrovascular cores"
+      "No calcification"
      ],
      "c": [
       "Papillary = solid and uncalcified; adamantinomatous = cystic and calcified."
@@ -1116,43 +489,14 @@
      "hy": true,
      "k": [
       {
-       "t": "Gross Picture",
-       "i": "🟦",
-       "cat": "Pathology",
-       "s": "Usually solid rather than cystic, and without calcification.",
+       "t": "Histology",
+       "s": "What the papillary type looks like.",
        "m": [
-        "Solid",
-        "No calcification"
-       ]
-      },
-      {
-       "t": "Microscopic Papillae",
-       "i": "🔬",
+        "Commonly solid, never calcified",
+        "Papillae with fibrovascular cores lined by squamous epithelium"
+       ],
        "cat": "Pathology",
-       "s": "Papillary structures lined by stratified squamous epithelium around central fibrovascular cores.",
-       "m": [
-        "Squamous lining",
-        "Fibrovascular core"
-       ]
-      },
-      {
-       "t": "Age Group",
-       "i": "🧑",
-       "cat": "Pathology",
-       "s": "The papillary type occurs in adults.",
-       "m": [
-        "Adult"
-       ]
-      },
-      {
-       "t": "No Calcification",
-       "i": "🚫",
-       "cat": "Pathology",
-       "s": "Calcification is absent, which separates it from the adamantinomatous type.",
-       "m": [
-        "Uncalcified",
-        "Solid"
-       ]
+       "i": "🟦"
       }
      ]
     },
@@ -1168,34 +512,15 @@
      ],
      "k": [
       {
-       "t": "Age Row",
-       "i": "🧒",
-       "cat": "Pathology",
-       "s": "Adamantinomatous in children, papillary in adults.",
+       "t": "Comparison Rows",
+       "s": "The two types side by side.",
        "m": [
-        "5–15 versus 65+",
-        "Two peaks"
-       ]
-      },
-      {
-       "t": "Gross Row",
-       "i": "🔵",
+        "Children 5 to 15 against adults 65 and over",
+        "Cystic and calcified against solid and uncalcified",
+        "Squamous nests with stellate cells against papillae with cores"
+       ],
        "cat": "Pathology",
-       "s": "Cystic with machinery oil and calcification against solid without calcification.",
-       "m": [
-        "Cystic versus solid",
-        "Calcified versus not"
-       ]
-      },
-      {
-       "t": "Micro Row",
-       "i": "🔬",
-       "cat": "Pathology",
-       "s": "Keratinizing nests with palisading against papillae with fibrovascular cores.",
-       "m": [
-        "Nests versus papillae",
-        "Stellate cells versus cores"
-       ]
+       "i": "🧒"
       },
       {
        "t": "One-Line Rule",
@@ -1247,18 +572,7 @@
       "Chiasmal pressure",
       "Field loss"
      ],
-     "k": [
-      {
-       "t": "Chiasmal Compression",
-       "i": "👁️",
-       "cat": "Clinical Core",
-       "s": "The suprasellar tumour presses the optic chiasm from above.",
-       "m": [
-        "Chiasm pressed",
-        "Bitemporal defect"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Cranial Nerve Palsy",
@@ -1269,18 +583,7 @@
       "CN VI",
       "Cavernous sinus"
      ],
-     "k": [
-      {
-       "t": "Cavernous Sinus Spread",
-       "i": "🧭",
-       "cat": "Clinical Core",
-       "s": "Lateral extension into the cavernous sinus puts cranial nerve VI at risk.",
-       "m": [
-        "CN VI",
-        "Cavernous sinus"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Hypothalamic Syndrome",
@@ -1291,18 +594,7 @@
       "Hypothalamic compression",
       "Loss of function"
      ],
-     "k": [
-      {
-       "t": "Hypothalamic Pressure",
-       "i": "🧠",
-       "cat": "Clinical Core",
-       "s": "Pressure on the hypothalamus disturbs appetite, temperature and satiety regulation.",
-       "m": [
-        "Pressure effect",
-        "Hypothalamic function lost"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Hypopituitarism",
@@ -1313,36 +605,7 @@
       "Gland destruction",
       "DI or growth failure"
      ],
-     "k": [
-      {
-       "t": "Anterior Deficits",
-       "i": "⬇️",
-       "cat": "Clinical Core",
-       "s": "Anterior lobe destruction drops GH, gonadotropins and TSH.",
-       "m": [
-        "GH loss",
-        "Gonadotropin loss"
-       ]
-      },
-      {
-       "t": "Posterior Deficit",
-       "i": "💧",
-       "cat": "Clinical Core",
-       "s": "Posterior lobe destruction produces diabetes insipidus.",
-       "m": [
-        "DI"
-       ]
-      },
-      {
-       "t": "Growth Retardation",
-       "i": "📉",
-       "cat": "Clinical Core",
-       "s": "In children the presenting feature is often growth retardation.",
-       "m": [
-        "Short stature"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Sodium Trap",
@@ -1353,18 +616,7 @@
       "DI: sodium up",
       "SIADH: sodium down"
      ],
-     "k": [
-      {
-       "t": "Direction Rule",
-       "i": "🧭",
-       "cat": "Clinical Core",
-       "s": "Water lost means sodium up; water kept means sodium down.",
-       "m": [
-        "DI up",
-        "SIADH down"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "DI Type Trap",
@@ -1375,17 +627,7 @@
       "Central: low ADH",
       "Nephrogenic: normal ADH"
      ],
-     "k": [
-      {
-       "t": "Lesion Site Rule",
-       "i": "🎯",
-       "cat": "Clinical Core",
-       "s": "Central DI is a pituitary problem; nephrogenic DI is a kidney problem with normal ADH.",
-       "m": [
-        "Pituitary vs kidney"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Calcification Trap",
@@ -1396,27 +638,14 @@
       "Adamantinomatous calcifies",
       "Papillary does not"
      ],
-     "k": [
-      {
-       "t": "Type Rule",
-       "i": "🪨",
-       "cat": "Clinical Core",
-       "s": "If the stem mentions calcification or machinery oil, the answer is adamantinomatous.",
-       "m": [
-        "Calcified = adamantinomatous"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Key Numbers",
      "i": "🔢",
      "cat": "Clinical Core",
      "s": "Idiopathic DI in 50% of cases; craniopharyngioma peaks at 5–15 years and at 65 or older.",
-     "m": [
-      "50% idiopathic",
-      "Bimodal peaks"
-     ],
+     "m": [],
      "v": [
       {
        "l": "Numbers",
@@ -1425,23 +654,14 @@
      ],
      "k": [
       {
-       "t": "50 Percent",
-       "i": "5️⃣",
-       "cat": "Clinical Core",
-       "s": "Idiopathic central DI accounts for 50% of cases.",
+       "t": "Numbers",
+       "s": "The two numbers.",
        "m": [
-        "Idiopathic 50%"
-       ]
-      },
-      {
-       "t": "Age Peaks",
-       "i": "📅",
+        "Idiopathic in 50%",
+        "Bimodal peaks at 5 to 15 and at 65 or older"
+       ],
        "cat": "Clinical Core",
-       "s": "Craniopharyngioma peaks at 5–15 years and at 65 years or older.",
-       "m": [
-        "5–15 y",
-        "65+ y"
-       ]
+       "i": "5️⃣"
       }
      ]
     }

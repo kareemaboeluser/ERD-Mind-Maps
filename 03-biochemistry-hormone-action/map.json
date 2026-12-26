@@ -59,7 +59,9 @@
       "m": [
         "Peptides and catecholamines bind membrane receptors and trigger second messengers",
         "Steroids and thyroid hormones diffuse in and bind cytoplasmic receptors",
-        "The receptor complex enters the nucleus and activates response elements"
+        "The receptor complex enters the nucleus and activates response elements",
+        "Free hormone is active; carrier binding lengthens half-life",
+        "Feedback is either a simple loop or a tropic cascade"
       ],
       "c": [
         "Membrane receptor = second messenger; intracellular receptor = gene transcription. This single split organises the whole lecture."
@@ -95,20 +97,10 @@
               "s": "Pituitary hormones, insulin and glucagon are peptide hormones.",
               "m": [
                 "Pituitary hormones",
-                "Insulin and glucagon"
+                "Insulin and glucagon",
+                "Range: from tripeptides to small proteins"
               ],
-              "k": [
-                {
-                  "t": "Size Range",
-                  "i": "📏",
-                  "cat": "Biochemistry",
-                  "s": "From tripeptides such as TRH to small proteins such as insulin.",
-                  "m": [
-                    "Tripeptides",
-                    "Small proteins"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Amine Examples",
@@ -119,17 +111,7 @@
                 "Catecholamines",
                 "Thyroid hormone"
               ],
-              "k": [
-                {
-                  "t": "Tyrosine Origin",
-                  "i": "🧬",
-                  "cat": "Biochemistry",
-                  "s": "Catecholamines and thyroid hormone both derive from tyrosine.",
-                  "m": [
-                    "Tyrosine"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Steroid Examples",
@@ -140,17 +122,7 @@
                 "Cortisol",
                 "Aldosterone"
               ],
-              "k": [
-                {
-                  "t": "Cholesterol Origin",
-                  "i": "🧬",
-                  "cat": "Biochemistry",
-                  "s": "All steroid hormones are built from cholesterol.",
-                  "m": [
-                    "Cholesterol"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -178,18 +150,7 @@
                 "Surface location",
                 "Second messenger output"
               ],
-              "k": [
-                {
-                  "t": "Second Messenger Need",
-                  "i": "⚡",
-                  "cat": "Biochemistry",
-                  "s": "A water-soluble hormone cannot cross the membrane, so an internal messenger carries the signal.",
-                  "m": [
-                    "Cannot cross",
-                    "Internal messenger"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Cytoplasmic Receptors",
@@ -200,18 +161,7 @@
                 "Cytoplasmic site",
                 "Nuclear translocation"
               ],
-              "k": [
-                {
-                  "t": "Nuclear Entry",
-                  "i": "🚪",
-                  "cat": "Biochemistry",
-                  "s": "The complex enters the nucleus and binds DNA.",
-                  "m": [
-                    "Nucleus",
-                    "DNA binding"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Response Elements",
@@ -222,18 +172,7 @@
                 "DNA binding",
                 "New protein synthesis"
               ],
-              "k": [
-                {
-                  "t": "Transcription Start",
-                  "i": "📄",
-                  "cat": "Biochemistry",
-                  "s": "Binding starts transcription of specific genes, so the effect is new protein.",
-                  "m": [
-                    "Transcription",
-                    "New protein"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -273,18 +212,7 @@
                 "Neuronal release",
                 "Into blood"
               ],
-              "k": [
-                {
-                  "t": "Blood Route",
-                  "i": "🩸",
-                  "cat": "Biochemistry",
-                  "s": "The hormone enters capillaries and travels to distant targets.",
-                  "m": [
-                    "Capillary release",
-                    "Distant target"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Paracrine",
@@ -295,18 +223,7 @@
                 "Local diffusion",
                 "Neighbouring target"
               ],
-              "k": [
-                {
-                  "t": "Local Spread",
-                  "i": "↔️",
-                  "cat": "Biochemistry",
-                  "s": "The signal reaches neighbouring cells by diffusion through extracellular fluid.",
-                  "m": [
-                    "Neighbour cells",
-                    "Diffusion"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Autocrine",
@@ -317,17 +234,7 @@
                 "Self-target",
                 "Feedback on the source"
               ],
-              "k": [
-                {
-                  "t": "Self Signal",
-                  "i": "🔄",
-                  "cat": "Biochemistry",
-                  "s": "The cell that secretes the hormone also carries its receptor.",
-                  "m": [
-                    "Self receptor"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -338,53 +245,14 @@
           "s": "Hormones are classified either by chemical nature or by mechanism of action, and the two schemes cut the same list differently.",
           "m": [
             "Chemical nature: peptides, steroids, amines",
-            "Mechanism: Group I lipid-soluble, Group II water-soluble"
+            "Mechanism: Group I lipid-soluble, Group II water-soluble",
+            "By chemical nature: peptides, steroids, amines; the precursor defines the class",
+            "By mechanism: Group I lipid-soluble, Group II water-soluble; the receptor site defines the group"
           ],
           "c": [
             "The chemistry decides the mechanism, but thyroid hormone is the exception that breaks the pattern."
           ],
-          "k": [
-            {
-              "t": "By Chemical Nature",
-              "i": "⚗️",
-              "cat": "Biochemistry",
-              "s": "Peptides and proteins, steroids, and amines.",
-              "m": [
-                "Three classes",
-                "Precursor defines the class"
-              ]
-            },
-            {
-              "t": "By Mechanism",
-              "i": "⚙️",
-              "cat": "Biochemistry",
-              "s": "Group I lipid-soluble with intracellular receptors, Group II water-soluble with membrane receptors.",
-              "m": [
-                "Two groups",
-                "Receptor site defines the group"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Transport in Blood",
-          "i": "🩸",
-          "cat": "Biochemistry",
-          "s": "Water-soluble hormones travel free in plasma with a short half-life; lipid-soluble ones travel bound to carrier protein and last longer.",
-          "m": [
-            "Free vs bound",
-            "Half-life difference"
-          ]
-        },
-        {
-          "t": "Feedback Types",
-          "i": "🔁",
-          "cat": "Biochemistry",
-          "s": "Simple feedback runs gland to target, while complex feedback adds a tropic hormone in the middle, as in hypothalamus to pituitary to adrenal.",
-          "m": [
-            "Simple loop",
-            "Tropic cascade"
-          ]
+          "k": []
         }
       ]
     },
@@ -396,7 +264,8 @@
       "m": [
         "Peptides: made on rough ER, stored in vesicles, water-soluble, membrane receptors",
         "Steroids: made on demand from cholesterol in smooth ER, not stored, carrier-bound, intracellular receptors",
-        "Amines: mostly from tyrosine, stored in vesicles or colloid; thyroid hormone behaves like a steroid"
+        "Amines: mostly from tyrosine, stored in vesicles or colloid; thyroid hormone behaves like a steroid",
+        "Organelles involved: rough ER, smooth ER and cytosol"
       ],
       "c": [
         "Precursor, synthesis site and storage are the three columns the table is built on."
@@ -439,18 +308,7 @@
                 "RER synthesis",
                 "Signal peptide present"
               ],
-              "k": [
-                {
-                  "t": "Signal Peptide",
-                  "i": "🧭",
-                  "cat": "Biochemistry",
-                  "s": "The signal peptide directs the growing chain into the rough ER.",
-                  "m": [
-                    "Signal peptide",
-                    "RER entry"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Signal Peptide Cleavage",
@@ -461,17 +319,7 @@
                 "Occurs in RER",
                 "Yields prohormone"
               ],
-              "k": [
-                {
-                  "t": "Prohormone",
-                  "i": "✂️",
-                  "cat": "Biochemistry",
-                  "s": "Removing the signal peptide leaves the prohormone inside the RER.",
-                  "m": [
-                    "Prohormone formed"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Golgi Processing",
@@ -482,18 +330,7 @@
                 "Golgi trimming",
                 "Active structure"
               ],
-              "k": [
-                {
-                  "t": "Final Trimming",
-                  "i": "🏭",
-                  "cat": "Biochemistry",
-                  "s": "Further cleavage and modification in the Golgi gives the active hormone.",
-                  "m": [
-                    "Cleavage",
-                    "Modification"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Vesicle Storage",
@@ -504,17 +341,7 @@
                 "Stored",
                 "Exocytosis release"
               ],
-              "k": [
-                {
-                  "t": "Exocytosis",
-                  "i": "📦",
-                  "cat": "Biochemistry",
-                  "s": "Stored vesicles release hormone by exocytosis when the cell is stimulated.",
-                  "m": [
-                    "Exocytosis"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Fast Action",
@@ -525,17 +352,7 @@
                 "Surface receptor",
                 "Second messenger"
               ],
-              "k": [
-                {
-                  "t": "Minutes",
-                  "i": "⚡",
-                  "cat": "Biochemistry",
-                  "s": "Second messenger action produces effects within minutes.",
-                  "m": [
-                    "Minutes"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -564,18 +381,7 @@
                 "No storage",
                 "Immediate release"
               ],
-              "k": [
-                {
-                  "t": "No Reserve",
-                  "i": "🚫",
-                  "cat": "Biochemistry",
-                  "s": "Without a granule store the cell cannot release on demand, so it must synthesise first.",
-                  "m": [
-                    "No store",
-                    "Synthesis first"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Carrier Binding",
@@ -586,17 +392,7 @@
                 "Bound fraction",
                 "Free fraction active"
               ],
-              "k": [
-                {
-                  "t": "Free Fraction",
-                  "i": "⚖️",
-                  "cat": "Biochemistry",
-                  "s": "Only the unbound fraction can enter cells and act.",
-                  "m": [
-                    "Free hormone"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Slow Action",
@@ -607,17 +403,7 @@
                 "Hours",
                 "Transcription dependent"
               ],
-              "k": [
-                {
-                  "t": "Protein Synthesis Lag",
-                  "i": "⏳",
-                  "cat": "Biochemistry",
-                  "s": "Transcription and translation take hours before the effect appears.",
-                  "m": [
-                    "Hours"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -644,18 +430,7 @@
                 "Vesicular storage",
                 "Membrane receptor"
               ],
-              "k": [
-                {
-                  "t": "Peptide-Like Behaviour",
-                  "i": "⚡",
-                  "cat": "Biochemistry",
-                  "s": "Made in advance, stored in granules, released fast and acting on surface receptors.",
-                  "m": [
-                    "Stored",
-                    "Fast"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Thyroid Hormone",
@@ -668,18 +443,7 @@
                 "Nuclear receptor"
               ],
               "hy": true,
-              "k": [
-                {
-                  "t": "Steroid-Like Behaviour",
-                  "i": "🐢",
-                  "cat": "Biochemistry",
-                  "s": "Stored in colloid, carrier-bound in blood, acting on nuclear receptors with slow onset.",
-                  "m": [
-                    "Carrier-bound",
-                    "Nuclear receptor"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -690,8 +454,7 @@
           "s": "The comparison table in five lines: precursor, synthesis site, storage, carrier and receptor location.",
           "m": [
             "Peptide: amino acids, RER, stored, no carrier, membrane receptor",
-            "Steroid: cholesterol, smooth ER, not stored, carrier, intracellular receptor",
-            "Amine: tyrosine, cytosol or colloid, stored, carrier only for thyroid hormone"
+            "Steroid: cholesterol, smooth ER, not stored, carrier, intracellular receptor"
           ],
           "c": [
             "Carrier proteins are needed by steroids and by thyroid hormone — not by peptides."
@@ -699,106 +462,18 @@
           "hy": true,
           "k": [
             {
-              "t": "Precursor Row",
-              "i": "🧪",
-              "cat": "Biochemistry",
-              "s": "Amino acids for peptides, cholesterol for steroids, tyrosine for amines.",
+              "t": "Class Comparison Table",
+              "s": "One table, five rows, three classes.",
               "m": [
-                "Amino acids",
-                "Cholesterol",
-                "Tyrosine"
+                "Precursor: amino acids, cholesterol, tyrosine",
+                "Synthesis site: rough ER, smooth ER, cytosol and colloid",
+                "Storage: peptide and amine stored, steroid not stored",
+                "Carrier: steroid yes, thyroid hormone yes, peptide no",
+                "Kinetics: peptide fast, steroid slow"
               ],
-              "k": [
-                {
-                  "t": "Three Precursors",
-                  "i": "🧬",
-                  "cat": "Biochemistry",
-                  "s": "Amino acids, cholesterol and tyrosine.",
-                  "m": [
-                    "Amino acids",
-                    "Cholesterol",
-                    "Tyrosine"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Synthesis Site Row",
-              "i": "🏭",
               "cat": "Biochemistry",
-              "s": "Rough ER for peptides, smooth ER for steroids, cytosol or colloid for amines.",
-              "m": [
-                "RER",
-                "Smooth ER",
-                "Cytosol and colloid"
-              ],
-              "k": [
-                {
-                  "t": "Organelle Difference",
-                  "i": "🏭",
-                  "cat": "Biochemistry",
-                  "s": "Rough ER, smooth ER and cytosol or colloid.",
-                  "m": [
-                    "Rough ER",
-                    "Smooth ER"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Storage Row",
-              "i": "🫧",
-              "cat": "Biochemistry",
-              "s": "Peptides and amines are stored; steroids are not.",
-              "m": [
-                "Stored: peptide, amine",
-                "Not stored: steroid"
-              ]
-            },
-            {
-              "t": "Carrier Row",
-              "i": "🚚",
-              "cat": "Biochemistry",
-              "s": "Steroids need carriers, thyroid hormone needs a carrier, peptides do not.",
-              "m": [
-                "Steroid: yes",
-                "Thyroid hormone: yes",
-                "Peptide: no"
-              ]
-            },
-            {
-              "t": "Kinetics Row",
-              "i": "⏱️",
-              "cat": "Biochemistry",
-              "s": "Peptides act fast, steroids act slowly, amines can do either depending on the hormone.",
-              "m": [
-                "Fast: peptide",
-                "Slow: steroid"
-              ],
-              "k": [
-                {
-                  "t": "Speed Split",
-                  "i": "⏱️",
-                  "cat": "Biochemistry",
-                  "s": "Fast for peptides, slow for steroids, either for amines.",
-                  "m": [
-                    "Fast",
-                    "Slow"
-                  ]
-                }
-              ]
+              "i": "🧪"
             }
-          ]
-        },
-        {
-          "t": "Organelle Map",
-          "i": "🏭",
-          "cat": "Biochemistry",
-          "s": "Each class uses a different factory: rough ER for peptides, smooth ER for steroids, cytosol or colloid for amines.",
-          "m": [
-            "Rough ER",
-            "Smooth ER",
-            "Cytosol"
           ]
         }
       ]
@@ -812,7 +487,8 @@
         "Lipid-soluble, receptor inside the cell",
         "Hormone-receptor complex binds HRE in DNA enhancer regions",
         "Controls gene expression over hours",
-        "Carrier proteins from the liver keep them in circulation"
+        "Carrier proteins from the liver keep them in circulation",
+        "Free hormone is active; the carrier masks the bound fraction"
       ],
       "c": [
         "Group I list: steroids, calcitriol, thyroxines, retinoic acid. Group II list: insulin, glucagon, catecholamines."
@@ -854,18 +530,7 @@
                 "High affinity for one hormone",
                 "CBG as example"
               ],
-              "k": [
-                {
-                  "t": "High Affinity",
-                  "i": "🎯",
-                  "cat": "Biochemistry",
-                  "s": "A specific carrier binds its hormone with high affinity and low capacity.",
-                  "m": [
-                    "High affinity",
-                    "Low capacity"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Nonspecific Carriers",
@@ -876,18 +541,7 @@
                 "Low specificity",
                 "Albumin example"
               ],
-              "k": [
-                {
-                  "t": "Low Affinity",
-                  "i": "🎯",
-                  "cat": "Biochemistry",
-                  "s": "Albumin binds many steroids with equal, low affinity but high capacity.",
-                  "m": [
-                    "Low affinity",
-                    "High capacity"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -926,20 +580,10 @@
               "s": "Binds cortisol and aldosterone with greater affinity than other steroids; falls in cirrhosis, nephrotic syndrome, hyperthyroidism and protein malnutrition.",
               "m": [
                 "Cortisol and aldosterone",
-                "Falls with liver or kidney disease"
+                "Falls with liver or kidney disease",
+                "Oestrogen raises CBG, so total cortisol rises in pregnancy"
               ],
-              "k": [
-                {
-                  "t": "Pregnancy Rise",
-                  "i": "🤰",
-                  "cat": "Biochemistry",
-                  "s": "Oestrogen raises CBG, so total cortisol rises while free cortisol stays normal.",
-                  "m": [
-                    "Oestrogen up",
-                    "Total cortisol up"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "SHBG",
@@ -948,21 +592,10 @@
               "s": "Binds estrogen and testosterone; rises with estrogen, oral contraceptives and exogenous thyroid hormone.",
               "m": [
                 "Sex steroids",
-                "Raised by estrogen and OCPs"
+                "Raised by estrogen and OCPs",
+                "Oestrogen, OCPs and exogenous thyroid hormone raise SHBG"
               ],
-              "k": [
-                {
-                  "t": "Oestrogen Effect",
-                  "i": "🌸",
-                  "cat": "Biochemistry",
-                  "s": "SHBG rises with oestrogen, oral contraceptives and exogenous thyroid hormone.",
-                  "m": [
-                    "Oestrogen",
-                    "OCPs",
-                    "Exogenous thyroid hormone"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "TBG",
@@ -971,20 +604,10 @@
               "s": "Binds T4 and T3; rises with estrogen, pregnancy and oral contraceptives.",
               "m": [
                 "Thyroid hormones",
-                "Raised in pregnancy"
+                "Raised in pregnancy",
+                "Total T4 rises while free T4 stays normal"
               ],
-              "k": [
-                {
-                  "t": "Thyroid Monitoring Trap",
-                  "i": "🧪",
-                  "cat": "Biochemistry",
-                  "s": "Pregnancy and oestrogen raise TBG, so total T4 rises without hyperthyroidism.",
-                  "m": [
-                    "Total T4 up",
-                    "Free normal"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Albumin",
@@ -993,20 +616,10 @@
               "s": "Nonspecific steroid transporter that also carries T4 and T3; falls in cirrhosis, nephrotic syndrome and malnutrition.",
               "m": [
                 "Nonspecific",
-                "Falls in protein loss"
+                "Falls in protein loss",
+                "Cirrhosis and nephrotic syndrome lower albumin"
               ],
-              "k": [
-                {
-                  "t": "Low Protein States",
-                  "i": "📉",
-                  "cat": "Biochemistry",
-                  "s": "Cirrhosis and nephrotic syndrome lower albumin and therefore total hormone measurements.",
-                  "m": [
-                    "Cirrhosis",
-                    "Nephrotic"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1035,17 +648,7 @@
                 "No transporter needed",
                 "Intact molecule"
               ],
-              "k": [
-                {
-                  "t": "Lipid Route",
-                  "i": "🚪",
-                  "cat": "Biochemistry",
-                  "s": "The steroid passes the bilayer intact because it is lipid soluble.",
-                  "m": [
-                    "Passes intact"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Lock and Key Binding",
@@ -1056,17 +659,7 @@
                 "Specific receptor",
                 "Complex formation"
               ],
-              "k": [
-                {
-                  "t": "Specificity",
-                  "i": "🔑",
-                  "cat": "Biochemistry",
-                  "s": "Only the matching receptor responds, giving target selectivity.",
-                  "m": [
-                    "Specific receptor"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "DNA Action",
@@ -1077,18 +670,7 @@
                 "Transcription",
                 "New mRNA"
               ],
-              "k": [
-                {
-                  "t": "HRE Binding",
-                  "i": "📄",
-                  "cat": "Biochemistry",
-                  "s": "The complex binds hormone response elements and starts transcription.",
-                  "m": [
-                    "HRE",
-                    "Transcription"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "New Protein Effect",
@@ -1099,18 +681,7 @@
                 "Translation",
                 "Functional change"
               ],
-              "k": [
-                {
-                  "t": "Delayed Response",
-                  "i": "⏳",
-                  "cat": "Biochemistry",
-                  "s": "The new protein explains the hours-long lag of steroid action.",
-                  "m": [
-                    "New protein",
-                    "Hours"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Secondary Fast Effects",
@@ -1121,17 +692,7 @@
                 "Membrane receptor",
                 "Rapid secondary effect"
               ],
-              "k": [
-                {
-                  "t": "Membrane Route",
-                  "i": "⚡",
-                  "cat": "Biochemistry",
-                  "s": "Some steroid effects come from membrane receptors and appear within minutes.",
-                  "m": [
-                    "Fast membrane effect"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1165,17 +726,7 @@
                 "Steroids, calcitriol, thyroxines, retinoic acid",
                 "Gene expression"
               ],
-              "k": [
-                {
-                  "t": "Hours",
-                  "i": "⏱️",
-                  "cat": "Biochemistry",
-                  "s": "Lipid-soluble, intracellular receptor, HRE binding, effect in hours.",
-                  "m": [
-                    "Hours"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Group II Row",
@@ -1196,29 +747,8 @@
                 "CREB protein",
                 "Delayed gene effect"
               ],
-              "k": [
-                {
-                  "t": "Gene Expression Too",
-                  "i": "📄",
-                  "cat": "Biochemistry",
-                  "s": "Group II signals reach DNA through CREB, so the two groups are not absolutely separate.",
-                  "m": [
-                    "CREB",
-                    "Gene expression"
-                  ]
-                }
-              ]
+              "k": []
             }
-          ]
-        },
-        {
-          "t": "Bound Fraction",
-          "i": "⚖️",
-          "cat": "Biochemistry",
-          "s": "Only the free fraction is biologically active, so a rise in carrier protein lowers free hormone and can mask a deficiency.",
-          "m": [
-            "Free hormone active",
-            "Carrier masks"
           ]
         }
       ]
@@ -1233,7 +763,8 @@
         "Receptor engages the trimeric G protein (α, β, γ)",
         "GDP on α is replaced by GTP and α dissociates",
         "αs activates adenylate cyclase; αi inhibits it",
-        "GTP is dephosphorylated to GDP and α rebinds βγ"
+        "GTP is dephosphorylated to GDP and α rebinds βγ",
+        "Selectivity comes from which receptor the cell expresses"
       ],
       "c": [
         "Inactive G protein: α holds GDP and sits with βγ. Active: α holds GTP and has left."
@@ -1271,17 +802,7 @@
                 "Gland to target",
                 "Extracellular signal"
               ],
-              "k": [
-                {
-                  "t": "Hormone Itself",
-                  "i": "📨",
-                  "cat": "Biochemistry",
-                  "s": "The hormone is the first messenger from gland to target.",
-                  "m": [
-                    "Hormone"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Second Messenger",
@@ -1292,17 +813,7 @@
                 "Intracellular",
                 "Amplifies the signal"
               ],
-              "k": [
-                {
-                  "t": "Internal Signal",
-                  "i": "⚡",
-                  "cat": "Biochemistry",
-                  "s": "cAMP and similar molecules carry the message inside the cell.",
-                  "m": [
-                    "cAMP"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1329,17 +840,7 @@
                 "Matching receptor",
                 "Target selection"
               ],
-              "k": [
-                {
-                  "t": "Selectivity Basis",
-                  "i": "🔑",
-                  "cat": "Biochemistry",
-                  "s": "Only cells with the matching receptor respond, which is why one hormone has selective effects.",
-                  "m": [
-                    "Matching receptor"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Signal Amplification",
@@ -1350,18 +851,7 @@
                 "Enzymatic cascade",
                 "Amplification"
               ],
-              "k": [
-                {
-                  "t": "Cascade Gain",
-                  "i": "📈",
-                  "cat": "Biochemistry",
-                  "s": "One hormone molecule can generate many second messenger molecules, so a small signal produces a large response.",
-                  "m": [
-                    "Cascade",
-                    "Gain"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1388,17 +878,7 @@
                 "Binds guanine nucleotide",
                 "αs or αi identity"
               ],
-              "k": [
-                {
-                  "t": "Switch Role",
-                  "i": "🔀",
-                  "cat": "Biochemistry",
-                  "s": "The α subunit decides whether the effector is stimulated or inhibited.",
-                  "m": [
-                    "GDP/GTP switch"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Beta-Gamma Complex",
@@ -1409,18 +889,7 @@
                 "Keeps α inactive",
                 "Released with activation"
               ],
-              "k": [
-                {
-                  "t": "Anchor Role",
-                  "i": "⚓",
-                  "cat": "Biochemistry",
-                  "s": "The βγ pair holds α inactive and can itself signal to some effectors.",
-                  "m": [
-                    "Holds α",
-                    "Effector signal"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1453,16 +922,6 @@
           "hy": true,
           "k": [
             {
-              "t": "GDP to GTP Exchange",
-              "i": "🔄",
-              "cat": "Biochemistry",
-              "s": "Activation is a nucleotide exchange, not a phosphorylation.",
-              "m": [
-                "GDP leaves",
-                "GTP enters"
-              ]
-            },
-            {
               "t": "Alpha Dissociation",
               "i": "✂️",
               "cat": "Biochemistry",
@@ -1471,27 +930,7 @@
                 "Dissociation",
                 "Effector contact"
               ],
-              "k": [
-                {
-                  "t": "Effector Contact",
-                  "i": "🎯",
-                  "cat": "Biochemistry",
-                  "s": "GTP-bound α leaves βγ and moves to the effector.",
-                  "m": [
-                    "Effector binding"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Effector Control",
-              "i": "⚙️",
-              "cat": "Biochemistry",
-              "s": "αs activates adenylate cyclase; αi inhibits it.",
-              "m": [
-                "αs stimulates",
-                "αi inhibits"
-              ]
+              "k": []
             },
             {
               "t": "GTP Hydrolysis",
@@ -1502,17 +941,7 @@
                 "Built-in timer",
                 "Auto shut-off"
               ],
-              "k": [
-                {
-                  "t": "Built-In Timer",
-                  "i": "⏱️",
-                  "cat": "Biochemistry",
-                  "s": "Hydrolysis ends the signal, which is why G protein effects are brief.",
-                  "m": [
-                    "Self-limiting"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1538,18 +967,7 @@
                 "V2 = cAMP",
                 "V1/V3 = PIP2"
               ],
-              "k": [
-                {
-                  "t": "Receptor Decides",
-                  "i": "🔀",
-                  "cat": "Biochemistry",
-                  "s": "V2 in the kidney uses cAMP; V1 and V3 use the phospholipase C route.",
-                  "m": [
-                    "V2 cAMP",
-                    "V1 PIP2"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Epinephrine Split",
@@ -1560,29 +978,8 @@
                 "β, α2 = cAMP",
                 "α1 = PIP2"
               ],
-              "k": [
-                {
-                  "t": "Receptor Subtype",
-                  "i": "🔀",
-                  "cat": "Biochemistry",
-                  "s": "β and α2 use cAMP; α1 uses PIP2.",
-                  "m": [
-                    "β cAMP",
-                    "α1 PIP2"
-                  ]
-                }
-              ]
+              "k": []
             }
-          ]
-        },
-        {
-          "t": "Receptor Logic",
-          "i": "🔑",
-          "cat": "Biochemistry",
-          "s": "A hormone has many potential targets but acts only where the matching receptor is expressed.",
-          "m": [
-            "Selectivity",
-            "Receptor expression"
           ]
         }
       ]
@@ -1597,7 +994,8 @@
         "B: phospholipase C, IP3 + DAG, protein kinase C",
         "C: receptor tyrosine kinase, cross-phosphorylation",
         "D: guanylate cyclase, cGMP, protein kinase G",
-        "E: JAK/STAT for cytokine receptors"
+        "E: JAK/STAT for cytokine receptors",
+        "Effects run from seconds to hours"
       ],
       "c": [
         "All Professors Teach Great Jokes: Adenylate cyclase, Phospholipase C, Tyrosine kinase, cGMP, JAK/STAT."
@@ -1639,16 +1037,6 @@
           "hy": true,
           "k": [
             {
-              "t": "cAMP Formation",
-              "i": "♻️",
-              "cat": "Biochemistry",
-              "s": "Adenylate cyclase converts ATP into cyclic AMP.",
-              "m": [
-                "ATP substrate",
-                "cAMP product"
-              ]
-            },
-            {
               "t": "Protein Kinase A",
               "i": "⚙️",
               "cat": "Biochemistry",
@@ -1657,17 +1045,7 @@
                 "Activated by cAMP",
                 "Phosphorylation"
               ],
-              "k": [
-                {
-                  "t": "Phosphorylation",
-                  "i": "🔗",
-                  "cat": "Biochemistry",
-                  "s": "PKA phosphorylates target proteins to change their activity.",
-                  "m": [
-                    "Phosphorylation"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Gi Inhibition",
@@ -1678,17 +1056,7 @@
                 "Gi coupled",
                 "cAMP falls"
               ],
-              "k": [
-                {
-                  "t": "Opposing Signal",
-                  "i": "🛑",
-                  "cat": "Biochemistry",
-                  "s": "A Gi-coupled receptor lowers cAMP and reverses the Gs effect.",
-                  "m": [
-                    "cAMP down"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Phosphodiesterase",
@@ -1699,17 +1067,7 @@
                 "cAMP breakdown",
                 "Signal termination"
               ],
-              "k": [
-                {
-                  "t": "Signal Off",
-                  "i": "✂️",
-                  "cat": "Biochemistry",
-                  "s": "PDE breaks cAMP down, terminating the response.",
-                  "m": [
-                    "Breakdown"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Thyroid Example",
@@ -1720,18 +1078,7 @@
                 "TSH receptor",
                 "Thyroxine release"
               ],
-              "k": [
-                {
-                  "t": "TSH Action",
-                  "i": "🦋",
-                  "cat": "Biochemistry",
-                  "s": "TSH raises cAMP so thyroid cells secrete thyroxine.",
-                  "m": [
-                    "TSH",
-                    "Thyroxine"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1766,18 +1113,7 @@
                 "Membrane lipid substrate",
                 "Two products"
               ],
-              "k": [
-                {
-                  "t": "Two Messengers",
-                  "i": "✂️",
-                  "cat": "Biochemistry",
-                  "s": "Phospholipase C splits PIP2 into IP3 and DAG.",
-                  "m": [
-                    "IP3",
-                    "DAG"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "IP3 and Calcium",
@@ -1788,17 +1124,7 @@
                 "ER channel opening",
                 "Cytosolic calcium rise"
               ],
-              "k": [
-                {
-                  "t": "Calcium Release",
-                  "i": "⚡",
-                  "cat": "Biochemistry",
-                  "s": "IP3 opens ER calcium channels and cytosolic calcium rises.",
-                  "m": [
-                    "ER calcium"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "DAG and PKC",
@@ -1809,17 +1135,7 @@
                 "DAG co-factor",
                 "PKC activation"
               ],
-              "k": [
-                {
-                  "t": "Kinase Activation",
-                  "i": "🔗",
-                  "cat": "Biochemistry",
-                  "s": "DAG with calcium activates protein kinase C.",
-                  "m": [
-                    "PKC"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1867,17 +1183,7 @@
                 "Kinase chain",
                 "Transcription factors"
               ],
-              "k": [
-                {
-                  "t": "Cascade",
-                  "i": "🔗",
-                  "cat": "Biochemistry",
-                  "s": "Other kinases and transcription factors carry the signal onward.",
-                  "m": [
-                    "Cascade"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1922,18 +1228,7 @@
                 "Diffusible gas",
                 "Direct enzyme activation"
               ],
-              "k": [
-                {
-                  "t": "Diffusible Gas",
-                  "i": "💨",
-                  "cat": "Biochemistry",
-                  "s": "NO diffuses into smooth muscle and activates soluble guanylate cyclase.",
-                  "m": [
-                    "Diffusion",
-                    "Soluble cyclase"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Vascular Effect",
@@ -1992,18 +1287,7 @@
                 "Dimerisation",
                 "Nuclear translocation"
               ],
-              "k": [
-                {
-                  "t": "SH2 Docking",
-                  "i": "🔗",
-                  "cat": "Biochemistry",
-                  "s": "STATs bind phosphotyrosine through SH2 domains, then dimerise and enter the nucleus.",
-                  "m": [
-                    "SH2 domain",
-                    "Dimerise"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -2012,78 +1296,24 @@
           "i": "📊",
           "cat": "Biochemistry",
           "s": "Gs raises cAMP and activates PKA; Gi lowers cAMP, which PDE inactivates; Gq stimulates phospholipase C to give IP3, DAG and calcium with PKC; cGMP works through protein kinase G with no G protein.",
-          "m": [
-            "Gs: cyclase on, cAMP up, PKA",
-            "Gi: cyclase off, cAMP down, PDE",
-            "Gq: PLC on, IP3 and DAG, PKC",
-            "cGMP: guanylate cyclase, PKG"
-          ],
+          "m": [],
           "c": [
             "Match the G protein to the enzyme, the messenger and the kinase — the table asks all four."
           ],
           "hy": true,
           "k": [
             {
-              "t": "Gs Row",
-              "i": "🟢",
-              "cat": "Biochemistry",
-              "s": "Adenylate cyclase activated, cAMP up, protein kinase A.",
+              "t": "Pathway Comparison Rows",
+              "s": "Four pathways side by side.",
               "m": [
-                "cAMP up",
-                "PKA"
+                "Gs: cyclase on, cAMP up, PKA",
+                "Gi: cyclase off, cAMP down, PDE",
+                "Gq: PLC on, IP3 and DAG, PKC",
+                "cGMP: guanylate cyclase, PKG"
               ],
-              "k": [
-                {
-                  "t": "Cyclase On",
-                  "i": "⬆️",
-                  "cat": "Biochemistry",
-                  "s": "Adenylate cyclase activated, cAMP up, PKA on.",
-                  "m": [
-                    "cAMP up"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Gi Row",
-              "i": "🔴",
               "cat": "Biochemistry",
-              "s": "Adenylate cyclase inhibited, cAMP down and inactivated by PDE.",
-              "m": [
-                "cAMP down",
-                "PDE"
-              ]
-            },
-            {
-              "t": "Gq Row",
-              "i": "🟣",
-              "cat": "Biochemistry",
-              "s": "Phospholipase C stimulated, IP3 and DAG produced, calcium released, PKC activated.",
-              "m": [
-                "PLC",
-                "PKC"
-              ]
-            },
-            {
-              "t": "cGMP Row",
-              "i": "🔵",
-              "cat": "Biochemistry",
-              "s": "Guanylate cyclase, cGMP, protein kinase G, no G protein involved.",
-              "m": [
-                "cGMP",
-                "PKG"
-              ]
+              "i": "🟢"
             }
-          ]
-        },
-        {
-          "t": "Speed Ladder",
-          "i": "⏱️",
-          "cat": "Biochemistry",
-          "s": "Second messenger effects take seconds to minutes, kinase cascades minutes to hours, and transcriptional effects hours.",
-          "m": [
-            "Seconds",
-            "Hours"
           ]
         }
       ]
@@ -2124,133 +1354,45 @@
       ],
       "k": [
         {
-          "t": "Thyroid Exception",
-          "i": "🔥",
-          "cat": "Exam Core",
-          "s": "Thyroid hormone diffuses across the membrane, uses a cytoplasmic and nuclear receptor, is carrier-bound and drives transcription — steroid behaviour from an amine.",
+          "t": "Group Traps",
+          "s": "The four traps about the two groups.",
           "m": [
-            "Diffuses in",
-            "Nuclear receptor",
-            "Carrier-bound"
+            "Thyroid hormone diffuses in, uses a nuclear receptor and is carrier-bound",
+            "Group I acts inside, Group II acts outside",
+            "Peptides need no carrier; thyroid hormone does",
+            "Steroids never use cAMP, they act genomically"
           ],
-          "hy": true
-        },
-        {
-          "t": "Group Swaps",
-          "i": "🔀",
           "cat": "Exam Core",
-          "s": "Group I is lipid-soluble with an intracellular receptor; Group II is water-soluble with a membrane receptor and second messengers.",
-          "m": [
-            "Group I: inside",
-            "Group II: outside"
-          ]
+          "i": "🔥"
         },
         {
-          "t": "Carrier Trap",
-          "i": "🚚",
+          "t": "G Protein Traps",
+          "s": "The four traps about G proteins and receptors.",
+          "m": [
+            "GDP out, GTP in; hydrolysis switches the protein off",
+            "Gs goes to PKA, Gi to PDE, Gq to PKC",
+            "Receptor subtype decides, not the hormone",
+            "The ANF receptor is itself the enzyme; NO needs no receptor"
+          ],
           "cat": "Exam Core",
-          "s": "Peptides are mostly soluble and need no carrier; steroids need carriers; among amines only thyroid hormone does.",
-          "m": [
-            "Peptides: no carrier",
-            "Thyroid hormone: carrier"
-          ]
+          "i": "🔄"
         },
         {
-          "t": "Steroid cAMP Trap",
-          "i": "🚫",
+          "t": "Numbers and Maps",
+          "s": "What to memorise as lists.",
+          "m": [
+            "Insulin receptor: dimerisation and cross-phosphorylation, tyrosine kinase activity",
+            "TBG and SHBG rise with oestrogen; CBG and albumin fall in protein loss",
+            "3 classes, 2 groups, 3 subunits, 5 pathways",
+            "cAMP goes to PKA, PIP2 to PKC, cGMP to PKG"
+          ],
           "cat": "Exam Core",
-          "s": "Steroids never use cAMP: made on demand from cholesterol, not stored, hydrophobic, carrier-bound, intracytoplasmic receptor and new protein synthesis.",
-          "m": [
-            "No cAMP",
-            "Genomic mechanism"
-          ]
-        },
-        {
-          "t": "G Cycle Order",
-          "i": "🔄",
-          "cat": "Exam Core",
-          "s": "Inactive α holds GDP with βγ, hormone engages the G protein, GTP replaces GDP, α dissociates and alters cyclase, GTP is hydrolysed and α rebinds βγ.",
-          "m": [
-            "GDP out, GTP in",
-            "Hydrolysis switches off"
-          ]
-        },
-        {
-          "t": "Gs Gi Gq Swap",
-          "i": "⚖️",
-          "cat": "Exam Core",
-          "s": "Gs turns cyclase on with cAMP and PKA; Gi turns it off with PDE; Gq turns phospholipase C on with IP3, DAG and PKC.",
-          "m": [
-            "Gs: PKA",
-            "Gi: PDE",
-            "Gq: PKC"
-          ]
-        },
-        {
-          "t": "Same Hormone Split",
-          "i": "🔀",
-          "cat": "Exam Core",
-          "s": "Vasopressin V2 uses cAMP while V1 and V3 use PIP2; epinephrine β and α2 use cAMP while α1 uses PIP2.",
-          "m": [
-            "Receptor subtype decides",
-            "Not the hormone"
-          ]
-        },
-        {
-          "t": "cGMP Exception",
-          "i": "💨",
-          "cat": "Exam Core",
-          "s": "cGMP uses no heterotrimeric G protein: the ANF receptor is itself a guanylate cyclase and nitric oxide activates the soluble enzyme directly. The receptor tyrosine kinase pathway also works without a G protein, but through a kinase domain rather than a cyclase.",
-          "m": [
-            "Receptor is the enzyme",
-            "NO needs no receptor"
-          ]
-        },
-        {
-          "t": "Insulin RTK",
           "i": "🅲",
-          "cat": "Exam Core",
-          "s": "Insulin, IGF, PDGF and EGF use receptor tyrosine kinase, not a GPCR pathway.",
-          "m": [
-            "Dimer and cross-phosphorylation",
-            "Tyrosine kinase activity"
-          ]
-        },
-        {
-          "t": "Carrier Directions",
-          "i": "📉",
-          "cat": "Exam Core",
-          "s": "TBG rises with estrogen, pregnancy and OCPs; SHBG rises with estrogen, OCPs and exogenous thyroid hormone; CBG and albumin fall in cirrhosis, nephrotic syndrome and protein malnutrition.",
-          "m": [
-            "TBG and SHBG up with estrogen",
-            "CBG and albumin down in protein loss"
-          ]
-        },
-        {
-          "t": "Key Numbers",
-          "i": "🔢",
-          "cat": "Exam Core",
-          "s": "Three chemical classes, two mechanism groups, three G protein subunits, five second messenger pathways, minutes for phosphorylation and hours for gene expression.",
-          "m": [
-            "3 classes, 2 groups",
-            "3 subunits, 5 pathways"
-          ],
           "v": [
             {
               "l": "Numbers",
               "v": "3 · 2 · 3 · 5"
             }
-          ]
-        },
-        {
-          "t": "Kinase Map",
-          "i": "⚙️",
-          "cat": "Exam Core",
-          "s": "cAMP gives PKA, PIP2 gives PKC, cGMP gives PKG, insulin gives receptor tyrosine kinase, cytokines give JAK.",
-          "m": [
-            "cAMP → PKA",
-            "PIP2 → PKC",
-            "cGMP → PKG"
           ]
         }
       ]

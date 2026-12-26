@@ -80,77 +80,18 @@
      "i": "🏛️",
      "cat": "Physiology",
      "s": "A neural posterior lobe, a larger anterior lobe and a rudimentary intermediate part at their junction.",
-     "m": [
-      "Neural posterior lobe",
-      "Larger anterior lobe",
-      "Rudimentary intermediate lobe"
-     ],
+     "m": [],
      "k": [
       {
-       "t": "Posterior Lobe",
-       "i": "⚡",
-       "cat": "Physiology",
-       "s": "The neurohypophysis, neural in nature.",
+       "t": "Three Lobes",
+       "s": "What each lobe is made of.",
        "m": [
-        "Neural tissue",
-        "Stores hypothalamic hormones"
+        "Posterior lobe: neural tissue, stores hypothalamic hormones",
+        "Anterior lobe: glandular and highly vascular, the larger lobe",
+        "Intermediate lobe: rudimentary in humans, no human hormone"
        ],
-       "k": [
-        {
-         "t": "Neural Tissue",
-         "i": "🧠",
-         "cat": "Physiology",
-         "s": "It is nervous tissue continuous with the hypothalamus through the stalk.",
-         "m": [
-          "Nervous tissue",
-          "Stalk continuity"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Anterior Lobe",
-       "i": "🩸",
        "cat": "Physiology",
-       "s": "The larger adenohypophysis, highly vascular and glandular.",
-       "m": [
-        "Glandular",
-        "Highly vascular"
-       ],
-       "k": [
-        {
-         "t": "Glandular Tissue",
-         "i": "🧫",
-         "cat": "Physiology",
-         "s": "It is glandular epithelium with a rich capillary bed for hormone release.",
-         "m": [
-          "Glandular",
-          "Vascular"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Intermediate Lobe",
-       "i": "➖",
-       "cat": "Physiology",
-       "s": "The part at the junction of the two lobes, rudimentary in humans.",
-       "m": [
-        "At the junction",
-        "Rudimentary"
-       ],
-       "k": [
-        {
-         "t": "Rudimentary in Humans",
-         "i": "〰️",
-         "cat": "Physiology",
-         "s": "The intermediate lobe is vestigial in humans and produces no clinically important hormone.",
-         "m": [
-          "Vestigial",
-          "No human hormone"
-         ]
-        }
-       ]
+       "i": "⚡"
       }
      ]
     },
@@ -188,18 +129,7 @@
         "Cell differentiation"
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "Whole-Body Growth",
-         "i": "📈",
-         "cat": "Physiology",
-         "s": "It acts on protein formation, cell multiplication and cell differentiation throughout the body.",
-         "m": [
-          "Protein synthesis",
-          "Cell division"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "ACTH",
@@ -210,18 +140,7 @@
         "Cortical control",
         "Metabolic effects"
        ],
-       "k": [
-        {
-         "t": "Adrenal Cortex Target",
-         "i": "🎯",
-         "cat": "Physiology",
-         "s": "It drives adrenocortical hormones that act on glucose, protein and fat metabolism.",
-         "m": [
-          "Cortisol",
-          "Metabolic control"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "TSH",
@@ -230,20 +149,10 @@
        "s": "Controls the rate of thyroxine and triiodothyronine secretion, which set most intracellular reaction rates.",
        "m": [
         "Thyroid control",
-        "Metabolic rate"
+        "Metabolic rate",
+        "Targets the thyroid to release T4 and T3"
        ],
-       "k": [
-        {
-         "t": "Thyroid Target",
-         "i": "🦋",
-         "cat": "Physiology",
-         "s": "It sets the rate of thyroxine and triiodothyronine secretion.",
-         "m": [
-          "T4 and T3",
-          "Metabolic rate"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Prolactin",
@@ -264,28 +173,7 @@
         "Gonadal growth",
         "Reproductive activity"
        ],
-       "k": [
-        {
-         "t": "Gonadal Targets",
-         "i": "🌸",
-         "cat": "Physiology",
-         "s": "They control growth of ovaries and testes and their hormonal and reproductive activity.",
-         "m": [
-          "Ovaries",
-          "Testes"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Master Gland Role",
-       "i": "👑",
-       "cat": "Physiology",
-       "s": "Because these hormones control most other endocrine glands, the anterior pituitary is called the master gland.",
-       "m": [
-        "Controls other glands",
-        "Highly vascular"
-       ]
+       "k": []
       }
      ]
     }
@@ -337,18 +225,7 @@
         "Anterior lobe",
         "Vascular route"
        ],
-       "k": [
-        {
-         "t": "Stalk Link",
-         "i": "🔗",
-         "cat": "Physiology",
-         "s": "The portal and tract links run in the pituitary stalk, which is why stalk lesions disturb both lobes.",
-         "m": [
-          "Stalk anatomy",
-          "Both lobes"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Hypophyseal Tract",
@@ -359,18 +236,7 @@
         "Posterior lobe",
         "Axonal route"
        ],
-       "k": [
-        {
-         "t": "Axonal Route",
-         "i": "🧠",
-         "cat": "Physiology",
-         "s": "Nerve fibres carry posterior hormones down from hypothalamic nuclei.",
-         "m": [
-          "Axons",
-          "Posterior delivery"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -404,18 +270,7 @@
         "Median eminence",
         "Recombine into portal vessels"
        ],
-       "k": [
-        {
-         "t": "Median Eminence Bed",
-         "i": "🕸️",
-         "cat": "Physiology",
-         "s": "The first capillary bed sits in the median eminence where hypothalamic neurons release.",
-         "m": [
-          "Median eminence",
-          "Release site"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Portal Vessels",
@@ -426,18 +281,7 @@
         "Down the stalk",
         "Local route"
        ],
-       "k": [
-        {
-         "t": "Stalk Link",
-         "i": "🔗",
-         "cat": "Physiology",
-         "s": "The portal and tract links run in the pituitary stalk, which is why stalk lesions disturb both lobes.",
-         "m": [
-          "Stalk anatomy",
-          "Both lobes"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Secondary Bed",
@@ -448,18 +292,7 @@
         "Anterior pituitary",
         "Target of factors"
        ],
-       "k": [
-        {
-         "t": "Anterior Sinusoids",
-         "i": "🩸",
-         "cat": "Physiology",
-         "s": "The second bed is the anterior pituitary sinusoids where hormones leave the blood.",
-         "m": [
-          "Sinusoids",
-          "Hormone exit"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Purpose",
@@ -471,18 +304,7 @@
         "No dilution or degradation"
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "Undiluted Delivery",
-         "i": "🎯",
-         "cat": "Physiology",
-         "s": "Hormones reach their targets at high concentration, undiluted and undegraded by systemic enzymes.",
-         "m": [
-          "High concentration",
-          "No dilution"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -518,18 +340,7 @@
         "Stimulates GH",
         "Main control"
        ],
-       "k": [
-        {
-         "t": "GH Release",
-         "i": "⬆️",
-         "cat": "Physiology",
-         "s": "It is the main controlling factor for GH release and also raises GH synthesis.",
-         "m": [
-          "Main controller",
-          "Synthesis and release"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "TRH",
@@ -540,18 +351,7 @@
         "TSH release",
         "Prolactin stimulation"
        ],
-       "k": [
-        {
-         "t": "Dual Effect",
-         "i": "🔀",
-         "cat": "Physiology",
-         "s": "It releases TSH and also stimulates prolactin secretion.",
-         "m": [
-          "TSH release",
-          "Prolactin release"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "CRH",
@@ -562,17 +362,7 @@
         "ACTH release",
         "Stress axis"
        ],
-       "k": [
-        {
-         "t": "ACTH Release",
-         "i": "⬆️",
-         "cat": "Physiology",
-         "s": "It causes release of ACTH from corticotroph cells.",
-         "m": [
-          "ACTH up"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "GnRH",
@@ -583,18 +373,7 @@
         "LH and FSH release",
         "Gonadal axis"
        ],
-       "k": [
-        {
-         "t": "Gonadotropin Release",
-         "i": "⬆️",
-         "cat": "Physiology",
-         "s": "It releases LH and FSH, and only in pulses.",
-         "m": [
-          "LH and FSH",
-          "Pulsatile"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -622,18 +401,7 @@
         "Inhibits GH",
         "Opposes GHRH"
        ],
-       "k": [
-        {
-         "t": "GH Brake",
-         "i": "🛑",
-         "cat": "Physiology",
-         "s": "Growth hormone inhibitory hormone suppresses GH release.",
-         "m": [
-          "GHIH",
-          "GH down"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Dopamine",
@@ -644,18 +412,7 @@
         "Inhibits prolactin",
         "Chronic tone"
        ],
-       "k": [
-        {
-         "t": "Prolactin Brake",
-         "i": "🛑",
-         "cat": "Physiology",
-         "s": "It is the chronic inhibitor of prolactin secretion.",
-         "m": [
-          "PIH",
-          "Prolactin down"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -666,7 +423,6 @@
      "s": "Target gland hormones feed back to inhibit both the hypothalamus and the anterior pituitary, keeping secretion within range.",
      "m": [
       "Target hormone inhibits hypothalamus",
-      "Target hormone inhibits pituitary",
       "Closed loop control"
      ],
      "c": [
@@ -682,18 +438,7 @@
         "Hypothalamic level",
         "Pituitary level"
        ],
-       "k": [
-        {
-         "t": "Releasing Hormone Suppressed",
-         "i": "↩️",
-         "cat": "Physiology",
-         "s": "The target hormone shuts off both the hypothalamic releasing hormone and the pituitary tropic hormone.",
-         "m": [
-          "Two sites",
-          "Negative feedback"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     }
@@ -746,18 +491,7 @@
         "Synthesis and storage",
         "Anterior pituitary"
        ],
-       "k": [
-        {
-         "t": "Acidophil Origin",
-         "i": "🧫",
-         "cat": "Physiology",
-         "s": "GH comes from somatotrophs, one of the five anterior cell types.",
-         "m": [
-          "Acidophil",
-          "Somatotroph"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Structural Similarity",
@@ -768,18 +502,7 @@
         "Prolactin-like",
         "Placental hormone-like"
        ],
-       "k": [
-        {
-         "t": "Lactogenic Cross-Reaction",
-         "i": "🍼",
-         "cat": "Physiology",
-         "s": "Its resemblance to prolactin explains milk secretion when GH is high.",
-         "m": [
-          "Prolactin-like",
-          "Galactorrhoea"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -809,18 +532,7 @@
         "Osteoblast activation",
         "Linear growth"
        ],
-       "k": [
-        {
-         "t": "Osteoblast Action",
-         "i": "🦴",
-         "cat": "Physiology",
-         "s": "New cartilage at the growth plate is converted to bone by osteoblasts, so the bone lengthens.",
-         "m": [
-          "Growth plate",
-          "Osteoblasts"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Closed Epiphysis",
@@ -831,18 +543,7 @@
         "No elongation",
         "Membranous thickening"
        ],
-       "k": [
-        {
-         "t": "Membranous Bone",
-         "i": "🦴",
-         "cat": "Physiology",
-         "s": "After fusion no lengthening is possible, so osteoblasts thicken membranous bone such as skull and jaw.",
-         "m": [
-          "Skull thickening",
-          "Jaw thickening"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -858,28 +559,7 @@
      "c": [
       "Soft tissue keeps growing even after the epiphyses fuse — the basis of acromegaly."
      ],
-     "k": [
-      {
-       "t": "Visceral Growth",
-       "i": "🫀",
-       "cat": "Physiology",
-       "s": "Kidney, gut, heart, liver and spleen enlarge under GH.",
-       "m": [
-        "Organ growth",
-        "Visceral enlargement"
-       ]
-      },
-      {
-       "t": "Muscle Growth",
-       "i": "💪",
-       "cat": "Physiology",
-       "s": "Skeletal muscle grows through protein synthesis and cell division.",
-       "m": [
-        "Protein synthesis",
-        "Cell division"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Protein Metabolism",
@@ -887,7 +567,6 @@
      "cat": "Physiology",
      "s": "GH increases protein synthesis and decreases protein catabolism — a protein anabolic effect.",
      "m": [
-      "Protein synthesis up",
       "Catabolism down",
       "Positive nitrogen balance"
      ],
@@ -901,17 +580,7 @@
         "Synthesis up",
         "Breakdown down"
        ],
-       "k": [
-        {
-         "t": "Balance Shift",
-         "i": "⚖️",
-         "cat": "Physiology",
-         "s": "More protein is built and less is broken down, so nitrogen balance becomes positive.",
-         "m": [
-          "Positive nitrogen balance"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -941,18 +610,7 @@
         "Hepatic output",
         "New glucose"
        ],
-       "k": [
-        {
-         "t": "Hepatic Glucose",
-         "i": "🍬",
-         "cat": "Physiology",
-         "s": "GH drives new glucose production in the liver, raising blood glucose.",
-         "m": [
-          "Liver glucose",
-          "Blood sugar up"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Uptake Block",
@@ -963,18 +621,7 @@
         "Reduced uptake",
         "Hyperglycaemia"
        ],
-       "k": [
-        {
-         "t": "Insulin Resistance",
-         "i": "🚫",
-         "cat": "Physiology",
-         "s": "Cells take up less glucose, which is the diabetogenic action of GH.",
-         "m": [
-          "Diabetogenic",
-          "Uptake down"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Insulin Response",
@@ -1003,16 +650,6 @@
      ],
      "k": [
       {
-       "t": "Lipolysis",
-       "i": "🔥",
-       "cat": "Physiology",
-       "s": "Free fatty acids are released from adipose stores for oxidation.",
-       "m": [
-        "Mobilisation",
-        "Oxidation"
-       ]
-      },
-      {
        "t": "Ketogenesis",
        "i": "🧪",
        "cat": "Physiology",
@@ -1021,17 +658,7 @@
         "Ketogenic",
         "Fatty acid oxidation"
        ],
-       "k": [
-        {
-         "t": "Ketone Rise",
-         "i": "🧪",
-         "cat": "Physiology",
-         "s": "Fatty acid oxidation raises ketone bodies in the blood.",
-         "m": [
-          "Ketones up"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -1048,18 +675,7 @@
      "c": [
       "Calcium up, sodium and potassium retained — a calcium-positive, salt-retaining hormone."
      ],
-     "k": [
-      {
-       "t": "Calcium Absorption",
-       "i": "🦴",
-       "cat": "Physiology",
-       "s": "More calcium is absorbed from the gut to mineralise new bone.",
-       "m": [
-        "Gut absorption",
-        "Bone mineralisation"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Lactogenic Effect",
@@ -1073,18 +689,7 @@
      "c": [
       "This similarity explains gynecomastia and galactorrhea in acromegaly."
      ],
-     "k": [
-      {
-       "t": "Galactorrhea Link",
-       "i": "💧",
-       "cat": "Physiology",
-       "s": "The lactogenic effect of GH explains milk secretion in acromegaly without prolactin excess.",
-       "m": [
-        "Milk secretion",
-        "No prolactin excess needed"
-       ]
-      }
-     ]
+     "k": []
     }
    ]
   },
@@ -1136,18 +741,7 @@
         "Membrane receptor",
         "Direct signalling"
        ],
-       "k": [
-        {
-         "t": "Membrane Signalling",
-         "i": "🚪",
-         "cat": "Physiology",
-         "s": "The receptor is a membrane protein that triggers intracellular signalling after binding.",
-         "m": [
-          "Membrane receptor",
-          "Signal cascade"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Adipose Target",
@@ -1185,18 +779,7 @@
         "Growth mediator",
         "Cartilage and bone"
        ],
-       "k": [
-        {
-         "t": "Cartilage and Bone",
-         "i": "🦴",
-         "cat": "Physiology",
-         "s": "IGF-I stimulates all aspects of growth, especially cartilage and bone.",
-         "m": [
-          "Chondrocytes",
-          "Bone growth"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Hepatic Synthesis",
@@ -1216,7 +799,6 @@
      "cat": "Physiology",
      "s": "A very small stature caused by a mutation of the GH receptor, so GH fails to stimulate IGF-1 formation; GH levels may be normal or elevated.",
      "m": [
-      "GH receptor mutation",
       "No IGF-1 response",
       "Normal or high GH with short stature"
      ],
@@ -1240,18 +822,7 @@
         "Receptor mutation",
         "GH action fails"
        ],
-       "k": [
-        {
-         "t": "Laron Phenotype",
-         "i": "🧬",
-         "cat": "Physiology",
-         "s": "GH levels are normal or high but the receptor cannot respond, giving dwarfism with high GH.",
-         "m": [
-          "High GH",
-          "Short stature"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -1285,17 +856,7 @@
         "Release down",
         "Opposes GHRH"
        ],
-       "k": [
-        {
-         "t": "Release Block",
-         "i": "🛑",
-         "cat": "Physiology",
-         "s": "It suppresses GH release without destroying stored hormone.",
-         "m": [
-          "Secretion down"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -1323,18 +884,7 @@
         "Hypothalamic brake",
         "Less GHRH"
        ],
-       "k": [
-        {
-         "t": "Short Loop",
-         "i": "↩️",
-         "cat": "Physiology",
-         "s": "High GH reduces hypothalamic GHRH output — a short feedback loop.",
-         "m": [
-          "Short loop",
-          "GHRH down"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Somatomedin Feedback",
@@ -1345,18 +895,7 @@
         "IGF feedback",
         "Second brake"
        ],
-       "k": [
-        {
-         "t": "IGF Feedback",
-         "i": "↩️",
-         "cat": "Physiology",
-         "s": "IGF feeds back on both the hypothalamus and the pituitary to reduce GH.",
-         "m": [
-          "IGF feedback",
-          "GH down"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -1386,76 +925,20 @@
        "cat": "Physiology",
        "s": "Hypoglycaemia, decreased fatty acids, fasting, exercise, emotions and trauma, raised amino acids such as arginine, decreased protein nutrition, deep sleep, estrogens and androgens, and ghrelin.",
        "m": [
-        "Metabolic: hypoglycaemia, fasting",
-        "Physical: exercise, trauma, deep sleep",
         "Hormonal: estrogens, androgens, ghrelin"
        ],
        "k": [
         {
-         "t": "Ghrelin",
-         "i": "🍔",
-         "cat": "Physiology",
-         "s": "A peptide from the stomach that binds somatotroph receptors and stimulates GH secretion.",
+         "t": "Raising Stimuli",
+         "s": "Everything that pushes GH up.",
          "m": [
-          "Gastric origin",
-          "Somatotroph receptor",
-          "Stimulates GH"
+          "Metabolic: hypoglycaemia and fasting",
+          "Physical: exercise, trauma and deep sleep",
+          "Hormonal: oestrogens, androgens and ghrelin from the stomach",
+          "Amino acids such as arginine after a protein meal"
          ],
-         "hy": true,
-         "k": [
-          {
-           "t": "Stomach Signal",
-           "i": "🍽️",
-           "cat": "Physiology",
-           "s": "A peptide from the stomach that binds somatotroph receptors and stimulates GH, linking feeding to growth.",
-           "m": [
-            "Stomach peptide",
-            "Hunger link"
-           ]
-          }
-         ]
-        },
-        {
-         "t": "Deep Sleep",
-         "i": "😴",
          "cat": "Physiology",
-         "s": "GH secretion peaks in deep sleep, which is why sleep matters for growth.",
-         "m": [
-          "Sleep-related pulse",
-          "Growth window"
-         ]
-        },
-        {
-         "t": "Amino Acids",
-         "i": "🧬",
-         "cat": "Physiology",
-         "s": "Raised plasma amino acids such as arginine stimulate GH.",
-         "m": [
-          "Arginine stimulus",
-          "Protein signal"
-         ],
-         "k": [
-          {
-           "t": "Arginine Stimulus",
-           "i": "🥩",
-           "cat": "Physiology",
-           "s": "Raised plasma amino acids such as arginine stimulate GH, which is why arginine is used in testing.",
-           "m": [
-            "Arginine",
-            "Protein meal"
-           ]
-          }
-         ]
-        },
-        {
-         "t": "Exercise and Stress",
-         "i": "🏃",
-         "cat": "Physiology",
-         "s": "Exercise, emotions and trauma raise GH secretion.",
-         "m": [
-          "Exercise",
-          "Emotional and traumatic stress"
-         ]
+         "i": "🍔"
         }
        ]
       },
@@ -1464,43 +947,18 @@
        "i": "⬇️",
        "cat": "Physiology",
        "s": "Hyperglycaemia, increased fatty acids in blood and cortisol decrease GH secretion.",
-       "m": [
-        "Hyperglycaemia",
-        "Raised fatty acids",
-        "Cortisol"
-       ],
+       "m": [],
        "k": [
         {
-         "t": "Hyperglycaemia",
-         "i": "🍬",
-         "cat": "Physiology",
-         "s": "High blood glucose suppresses GH release.",
+         "t": "Lowering Stimuli",
+         "s": "What suppresses GH release.",
          "m": [
-          "Glucose brake",
-          "Opposite of hypoglycaemia"
+          "Hyperglycaemia, the opposite of hypoglycaemia",
+          "Raised free fatty acids",
+          "Cortisol and stress hormone excess"
          ],
-         "k": [
-          {
-           "t": "Diabetogenic Effect",
-           "i": "🍬",
-           "cat": "Physiology",
-           "s": "The diabetogenic action of GH produces diabetes mellitus.",
-           "m": [
-            "Diabetes",
-            "Glucose up"
-           ]
-          }
-         ]
-        },
-        {
-         "t": "Cortisol",
-         "i": "🧂",
          "cat": "Physiology",
-         "s": "Cortisol reduces GH secretion.",
-         "m": [
-          "Hormonal inhibition",
-          "Stress hormone effect"
-         ]
+         "i": "🍬"
         }
        ]
       }
@@ -1541,7 +999,6 @@
      "cat": "Pathology",
      "s": "Caused by growth hormone deficiency before puberty: retarded growth but normal mental development, with sexual maturity and fertility preserved.",
      "m": [
-      "GH deficiency before puberty",
       "Retarded growth",
       "Normal mental development",
       "Sexually mature and fertile"
@@ -1560,28 +1017,7 @@
         "GH deficiency",
         "Before puberty"
        ],
-       "k": [
-        {
-         "t": "Prepubertal Deficiency",
-         "i": "🧒",
-         "cat": "Pathology",
-         "s": "Growth hormone deficiency before puberty is the cause of pituitary dwarfism.",
-         "m": [
-          "Before puberty"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Manifestations",
-       "i": "📉",
-       "cat": "Pathology",
-       "s": "Retarded growth with normal mental development and preserved sexual function.",
-       "m": [
-        "Short stature",
-        "Normal intelligence",
-        "Fertile"
-       ]
+       "k": []
       }
      ]
     },
@@ -1597,29 +1033,7 @@
      "c": [
       "Two hormones missing, two deficits: stature and gonadal function."
      ],
-     "k": [
-      {
-       "t": "Combined Deficiency",
-       "i": "🔀",
-       "cat": "Pathology",
-       "s": "Both GH and gonadotropins are deficient.",
-       "m": [
-        "GH missing",
-        "Gonadotropins missing"
-       ],
-       "k": [
-        {
-         "t": "Two Axes Lost",
-         "i": "🔀",
-         "cat": "Pathology",
-         "s": "Both GH and gonadotropins are deficient, so growth and puberty both fail.",
-         "m": [
-          "GH plus gonadotropins"
-         ]
-        }
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Panhypopituitarism",
@@ -1629,9 +1043,6 @@
      "m": [
       "Tumour or vascular thrombosis",
       "All anterior hormones lost",
-      "Hypoglycaemia and premature senility",
-      "Cold dry skin, cold intolerance, bradycardia",
-      "Poor resistance to stress and infection",
       "Hypogonadism"
      ],
      "c": [
@@ -1640,78 +1051,16 @@
      "hy": true,
      "k": [
       {
-       "t": "Causes",
-       "i": "🧨",
-       "cat": "Pathology",
-       "s": "A pituitary tumour destroying the gland, or thrombosis of the pituitary blood vessels.",
+       "t": "Deficiency Signs",
+       "s": "What losing all anterior hormones looks like.",
        "m": [
-        "Tumour destruction",
-        "Vascular thrombosis"
-       ]
-      },
-      {
-       "t": "GH Loss Signs",
-       "i": "📉",
-       "cat": "Pathology",
-       "s": "Hypoglycaemia and premature senility from absent growth hormone.",
-       "m": [
-        "Hypoglycaemia",
-        "Premature senility"
+        "GH loss: hypoglycaemia and premature senility",
+        "Thyroid loss: cold dry skin, cold intolerance, bradycardia",
+        "Adrenal loss: poor stress resistance and infection risk",
+        "Gonadal loss: amenorrhoea and impotence"
        ],
-       "k": [
-        {
-         "t": "Hypoglycaemia",
-         "i": "🍬",
-         "cat": "Pathology",
-         "s": "Absent GH removes a counter-regulatory hormone, so hypoglycaemia occurs, with premature senility.",
-         "m": [
-          "Hypoglycaemia",
-          "Ageing appearance"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Thyroid Signs",
-       "i": "🧊",
        "cat": "Pathology",
-       "s": "Cold dry skin, cold intolerance and bradycardia from secondary hypothyroidism.",
-       "m": [
-        "Cold intolerance",
-        "Bradycardia"
-       ],
-       "k": [
-        {
-         "t": "Secondary Hypothyroidism",
-         "i": "🦋",
-         "cat": "Pathology",
-         "s": "Cold dry skin, cold intolerance and bradycardia from loss of TSH drive.",
-         "m": [
-          "Cold intolerance",
-          "Bradycardia"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Adrenal Signs",
-       "i": "🛡️",
-       "cat": "Pathology",
-       "s": "Inability to resist stress and infection from glucocorticoid deficiency.",
-       "m": [
-        "Stress intolerance",
-        "Infection risk"
-       ]
-      },
-      {
-       "t": "Gonadal Signs",
-       "i": "♀️",
-       "cat": "Pathology",
-       "s": "Amenorrhoea, breast atrophy and loss of milk secretion in women; impotence in men.",
-       "m": [
-        "Amenorrhoea",
-        "Impotence"
-       ]
+       "i": "📉"
       }
      ]
     },
@@ -1735,18 +1084,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Postpartum Cause",
-       "i": "🤱",
-       "cat": "Pathology",
-       "s": "The trigger is obstetric haemorrhage rather than a mass lesion.",
-       "m": [
-        "Obstetric haemorrhage",
-        "Ischaemic necrosis"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Frohlich Syndrome",
@@ -1768,28 +1106,7 @@
        "a": "Frohlich's syndrome, the adiposogenital syndrome."
       }
      ],
-     "k": [
-      {
-       "t": "Feeding Centre",
-       "i": "🧠",
-       "cat": "Pathology",
-       "s": "Abnormal excitation of the hypothalamic feeding centre produces polyphagia and obesity.",
-       "m": [
-        "Feeding centre",
-        "Increased appetite"
-       ]
-      },
-      {
-       "t": "Hypothalamic Signs",
-       "i": "🌡️",
-       "cat": "Pathology",
-       "s": "Hypothermia and appetite change point to hypothalamic involvement rather than pure pituitary disease.",
-       "m": [
-        "Hypothermia",
-        "Appetite change"
-       ]
-      }
-     ]
+     "k": []
     }
    ]
   },
@@ -1832,50 +1149,7 @@
       "Hyperglycaemia"
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Linear Growth",
-       "i": "⬆️",
-       "cat": "Pathology",
-       "s": "Because the epiphyses are open, long bones lengthen and stature rises.",
-       "m": [
-        "Open epiphyses",
-        "Tall stature"
-       ]
-      },
-      {
-       "t": "Visceral Overgrowth",
-       "i": "🫀",
-       "cat": "Pathology",
-       "s": "Liver, spleen, heart and kidney enlarge along with the skeleton.",
-       "m": [
-        "Organomegaly",
-        "Soft tissue growth"
-       ]
-      },
-      {
-       "t": "Hyperglycaemia",
-       "i": "🍬",
-       "cat": "Pathology",
-       "s": "The diabetogenic effect of GH produces diabetes mellitus.",
-       "m": [
-        "Diabetes",
-        "Glucose intolerance"
-       ],
-       "k": [
-        {
-         "t": "Diabetogenic Effect",
-         "i": "🍬",
-         "cat": "Pathology",
-         "s": "The diabetogenic action of GH produces diabetes mellitus.",
-         "m": [
-          "Diabetes",
-          "Glucose up"
-         ]
-        }
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Acromegaly",
@@ -1895,112 +1169,26 @@
      "hy": true,
      "k": [
       {
-       "t": "Bone Thickening",
-       "i": "🦴",
-       "cat": "Pathology",
-       "s": "With fused epiphyses the bones thicken instead of lengthening.",
+       "t": "Acral and Bone Changes",
+       "s": "Periosteal growth without height gain.",
        "m": [
-        "Periosteal growth",
-        "Normal height"
+        "Periosteal apposition thickens bone, height stays normal",
+        "Spade hands, foot enlargement, tight rings",
+        "Kyphosis and a hunched back"
        ],
-       "k": [
-        {
-         "t": "Periosteal Apposition",
-         "i": "🦴",
-         "cat": "Pathology",
-         "s": "With fused epiphyses bone thickens by periosteal apposition instead of lengthening.",
-         "m": [
-          "Thick bone",
-          "No height gain"
-         ]
-        }
-       ]
+       "cat": "Pathology",
+       "i": "🦴"
       },
       {
-       "t": "Facial Changes",
-       "i": "🙂",
-       "cat": "Pathology",
-       "s": "The lower jaw and forehead protrude, the nose enlarges and the supraorbital ridges thicken.",
+       "t": "Facial and Soft Tissue",
+       "s": "The visible and metabolic picture.",
        "m": [
-        "Prognathism",
-        "Frontal bossing"
-       ]
-      },
-      {
-       "t": "Hand and Foot Changes",
-       "i": "✋",
-       "cat": "Pathology",
-       "s": "Fingers thicken and hands and feet enlarge.",
-       "m": [
-        "Spade hands",
-        "Foot enlargement"
+        "Prognathism and frontal bossing",
+        "Organ enlargement and hyperglycaemia",
+        "Gynaecomastia, galactorrhoea, gonadotroph atrophy with hypogonadism"
        ],
-       "k": [
-        {
-         "t": "Acral Enlargement",
-         "i": "🖐️",
-         "cat": "Pathology",
-         "s": "Fingers thicken and hands and feet enlarge, including ring size.",
-         "m": [
-          "Spade hands",
-          "Ring tightness"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Spinal Change",
-       "i": "🧍",
        "cat": "Pathology",
-       "s": "Vertebral thickening produces kyphosis.",
-       "m": [
-        "Kyphosis",
-        "Hunched back"
-       ],
-       "k": [
-        {
-         "t": "Kyphosis",
-         "i": "🦴",
-         "cat": "Pathology",
-         "s": "Vertebral thickening produces kyphosis and altered posture.",
-         "m": [
-          "Kyphosis"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Soft Tissue and Metabolic",
-       "i": "🧂",
-       "cat": "Pathology",
-       "s": "Tongue and liver enlarge, hyperglycaemia develops, and gynecomastia with galactorrhea appears from the lactogenic effect.",
-       "m": [
-        "Organ enlargement",
-        "Hyperglycaemia",
-        "Lactogenic signs"
-       ],
-       "k": [
-        {
-         "t": "Multi-System Signs",
-         "i": "🔀",
-         "cat": "Pathology",
-         "s": "Tongue and liver enlarge, hyperglycaemia develops, and gynaecomastia with galactorrhoea appears.",
-         "m": [
-          "Macroglossia",
-          "Hepatomegaly"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Advanced Disease",
-       "i": "⬇️",
-       "cat": "Pathology",
-       "s": "Sexual function may be depressed by pressure atrophy of the gonadotropic cells.",
-       "m": [
-        "Gonadotroph atrophy",
-        "Hypogonadism"
-       ]
+       "i": "🙂"
       }
      ]
     },
@@ -2010,77 +1198,23 @@
      "cat": "Pathology",
      "s": "The comparison in five rows: timing relative to epiphyseal fusion, cause, height, bone and soft tissue change, and the metabolic and other effects.",
      "m": [
-      "Before fusion: taller; after fusion: thicker",
-      "Both from a GH-secreting tumour",
-      "Both hyperglycaemic",
-      "Acromegaly adds gynaecomastia and galactorrhoea"
+      "Before fusion: taller; after fusion: thicker"
      ],
      "c": [
       "Timing is the discriminator; everything else follows from it."
      ],
      "k": [
       {
-       "t": "Timing Row",
-       "i": "⏱️",
-       "cat": "Pathology",
-       "s": "Gigantism before puberty with epiphyses open; acromegaly after puberty with epiphyses fused.",
+       "t": "Comparison Rows",
+       "s": "The same tumour at two ages.",
        "m": [
-        "Open versus fused",
-        "Before versus after"
-       ]
-      },
-      {
-       "t": "Height Row",
-       "i": "📏",
-       "cat": "Pathology",
-       "s": "Gigantism reaches 2.4 m; acromegaly keeps normal height.",
-       "m": [
-        "Tall versus normal",
-        "Linear versus appositional"
+        "Before fusion the epiphyses are open, so height rises; after fusion bone thickens",
+        "2.4 m against normal height",
+        "Both from a GH-secreting tumour, both hyperglycaemic",
+        "Acromegaly adds gynaecomastia, galactorrhoea and depressed sexual function"
        ],
-       "k": [
-        {
-         "t": "Stature Contrast",
-         "i": "📐",
-         "cat": "Pathology",
-         "s": "Gigantism can reach 2.4 m; acromegaly keeps normal height.",
-         "m": [
-          "2.4 m",
-          "Normal height"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Tissue Row",
-       "i": "🫀",
        "cat": "Pathology",
-       "s": "Gigantism grows everything; acromegaly thickens bone and enlarges soft tissue.",
-       "m": [
-        "Global growth",
-        "Thickening and enlargement"
-       ]
-      },
-      {
-       "t": "Cause Row",
-       "i": "🧨",
-       "cat": "Pathology",
-       "s": "Both come from a growth hormone-secreting pituitary tumour; only the timing differs.",
-       "m": [
-        "GH-secreting tumour",
-        "Same cause"
-       ]
-      },
-      {
-       "t": "Metabolic Row",
-       "i": "🍬",
-       "cat": "Pathology",
-       "s": "Both develop hyperglycaemia and diabetes mellitus; in advanced acromegaly gynaecomastia with galactorrhoea appears from the lactogenic effect, and sexual function is depressed by pressure atrophy of the gonadotropic cells.",
-       "m": [
-        "Hyperglycaemia",
-        "Gynaecomastia and galactorrhoea",
-        "Depressed sexual function"
-       ]
+       "i": "📏"
       }
      ]
     }

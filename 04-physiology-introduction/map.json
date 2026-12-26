@@ -98,18 +98,7 @@
                 "Internal environment",
                 "Regulation"
               ],
-              "k": [
-                {
-                  "t": "Set Points",
-                  "i": "🎯",
-                  "cat": "Physiology",
-                  "s": "Each regulated variable has a set point that the endocrine system defends.",
-                  "m": [
-                    "Set point",
-                    "Defence"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Distributed Glands",
@@ -120,17 +109,7 @@
                 "Widely distributed",
                 "No single organ"
               ],
-              "k": [
-                {
-                  "t": "Widely Spread",
-                  "i": "🗺️",
-                  "cat": "Physiology",
-                  "s": "Glands sit in the head, neck, abdomen and pelvis with no single organ owning the system.",
-                  "m": [
-                    "Head to pelvis"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -141,7 +120,8 @@
           "s": "An endocrine gland is a group of cells that secrete a hormone; the endocrine system is the whole set of those glands and their secretions.",
           "m": [
             "Gland = group of secreting cells",
-            "System = the whole network"
+            "System = the whole network",
+            "The system is all the glands working with the nervous system"
           ],
           "c": [
             "One gland is a component; the system is the assembly."
@@ -156,27 +136,7 @@
                 "Cell group",
                 "Secretion"
               ],
-              "k": [
-                {
-                  "t": "Secreting Cells",
-                  "i": "🧫",
-                  "cat": "Physiology",
-                  "s": "A gland is defined by its secreting cells, not by size or position.",
-                  "m": [
-                    "Cell group"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "System Definition",
-              "i": "🌐",
-              "cat": "Physiology",
-              "s": "The endocrine system is the collection of all endocrine glands acting together with the nervous system.",
-              "m": [
-                "All glands",
-                "Works with the nervous system"
-              ]
+              "k": []
             }
           ]
         },
@@ -210,17 +170,7 @@
                 "Circulation",
                 "Distant targets"
               ],
-              "k": [
-                {
-                  "t": "Distant Target",
-                  "i": "🩸",
-                  "cat": "Physiology",
-                  "s": "The blood carries hormone to organs far from the gland.",
-                  "m": [
-                    "Blood route"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Receptor Action",
@@ -231,17 +181,7 @@
                 "Specific receptor",
                 "Regulation"
               ],
-              "k": [
-                {
-                  "t": "Specific Receptor",
-                  "i": "🔑",
-                  "cat": "Physiology",
-                  "s": "Action depends on a specific receptor on the target cell.",
-                  "m": [
-                    "Receptor required"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Low Concentration",
@@ -281,156 +221,20 @@
           "hy": true,
           "k": [
             {
-              "t": "Duct Feature",
-              "i": "🚫",
-              "cat": "Physiology",
-              "s": "Endocrine glands are ductless; exocrine glands have ducts leading to the target tissue.",
+              "t": "Comparison Table",
+              "s": "The seven rows that separate the two gland types.",
               "m": [
-                "Ductless vs ducted",
-                "Route to target"
+                "Ducts: absent in endocrine, present in exocrine",
+                "Release: into blood versus onto a surface or cavity",
+                "Secretion: hormones versus enzymes, sweat, saliva, mucus",
+                "Target: distant versus local",
+                "Function: regulate physiology versus digest and lubricate",
+                "Control: feedback versus nervous or local",
+                "Speed: slower and longer versus faster and shorter",
+                "Examples: pituitary and thyroid versus salivary and sweat glands"
               ],
-              "k": [
-                {
-                  "t": "Ductless",
-                  "i": "🚫",
-                  "cat": "Physiology",
-                  "s": "Endocrine glands have no duct; exocrine glands do.",
-                  "m": [
-                    "Ductless",
-                    "Ducted"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Release Site",
-              "i": "🩸",
               "cat": "Physiology",
-              "s": "Endocrine secretion enters the bloodstream; exocrine secretion reaches a surface or a body cavity.",
-              "m": [
-                "Into blood",
-                "Onto a surface or cavity"
-              ],
-              "k": [
-                {
-                  "t": "Two Destinations",
-                  "i": "🚪",
-                  "cat": "Physiology",
-                  "s": "Endocrine secretion enters blood; exocrine secretion reaches a surface.",
-                  "m": [
-                    "Blood",
-                    "Surface"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Secretion Type",
-              "i": "🧪",
-              "cat": "Physiology",
-              "s": "Hormones on the endocrine side; enzymes, sweat, saliva and mucus on the exocrine side.",
-              "m": [
-                "Hormones",
-                "Enzymes and secretions"
-              ]
-            },
-            {
-              "t": "Target Area",
-              "i": "🎯",
-              "cat": "Physiology",
-              "s": "Endocrine targets are distant organs; exocrine targets are local, near the site of secretion.",
-              "m": [
-                "Distant vs local",
-                "Blood versus duct"
-              ],
-              "k": [
-                {
-                  "t": "Distance Split",
-                  "i": "📏",
-                  "cat": "Physiology",
-                  "s": "Endocrine targets are distant; exocrine targets are local.",
-                  "m": [
-                    "Distant",
-                    "Local"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Function Row",
-              "i": "⚙️",
-              "cat": "Physiology",
-              "s": "Endocrine glands regulate physiological processes such as growth and metabolism; exocrine glands aid digestion, lubrication and cooling.",
-              "m": [
-                "Regulate physiology",
-                "Digest and lubricate"
-              ],
-              "k": [
-                {
-                  "t": "Regulation vs Digestion",
-                  "i": "⚖️",
-                  "cat": "Physiology",
-                  "s": "Endocrine regulates physiology; exocrine supplies secretion to a surface.",
-                  "m": [
-                    "Regulate",
-                    "Secrete"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Control Mechanism",
-              "i": "♻️",
-              "cat": "Physiology",
-              "s": "Endocrine secretion is usually under feedback control, often the hypothalamic-pituitary axis; exocrine is nervous or locally controlled.",
-              "m": [
-                "Feedback",
-                "Nervous or local"
-              ],
-              "k": [
-                {
-                  "t": "Feedback Control",
-                  "i": "🔁",
-                  "cat": "Physiology",
-                  "s": "Endocrine secretion is usually under feedback, often hypothalamic-pituitary.",
-                  "m": [
-                    "Feedback",
-                    "Hypothalamic axis"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Speed of Action",
-              "i": "⏱️",
-              "cat": "Physiology",
-              "s": "Endocrine effects are generally slower but longer lasting; exocrine effects are faster and short-term.",
-              "m": [
-                "Slow and long",
-                "Fast and short"
-              ],
-              "k": [
-                {
-                  "t": "Slow and Long",
-                  "i": "⏱️",
-                  "cat": "Physiology",
-                  "s": "Endocrine effects are slower but longer lasting than exocrine responses.",
-                  "m": [
-                    "Slow",
-                    "Long lasting"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Example Row",
-              "i": "🗂️",
-              "cat": "Physiology",
-              "s": "Endocrine examples: pituitary, thyroid, adrenal and part of the pancreas. Exocrine examples: salivary, sweat and sebaceous glands.",
-              "m": [
-                "Pituitary, thyroid, adrenal",
-                "Salivary, sweat, sebaceous"
-              ]
+              "i": "🚫"
             },
             {
               "t": "Pancreas Exception",
@@ -442,18 +246,7 @@
                 "Endocrine plus exocrine"
               ],
               "hy": true,
-              "k": [
-                {
-                  "t": "Mixed Gland",
-                  "i": "🔀",
-                  "cat": "Physiology",
-                  "s": "The pancreas has endocrine islets and exocrine acini in one organ.",
-                  "m": [
-                    "Islets",
-                    "Acini"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -516,18 +309,7 @@
                 "Growth",
                 "Protein anabolism"
               ],
-              "k": [
-                {
-                  "t": "Growth and Protein",
-                  "i": "📈",
-                  "cat": "Physiology",
-                  "s": "It drives growth and protein synthesis throughout the body.",
-                  "m": [
-                    "Growth",
-                    "Protein synthesis"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Prolactin",
@@ -568,18 +350,7 @@
                 "LH",
                 "FSH"
               ],
-              "k": [
-                {
-                  "t": "Gonadal Control",
-                  "i": "🌸",
-                  "cat": "Physiology",
-                  "s": "LH and FSH control gonadal function.",
-                  "m": [
-                    "LH",
-                    "FSH"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -607,18 +378,7 @@
                 "Water retention",
                 "Released on osmotic need"
               ],
-              "k": [
-                {
-                  "t": "Water Retention",
-                  "i": "💧",
-                  "cat": "Physiology",
-                  "s": "ADH is stored and released from the posterior lobe to retain water.",
-                  "m": [
-                    "Posterior lobe",
-                    "Water"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Oxytocin Storage",
@@ -629,18 +389,7 @@
                 "Uterine contraction",
                 "Milk ejection"
               ],
-              "k": [
-                {
-                  "t": "Uterus and Breast",
-                  "i": "🍼",
-                  "cat": "Physiology",
-                  "s": "Oxytocin is stored and released from the posterior lobe for labour and milk ejection.",
-                  "m": [
-                    "Posterior lobe",
-                    "Milk ejection"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -690,10 +439,7 @@
           "i": "🦴",
           "cat": "Physiology",
           "s": "Secrete parathormone, the main calcium-raising hormone.",
-          "m": [
-            "Parathormone",
-            "Raises serum calcium"
-          ],
+          "m": [],
           "c": [
             "Parathyroid gives parathormone — one gland, one hormone."
           ],
@@ -828,27 +574,7 @@
                 "Estrogen",
                 "Progesterone"
               ],
-              "k": [
-                {
-                  "t": "Female Steroids",
-                  "i": "🌸",
-                  "cat": "Physiology",
-                  "s": "It secretes oestrogen and progesterone.",
-                  "m": [
-                    "Oestrogen",
-                    "Progesterone"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Testis",
-              "i": "♂️",
-              "cat": "Physiology",
-              "s": "Secretes testosterone.",
-              "m": [
-                "Testosterone"
-              ]
+              "k": []
             }
           ]
         }
@@ -906,17 +632,7 @@
                 "CRH example",
                 "Portal delivery"
               ],
-              "k": [
-                {
-                  "t": "Anterior Control",
-                  "i": "⬆️",
-                  "cat": "Physiology",
-                  "s": "They travel to the anterior pituitary and drive its secretion.",
-                  "m": [
-                    "Drive pituitary"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Inhibitory Hormones",
@@ -952,28 +668,7 @@
           "c": [
             "Heart is an endocrine organ — a favourite single-best-answer point."
           ],
-          "k": [
-            {
-              "t": "Atrial Natriuretic Peptide",
-              "i": "💧",
-              "cat": "Physiology",
-              "s": "Promotes natriuresis and vasodilatation, lowering blood pressure.",
-              "m": [
-                "Natriuresis",
-                "Vasodilatation"
-              ]
-            },
-            {
-              "t": "Stretch Stimulus",
-              "i": "📈",
-              "cat": "Physiology",
-              "s": "Atrial distension is the stimulus for release.",
-              "m": [
-                "Volume load",
-                "Atrial stretch"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Kidneys",
@@ -984,18 +679,7 @@
             "Stimulates red cell production",
             "Responds to hypoxia"
           ],
-          "k": [
-            {
-              "t": "Erythropoietin",
-              "i": "🩸",
-              "cat": "Physiology",
-              "s": "Drives red blood cell production in the marrow.",
-              "m": [
-                "Marrow stimulation",
-                "Hypoxic release"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Stomach and Adipose",
@@ -1026,18 +710,7 @@
                 "Satiety signal",
                 "Fat mass related"
               ],
-              "k": [
-                {
-                  "t": "Appetite Control",
-                  "i": "🍽️",
-                  "cat": "Physiology",
-                  "s": "It regulates appetite and metabolism from adipose tissue.",
-                  "m": [
-                    "Appetite",
-                    "Metabolism"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1053,30 +726,7 @@
           "c": [
             "Transitory is the examinable word."
           ],
-          "k": [
-            {
-              "t": "Transitory Role",
-              "i": "⏳",
-              "cat": "Physiology",
-              "s": "The placenta exists only during pregnancy, yet behaves as a full endocrine organ.",
-              "m": [
-                "Temporary",
-                "Major endocrine output"
-              ],
-              "k": [
-                {
-                  "t": "Pregnancy Only",
-                  "i": "🤰",
-                  "cat": "Physiology",
-                  "s": "The placenta exists only in pregnancy yet acts as a full endocrine organ.",
-                  "m": [
-                    "Pregnancy",
-                    "Temporary gland"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Precursor Activation",
@@ -1118,18 +768,7 @@
                 "Liver then kidney",
                 "1,25-dihydroxyvitamin D"
               ],
-              "k": [
-                {
-                  "t": "Two Hydroxylations",
-                  "i": "☀️",
-                  "cat": "Physiology",
-                  "s": "Liver and kidney hydroxylations produce the active hormone.",
-                  "m": [
-                    "Liver",
-                    "Kidney"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -1171,14 +810,7 @@
           "i": "🎯",
           "cat": "Physiology",
           "s": "Regulation of cellular proliferation and growth, reproductive processes, metabolism, maintenance of the internal environment, energy production and resistance to stress.",
-          "m": [
-            "Proliferation and growth",
-            "Reproduction",
-            "Metabolism",
-            "Energy production",
-            "Internal environment",
-            "Resistance to stress"
-          ],
+          "m": [],
           "c": [
             "Six roles; growth is the one the lecture tags as high-yield."
           ],
@@ -1191,88 +823,18 @@
           "hy": true,
           "k": [
             {
-              "t": "Growth Role",
-              "i": "📏",
-              "cat": "Physiology",
-              "s": "Hormones regulate cellular proliferation and growth.",
+              "t": "Six Roles",
+              "s": "The six physiologic roles hormones serve.",
               "m": [
-                "Proliferation",
-                "Growth"
-              ]
-            },
-            {
-              "t": "Reproductive Role",
-              "i": "♀️",
-              "cat": "Physiology",
-              "s": "Hormones regulate reproductive processes.",
-              "m": [
-                "Gonadal function",
-                "Reproductive cycle"
-              ]
-            },
-            {
-              "t": "Metabolic Role",
-              "i": "🔥",
-              "cat": "Physiology",
-              "s": "Hormones regulate metabolism — the chemical reactions that handle nutrients.",
-              "m": [
-                "Metabolic rate",
-                "Nutrient handling"
-              ]
-            },
-            {
-              "t": "Energy Production",
-              "i": "⚡",
-              "cat": "Physiology",
-              "s": "Hormones regulate energy production from those nutrients.",
-              "m": [
-                "Energy supply",
-                "ATP production"
-              ]
-            },
-            {
-              "t": "Internal Environment",
-              "i": "⚖️",
-              "cat": "Physiology",
-              "s": "Hormones maintain the internal environment — ions, water, temperature and glucose.",
-              "m": [
-                "Ion and water balance",
-                "Glucose homeostasis"
+                "Proliferation and growth",
+                "Reproduction",
+                "Metabolism",
+                "Energy production",
+                "Internal environment: ion and water balance, glucose homeostasis",
+                "Resistance to stress through the adrenal axis"
               ],
-              "k": [
-                {
-                  "t": "Milieu",
-                  "i": "🌡️",
-                  "cat": "Physiology",
-                  "s": "Hormones hold ions, water, temperature and glucose steady.",
-                  "m": [
-                    "Ions",
-                    "Water",
-                    "Glucose"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Stress Role",
-              "i": "🛡️",
               "cat": "Physiology",
-              "s": "Hormones provide resistance to stress, chiefly through the adrenal axis.",
-              "m": [
-                "Adrenal response",
-                "Survival under strain"
-              ],
-              "k": [
-                {
-                  "t": "Adrenal Axis",
-                  "i": "⚡",
-                  "cat": "Physiology",
-                  "s": "Resistance to stress comes chiefly through the adrenal axis.",
-                  "m": [
-                    "Cortisol"
-                  ]
-                }
-              ]
+              "i": "📏"
             }
           ]
         },
@@ -1284,7 +846,6 @@
           "m": [
             "Range from three amino acids to small proteins",
             "Stored in secretory vesicles",
-            "Released by exocytosis",
             "From hypothalamus, pituitary, pancreas and parathyroid"
           ],
           "c": [
@@ -1292,16 +853,6 @@
           ],
           "hy": true,
           "k": [
-            {
-              "t": "Size Range",
-              "i": "📐",
-              "cat": "Physiology",
-              "s": "From small peptides of only three amino acids to small proteins.",
-              "m": [
-                "Three amino acids minimum",
-                "Small proteins maximum"
-              ]
-            },
             {
               "t": "Vesicular Storage",
               "i": "🫧",
@@ -1311,28 +862,7 @@
                 "Stored",
                 "Exocytosis"
               ],
-              "k": [
-                {
-                  "t": "Exocytosis",
-                  "i": "📦",
-                  "cat": "Physiology",
-                  "s": "Peptides are packed in vesicles and released by exocytosis.",
-                  "m": [
-                    "Vesicles",
-                    "Exocytosis"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Peptide Sources",
-              "i": "🗂️",
-              "cat": "Physiology",
-              "s": "Hypothalamus, pituitary, pancreas and parathyroid.",
-              "m": [
-                "Four source organs",
-                "Gut and others too"
-              ]
+              "k": []
             }
           ]
         },
@@ -1350,49 +880,7 @@
             "No storage is the defining feature of steroid secretion."
           ],
           "hy": true,
-          "k": [
-            {
-              "t": "Cholesterol Origin",
-              "i": "🧈",
-              "cat": "Physiology",
-              "s": "Every steroid hormone starts as cholesterol.",
-              "m": [
-                "Cholesterol substrate",
-                "On-demand synthesis"
-              ]
-            },
-            {
-              "t": "Steroid Sources",
-              "i": "🗂️",
-              "cat": "Physiology",
-              "s": "Adrenal cortex, testes and ovaries.",
-              "m": [
-                "Cortex",
-                "Gonads"
-              ]
-            },
-            {
-              "t": "No Storage",
-              "i": "🚫",
-              "cat": "Physiology",
-              "s": "Steroid cells hold no granule store; hormone leaves as it is made.",
-              "m": [
-                "Immediate release",
-                "No vesicles"
-              ],
-              "k": [
-                {
-                  "t": "Release as Made",
-                  "i": "🚪",
-                  "cat": "Physiology",
-                  "s": "Hormone leaves the cell as it is made, so secretion equals synthesis.",
-                  "m": [
-                    "No store"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Amine Hormones",
@@ -1470,17 +958,7 @@
             "Distant target"
           ],
           "hy": true,
-          "k": [
-            {
-              "t": "Blood Route",
-              "i": "🩸",
-              "cat": "Physiology",
-              "s": "Hormone is secreted into blood to control distant cells.",
-              "m": [
-                "Distant control"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Paracrine Delivery",
@@ -1490,8 +968,7 @@
           "m": [
             "Interstitial diffusion",
             "No blood needed",
-            "Neighbouring different-type cells",
-            "Somatostatin delta to alpha example"
+            "Neighbouring different-type cells"
           ],
           "c": [
             "Paracrine means neighbour, and the classic example is somatostatin shutting down glucagon."
@@ -1507,28 +984,7 @@
                 "Delta to alpha",
                 "Glucagon falls"
               ],
-              "k": [
-                {
-                  "t": "Delta Cell Brake",
-                  "i": "🛑",
-                  "cat": "Physiology",
-                  "s": "Delta cells release somatostatin, which inhibits alpha cells and lowers glucagon.",
-                  "m": [
-                    "Delta cells",
-                    "Glucagon down"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "No Blood Needed",
-              "i": "💧",
-              "cat": "Physiology",
-              "s": "The messenger travels through interstitial fluid rather than the circulation.",
-              "m": [
-                "Local fluid",
-                "Short distance"
-              ]
+              "k": []
             }
           ]
         },
@@ -1542,17 +998,7 @@
             "Self-regulation"
           ],
           "hy": true,
-          "k": [
-            {
-              "t": "Self Target",
-              "i": "🔄",
-              "cat": "Physiology",
-              "s": "The hormone acts on the cell that released it.",
-              "m": [
-                "Same cell"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Neurocrine Delivery",
@@ -1567,29 +1013,7 @@
           "c": [
             "Neurocrine is local; neuroendocrine is blood-borne."
           ],
-          "k": [
-            {
-              "t": "Synaptic Junction",
-              "i": "🔗",
-              "cat": "Physiology",
-              "s": "Release happens at the synapse, so the effect is confined to the adjacent cell.",
-              "m": [
-                "Synapse",
-                "Local spread"
-              ],
-              "k": [
-                {
-                  "t": "Confined Effect",
-                  "i": "🔗",
-                  "cat": "Physiology",
-                  "s": "Release at the synapse confines the effect to the adjacent cell.",
-                  "m": [
-                    "Adjacent cell"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Neuroendocrine Delivery",
@@ -1605,18 +1029,7 @@
             "Neurocrine is local synaptic; neuroendocrine is blood-borne — the pair most often swapped."
           ],
           "hy": true,
-          "k": [
-            {
-              "t": "Portal Example",
-              "i": "🩸",
-              "cat": "Physiology",
-              "s": "Hypothalamic releasing and inhibiting hormones enter portal capillaries to reach the anterior pituitary.",
-              "m": [
-                "Portal route",
-                "Anterior pituitary target"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Every Patient Asks",
@@ -1629,17 +1042,7 @@
             "A = autocrine",
             "N = neurocrine, N = neuroendocrine"
           ],
-          "k": [
-            {
-              "t": "Five Modes",
-              "i": "5️⃣",
-              "cat": "Physiology",
-              "s": "Endocrine, paracrine, autocrine, neurocrine and neuroendocrine — the five delivery modes.",
-              "m": [
-                "Five modes"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Stimulation Modes",
@@ -1671,18 +1074,7 @@
                 "Blood-borne stimulus",
                 "Ion or nutrient"
               ],
-              "k": [
-                {
-                  "t": "Bloodborne Trigger",
-                  "i": "🧂",
-                  "cat": "Physiology",
-                  "s": "An ion or nutrient in the blood stimulates secretion, as calcium stimulates parathyroid.",
-                  "m": [
-                    "Ion",
-                    "Nutrient"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Neural Stimulus",
@@ -1736,17 +1128,7 @@
                 "Protein hormones",
                 "Surface binding"
               ],
-              "k": [
-                {
-                  "t": "Protein Hormones",
-                  "i": "🚪",
-                  "cat": "Physiology",
-                  "s": "Protein hormones bind receptors on the cell surface.",
-                  "m": [
-                    "Surface receptor"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Cytoplasmic Receptor",
@@ -1806,7 +1188,6 @@
           "s": "When hormone levels are high, further secretion of the hormone is inhibited; the lecture's example is T3 and T4 inhibiting TSH and, to a lesser extent, TRH.",
           "m": [
             "High level inhibits further secretion",
-            "T3 and T4 inhibit TSH",
             "Lesser inhibition of TRH"
           ],
           "c": [
@@ -1815,44 +1196,15 @@
           "hy": true,
           "k": [
             {
-              "t": "TRH Step",
-              "i": "📡",
-              "cat": "Physiology",
-              "s": "Hypothalamic TRH drives TSH release from the anterior pituitary.",
+              "t": "The Thyroid Axis",
+              "s": "The three steps of the loop.",
               "m": [
-                "TRH to pituitary",
-                "TSH released"
-              ]
-            },
-            {
-              "t": "TSH Step",
-              "i": "🎯",
+                "Hypothalamic TRH reaches the pituitary and releases TSH",
+                "TSH drives the thyroid to output T3 and T4",
+                "T3 and T4 inhibit the pituitary strongly and the hypothalamus less"
+              ],
               "cat": "Physiology",
-              "s": "TSH drives the thyroid to make T3 and T4.",
-              "m": [
-                "TSH to thyroid",
-                "T3 and T4 output"
-              ]
-            },
-            {
-              "t": "Inhibition Step",
-              "i": "🛑",
-              "cat": "Physiology",
-              "s": "T3 and T4 feed back on the pituitary and, less strongly, on the hypothalamus.",
-              "m": [
-                "Pituitary inhibition",
-                "Lesser hypothalamic inhibition"
-              ]
-            },
-            {
-              "t": "Why It Matters",
-              "i": "⚖️",
-              "cat": "Physiology",
-              "s": "Negative feedback holds hormone levels within a narrow range without external supervision.",
-              "m": [
-                "Self-correcting",
-                "Stable set point"
-              ]
+              "i": "📡"
             }
           ]
         },
@@ -1891,17 +1243,7 @@
                 "Myoepithelial contraction",
                 "Loop continues"
               ],
-              "k": [
-                {
-                  "t": "Loop Reinforcement",
-                  "i": "🍼",
-                  "cat": "Physiology",
-                  "s": "Oxytocin ejects milk and feeding continues the stimulus, so the loop reinforces itself.",
-                  "m": [
-                    "Reinforcement"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1920,34 +1262,15 @@
           ],
           "k": [
             {
-              "t": "Frequency Row",
-              "i": "📈",
-              "cat": "Physiology",
-              "s": "Negative is the common mechanism; positive is less common.",
+              "t": "Comparison Rows",
+              "s": "Three rows against each other.",
               "m": [
-                "Common vs uncommon",
-                "Default vs exception"
-              ]
-            },
-            {
-              "t": "Effect Row",
-              "i": "🔁",
+                "Frequency: negative is common and positive uncommon",
+                "Effect: inhibition versus amplification",
+                "Examples: the thyroid axis versus suckling"
+              ],
               "cat": "Physiology",
-              "s": "Negative inhibits further secretion; positive increases it further.",
-              "m": [
-                "Inhibition",
-                "Amplification"
-              ]
-            },
-            {
-              "t": "Example Row",
-              "i": "🧪",
-              "cat": "Physiology",
-              "s": "T3/T4 on TSH and TRH for negative; suckling and oxytocin for positive.",
-              "m": [
-                "Thyroid axis",
-                "Lactation"
-              ]
+              "i": "📈"
             }
           ]
         },

@@ -119,10 +119,14 @@
        "s": "The master gland of the group, sitting in the sella turcica and controlling the other endocrine glands through its tropic hormones.",
        "m": [
         "Controls the activity of the other endocrine glands",
-        "Two lobes with different origins and control mechanisms"
+        "Two lobes with different origins and control mechanisms",
+        "Secretes tropic hormones under hypothalamic control",
+        "Sits in the sella turcica, a fossa of the body of the sphenoid",
+        "Anterior lobe glandular, posterior lobe neural"
        ],
        "c": [
-        "Its tumours present with visual field loss, not with a hormone abnormality alone."
+        "Its tumours present with visual field loss, not with a hormone abnormality alone.",
+        "Master does not mean autonomous."
        ],
        "f": [
         {
@@ -131,45 +135,11 @@
         }
        ],
        "hy": true,
-       "k": [
+       "k": [],
+       "v": [
         {
-         "t": "Master Gland Role",
-         "i": "👑",
-         "cat": "Anatomy",
-         "s": "It governs the thyroid, adrenal cortex and gonads through tropic hormones, while being controlled itself by the hypothalamus.",
-         "m": [
-          "Secretes tropic hormones",
-          "Sits under hypothalamic control"
-         ],
-         "c": [
-          "Master does not mean autonomous."
-         ]
-        },
-        {
-         "t": "Sella Turcica Seat",
-         "i": "📍",
-         "cat": "Anatomy",
-         "s": "A small oval gland of about 0.5 gm lying in the sella turcica of the body of the sphenoid bone.",
-         "m": [
-          "Bone: body of sphenoid",
-          "Fossa: sella turcica"
-         ],
-         "v": [
-          {
-           "l": "Weight",
-           "v": "≈ 0.5 gm"
-          }
-         ]
-        },
-        {
-         "t": "Two Lobes",
-         "i": "🔀",
-         "cat": "Anatomy",
-         "s": "An adenohypophysis of three parts and a neurohypophysis of two parts, differing in origin, structure and control.",
-         "m": [
-          "Anterior: glandular",
-          "Posterior: neural"
-         ]
+         "l": "Weight",
+         "v": "≈ 0.5 gm"
         }
        ]
       },
@@ -193,24 +163,14 @@
        ],
        "k": [
         {
-         "t": "Thyroid Hormones",
-         "i": "🔥",
-         "cat": "Anatomy",
-         "s": "T3 and T4 from follicular cells raise the metabolic rate of almost every tissue.",
+         "t": "Thyroid Outputs",
+         "s": "Follicular cells make T3 and T4, parafollicular C cells make calcitonin.",
          "m": [
-          "Iodine-containing amines",
-          "Stored in colloid unlike other amines"
-         ]
-        },
-        {
-         "t": "Calcitonin",
-         "i": "🦴",
+          "T3 and T4 are iodine-containing amines stored in colloid, unlike other amines",
+          "Calcitonin inhibits osteoclasts and lowers serum calcium"
+         ],
          "cat": "Anatomy",
-         "s": "Secreted by parafollicular C cells and lowers serum calcium.",
-         "m": [
-          "Inhibits osteoclast activity",
-          "Lowers serum calcium"
-         ]
+         "i": "🔥"
         }
        ]
       },
@@ -221,7 +181,8 @@
        "s": "Small primary glands behind the thyroid that secrete parathyroid hormone, the main regulator of serum calcium.",
        "m": [
         "PTH raises serum calcium",
-        "Acts on bone, kidney and gut through vitamin D"
+        "Acts on bone, kidney and gut through vitamin D",
+        "PTH action: bone resorption up, renal calcium reabsorption up, calcitriol up"
        ],
        "c": [
         "Their removal during thyroid surgery produces hypocalcaemia, not hypercalcaemia."
@@ -233,17 +194,6 @@
         }
        ],
        "k": [
-        {
-         "t": "PTH Action",
-         "i": "⬆️",
-         "cat": "Anatomy",
-         "s": "PTH mobilises calcium from bone, increases renal reabsorption and activates vitamin D for gut absorption.",
-         "m": [
-          "Bone resorption up",
-          "Renal calcium reabsorption up",
-          "Calcitriol up"
-         ]
-        },
         {
          "t": "Surgical Hypocalcaemia",
          "i": "⚠️",
@@ -276,24 +226,14 @@
        ],
        "k": [
         {
-         "t": "Adrenal Cortex",
-         "i": "🧈",
-         "cat": "Anatomy",
-         "s": "Steroid-secreting cells that synthesise hormone on demand from cholesterol rather than storing it.",
+         "t": "Cortex vs Medulla",
+         "s": "Two steroid and catecholamine outputs from one gland.",
          "m": [
-          "Cholesterol precursor",
-          "No storage granules"
-         ]
-        },
-        {
-         "t": "Adrenal Medulla",
-         "i": "⚡",
+          "Cortex: steroid hormones from cholesterol, no storage granules",
+          "Medulla: stores catecholamines, sympathetic discharge"
+         ],
          "cat": "Anatomy",
-         "s": "Chromaffin cells storing epinephrine and norepinephrine in granules, like peptide hormones.",
-         "m": [
-          "Catecholamine storage",
-          "Sympathetic discharge"
-         ]
+         "i": "🧈"
         }
        ]
       }
@@ -339,24 +279,14 @@
        "hy": true,
        "k": [
         {
-         "t": "Islets of Langerhans",
-         "i": "🔵",
-         "cat": "Anatomy",
-         "s": "Clusters of endocrine cells embedded in the exocrine pancreas, secreting insulin and glucagon.",
+         "t": "Islets vs Acini",
+         "s": "The endocrine islets and the exocrine acini of one gland.",
          "m": [
-          "Endocrine cell clusters",
-          "Hormones straight to blood"
-         ]
-        },
-        {
-         "t": "Exocrine Acini",
-         "i": "🧫",
+          "Islets of Langerhans: endocrine cell clusters, hormones straight to blood",
+          "Exocrine acini: acinar cells, duct to the duodenum"
+         ],
          "cat": "Anatomy",
-         "s": "Enzyme-secreting acini that deliver digestive juice through the pancreatic duct.",
-         "m": [
-          "Acinar cells",
-          "Duct to duodenum"
-         ]
+         "i": "🔵"
         }
        ]
       },
@@ -367,20 +297,10 @@
        "s": "Mixed gland: endocrine Leydig cells in the interstitium and exocrine seminiferous tubules.",
        "m": [
         "Leydig cells secrete testosterone",
-        "Tubules produce sperm"
+        "Tubules produce sperm",
+        "Leydig cells lie in the interstitium between the tubules"
        ],
-       "k": [
-        {
-         "t": "Leydig Cells",
-         "i": "🧪",
-         "cat": "Anatomy",
-         "s": "Interstitial cells that secrete testosterone into the surrounding capillaries.",
-         "m": [
-          "Interstitial position",
-          "Testosterone output"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Ovaries",
@@ -391,18 +311,7 @@
         "Follicles secrete estrogen",
         "Corpus luteum secretes progesterone"
        ],
-       "k": [
-        {
-         "t": "Follicle and Corpus Luteum",
-         "i": "🌗",
-         "cat": "Anatomy",
-         "s": "The follicle secretes estrogen and, after ovulation, the corpus luteum secretes progesterone.",
-         "m": [
-          "Follicular estrogen",
-          "Luteal progesterone"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -414,7 +323,8 @@
      "m": [
       "Releasing and inhibiting hormones travel by the portal system to the anterior lobe",
       "Magnocellular neurons of the supraoptic and paraventricular nuclei make oxytocin and ADH",
-      "Axons carry these hormones down the stalk to the posterior lobe"
+      "Axons carry these hormones down the stalk to the posterior lobe",
+      "Oxytocin comes from paraventricular neurons, ADH from supraoptic neurons, and ADH acts on the renal collecting ducts"
      ],
      "c": [
       "The posterior lobe stores and releases oxytocin and ADH but never synthesises them — the hypothalamus does."
@@ -432,38 +342,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Releasing Hormones",
-       "i": "📡",
-       "cat": "Anatomy",
-       "s": "Small peptides secreted into the primary capillary plexus of the median eminence to drive anterior lobe secretion.",
-       "m": [
-        "Made by hypothalamic nuclei",
-        "Delivered by portal veins"
-       ]
-      },
-      {
-       "t": "Oxytocin",
-       "i": "🤱",
-       "cat": "Anatomy",
-       "s": "A nonapeptide made by paraventricular neurons and released from the posterior lobe.",
-       "m": [
-        "Paraventricular origin",
-        "Stored in the posterior lobe"
-       ]
-      },
-      {
-       "t": "Vasopressin",
-       "i": "💧",
-       "cat": "Anatomy",
-       "s": "Antidiuretic hormone, made by supraoptic neurons and released from the posterior lobe.",
-       "m": [
-        "Supraoptic origin",
-        "Acts on renal collecting ducts"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Other Endocrine Tissues",
@@ -485,24 +364,20 @@
      ],
      "k": [
       {
-       "t": "Pineal Gland",
+       "t": "Minor Endocrine Tissues",
+       "s": "Six tissues that each contribute one or two named hormones.",
+       "m": [
+        "Pineal: melatonin, circadian timing",
+        "Thymus: thymosin and thymopoietin, T-cell maturation",
+        "Liver: IGF mediates growth hormone action, thrombopoietin drives platelets",
+        "Heart: peptides released on wall stretch, natriuresis and vasodilatation",
+        "Adipose: leptin rises with fat mass, acts on hypothalamic satiety centres",
+        "Uterus: PGF2α stimulates myometrium, relaxin softens pelvic ligaments"
+       ],
+       "cat": "Anatomy",
        "i": "🌙",
-       "cat": "Anatomy",
-       "s": "A small brain gland secreting melatonin, which regulates the sleep-wake cycle.",
-       "m": [
-        "Melatonin output",
-        "Circadian timing"
-       ]
-      },
-      {
-       "t": "Thymus",
-       "i": "🛡️",
-       "cat": "Anatomy",
-       "s": "Active mainly in childhood, secreting thymosin and thymopoietin that support T-cell maturation.",
-       "m": [
-        "Thymosin",
-        "Thymopoietin",
-        "T-cell maturation"
+       "c": [
+        "Leptin is adipose; ghrelin is gastric — do not swap them."
        ]
       },
       {
@@ -513,7 +388,9 @@
        "m": [
         "hCG maintains the corpus luteum",
         "hPL adjusts maternal metabolism",
-        "Steroids support the pregnancy"
+        "Steroids support the pregnancy",
+        "hCG maintains the corpus luteum and is the basis of pregnancy tests",
+        "hPL shifts maternal metabolism and causes insulin resistance"
        ],
        "v": [
         {
@@ -521,28 +398,7 @@
          "v": "4"
         }
        ],
-       "k": [
-        {
-         "t": "hCG",
-         "i": "🧪",
-         "cat": "Anatomy",
-         "s": "Human chorionic gonadotrophin maintains the corpus luteum in early pregnancy.",
-         "m": [
-          "Luteal maintenance",
-          "Basis of pregnancy tests"
-         ]
-        },
-        {
-         "t": "hPL",
-         "i": "📈",
-         "cat": "Anatomy",
-         "s": "Human placental lactogen adjusts maternal metabolism towards fetal supply.",
-         "m": [
-          "Maternal metabolic shift",
-          "Insulin resistance"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Gut Hormones",
@@ -559,74 +415,19 @@
        ],
        "k": [
         {
-         "t": "Gastrin",
-         "i": "🔥",
-         "cat": "Anatomy",
-         "s": "Secreted by the stomach and increases acid production.",
+         "t": "Gut Hormone Actions",
+         "s": "Seven gut hormones and what each does.",
          "m": [
-          "Parietal cell stimulation",
-          "Acid output up"
-         ]
-        },
-        {
-         "t": "Ghrelin",
-         "i": "🍔",
+          "Gastrin: parietal cell stimulation, acid output up",
+          "Ghrelin: rises before meals, hunger signal",
+          "Secretin: bicarbonate secretion, pancreatic buffer",
+          "Cholecystokinin: gallbladder contraction, enzyme secretion",
+          "GIP: incretin effect, beta cell sensitisation",
+          "GLP-1: insulin up, satiety signal",
+          "PYY: reduces intake, slows transit"
+         ],
          "cat": "Anatomy",
-         "s": "A gastric hormone that stimulates appetite.",
-         "m": [
-          "Rises before meals",
-          "Hunger signal"
-         ]
-        },
-        {
-         "t": "Secretin",
-         "i": "🧪",
-         "cat": "Anatomy",
-         "s": "A small intestinal hormone that neutralises stomach acid.",
-         "m": [
-          "Bicarbonate secretion",
-          "Pancreatic buffer"
-         ]
-        },
-        {
-         "t": "Cholecystokinin",
-         "i": "🫧",
-         "cat": "Anatomy",
-         "s": "A small intestinal hormone triggering bile release and pancreatic enzymes.",
-         "m": [
-          "Gallbladder contraction",
-          "Enzyme secretion"
-         ]
-        },
-        {
-         "t": "GIP",
-         "i": "🍬",
-         "cat": "Anatomy",
-         "s": "Glucose-dependent insulinotropic polypeptide enhances insulin secretion.",
-         "m": [
-          "Incretin effect",
-          "Beta cell sensitisation"
-         ]
-        },
-        {
-         "t": "GLP-1",
-         "i": "🍬",
-         "cat": "Anatomy",
-         "s": "Glucagon-like peptide-1 increases insulin and signals satiety.",
-         "m": [
-          "Insulin up",
-          "Satiety signal"
-         ]
-        },
-        {
-         "t": "PYY",
-         "i": "🛑",
-         "cat": "Anatomy",
-         "s": "Peptide YY inhibits appetite.",
-         "m": [
-          "Reduces intake",
-          "Slows transit"
-         ]
+         "i": "🔥"
         }
        ]
       },
@@ -637,8 +438,7 @@
        "s": "The kidney produces erythropoietin for red cell production, renin for blood pressure and calcitriol, the active form of vitamin D.",
        "m": [
         "Erythropoietin from peritubular cells",
-        "Renin from juxtaglomerular cells",
-        "Calcitriol from proximal tubule"
+        "Renin from juxtaglomerular cells"
        ],
        "c": [
         "Kidney = EPO + renin + calcitriol; no other organ makes this trio."
@@ -652,78 +452,16 @@
        "hy": true,
        "k": [
         {
-         "t": "Erythropoietin",
-         "i": "🩸",
-         "cat": "Anatomy",
-         "s": "Stimulates red blood cell production in the marrow.",
+         "t": "Kidney Hormone Trio",
+         "s": "Three hormones made in the kidney.",
          "m": [
-          "Marrow stimulation",
-          "Hypoxia-driven release"
-         ]
-        },
-        {
-         "t": "Renin",
-         "i": "📈",
+          "Erythropoietin: marrow stimulation, hypoxia-driven release",
+          "Renin: angiotensin activation, aldosterone release",
+          "Calcitriol: proximal tubule hydroxylation, gut calcium absorption"
+         ],
          "cat": "Anatomy",
-         "s": "Regulates blood pressure through the renin-angiotensin system.",
-         "m": [
-          "Angiotensin activation",
-          "Aldosterone release"
-         ]
-        },
-        {
-         "t": "Calcitriol",
-         "i": "☀️",
-         "cat": "Anatomy",
-         "s": "The active form of vitamin D, completing calcium absorption from the gut.",
-         "m": [
-          "Proximal tubule hydroxylation",
-          "Gut calcium absorption"
-         ]
+         "i": "🩸"
         }
-       ]
-      },
-      {
-       "t": "Liver Hormones",
-       "i": "🫀",
-       "cat": "Anatomy",
-       "s": "The liver produces insulin-like growth factor and thrombopoietin.",
-       "m": [
-        "IGF mediates growth hormone action",
-        "Thrombopoietin drives platelet production"
-       ]
-      },
-      {
-       "t": "Heart Peptides",
-       "i": "❤️",
-       "cat": "Anatomy",
-       "s": "The heart releases atrial and B-type natriuretic peptides to regulate blood pressure.",
-       "m": [
-        "Released on wall stretch",
-        "Natriuresis and vasodilatation"
-       ]
-      },
-      {
-       "t": "Adipose Leptin",
-       "i": "⚖️",
-       "cat": "Anatomy",
-       "s": "Fat secretes leptin, which regulates appetite and metabolism.",
-       "m": [
-        "Rises with fat mass",
-        "Acts on hypothalamic satiety centres"
-       ],
-       "c": [
-        "Leptin is adipose; ghrelin is gastric — do not swap them."
-       ]
-      },
-      {
-       "t": "Uterine Hormones",
-       "i": "🤰",
-       "cat": "Anatomy",
-       "s": "The uterus produces prostaglandins such as PGF2α that drive contraction, and relaxin that prepares the pelvic ligaments.",
-       "m": [
-        "PGF2α stimulates myometrium",
-        "Relaxin softens pelvic ligaments"
        ]
       }
      ]
@@ -739,10 +477,13 @@
     "Function: its hormones control the activity of the other endocrine glands",
     "Shape and size: small oval gland weighing about 0.5 gm",
     "Location: sella turcica of the body of the sphenoid bone",
-    "Connection: pituitary stalk (infundibulum) to the hypothalamus above"
+    "Connection: pituitary stalk (infundibulum) to the hypothalamus above",
+    "The stalk carries portal veins and tract axons"
    ],
    "c": [
-    "The two lobes differ in parts, embryological origin and hypothalamic control — the three-column comparison is the exam table."
+    "The two lobes differ in parts, embryological origin and hypothalamic control — the three-column comparison is the exam table.",
+    "0.5 gm is the only weight figure in the lecture.",
+    "One stalk, two completely different cargoes — vascular and nervous."
    ],
    "v": [
     {
@@ -762,6 +503,14 @@
     {
      "q": "Where does the pituitary lie?",
      "a": "In the sella turcica of the body of the sphenoid bone."
+    },
+    {
+     "q": "What is the weight of the pituitary gland?",
+     "a": "About 0.5 gm."
+    },
+    {
+     "q": "What connects the pituitary to the hypothalamus?",
+     "a": "The pituitary stalk, or infundibulum."
     }
    ],
    "k": [
@@ -772,58 +521,14 @@
      "s": "The pituitary is called the master endocrine gland because its hormones control the activities of the other endocrine glands.",
      "m": [
       "Secretes tropic hormones for thyroid, adrenal and gonads",
-      "Its output is itself controlled by the hypothalamus"
+      "Its output is itself controlled by the hypothalamus",
+      "Tropic hormones: TSH, ACTH, LH and FSH drive target gland secretion",
+      "Hypothalamic control arrives by portal delivery of factors that stimulate or inhibit"
      ],
      "c": [
       "Master does not mean independent: it sits under hypothalamic control."
      ],
-     "k": [
-      {
-       "t": "Tropic Hormones",
-       "i": "🎯",
-       "cat": "Anatomy",
-       "s": "Hormones that target other endocrine glands rather than a peripheral tissue.",
-       "m": [
-        "TSH, ACTH, LH and FSH",
-        "Drive target gland secretion"
-       ]
-      },
-      {
-       "t": "Hypothalamic Dependence",
-       "i": "🔗",
-       "cat": "Anatomy",
-       "s": "Every anterior pituitary output is set by hypothalamic releasing and inhibiting factors arriving by the portal system.",
-       "m": [
-        "Portal delivery of factors",
-        "Stimulation or inhibition"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Shape and Size",
-     "i": "⚖️",
-     "cat": "Anatomy",
-     "s": "A small oval gland weighing about 0.5 gm — the number the MCQ asks for.",
-     "m": [
-      "Oval shape",
-      "Weight about half a gram"
-     ],
-     "c": [
-      "0.5 gm is the only weight figure in the lecture."
-     ],
-     "v": [
-      {
-       "l": "Weight",
-       "v": "≈ 0.5 gm"
-      }
-     ],
-     "f": [
-      {
-       "q": "What is the weight of the pituitary gland?",
-       "a": "About 0.5 gm."
-      }
-     ]
+     "k": []
     },
     {
      "t": "Sella Turcica Location",
@@ -833,7 +538,9 @@
      "m": [
       "Bony seat: sella turcica",
       "Bone: body of sphenoid",
-      "Roof: diaphragma sellae"
+      "Roof: diaphragma sellae",
+      "The fossa holds the 0.5 g gland",
+      "Dural fold pierced by the infundibulum"
      ],
      "c": [
       "The sella turcica is both the location and the inferior relation — the same bone answers two different questions."
@@ -845,47 +552,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Hypophyseal Fossa",
-       "i": "🕳️",
-       "cat": "Anatomy",
-       "s": "The bony depression in the sella turcica that contains the gland.",
-       "m": [
-        "Fossa of the sella",
-        "Holds the 0.5 g gland"
-       ]
-      },
-      {
-       "t": "Diaphragma Sellae",
-       "i": "🏛️",
-       "cat": "Anatomy",
-       "s": "The dural roof over the sella, pierced by the stalk and lying beneath the optic chiasma.",
-       "m": [
-        "Dural fold",
-        "Pierced by the infundibulum"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Infundibular Connection",
-     "i": "🔗",
-     "cat": "Anatomy",
-     "s": "The gland is connected superiorly to the hypothalamus by the pituitary stalk, the infundibulum, which carries both portal veins and axons.",
-     "m": [
-      "Vascular content: portal veins",
-      "Neural content: tract axons"
-     ],
-     "c": [
-      "One stalk, two completely different cargoes — vascular and nervous."
-     ],
-     "f": [
-      {
-       "q": "What connects the pituitary to the hypothalamus?",
-       "a": "The pituitary stalk, or infundibulum."
-      }
-     ]
+     "k": []
     },
     {
      "t": "Adenohypophysis Parts",
@@ -895,10 +562,15 @@
      "m": [
       "Pars distalis is the largest section",
       "Pars intermedia is cut off by the hypophyseal cleft",
-      "Pars tuberalis wraps the stalk"
+      "Pars tuberalis wraps the stalk",
+      "Pars distalis: cords of secretory cells fed by the secondary plexus",
+      "Pars intermedia lies next to pars nervosa, bounded by the hypophyseal cleft",
+      "Pars tuberalis is small but named in every exam"
      ],
      "c": [
-      "Three parts, three different descriptors — largest, cleft-separated, stalk-wrapping."
+      "Three parts, three different descriptors — largest, cleft-separated, stalk-wrapping.",
+      "Distalis = largest; nervosa = main functional part of the posterior lobe.",
+      "The cleft is the embryological remnant of Rathke's pouch lumen."
      ],
      "v": [
       {
@@ -913,45 +585,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Pars Distalis",
-       "i": "🔵",
-       "cat": "Anatomy",
-       "s": "The largest section of the anterior lobe and the main source of adenohypophyseal hormones.",
-       "m": [
-        "Largest part",
-        "Cords of secretory cells fed by the secondary plexus"
-       ],
-       "c": [
-        "Distalis = largest; nervosa = main functional part of the posterior lobe."
-       ],
-       "hy": true
-      },
-      {
-       "t": "Pars Intermedia",
-       "i": "🟣",
-       "cat": "Anatomy",
-       "s": "The part separated from pars distalis by the hypophyseal cleft and lying next to pars nervosa.",
-       "m": [
-        "Bounded by the cleft",
-        "Adjacent to pars nervosa"
-       ],
-       "c": [
-        "The cleft is the embryological remnant of Rathke's pouch lumen."
-       ]
-      },
-      {
-       "t": "Pars Tuberalis",
-       "i": "🟡",
-       "cat": "Anatomy",
-       "s": "A small extension of the anterior lobe surrounding the infundibular stalk.",
-       "m": [
-        "Wraps the stalk",
-        "Small but named in every exam"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Neurohypophysis Parts",
@@ -961,10 +595,13 @@
      "m": [
       "Pars nervosa is the main functional part",
       "Stalk connects to the hypothalamus",
-      "Stores oxytocin and ADH in Herring bodies"
+      "Stores oxytocin and ADH in Herring bodies",
+      "Pars nervosa: unmyelinated axon terminals and Herring bodies, release by exocytosis",
+      "The stalk carries tract axons and portal veins"
      ],
      "c": [
-      "The posterior lobe has no secretory cells of its own — it is neural tissue storing hypothalamic hormones."
+      "The posterior lobe has no secretory cells of its own — it is neural tissue storing hypothalamic hormones.",
+      "Storage site, not synthesis site."
      ],
      "v": [
       {
@@ -979,33 +616,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Pars Nervosa",
-       "i": "⚡",
-       "cat": "Anatomy",
-       "s": "The main functional part of the posterior pituitary where axon terminals store oxytocin and ADH.",
-       "m": [
-        "Unmyelinated axon terminals",
-        "Herring bodies",
-        "Release by exocytosis"
-       ],
-       "c": [
-        "Storage site, not synthesis site."
-       ],
-       "hy": true
-      },
-      {
-       "t": "Infundibular Stalk",
-       "i": "🔗",
-       "cat": "Anatomy",
-       "s": "The stalk carrying the tract axons and the portal veins between hypothalamus and gland.",
-       "m": [
-        "Axons of the tract",
-        "Portal veins"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Lobe Comparison",
@@ -1036,38 +647,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Parts Column",
-       "i": "🧩",
-       "cat": "Anatomy",
-       "s": "Three anterior parts against two posterior parts.",
-       "m": [
-        "Distalis, intermedia, tuberalis",
-        "Nervosa and stalk"
-       ]
-      },
-      {
-       "t": "Origin Column",
-       "i": "🧫",
-       "cat": "Anatomy",
-       "s": "Rathke's pouch upward from the mouth against the infundibulum downward from the diencephalon.",
-       "m": [
-        "Up from mouth",
-        "Down from brain"
-       ]
-      },
-      {
-       "t": "Control Column",
-       "i": "⚖️",
-       "cat": "Anatomy",
-       "s": "Vascular portal control anteriorly against nervous tract control posteriorly.",
-       "m": [
-        "Vascular = anterior",
-        "Nervous = posterior"
-       ]
-      }
-     ]
+     "k": []
     }
    ]
   },
@@ -1106,33 +686,13 @@
      "s": "Anteriorly the gland faces the tuberculum sellae and the sphenoid sinus.",
      "m": [
       "Tuberculum sellae bone",
-      "Sphenoid sinus air cell"
+      "Sphenoid sinus air cell",
+      "The sphenoid sinus is also the inferior relation"
      ],
      "c": [
       "Sphenoid sinus is anterior here and inferior below — both count."
      ],
-     "k": [
-      {
-       "t": "Tuberculum Sellae",
-       "i": "🦴",
-       "cat": "Clinical Core",
-       "s": "The bony elevation in front of the sella, forming the anterior relation.",
-       "m": [
-        "Anterior bony relation",
-        "Part of the sphenoid"
-       ]
-      },
-      {
-       "t": "Sphenoid Sinus Anterior",
-       "i": "🫁",
-       "cat": "Clinical Core",
-       "s": "The air sinus lying in front of the gland as well as beneath it.",
-       "m": [
-        "Anterior relation",
-        "Also inferior relation"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Superior Relations",
@@ -1141,7 +701,9 @@
      "s": "Above the gland lie the diaphragma sellae and the optic chiasma — the relation that produces the classic visual field defect.",
      "m": [
       "Diaphragma sellae forms the roof",
-      "Optic chiasma sits immediately above"
+      "Optic chiasma sits immediately above",
+      "Optic chiasma: nasal fibres decussate, so the temporal fields depend on it",
+      "Pierced by the infundibulum"
      ],
      "c": [
       "Upward growth means visual loss first."
@@ -1153,28 +715,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Optic Chiasma",
-       "i": "👁️",
-       "cat": "Clinical Core",
-       "s": "The crossing point of the nasal retinal fibres, sitting above the diaphragma sellae.",
-       "m": [
-        "Nasal fibres decussate here",
-        "Temporal fields depend on it"
-       ]
-      },
-      {
-       "t": "Diaphragma Sellae Roof",
-       "i": "🏛️",
-       "cat": "Clinical Core",
-       "s": "The dural roof that separates the gland from the chiasma and is pierced by the stalk.",
-       "m": [
-        "Dural fold",
-        "Pierced by the infundibulum"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Inferior Relations",
@@ -1183,33 +724,14 @@
      "s": "Below the gland are the sella turcica and the sphenoid sinus.",
      "m": [
       "Floor is the sella turcica",
-      "Sphenoid sinus beneath the floor"
+      "Sphenoid sinus beneath the floor",
+      "Thin bone, the route of downward extension",
+      "Surgical corridor"
      ],
      "c": [
       "The trans-sphenoidal surgical approach uses this relation."
      ],
-     "k": [
-      {
-       "t": "Sella Floor",
-       "i": "🕳️",
-       "cat": "Clinical Core",
-       "s": "The thin bony floor separating the gland from the sphenoid sinus.",
-       "m": [
-        "Thin bone",
-        "Route of downward extension"
-       ]
-      },
-      {
-       "t": "Sphenoid Sinus Inferior",
-       "i": "🫁",
-       "cat": "Clinical Core",
-       "s": "The air sinus beneath the sella, used as the corridor for trans-sphenoidal surgery.",
-       "m": [
-        "Inferior relation",
-        "Surgical corridor"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Posterior Relations",
@@ -1219,33 +741,14 @@
      "m": [
       "Dorsum sellae bone",
       "Basilar artery",
-      "Pons of the brainstem"
+      "Pons of the brainstem",
+      "Dorsum sellae faces the brainstem",
+      "Vulnerable in deep surgery"
      ],
      "c": [
       "Three structures posterior — dorsum, basilar artery, pons."
      ],
-     "k": [
-      {
-       "t": "Dorsum Sellae",
-       "i": "🦴",
-       "cat": "Clinical Core",
-       "s": "The posterior bony wall of the sella.",
-       "m": [
-        "Posterior bone",
-        "Faces the brainstem"
-       ]
-      },
-      {
-       "t": "Basilar Artery",
-       "i": "🩸",
-       "cat": "Clinical Core",
-       "s": "The artery lying behind the dorsum sellae, with the pons.",
-       "m": [
-        "Posterior relation",
-        "Vulnerable in deep surgery"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Lateral Relations",
@@ -1253,23 +756,13 @@
      "cat": "Clinical Core",
      "s": "On each side lies the cavernous sinus, carrying the internal carotid artery and cranial nerves.",
      "m": [
-      "Cavernous sinus is lateral",
-      "Internal carotid artery runs within it"
+      "Internal carotid artery runs within it",
+      "Venous plexus containing the internal carotid and cranial nerves"
      ],
      "c": [
       "Lateral growth threatens the cranial nerves of the cavernous sinus."
      ],
      "k": [
-      {
-       "t": "Cavernous Sinus",
-       "i": "🩸",
-       "cat": "Clinical Core",
-       "s": "A venous sinus on each side of the sella containing the internal carotid artery and several cranial nerves.",
-       "m": [
-        "Venous plexus",
-        "Contains ICA and cranial nerves"
-       ]
-      },
       {
        "t": "Cranial Nerve Risk",
        "i": "⚠️",
@@ -1311,7 +804,8 @@
       "Tumour enlarges the sella",
       "Upward pressure compresses crossing nasal fibres",
       "Lateral extension threatens cavernous sinus nerves",
-      "Downward extension enters the sphenoid sinus"
+      "Downward extension enters the sphenoid sinus",
+      "Bony remodelling, enlarged fossa on imaging"
      ],
      "c": [
       "Bitemporal hemianopia is the board answer: loss of the lateral peripheral fields."
@@ -1325,29 +819,16 @@
      "hy": true,
      "k": [
       {
-       "t": "Optic Chiasma Compression",
-       "i": "👁️",
-       "cat": "Clinical Core",
-       "s": "The adenoma presses upward on the optic chiasma, where the nasal retinal fibres cross.",
-       "m": [
-        "Crossing fibres are nasal retinal fibres",
-        "They subserve the temporal visual fields"
-       ],
-       "c": [
-        "Only crossing fibres are hit, so the defect is bitemporal, never homonymous."
-       ],
-       "hy": true
-      },
-      {
        "t": "Bitemporal Hemianopia",
-       "i": "🚫",
-       "cat": "Clinical Core",
-       "s": "Loss of the lateral peripheral vision in both eyes, produced by compression of the crossing nasal fibres of the retina.",
+       "s": "Upward growth compresses the crossing fibres of the optic chiasma.",
        "m": [
-        "Decussating nasal fibres compressed",
-        "Temporal fields lost on both sides"
+        "Crossing fibres are the nasal retinal fibres, which serve the temporal fields",
+        "Compression loses the temporal field on both sides"
        ],
+       "cat": "Clinical Core",
+       "i": "👁️",
        "c": [
+        "Only crossing fibres are hit, so the defect is bitemporal, never homonymous.",
         "The defect is peripheral, not central — an option saying central loss is wrong."
        ],
        "f": [
@@ -1355,40 +836,19 @@
          "q": "Why is the defect bitemporal rather than binasal?",
          "a": "Because the fibres that cross in the chiasma are the nasal retinal fibres, which carry the temporal fields."
         }
-       ],
-       "hy": true
+       ]
       },
       {
-       "t": "Cavernous Sinus Spread",
-       "i": "🩸",
-       "cat": "Clinical Core",
-       "s": "Lateral extension of the tumour enters the cavernous sinus, the lateral relation, and can involve its cranial nerves.",
+       "t": "Spread Beyond the Sella",
+       "s": "The two routes a pituitary adenoma leaves the sella by.",
        "m": [
-        "Breaches the lateral dural wall",
-        "Threatens the intracavernous carotid"
+        "Lateral: breaches the dural wall and threatens the intracavernous carotid",
+        "Downward: thin sellar floor into the sphenoid sinus, the trans-sphenoidal route"
        ],
+       "cat": "Clinical Core",
+       "i": "🩸",
        "c": [
         "Lateral relation explains ophthalmoplegia in advanced adenoma."
-       ]
-      },
-      {
-       "t": "Sphenoid Sinus Spread",
-       "i": "🫁",
-       "cat": "Clinical Core",
-       "s": "Downward extension passes through the floor into the sphenoid sinus, which is also the surgical corridor.",
-       "m": [
-        "Floor of sella is thin",
-        "Same sinus is the trans-sphenoidal route"
-       ]
-      },
-      {
-       "t": "Sellar Expansion",
-       "i": "📈",
-       "cat": "Clinical Core",
-       "s": "Before it leaves the sella, the tumour enlarges the bony fossa, which is why the sella is described as ballooned on imaging.",
-       "m": [
-        "Bony remodelling",
-        "Enlarged fossa on imaging"
        ]
       }
      ]
@@ -1434,7 +894,8 @@
      "m": [
       "Superior hypophyseal artery to the primary plexus",
       "Inferior hypophyseal artery to the posterior lobe",
-      "Both are internal carotid branches"
+      "Both are internal carotid branches",
+      "Arises from the nearby intracavernous segment"
      ],
      "c": [
       "Both arteries are internal carotid branches — the origin is what the MCQ tests."
@@ -1455,31 +916,12 @@
        "m": [
         "Branch of the internal carotid",
         "Feeds the primary plexus",
-        "Origin of the portal veins"
+        "Origin of the portal veins",
+        "The median eminence bed is the entry point of releasing factors",
+        "The primary plexus is the first bed, fenestrated"
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "Median Eminence Supply",
-         "i": "📍",
-         "cat": "Physiology",
-         "s": "The superior hypophyseal artery supplies the median eminence, where hypothalamic neurons release their factors.",
-         "m": [
-          "Median eminence capillary bed",
-          "Entry point of releasing factors"
-         ]
-        },
-        {
-         "t": "Primary Plexus Origin",
-         "i": "🕸️",
-         "cat": "Physiology",
-         "s": "Its branches break up into the fenestrated primary plexus of the portal system.",
-         "m": [
-          "First capillary bed",
-          "Fenestrated endothelium"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Inferior Hypophyseal Artery",
@@ -1488,44 +930,14 @@
        "s": "The artery that supplies the posterior lobe and the pituitary stalk.",
        "m": [
         "Branch of the internal carotid",
-        "Supplies the pars nervosa"
+        "Supplies the pars nervosa",
+        "Feeds pars nervosa and receives released ADH and oxytocin",
+        "Stalk perfusion anastomoses with the superior artery"
        ],
        "c": [
         "Posterior lobe supply is arterial, but its hormones arrive by axon, not by blood."
        ],
-       "k": [
-        {
-         "t": "Posterior Lobe Supply",
-         "i": "🧠",
-         "cat": "Physiology",
-         "s": "It feeds the pars nervosa, whose capillary bed receives hormone released from axon terminals.",
-         "m": [
-          "Feeds pars nervosa",
-          "Receives released ADH and oxytocin"
-         ]
-        },
-        {
-         "t": "Stalk Supply",
-         "i": "🔗",
-         "cat": "Physiology",
-         "s": "It also contributes to the blood supply of the infundibular stalk.",
-         "m": [
-          "Stalk perfusion",
-          "Anastomoses with superior artery"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Internal Carotid Origin",
-       "i": "🫀",
-       "cat": "Physiology",
-       "s": "Both hypophyseal arteries arise from the internal carotid artery, which also runs through the adjacent cavernous sinus.",
-       "m": [
-        "Internal carotid branch",
-        "Nearby intracavernous segment"
-       ],
-       "hy": true
+       "k": []
       }
      ]
     },
@@ -1536,7 +948,8 @@
      "s": "Hypophyseal veins drain the gland into the cavernous sinuses — the same structure that is its lateral relation.",
      "m": [
       "Hypophyseal veins leave the gland",
-      "They empty into the cavernous sinuses"
+      "They empty into the cavernous sinuses",
+      "The veins drain the gland and empty laterally"
      ],
      "c": [
       "The cavernous sinus is both the lateral relation and the venous destination."
@@ -1547,28 +960,7 @@
        "a": "Into the cavernous sinuses."
       }
      ],
-     "k": [
-      {
-       "t": "Hypophyseal Veins",
-       "i": "↩️",
-       "cat": "Physiology",
-       "s": "Short veins that carry blood away from the gland after it has passed the capillary beds.",
-       "m": [
-        "Drain the gland",
-        "Empty laterally"
-       ]
-      },
-      {
-       "t": "Cavernous Destination",
-       "i": "🩸",
-       "cat": "Physiology",
-       "s": "Both sides drain to the cavernous sinuses, so venous and lateral relations share one structure.",
-       "m": [
-        "Lateral destination",
-        "Connects to the dural sinuses"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Vascular Route",
@@ -1605,31 +997,12 @@
        "s": "The first capillary bed, lying in the median eminence, into which hypothalamic releasing and inhibiting hormones are secreted.",
        "m": [
         "Formed by superior hypophyseal arteries",
-        "Site of hormone entry into blood"
+        "Site of hormone entry into blood",
+        "Fenestrated endothelium allows rapid peptide transit",
+        "Lies at the floor of the hypothalamus around the infundibulum"
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "Fenestrated Endothelium",
-         "i": "🕳️",
-         "cat": "Physiology",
-         "s": "The plexus is fenestrated so peptide factors cross into blood within seconds.",
-         "m": [
-          "Pores in endothelium",
-          "Rapid peptide transit"
-         ]
-        },
-        {
-         "t": "Median Eminence Site",
-         "i": "📍",
-         "cat": "Physiology",
-         "s": "It lies in the median eminence, at the floor of the hypothalamus around the stalk.",
-         "m": [
-          "Floor of hypothalamus",
-          "Around the infundibulum"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Releasing Hormones",
@@ -1639,34 +1012,15 @@
        "m": [
         "Synthesised by hypothalamic nuclei",
         "Secreted into the primary plexus",
-        "Stimulate anterior cells"
+        "Stimulate anterior cells",
+        "Inhibiting hormones use the same portal route as negative control",
+        "No systemic dilution, so local concentration is high"
        ],
        "c": [
         "Releasing and inhibiting factors use the same route — only the sign differs."
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "Inhibiting Hormones",
-         "i": "🛑",
-         "cat": "Physiology",
-         "s": "Hypothalamic peptides that suppress rather than stimulate anterior pituitary secretion.",
-         "m": [
-          "Same portal route",
-          "Negative control"
-         ]
-        },
-        {
-         "t": "Direct Delivery",
-         "i": "🎯",
-         "cat": "Physiology",
-         "s": "Because the second bed touches the secretory cords, factors act at high local concentration without dilution in the systemic circulation.",
-         "m": [
-          "No systemic dilution",
-          "High local concentration"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Portal Veins",
@@ -1675,34 +1029,15 @@
        "s": "Hypothalamo-hypophyseal portal veins run down the pituitary stalk connecting the two capillary beds.",
        "m": [
         "Connect primary to secondary plexus",
-        "Travel within the stalk"
+        "Travel within the stalk",
+        "They run in the infundibulum, so stalk lesions impair delivery",
+        "They link two capillary beds in series with no heart in between"
        ],
        "c": [
         "A portal vein is the vessel between two capillary beds, not a vein returning to the heart."
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "Down the Stalk",
-         "i": "🔗",
-         "cat": "Physiology",
-         "s": "They descend inside the infundibulum, which is why stalk compression disturbs anterior pituitary function.",
-         "m": [
-          "Run in the infundibulum",
-          "Stalk lesions impair delivery"
-         ]
-        },
-        {
-         "t": "Two Beds One Vessel",
-         "i": "🔁",
-         "cat": "Physiology",
-         "s": "The definition of a portal system: capillary bed, vein, capillary bed, in series.",
-         "m": [
-          "Bed to bed in series",
-          "No heart in between"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Secondary Plexus",
@@ -1711,30 +1046,11 @@
        "s": "The second capillary bed, surrounding the cords of secretory cells of the anterior pituitary.",
        "m": [
         "Receives portal blood",
-        "Delivers factors directly to secretory cells"
+        "Delivers factors directly to secretory cells",
+        "Surrounds the cell cords, one surface on a capillary",
+        "Receptor-mediated, stimulating or inhibiting release"
        ],
-       "k": [
-        {
-         "t": "Around the Cords",
-         "i": "🧱",
-         "cat": "Physiology",
-         "s": "It wraps the epithelial cords of pars distalis, so every secretory cell lies close to a vessel.",
-         "m": [
-          "Surrounds cell cords",
-          "One surface on a capillary"
-         ]
-        },
-        {
-         "t": "Secretory Cell Contact",
-         "i": "🎯",
-         "cat": "Physiology",
-         "s": "Releasing factors act on membrane receptors of the anterior cells at this bed.",
-         "m": [
-          "Receptor-mediated",
-          "Stimulate or inhibit release"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -1774,34 +1090,15 @@
        "m": [
         "Magnocellular neurons",
         "ADH synthesis",
-        "Axons run in the tract"
+        "Axons run in the tract",
+        "ADH peptide is made in the soma and packed into granules",
+        "Osmotic stimulation and volume influence its output"
        ],
        "c": [
         "Supraoptic = ADH; paraventricular = oxytocin."
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "ADH Synthesis",
-         "i": "🧪",
-         "cat": "Physiology",
-         "s": "ADH is assembled in the cell bodies of supraoptic neurons, not in the posterior lobe.",
-         "m": [
-          "Peptide synthesis in the soma",
-          "Packed into granules"
-         ]
-        },
-        {
-         "t": "Osmoreceptor Input",
-         "i": "📉",
-         "cat": "Physiology",
-         "s": "These neurons respond to plasma osmolality and to volume signals, adjusting ADH release.",
-         "m": [
-          "Osmotic stimulation",
-          "Volume influence"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Paraventricular Nucleus",
@@ -1811,20 +1108,10 @@
        "m": [
         "Magnocellular neurons",
         "Oxytocin synthesis",
-        "Axons down the stalk"
+        "Axons down the stalk",
+        "Oxytocin made in the soma, carried in granules"
        ],
-       "k": [
-        {
-         "t": "Oxytocin Synthesis",
-         "i": "🧪",
-         "cat": "Physiology",
-         "s": "Oxytocin is made in paraventricular cell bodies and shipped down the axon.",
-         "m": [
-          "Soma synthesis",
-          "Granule transport"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Neurosecretory Granules",
@@ -1834,20 +1121,10 @@
        "m": [
         "Peptide packaging",
         "Axonal transport",
-        "Released at the terminal"
+        "Released at the terminal",
+        "Hormone travels by slow axonal flow in vesicles"
        ],
-       "k": [
-        {
-         "t": "Axonal Transport",
-         "i": "➡️",
-         "cat": "Physiology",
-         "s": "Granules move along the axon from hypothalamus to posterior lobe.",
-         "m": [
-          "Slow axonal flow",
-          "Vesicle-bound hormone"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Hypophyseal Tract",
@@ -1856,34 +1133,15 @@
        "s": "The bundle of unmyelinated axons running from the hypothalamus through the stalk to the posterior lobe.",
        "m": [
         "Carries vesicles of oxytocin and ADH",
-        "Ends in nerve terminals in the pars nervosa"
+        "Ends in nerve terminals in the pars nervosa",
+        "No myelin: slow conduction but bulk transport",
+        "Runs through the stalk parallel to the portal veins"
        ],
        "c": [
         "Tract = nervous; portal system = vascular. Same stalk, different cargo."
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "Unmyelinated Axons",
-         "i": "🧵",
-         "cat": "Physiology",
-         "s": "The axons are unmyelinated, which is why the tract is described that way in every description of pars nervosa.",
-         "m": [
-          "No myelin sheath",
-          "Slow conduction, bulk transport"
-         ]
-        },
-        {
-         "t": "Through the Stalk",
-         "i": "🔗",
-         "cat": "Physiology",
-         "s": "The tract passes through the infundibulum beside the portal veins.",
-         "m": [
-          "Stalk route",
-          "Parallel to portal veins"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Herring Bodies",
@@ -1892,7 +1150,9 @@
        "s": "Dilatations of the axon terminals in the posterior lobe where oxytocin and ADH are stored until release.",
        "m": [
         "Storage site in nerve terminals",
-        "Release triggered by action potential"
+        "Release triggered by action potential",
+        "Axonal dilatations where granules accumulate",
+        "Depolarisation triggers exocytosis into capillaries"
        ],
        "c": [
         "Herring body = storage, not synthesis."
@@ -1904,28 +1164,7 @@
         }
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "Terminal Swellings",
-         "i": "🔵",
-         "cat": "Physiology",
-         "s": "They are swellings along and at the end of the axon, packed with granules.",
-         "m": [
-          "Axonal dilatation",
-          "Granule accumulation"
-         ]
-        },
-        {
-         "t": "Release on Demand",
-         "i": "💥",
-         "cat": "Physiology",
-         "s": "Stored hormone is released only when an action potential reaches the terminal.",
-         "m": [
-          "Depolarisation-triggered",
-          "Exocytosis into capillaries"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Exocytosis Trigger",
@@ -1934,20 +1173,10 @@
        "s": "An action potential arriving at the terminal depolarises it and triggers exocytosis of stored hormone into the systemic capillaries.",
        "m": [
         "Depolarisation opens calcium channels",
-        "Vesicles fuse and release hormone into blood"
+        "Vesicles fuse and release hormone into blood",
+        "Voltage-gated calcium channels trigger vesicle fusion"
        ],
-       "k": [
-        {
-         "t": "Calcium Influx",
-         "i": "⚡",
-         "cat": "Physiology",
-         "s": "Depolarisation admits calcium, which is the direct trigger for vesicle fusion.",
-         "m": [
-          "Voltage-gated calcium channels",
-          "Fusion trigger"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -1958,7 +1187,8 @@
      "s": "One gland, two control systems: anterior lobe vascular and indirect, posterior lobe nervous and direct. The comparison is the highest-yield line in the lecture.",
      "m": [
       "Anterior: portal system, releasing hormones, secretory cells",
-      "Posterior: tract, oxytocin and ADH, axon terminals"
+      "Posterior: tract, oxytocin and ADH, axon terminals",
+      "Read the lobe first, then the route; never assume the order"
      ],
      "c": [
       "Anterior = vascular; posterior = nervous. Any option that reverses this is wrong."
@@ -1976,38 +1206,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Anterior Vascular",
-       "i": "🩸",
-       "cat": "Physiology",
-       "s": "Blood-borne factors from the hypothalamus act on glandular cells of the anterior lobe.",
-       "m": [
-        "Portal route",
-        "Glandular target"
-       ]
-      },
-      {
-       "t": "Posterior Nervous",
-       "i": "⚡",
-       "cat": "Physiology",
-       "s": "Axonal projections deliver hormone directly to the posterior lobe for storage and release.",
-       "m": [
-        "Tract route",
-        "Neural target"
-       ]
-      },
-      {
-       "t": "Swap Trap",
-       "i": "🔀",
-       "cat": "Physiology",
-       "s": "The reversed pairing — vascular posterior, nervous anterior — is the standard wrong option.",
-       "m": [
-        "Read the lobe, then the route",
-        "Never assume the order"
-       ]
-      }
-     ]
+     "k": []
     }
    ]
   },
@@ -2053,33 +1252,14 @@
      "s": "The whole gland is ectodermal, but from two distinct embryonic sources that meet in the sella.",
      "m": [
       "Oral ectoderm gives the anterior lobe",
-      "Neural ectoderm gives the posterior lobe"
+      "Neural ectoderm gives the posterior lobe",
+      "Oral ectoderm, the roof of the mouth, gives the glandular anterior lobe",
+      "Neural ectoderm, the diencephalic floor, gives the neural posterior lobe"
      ],
      "c": [
       "Both sources are ectodermal — that is why one gland can have two natures."
      ],
-     "k": [
-      {
-       "t": "Oral Ectoderm",
-       "i": "👄",
-       "cat": "Embryology",
-       "s": "The stomodeal ectoderm of the mouth roof gives rise to the adenohypophysis.",
-       "m": [
-        "Roof of the mouth",
-        "Glandular outcome"
-       ]
-      },
-      {
-       "t": "Neural Ectoderm",
-       "i": "🧠",
-       "cat": "Embryology",
-       "s": "The floor of the diencephalon gives the neurohypophysis.",
-       "m": [
-        "Diencephalic floor",
-        "Neural outcome"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Rathke's Pouch",
@@ -2089,10 +1269,13 @@
      "m": [
       "Grows upward towards the diencephalon floor",
       "Loses its connection with the oral cavity",
-      "Becomes the hypophyseal vesicle"
+      "Becomes the hypophyseal vesicle",
+      "Grows upward from the stomodeum (stomodeal origin)",
+      "The vesicle fills with cells while the cleft persists"
      ],
      "c": [
-      "Upward, from the mouth — the direction and the tissue are both examinable."
+      "Upward, from the mouth — the direction and the tissue are both examinable.",
+      "The cleft is the anatomical marker of the pouch."
      ],
      "f": [
       {
@@ -2101,51 +1284,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Upward Growth",
-       "i": "⬆️",
-       "cat": "Embryology",
-       "s": "The pouch grows up from the stomodeum towards the developing brain.",
-       "m": [
-        "Stomodeal origin",
-        "Upward direction"
-       ]
-      },
-      {
-       "t": "Roof of Mouth",
-       "i": "👄",
-       "cat": "Embryology",
-       "s": "Its origin is the ectodermal roof of the primitive mouth, not the pharynx.",
-       "m": [
-        "Roof of the mouth",
-        "Ectodermal"
-       ]
-      },
-      {
-       "t": "Hypophyseal Vesicle",
-       "i": "🫧",
-       "cat": "Embryology",
-       "s": "After losing its oral stalk the pouch becomes a closed vesicle.",
-       "m": [
-        "Oral connection lost",
-        "Closed vesicle stage"
-       ]
-      },
-      {
-       "t": "Residual Cleft",
-       "i": "➖",
-       "cat": "Embryology",
-       "s": "Cellular growth fills the vesicle, leaving the hypophyseal cleft between pars distalis and pars intermedia.",
-       "m": [
-        "Vesicle filled by cells",
-        "Cleft persists"
-       ],
-       "c": [
-        "The cleft is the anatomical marker of the pouch."
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Infundibulum",
@@ -2155,7 +1294,8 @@
      "m": [
       "Grows downward from the diencephalon floor",
       "Becomes the posterior lobe",
-      "Remains connected as the stalk"
+      "Remains connected as the stalk",
+      "No separation: the stalk remains as the adult infundibulum"
      ],
      "c": [
       "Downward, from the brain — the mirror image of Rathke's pouch."
@@ -2167,28 +1307,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Downward Growth",
-       "i": "⬇️",
-       "cat": "Embryology",
-       "s": "The infundibulum descends from the diencephalic floor to meet the pouch.",
-       "m": [
-        "Diencephalic origin",
-        "Downward direction"
-       ]
-      },
-      {
-       "t": "Persistent Stalk",
-       "i": "🔗",
-       "cat": "Embryology",
-       "s": "It never separates, which is why the adult gland remains tethered to the hypothalamus.",
-       "m": [
-        "No separation",
-        "Adult infundibulum"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Developmental Sequence",
@@ -2199,33 +1318,13 @@
       "Two parts grow towards each other",
       "They become tightly apposed",
       "Pouch separates from the oral cavity",
-      "Infundibulum persists as the stalk"
+      "Infundibulum persists as the stalk",
+      "Contact stage: the two sources join"
      ],
      "c": [
       "Apposition, then separation, then differentiation — the order matters."
      ],
-     "k": [
-      {
-       "t": "Apposition",
-       "i": "🤝",
-       "cat": "Embryology",
-       "s": "The two outgrowths meet and lie tightly against each other before differentiating.",
-       "m": [
-        "Contact stage",
-        "Two sources joined"
-       ]
-      },
-      {
-       "t": "Separation",
-       "i": "✂️",
-       "cat": "Embryology",
-       "s": "The pouch loses its connection with the oral cavity while the infundibulum keeps its connection with the brain.",
-       "m": [
-        "Pouch separates",
-        "Infundibulum persists"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Congenital Absence",
@@ -2235,7 +1334,9 @@
      "m": [
       "No anterior lobe means no tropic hormones",
       "Adrenals, thyroid and gonads fail to develop",
-      "The condition is incompatible with life"
+      "The condition is incompatible with life",
+      "Adrenal cortex, thyroid and gonadal hypoplasia",
+      "Not survivable, unlike selective cell loss"
      ],
      "c": [
       "Three target organs are named: adrenals, thyroid, gonads."
@@ -2253,28 +1354,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Target Gland Failure",
-       "i": "🧂",
-       "cat": "Embryology",
-       "s": "Without ACTH, TSH and gonadotrophins the target glands never develop normally.",
-       "m": [
-        "Adrenal cortex hypoplasia",
-        "Thyroid and gonadal hypoplasia"
-       ]
-      },
-      {
-       "t": "Lethal Outcome",
-       "i": "⚠️",
-       "cat": "Embryology",
-       "s": "Complete absence is incompatible with life, so it is described rather than survived.",
-       "m": [
-        "Not survivable",
-        "Contrasts with selective cell loss"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Hereditary GH Deficiency",
@@ -2303,7 +1383,8 @@
      "s": "A remnant of pituitary tissue left in the pharynx because Rathke's pouch failed to separate from the roof of the mouth.",
      "m": [
       "Failure of separation from the oral roof",
-      "Pituitary tissue persists in the pharyngeal wall"
+      "Pituitary tissue persists in the pharyngeal wall",
+      "Persistent oral connection leaves ectopic glandular tissue"
      ],
      "c": [
       "Pharyngeal pituitary = failed separation; craniopharyngioma = tumour from remnants."
@@ -2315,18 +1396,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Failed Separation",
-       "i": "✂️",
-       "cat": "Embryology",
-       "s": "The pouch keeps a bridge to the oral roof instead of detaching cleanly.",
-       "m": [
-        "Persistent oral connection",
-        "Ectopic glandular tissue"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Craniopharyngioma",
@@ -2336,7 +1406,9 @@
      "m": [
       "Embryonic remnants persist in the basisphenoid",
       "They give rise to a tumour",
-      "Tumour expands in the sellar region"
+      "Tumour expands in the sellar region",
+      "Remnants in the basisphenoid expand the sella",
+      "Chiasmal and pituitary compression"
      ],
      "c": [
       "Craniopharyngioma is the pathology link — developed further in the pathology lecture."
@@ -2348,28 +1420,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Basisphenoid Site",
-       "i": "🦴",
-       "cat": "Embryology",
-       "s": "The remnants lie in the basisphenoid, which is why the tumour is sellar and suprasellar.",
-       "m": [
-        "Basisphenoid remnants",
-        "Sellar expansion"
-       ]
-      },
-      {
-       "t": "Sellar Mass Effect",
-       "i": "📈",
-       "cat": "Embryology",
-       "s": "As it grows it compresses the chiasma and the pituitary, reproducing the adenoma picture.",
-       "m": [
-        "Chiasmal compression",
-        "Pituitary compression"
-       ]
-      }
-     ]
+     "k": []
     }
    ]
   },
@@ -2411,32 +1462,12 @@
      "m": [
       "Pituitary, thyroid, parathyroid, suprarenal = primary",
       "Pancreas, testes, ovaries = mixed",
-      "Sphenoid sinus = anterior and inferior"
+      "Sphenoid sinus = anterior and inferior",
+      "Primary glands are ductless; mixed glands add an exocrine part"
      ],
-     "k": [
-      {
-       "t": "Primary vs Mixed",
-       "i": "🔀",
-       "cat": "Exam Core",
-       "s": "Pituitary, thyroid, parathyroid and suprarenal are primary; pancreas, testes and ovaries are mixed.",
-       "m": [
-        "Primary = ductless",
-        "Mixed = endocrine plus exocrine"
-       ],
-       "c": [
-        "Listing the pancreas as purely endocrine is the wrong option."
-       ]
-      },
-      {
-       "t": "Sphenoid Twice",
-       "i": "🔁",
-       "cat": "Exam Core",
-       "s": "The sphenoid sinus is named in both the anterior and the inferior relations.",
-       "m": [
-        "Anterior with tuberculum sellae",
-        "Inferior with sella turcica"
-       ]
-      }
+     "k": [],
+     "c": [
+      "Listing the pancreas as purely endocrine is the wrong option."
      ]
     },
     {
@@ -2446,30 +1477,10 @@
      "s": "The superior relation is the clinical one, and arteries are not veins.",
      "m": [
       "Superior = diaphragma sellae + optic chiasma",
-      "Arteries from internal carotid; veins to cavernous sinus"
+      "Arteries from internal carotid; veins to cavernous sinus",
+      "Crossing nasal fibres are peripheral, not central"
      ],
-     "k": [
-      {
-       "t": "Superior Relation Trap",
-       "i": "👁️",
-       "cat": "Exam Core",
-       "s": "Upward pressure on crossing nasal fibres gives bitemporal hemianopia, loss of lateral peripheral fields.",
-       "m": [
-        "Crossing nasal fibres",
-        "Peripheral, not central"
-       ]
-      },
-      {
-       "t": "Arteries vs Veins",
-       "i": "🩸",
-       "cat": "Exam Core",
-       "s": "Superior and inferior hypophyseal arteries are internal carotid branches; hypophyseal veins drain to the cavernous sinuses.",
-       "m": [
-        "Arteries: from internal carotid",
-        "Veins: to cavernous sinus"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Control Traps",
@@ -2481,28 +1492,7 @@
       "Posterior = nervous tract",
       "Posterior lobe stores, it does not synthesise"
      ],
-     "k": [
-      {
-       "t": "Dual Control Swap",
-       "i": "🔀",
-       "cat": "Exam Core",
-       "s": "Anterior lobe is vascular through the portal system; posterior lobe is nervous through the tract.",
-       "m": [
-        "Vascular = anterior",
-        "Nervous = posterior"
-       ]
-      },
-      {
-       "t": "Storage Trap",
-       "i": "🧠",
-       "cat": "Exam Core",
-       "s": "The hypothalamus is listed under other hormone-producing tissues: it makes oxytocin and vasopressin, and the posterior lobe only stores and releases them.",
-       "m": [
-        "Synthesis in hypothalamus",
-        "Storage in pars nervosa"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Development Traps",
@@ -2513,40 +1503,10 @@
       "Up from mouth = anterior",
       "Down from diencephalon = posterior",
       "Failed separation = pharyngeal pituitary",
-      "Remnant tumour = craniopharyngioma"
+      "Remnant tumour = craniopharyngioma",
+      "Separation failure gives pharyngeal pituitary; a remnant tumour gives craniopharyngioma"
      ],
-     "k": [
-      {
-       "t": "Direction Reversal",
-       "i": "🧭",
-       "cat": "Exam Core",
-       "s": "Reversing up and down, or mouth and diencephalon, is the trap.",
-       "m": [
-        "Upward from mouth",
-        "Downward from brain"
-       ]
-      },
-      {
-       "t": "Rathke Anomaly Pair",
-       "i": "🧨",
-       "cat": "Exam Core",
-       "s": "Failure to separate gives a pharyngeal pituitary; a tumour from remnants in the basisphenoid is a craniopharyngioma.",
-       "m": [
-        "Separation failure",
-        "Remnant tumour"
-       ]
-      },
-      {
-       "t": "Absence Trap",
-       "i": "🚫",
-       "cat": "Exam Core",
-       "s": "Absence of the whole gland is incompatible with life; absence of specific cells gives hereditary GH deficiency and dwarfism.",
-       "m": [
-        "Whole gland = lethal",
-        "Selected cells = dwarfism"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Key Numbers",
@@ -2587,28 +1547,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Count of Glands",
-       "i": "🔢",
-       "cat": "Exam Core",
-       "s": "Four primary glands and three mixed glands.",
-       "m": [
-        "4 primary",
-        "3 mixed"
-       ]
-      },
-      {
-       "t": "Count of Relations",
-       "i": "🧭",
-       "cat": "Exam Core",
-       "s": "Five relations, two arteries, two control routes.",
-       "m": [
-        "5 relations",
-        "2 arteries and 2 routes"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Confusables",
@@ -2617,53 +1556,10 @@
      "s": "The four pars, the four sellae and the hormone lists that get mixed.",
      "m": [
       "Pars distalis largest, nervosa main functional, tuberalis wraps the stalk, intermedia at the cleft",
-      "Tuberculum anterior, dorsum posterior, diaphragma superior, sella turcica inferior"
+      "Tuberculum anterior, dorsum posterior, diaphragma superior, sella turcica inferior",
+      "Secretin neutralises, CCK gives bile and enzymes, GLP-1 satiety against PYY inhibition"
      ],
-     "k": [
-      {
-       "t": "Pars Confusables",
-       "i": "🧩",
-       "cat": "Exam Core",
-       "s": "Distalis is the largest anterior part; nervosa the main functional posterior part; tuberalis wraps the stalk; intermedia sits at the hypophyseal cleft.",
-       "m": [
-        "Largest = distalis",
-        "Main functional = nervosa",
-        "Wraps stalk = tuberalis"
-       ]
-      },
-      {
-       "t": "Sellae Confusables",
-       "i": "🦴",
-       "cat": "Exam Core",
-       "s": "Tuberculum sellae anterior, dorsum sellae posterior with basilar artery and pons, diaphragma sellae superior, sella turcica the inferior seat.",
-       "m": [
-        "Tuberculum = anterior",
-        "Dorsum = posterior",
-        "Diaphragma = roof"
-       ]
-      },
-      {
-       "t": "Hormone Confusables",
-       "i": "🧾",
-       "cat": "Exam Core",
-       "s": "Pineal melatonin; thymus thymosin and thymopoietin; kidney EPO, renin, calcitriol; liver IGF and thrombopoietin; heart natriuretic peptides; adipose leptin; uterus prostaglandins and relaxin.",
-       "m": [
-        "One or two hormones per tissue",
-        "Match the tissue, not the target"
-       ]
-      },
-      {
-       "t": "Gut Confusables",
-       "i": "🍽️",
-       "cat": "Exam Core",
-       "s": "Secretin neutralises acid, CCK releases bile and enzymes, GIP enhances insulin, GLP-1 raises insulin and satiety, PYY inhibits appetite.",
-       "m": [
-        "Secretin = neutralise",
-        "CCK = bile + enzymes",
-        "GLP-1 vs PYY = satiety vs inhibition"
-       ]
-      }
-     ]
+     "k": []
     }
    ]
   }

@@ -81,57 +81,14 @@
      "s": "The endocrine system is one of the two major control systems regulating body function, the other being the nervous system.",
      "m": [
       "Nervous: fast, electrical, short-lived",
-      "Endocrine: slower, chemical, sustained"
+      "Endocrine: slower, chemical, sustained",
+      "Millisecond timing, neurotransmitters at synapses; fast but short range",
+      "Seconds to days, blood-borne; slower but reaches every tissue and lasts longer"
      ],
      "c": [
       "Hormones act slowly and at low concentrations — both adverbs are examinable."
      ],
-     "k": [
-      {
-       "t": "Nervous System",
-       "i": "⚡",
-       "cat": "Histology",
-       "s": "The fast control system, using electrical signals and neurotransmitters over short distances.",
-       "m": [
-        "Millisecond timing",
-        "Neurotransmitter at synapses"
-       ],
-       "k": [
-        {
-         "t": "Speed Trade-off",
-         "i": "⚡",
-         "cat": "Histology",
-         "s": "Electrical signalling is fast but short range, so it cannot regulate slow whole-body processes.",
-         "m": [
-          "Fast",
-          "Short range"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Endocrine System",
-       "i": "💧",
-       "cat": "Histology",
-       "s": "The slower control system, using hormones in blood to reach distant targets at low concentration.",
-       "m": [
-        "Seconds to days",
-        "Blood-borne messenger"
-       ],
-       "k": [
-        {
-         "t": "Range Trade-off",
-         "i": "🩸",
-         "cat": "Histology",
-         "s": "Blood-borne signalling is slower but reaches every tissue and lasts longer.",
-         "m": [
-          "Slow",
-          "Long range"
-         ]
-        }
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Hormone Definition",
@@ -141,7 +98,9 @@
      "m": [
       "Secreted by endocrine cells",
       "Carried by blood",
-      "Acts on target cells bearing specific receptors"
+      "Acts on target cells bearing specific receptors",
+      "Route is into capillaries, not onto a surface through a duct",
+      "Only cells carrying the specific receptor respond, so one hormone has selected targets"
      ],
      "c": [
       "Target specificity comes from the receptor, not from the hormone's destination in blood."
@@ -152,50 +111,7 @@
        "a": "A secretory product of endocrine cells that enters the circulation for transport to target cells."
       }
      ],
-     "k": [
-      {
-       "t": "Blood Transport",
-       "i": "🩸",
-       "cat": "Histology",
-       "s": "The defining route: secretion into capillaries rather than onto a surface through a duct.",
-       "m": [
-        "Enters capillaries",
-        "No duct"
-       ],
-       "k": [
-        {
-         "t": "Capillary Entry",
-         "i": "🩸",
-         "cat": "Histology",
-         "s": "Secretion into capillaries, not onto a surface, is the defining route.",
-         "m": [
-          "Into blood"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Target Cells",
-       "i": "🎯",
-       "cat": "Histology",
-       "s": "Only cells carrying the specific receptor respond, which is why one hormone has selected targets.",
-       "m": [
-        "Receptor-defined",
-        "Tissue selectivity"
-       ],
-       "k": [
-        {
-         "t": "Receptor Basis",
-         "i": "🔑",
-         "cat": "Histology",
-         "s": "Only cells with the specific receptor respond, which is why one hormone has selective effects.",
-         "m": [
-          "Specific receptor"
-         ]
-        }
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Modes of Action",
@@ -223,73 +139,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Endocrine Mode",
-       "i": "🩸",
-       "cat": "Histology",
-       "s": "Hormone enters the bloodstream and travels to distant target cells.",
-       "m": [
-        "Distant action",
-        "Blood route"
-       ],
-       "k": [
-        {
-         "t": "Distant Reach",
-         "i": "🎯",
-         "cat": "Histology",
-         "s": "The hormone travels in blood to distant target cells.",
-         "m": [
-          "Blood route"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Paracrine Control",
-       "i": "↔️",
-       "cat": "Histology",
-       "s": "Hormone diffuses to adjacent or nearby target cells that carry its receptor, without entering the general circulation first.",
-       "m": [
-        "Short-range diffusion",
-        "Receptor on neighbouring cells"
-       ],
-       "hy": true,
-       "k": [
-        {
-         "t": "Local Reach",
-         "i": "↔️",
-         "cat": "Histology",
-         "s": "The messenger diffuses to nearby cells and never enters the circulation.",
-         "m": [
-          "Local diffusion"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Autocrine Control",
-       "i": "🔄",
-       "cat": "Histology",
-       "s": "The secreting cell expresses receptors for the hormone it makes and regulates its own activity.",
-       "m": [
-        "Self-regulation",
-        "Same cell secretes and responds"
-       ],
-       "hy": true,
-       "k": [
-        {
-         "t": "Self Regulation",
-         "i": "🔄",
-         "cat": "Histology",
-         "s": "The secreting cell carries receptors for its own hormone and regulates itself.",
-         "m": [
-          "Self receptor"
-         ]
-        }
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Gland Hallmarks",
@@ -300,7 +150,8 @@
       "Ductless: no excretory duct, secretion enters capillaries directly",
       "Abundant fenestrated capillaries of extraordinarily large diameter",
       "Scanty connective tissue stroma of reticular fibres",
-      "Parenchyma arranged in columns, glomeruli, follicles or groups facing a capillary"
+      "Parenchyma arranged in columns, glomeruli, follicles or groups facing a capillary",
+      "Scanty reticular fibres support the cells without forming a barrier"
      ],
      "c": [
       "Four hallmarks: ductless, fenestrated capillaries, scanty reticular stroma, capillary-facing arrangement. A missing one makes the option incomplete."
@@ -320,89 +171,18 @@
      "hy": true,
      "k": [
       {
-       "t": "Ductless Gland",
-       "i": "🚫",
-       "cat": "Histology",
-       "s": "No excretory duct: the secretory product passes straight into the surrounding capillaries.",
-       "m": [
-        "No duct system",
-        "Direct capillary entry"
-       ]
-      },
-      {
        "t": "Fenestrated Capillaries",
        "i": "🕳️",
        "cat": "Histology",
        "s": "Pores in the endothelial wall allow rapid passage of hormone into blood; endocrine glands carry them in extraordinary numbers and large diameter.",
        "m": [
         "Pores allow fast transit",
-        "Large diameter, dense network"
+        "Large diameter, dense network",
+        "Extraordinarily large diameter widens the area of blood-cell contact",
+        "A dense fenestrated bed receives the released hormone"
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "Endothelial Pores",
-         "i": "🕳️",
-         "cat": "Histology",
-         "s": "The fenestrae are the structural reason hormone reaches blood within seconds.",
-         "m": [
-          "Fenestrations in endothelium",
-          "Rapid diffusion"
-         ]
-        },
-        {
-         "t": "Large Diameter",
-         "i": "⭕",
-         "cat": "Histology",
-         "s": "The capillaries are described as extraordinarily large in diameter, which increases the area of contact between blood and secretory cells.",
-         "m": [
-          "Wide lumen",
-          "High contact area"
-         ],
-         "k": [
-          {
-           "t": "Contact Area",
-           "i": "📏",
-           "cat": "Histology",
-           "s": "A wide lumen brings more blood into contact with each secretory cell.",
-           "m": [
-            "Wide lumen",
-            "Contact area"
-           ]
-          }
-         ]
-        },
-        {
-         "t": "Release Bed",
-         "i": "🩸",
-         "cat": "Histology",
-         "s": "A dense fenestrated bed receives the released hormone.",
-         "m": [
-          "Fenestrated bed"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Reticular Stroma",
-       "i": "🕸️",
-       "cat": "Histology",
-       "s": "The supporting connective tissue is scanty and made of reticular fibres.",
-       "m": [
-        "Scanty amount",
-        "Reticular fibre type"
-       ],
-       "k": [
-        {
-         "t": "Support Only",
-         "i": "🕸️",
-         "cat": "Histology",
-         "s": "Scanty reticular fibres support the cells without forming a barrier.",
-         "m": [
-          "Reticular fibres"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Parenchymal Arrangement",
@@ -412,53 +192,11 @@
        "m": [
         "Columns or fascicles",
         "Glomeruli and follicles",
-        "At least one surface facing a capillary"
+        "At least one surface facing a capillary",
+        "Columns of cells between parallel capillaries, so every cell touches a vessel",
+        "Follicles with a lumen (thyroid) or rounded glomeruli (adrenal cortex)"
        ],
-       "k": [
-        {
-         "t": "Cords and Fascicles",
-         "i": "🧱",
-         "cat": "Histology",
-         "s": "Columns of cells, as in pars distalis, lie between parallel capillaries.",
-         "m": [
-          "Columnar grouping",
-          "Capillary between cords"
-         ],
-         "k": [
-          {
-           "t": "Capillary Sandwich",
-           "i": "🔗",
-           "cat": "Histology",
-           "s": "Columns of cells lie between parallel capillaries, so every cell touches a vessel.",
-           "m": [
-            "Parallel capillaries"
-           ]
-          }
-         ]
-        },
-        {
-         "t": "Follicles and Glomeruli",
-         "i": "⭕",
-         "cat": "Histology",
-         "s": "Other glands group cells into follicles with a lumen or into rounded glomeruli.",
-         "m": [
-          "Follicular pattern",
-          "Glomerular pattern"
-         ],
-         "k": [
-          {
-           "t": "Two Patterns",
-           "i": "🔀",
-           "cat": "Histology",
-           "s": "Cells group into follicles with a lumen, as in the thyroid, or rounded glomeruli, as in the adrenal cortex.",
-           "m": [
-            "Follicle",
-            "Glomerulus"
-           ]
-          }
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -503,38 +241,7 @@
         "Pars distalis cells are the lecture's example of peptide storage."
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "Rough ER Synthesis",
-         "i": "🧬",
-         "cat": "Histology",
-         "s": "The peptide chain is built on ribosomes attached to rough ER.",
-         "m": [
-          "Ribosome assembly",
-          "Signal peptide entry"
-         ]
-        },
-        {
-         "t": "Golgi Packaging",
-         "i": "📦",
-         "cat": "Histology",
-         "s": "The Golgi trims and packages the peptide into secretory vesicles.",
-         "m": [
-          "Processing",
-          "Vesicle formation"
-         ]
-        },
-        {
-         "t": "Granule Storage",
-         "i": "🫧",
-         "cat": "Histology",
-         "s": "Finished hormone waits in intracellular granules until the cell is stimulated.",
-         "m": [
-          "Stored until release",
-          "Visible as granulation"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Amine Hormones",
@@ -558,17 +265,7 @@
           "Iodinated tyrosine",
           "Stored in colloid"
          ],
-         "k": [
-          {
-           "t": "Extracellular Store",
-           "i": "💧",
-           "cat": "Histology",
-           "s": "It is stored outside the cell in colloid, unlike other amines.",
-           "m": [
-            "Colloid store"
-           ]
-          }
-         ]
+         "k": []
         },
         {
          "t": "Catecholamines",
@@ -579,18 +276,7 @@
           "Granular storage",
           "Rapid release"
          ],
-         "k": [
-          {
-           "t": "Granule Behaviour",
-           "i": "⚡",
-           "cat": "Histology",
-           "s": "Synthesised and stored in granules like peptide hormones, so release is fast.",
-           "m": [
-            "Granules",
-            "Fast release"
-           ]
-          }
-         ]
+         "k": []
         }
        ]
       },
@@ -608,28 +294,7 @@
         "Steroid cells look different precisely because they store nothing."
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "Cholesterol Precursor",
-         "i": "🧈",
-         "cat": "Histology",
-         "s": "Cholesterol is the starting material for every steroid hormone.",
-         "m": [
-          "Cholesterol substrate",
-          "Immediate synthesis"
-         ]
-        },
-        {
-         "t": "Smooth ER Enzymes",
-         "i": "⚙️",
-         "cat": "Histology",
-         "s": "Mitochondrial and smooth ER enzymes convert cholesterol step by step on demand.",
-         "m": [
-          "Enzyme cascade",
-          "No storage"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -641,7 +306,10 @@
      "m": [
       "Ductless glands: pituitary, thyroid, parathyroid, adrenal, pineal",
       "Isolated cells: islets, gonads, placenta, thymus, kidney",
-      "DNES cells scattered in epithelia"
+      "DNES cells scattered in epithelia",
+      "Five named glands, all ductless",
+      "Islets of Langerhans, gonads, placenta, thymus and kidney",
+      "Scattered single cells with endocrine or paracrine output"
      ],
      "c": [
       "Three buckets only: glands, isolated cells, DNES."
@@ -652,65 +320,7 @@
        "a": "Ductless glands, isolated endocrine cells within organs, and DNES cells."
       }
      ],
-     "k": [
-      {
-       "t": "Ductless Glands",
-       "i": "🏛️",
-       "cat": "Histology",
-       "s": "Pituitary, thyroid, parathyroid, adrenal glands and pineal body.",
-       "m": [
-        "Five named glands",
-        "All ductless"
-       ]
-      },
-      {
-       "t": "Isolated Cell Groups",
-       "i": "🧩",
-       "cat": "Histology",
-       "s": "Hormone cells embedded in other organs: islets of Langerhans, gonads, placenta, thymus and kidney.",
-       "m": [
-        "Islets of Langerhans",
-        "Gonads, placenta, thymus, kidney"
-       ],
-       "k": [
-        {
-         "t": "Embedded Cells",
-         "i": "🧩",
-         "cat": "Histology",
-         "s": "Islets of Langerhans, gonads, placenta, thymus and kidney sit inside other organs.",
-         "m": [
-          "Islets",
-          "Gonads",
-          "Placenta",
-          "Thymus",
-          "Kidney"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "DNES Cells",
-       "i": "🌐",
-       "cat": "Histology",
-       "s": "Diffuse neuroendocrine system cells scattered through many organs with endocrine or paracrine function.",
-       "m": [
-        "Scattered single cells",
-        "Endocrine or paracrine output"
-       ],
-       "k": [
-        {
-         "t": "Diffuse Network",
-         "i": "🌐",
-         "cat": "Histology",
-         "s": "Diffuse neuroendocrine cells scattered through many organs act in endocrine and paracrine ways.",
-         "m": [
-          "Scattered",
-          "Dual mode"
-         ]
-        }
-       ]
-      }
-     ]
+     "k": []
     }
    ]
   },
@@ -760,77 +370,15 @@
        "m": [
         "Largest part",
         "Cords of epithelial cells",
-        "Thin connective tissue capsule"
+        "Thin connective tissue capsule",
+        "A thin connective tissue capsule covers the gland",
+        "Fenestrated capillaries run between the cords"
        ],
        "c": [
         "Pars distalis is the part the whole cell-classification section belongs to."
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "Thin Capsule",
-         "i": "🛡️",
-         "cat": "Histology",
-         "s": "A thin connective tissue capsule surrounds pars distalis.",
-         "m": [
-          "Thin capsule",
-          "Covers the gland"
-         ],
-         "k": [
-          {
-           "t": "Boundary",
-           "i": "🛡️",
-           "cat": "Histology",
-           "s": "A thin connective tissue capsule separates the gland from the surrounding tissue.",
-           "m": [
-            "Capsule"
-           ]
-          }
-         ]
-        },
-        {
-         "t": "Cell Cords",
-         "i": "🧱",
-         "cat": "Histology",
-         "s": "Endocrine epithelial cells are arranged in cords rather than follicles.",
-         "m": [
-          "Cord arrangement",
-          "Epithelial origin"
-         ],
-         "k": [
-          {
-           "t": "Not Follicles",
-           "i": "🔗",
-           "cat": "Histology",
-           "s": "Cells are arranged in cords rather than follicles, which is the histological signature of pars distalis.",
-           "m": [
-            "Cords"
-           ]
-          }
-         ]
-        },
-        {
-         "t": "Fenestrated Bed",
-         "i": "🕳️",
-         "cat": "Histology",
-         "s": "Abundant fenestrated capillaries separate the cords and receive the secreted hormones.",
-         "m": [
-          "Between cords",
-          "Fenestrated endothelium"
-         ],
-         "k": [
-          {
-           "t": "Hormone Exit",
-           "i": "🩸",
-           "cat": "Histology",
-           "s": "Abundant fenestrated capillaries separate the cords and receive the secretion.",
-           "m": [
-            "Fenestrated"
-           ]
-          }
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Pars Tuberalis",
@@ -851,45 +399,15 @@
         "Separated by the hypophyseal cleft",
         "Faint basophilic cells",
         "Small glycoprotein granules",
-        "May form colloid follicles"
+        "May form colloid follicles",
+        "Residual lumen of Rathke's pouch between the two parts",
+        "The cells may form small follicles containing colloid"
        ],
        "c": [
         "Intermedia = faint basophils plus possible colloid; it is not part of the neural lobe."
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "Hypophyseal Cleft",
-         "i": "➖",
-         "cat": "Histology",
-         "s": "The cleft that separates pars intermedia from pars distalis.",
-         "m": [
-          "Boundary structure",
-          "Pouch remnant"
-         ],
-         "k": [
-          {
-           "t": "Embryological Remnant",
-           "i": "🕳️",
-           "cat": "Histology",
-           "s": "The cleft is the residual lumen of Rathke pouch between the two parts.",
-           "m": [
-            "Rathke remnant"
-           ]
-          }
-         ]
-        },
-        {
-         "t": "Colloid Follicles",
-         "i": "🫧",
-         "cat": "Histology",
-         "s": "The cells may form small follicles containing colloid.",
-         "m": [
-          "Follicular change",
-          "Colloid content"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -901,43 +419,12 @@
      "m": [
       "Pars nervosa is the large part",
       "Infundibulum stalk connects to the hypothalamus",
-      "Neural tissue, not glandular"
+      "Neural tissue, not glandular",
+      "Carries axons down and portal veins down, linking both lobes to the hypothalamus",
+      "Pars nervosa holds axons, Herring bodies and pituicytes"
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Pars Nervosa",
-       "i": "⚡",
-       "cat": "Histology",
-       "s": "The large posterior subdivision, built of neural tissue rather than secretory epithelium.",
-       "m": [
-        "Neural tissue",
-        "Axons, Herring bodies, pituicytes"
-       ]
-      },
-      {
-       "t": "Infundibular Stalk",
-       "i": "🔗",
-       "cat": "Histology",
-       "s": "The stalk that connects the pituitary to the hypothalamus and carries both axons and portal vessels.",
-       "m": [
-        "Neural and vascular contents",
-        "Site of the primary plexus"
-       ],
-       "k": [
-        {
-         "t": "Two-Way Route",
-         "i": "🔗",
-         "cat": "Histology",
-         "s": "The stalk carries axons down and portal veins down, linking both lobes to the hypothalamus.",
-         "m": [
-          "Axons",
-          "Portal veins"
-         ]
-        }
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Distalis vs Nervosa",
@@ -953,38 +440,7 @@
       "Every column of this table has been asked as a separate MCQ."
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Tissue Column",
-       "i": "🔬",
-       "cat": "Histology",
-       "s": "Epithelial cords anteriorly against neural tissue posteriorly.",
-       "m": [
-        "Epithelium vs neural",
-        "Cords vs axons"
-       ]
-      },
-      {
-       "t": "Cell Column",
-       "i": "🧩",
-       "cat": "Histology",
-       "s": "Chromophils and chromophobes against axons, Herring bodies and pituicytes.",
-       "m": [
-        "Stain-avid cells vs neural elements",
-        "No neurons anteriorly"
-       ]
-      },
-      {
-       "t": "Link Column",
-       "i": "🔗",
-       "cat": "Histology",
-       "s": "Portal system anteriorly against hypothalamo-hypophyseal tract posteriorly.",
-       "m": [
-        "Vascular vs nervous",
-        "Factors vs hormones"
-       ]
-      }
-     ]
+     "k": []
     }
    ]
   },
@@ -997,10 +453,12 @@
     "Cords of endocrine epithelial cells separated by abundant fenestrated capillaries",
     "Chromophils have great stain affinity and store hormones in secretory granules",
     "Acidophils take acidic dyes; basophils take basic dyes",
-    "Chromophobes lack granules and do not secrete"
+    "Chromophobes lack granules and do not secrete",
+    "In order: gonadotrophs, thyrotrophs, corticotrophs"
    ],
    "c": [
-    "Acidophils = somatotrophs + lactotrophs; basophils = gonadotrophs + thyrotrophs + corticotrophs. Swapping these lists is the classic trap."
+    "Acidophils = somatotrophs + lactotrophs; basophils = gonadotrophs + thyrotrophs + corticotrophs. Swapping these lists is the classic trap.",
+    "Use it to keep the basophil order; acidophils are the other two."
    ],
    "v": [
     {
@@ -1020,6 +478,10 @@
     {
      "q": "Which two cell types are acidophils?",
      "a": "Somatotrophs (GH) and lactotrophs (prolactin)."
+    },
+    {
+     "q": "What does Great Teachers Care stand for?",
+     "a": "Gonadotrophs, Thyrotrophs, Corticotrophs — the basophils of pars distalis."
     }
    ],
    "k": [
@@ -1031,41 +493,10 @@
      "m": [
       "Thin capsule",
       "Cords of epithelial cells",
-      "Abundant fenestrated capillaries between cords"
+      "Abundant fenestrated capillaries between cords",
+      "Parallel cords with one surface on a vessel"
      ],
-     "k": [
-      {
-       "t": "Capsule",
-       "i": "🛡️",
-       "cat": "Histology",
-       "s": "A thin connective tissue capsule invests the pars distalis.",
-       "m": [
-        "Thin layer",
-        "Connective tissue"
-       ]
-      },
-      {
-       "t": "Cord Pattern",
-       "i": "🧱",
-       "cat": "Histology",
-       "s": "Cells sit in cords, so every cell is close to a capillary on at least one surface.",
-       "m": [
-        "Parallel cords",
-        "One surface on a vessel"
-       ],
-       "k": [
-        {
-         "t": "Capillary Contact",
-         "i": "🔗",
-         "cat": "Histology",
-         "s": "Every cell lies close to a capillary on at least one surface.",
-         "m": [
-          "Capillary contact"
-         ]
-        }
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Chromophils",
@@ -1117,31 +548,11 @@
          "s": "Acidophils secreting growth hormone; about half the chromophils of pars distalis in humans.",
          "m": [
           "Acidophilic granules",
-          "Secrete GH"
+          "Secrete GH",
+          "GH drives linear growth and protein synthesis through IGF"
          ],
          "hy": true,
-         "k": [
-          {
-           "t": "GH Secretion",
-           "i": "📏",
-           "cat": "Histology",
-           "s": "Growth hormone drives linear growth and protein synthesis through IGF.",
-           "m": [
-            "Tropic to liver IGF",
-            "Growth and protein anabolism"
-           ]
-          },
-          {
-           "t": "Most Numerous",
-           "i": "1️⃣",
-           "cat": "Histology",
-           "s": "Somatotrophs are the commonest single cell type of pars distalis.",
-           "m": [
-            "About half the chromophils",
-            "Largest single population"
-           ]
-          }
-         ]
+         "k": []
         },
         {
          "t": "Lactotrophs",
@@ -1150,20 +561,10 @@
          "s": "Acidophils secreting prolactin.",
          "m": [
           "Acidophilic granules",
-          "Secrete prolactin"
+          "Secrete prolactin",
+          "Prolactin drives mammary development and milk secretion"
          ],
-         "k": [
-          {
-           "t": "Prolactin",
-           "i": "🍼",
-           "cat": "Histology",
-           "s": "Prolactin drives mammary development and milk secretion.",
-           "m": [
-            "Mammary target",
-            "Inhibited by hypothalamic dopamine"
-           ]
-          }
-         ]
+         "k": []
         }
        ]
       },
@@ -1195,46 +596,15 @@
          "s": "Basophils secreting both luteinising hormone and follicle-stimulating hormone.",
          "m": [
           "Basophilic granules",
-          "Secrete LH and FSH"
+          "Secrete LH and FSH",
+          "LH drives ovulation and corpus luteum formation in the female, Leydig cell function in the male",
+          "FSH drives follicular development and spermatogenesis"
          ],
          "c": [
           "One cell, two hormones — a favourite detail."
          ],
          "hy": true,
-         "k": [
-          {
-           "t": "Luteinising Hormone",
-           "i": "🧪",
-           "cat": "Histology",
-           "s": "Drives ovulation and corpus luteum formation in the female, Leydig cell function in the male.",
-           "m": [
-            "Ovulation trigger",
-            "Leydig stimulation"
-           ]
-          },
-          {
-           "t": "FSH",
-           "i": "🧪",
-           "cat": "Histology",
-           "s": "Drives follicular development and spermatogenesis.",
-           "m": [
-            "Follicle growth",
-            "Sertoli support"
-           ],
-           "k": [
-            {
-             "t": "Two Targets",
-             "i": "🌸",
-             "cat": "Histology",
-             "s": "It drives follicular development in the female and spermatogenesis in the male.",
-             "m": [
-              "Follicle",
-              "Spermatogenesis"
-             ]
-            }
-           ]
-          }
-         ]
+         "k": []
         },
         {
          "t": "Thyrotrophs",
@@ -1243,20 +613,10 @@
          "s": "Basophils secreting thyroid-stimulating hormone.",
          "m": [
           "Basophilic granules",
-          "Secrete TSH"
+          "Secrete TSH",
+          "TSH drives thyroid hormone synthesis and release"
          ],
-         "k": [
-          {
-           "t": "TSH Action",
-           "i": "🔥",
-           "cat": "Histology",
-           "s": "TSH drives thyroid hormone synthesis and release.",
-           "m": [
-            "Follicular stimulation",
-            "T3 and T4 output"
-           ]
-          }
-         ]
+         "k": []
         },
         {
          "t": "Corticotrophs",
@@ -1265,20 +625,10 @@
          "s": "Basophils secreting adrenocorticotrophic hormone.",
          "m": [
           "Basophilic granules",
-          "Secrete ACTH"
+          "Secrete ACTH",
+          "ACTH drives adrenal cortical steroid synthesis"
          ],
-         "k": [
-          {
-           "t": "ACTH Action",
-           "i": "🧂",
-           "cat": "Histology",
-           "s": "ACTH drives adrenal cortical steroid synthesis.",
-           "m": [
-            "Cortical stimulation",
-            "Cortisol output"
-           ]
-          }
-         ]
+         "k": []
         }
        ]
       },
@@ -1290,7 +640,8 @@
        "m": [
         "Acidophils 37% of the table",
         "Basophils 11% of the table",
-        "Basophils larger in size"
+        "Basophils larger in size",
+        "Percentages of chromophils and of the whole table population are different bases, so read the denominator"
        ],
        "c": [
         "Two denominators exist: percentage of chromophils (65–70 / 30–35) and percentage in the table (37 / 11). Do not mix them."
@@ -1302,39 +653,7 @@
         }
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "Size Contrast",
-         "i": "📐",
-         "cat": "Histology",
-         "s": "Acidophils are moderate in size; basophils are larger.",
-         "m": [
-          "Moderate vs large",
-          "Nuclear to cytoplasmic ratio lower in basophils"
-         ]
-        },
-        {
-         "t": "Two Denominators",
-         "i": "🔢",
-         "cat": "Histology",
-         "s": "Percentages of chromophils and percentages of the whole table population are different bases.",
-         "m": [
-          "65–70 / 30–35 of chromophils",
-          "37 / 11 in the table"
-         ],
-         "k": [
-          {
-           "t": "Percentage Trap",
-           "i": "🔢",
-           "cat": "Histology",
-           "s": "Percentages of chromophils and percentages of the whole population differ, so read the denominator.",
-           "m": [
-            "Denominator"
-           ]
-          }
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -1361,57 +680,14 @@
      "hy": true,
      "k": [
       {
-       "t": "Stem Cells",
-       "i": "🌱",
-       "cat": "Histology",
-       "s": "Some chromophobes are progenitors that can differentiate into granulated hormone cells.",
+       "t": "Stem and Degranulated",
+       "s": "Two ways a chromophobe arises.",
        "m": [
-        "Progenitor pool",
-        "Renewal capacity"
-       ]
-      },
-      {
-       "t": "Degranulated Cells",
-       "i": "🫗",
+        "Some chromophobes are progenitors that differentiate into granulated hormone cells",
+        "A chromophil that has discharged its granules looks chromophobic until it regranulates"
+       ],
        "cat": "Histology",
-       "s": "A chromophil that has discharged its granules looks chromophobic until it regranulates.",
-       "m": [
-        "Post-secretion state",
-        "Temporary appearance"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Great Teachers Care",
-     "i": "🧾",
-     "cat": "Histology",
-     "s": "The mnemonic for the basophils in lecture order: Great Teachers Care — Gonadotrophs, Thyrotrophs, Corticotrophs.",
-     "m": [
-      "G = gonadotrophs",
-      "T = thyrotrophs",
-      "C = corticotrophs"
-     ],
-     "c": [
-      "Use it to keep the basophil order; acidophils are the other two."
-     ],
-     "f": [
-      {
-       "q": "What does Great Teachers Care stand for?",
-       "a": "Gonadotrophs, Thyrotrophs, Corticotrophs — the basophils of pars distalis."
-      }
-     ],
-     "k": [
-      {
-       "t": "Basophil Order",
-       "i": "3️⃣",
-       "cat": "Histology",
-       "s": "Gonadotrophs, thyrotrophs and corticotrophs — the three basophils.",
-       "m": [
-        "Gonadotroph",
-        "Thyrotroph",
-        "Corticotroph"
-       ]
+       "i": "🌱"
       }
      ]
     }
@@ -1460,28 +736,7 @@
       "Four components — an option that names three is incomplete."
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Unmyelinated Axons",
-       "i": "🧵",
-       "cat": "Histology",
-       "s": "The axons entering pars nervosa carry no myelin sheath.",
-       "m": [
-        "No myelin",
-        "Bulk axonal transport"
-       ]
-      },
-      {
-       "t": "Fenestrated Capillaries",
-       "i": "🕳️",
-       "cat": "Histology",
-       "s": "A dense fenestrated bed receives the released hormone.",
-       "m": [
-        "Pores in endothelium",
-        "Immediate uptake into blood"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Hypothalamic Nuclei",
@@ -1508,17 +763,7 @@
         "Axons in the tract"
        ],
        "hy": true,
-       "k": [
-        {
-         "t": "ADH Source",
-         "i": "💧",
-         "cat": "Histology",
-         "s": "Magnocellular neurons here synthesise ADH for transport to the posterior lobe.",
-         "m": [
-          "ADH"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Paraventricular Nucleus",
@@ -1572,18 +817,7 @@
         "Uterine contraction",
         "Milk ejection"
        ],
-       "k": [
-        {
-         "t": "Two Targets",
-         "i": "🍼",
-         "cat": "Histology",
-         "s": "It acts on uterine smooth muscle and myoepithelial cells of the breast.",
-         "m": [
-          "Uterus",
-          "Myoepithelium"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -1655,28 +889,7 @@
       }
      ],
      "hy": true,
-     "k": [
-      {
-       "t": "Glial Nature",
-       "i": "🌿",
-       "cat": "Histology",
-       "s": "Pituicytes are glial, not neuronal and not epithelial.",
-       "m": [
-        "Glial origin",
-        "Branched shape"
-       ]
-      },
-      {
-       "t": "Non-Secretory",
-       "i": "🚫",
-       "cat": "Histology",
-       "s": "They release no hormone at all; all posterior hormone comes from hypothalamic neurons.",
-       "m": [
-        "No granules",
-        "No release"
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Release Mechanism",
@@ -1688,27 +901,7 @@
       "Vesicles fuse with the terminal membrane",
       "Hormone enters the systemic circulation"
      ],
-     "k": [
-      {
-       "t": "Terminal Capillary Contact",
-       "i": "🩸",
-       "cat": "Histology",
-       "s": "Terminals end beside fenestrated capillaries, so release is directly into blood.",
-       "m": [
-        "Close contact",
-        "Systemic delivery"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Neural Build",
-     "i": "🧠",
-     "cat": "Histology",
-     "s": "The large posterior subdivision is neural tissue, not secretory epithelium.",
-     "m": [
-      "Neural tissue"
-     ]
+     "k": []
     }
    ]
   },
@@ -1722,10 +915,12 @@
     "They divide into the primary plexus of fenestrated capillaries",
     "The primary plexus drains into hypophyseal portal veins",
     "Portal veins enter pars distalis and divide into the secondary capillary plexus",
-    "Hypothalamic factors reach the anterior cells and stimulate or inhibit them"
+    "Hypothalamic factors reach the anterior cells and stimulate or inhibit them",
+    "Factors reach the cells without dilution in the systemic circulation, and the short vascular route makes control fast and precise"
    ],
    "c": [
-    "Two capillary beds joined by a vein is the definition of a portal system; the direction is always hypothalamus to anterior lobe."
+    "Two capillary beds joined by a vein is the definition of a portal system; the direction is always hypothalamus to anterior lobe.",
+    "Both stimulation and inhibition travel the same route — the factor decides the sign."
    ],
    "v": [
     {
@@ -1737,6 +932,10 @@
     {
      "q": "Where is the primary plexus of the portal system located?",
      "a": "In the infundibulum stalk, fed by the superior hypophyseal arteries."
+    },
+    {
+     "q": "What is the functional significance of the hypophyseal portal system?",
+     "a": "It carries hypothalamic releasing and inhibiting factors directly to the anterior pituitary cells, stimulating or inhibiting their secretion."
     }
    ],
    "k": [
@@ -1759,17 +958,7 @@
         "Feeds the primary plexus",
         "Stalk supply"
        ],
-       "k": [
-        {
-         "t": "Portal Feeder",
-         "i": "🫀",
-         "cat": "Histology",
-         "s": "It feeds the primary plexus in the infundibulum.",
-         "m": [
-          "Primary plexus"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Inferior Hypophyseal Artery",
@@ -1780,17 +969,7 @@
         "Pars nervosa supply",
         "No portal role"
        ],
-       "k": [
-        {
-         "t": "Posterior Supply",
-         "i": "🫀",
-         "cat": "Histology",
-         "s": "It supplies the posterior lobe independently of the portal route.",
-         "m": [
-          "Posterior lobe"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -1814,17 +993,7 @@
         "In the stalk",
         "Near the median eminence"
        ],
-       "k": [
-        {
-         "t": "Median Eminence",
-         "i": "📍",
-         "cat": "Histology",
-         "s": "The primary plexus lies in the infundibulum near the median eminence.",
-         "m": [
-          "Median eminence"
-         ]
-        }
-       ]
+       "k": []
       },
       {
        "t": "Factor Entry",
@@ -1845,55 +1014,14 @@
      "s": "Vessels that rejoin the primary plexus capillaries and carry their blood into pars distalis.",
      "m": [
       "Connect the two plexuses",
-      "Carry regulatory peptides"
+      "Carry regulatory peptides",
+      "Descend inside the infundibulum, so stalk lesions disturb anterior function",
+      "Link one capillary bed to another in series"
      ],
      "c": [
       "A portal vein runs between two capillary beds, not back to the heart."
      ],
-     "k": [
-      {
-       "t": "Down the Stalk",
-       "i": "🔗",
-       "cat": "Histology",
-       "s": "The veins descend inside the infundibulum, so stalk lesions disturb anterior function.",
-       "m": [
-        "Intrastalk course",
-        "Vulnerable to compression"
-       ],
-       "k": [
-        {
-         "t": "Lesion Effect",
-         "i": "⚠️",
-         "cat": "Histology",
-         "s": "Stalk lesions disturb anterior function because the veins run inside it.",
-         "m": [
-          "Stalk lesion"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Bed to Bed",
-       "i": "🔁",
-       "cat": "Histology",
-       "s": "They link capillary bed to capillary bed in series.",
-       "m": [
-        "Series connection",
-        "No systemic dilution"
-       ],
-       "k": [
-        {
-         "t": "Series Link",
-         "i": "🔗",
-         "cat": "Histology",
-         "s": "The portal veins link one capillary bed to another in series.",
-         "m": [
-          "Series beds"
-         ]
-        }
-       ]
-      }
-     ]
+     "k": []
     },
     {
      "t": "Secondary Plexus",
@@ -1928,49 +1056,6 @@
      ]
     },
     {
-     "t": "Significance",
-     "i": "🎯",
-     "cat": "Histology",
-     "s": "The system lets hypothalamic neurons talk chemically to anterior pituitary cells: small regulatory peptides secreted into the primary plexus travel by portal veins and stimulate or inhibit secretion.",
-     "m": [
-      "Direct chemical link",
-      "Releasing and inhibiting factors",
-      "Stimulate or inhibit anterior cells"
-     ],
-     "c": [
-      "Both stimulation and inhibition travel the same route — the factor decides the sign."
-     ],
-     "f": [
-      {
-       "q": "What is the functional significance of the hypophyseal portal system?",
-       "a": "It carries hypothalamic releasing and inhibiting factors directly to the anterior pituitary cells, stimulating or inhibiting their secretion."
-      }
-     ],
-     "hy": true,
-     "k": [
-      {
-       "t": "High Local Concentration",
-       "i": "📈",
-       "cat": "Histology",
-       "s": "Factors reach the cells without dilution in the systemic circulation.",
-       "m": [
-        "No dilution",
-        "Efficient signalling"
-       ]
-      },
-      {
-       "t": "Rapid Control",
-       "i": "⏱️",
-       "cat": "Histology",
-       "s": "A short vascular route means hypothalamic control is fast and precise.",
-       "m": [
-        "Short distance",
-        "Quick response"
-       ]
-      }
-     ]
-    },
-    {
      "t": "Venous Drainage",
      "i": "↩️",
      "cat": "Histology",
@@ -1979,18 +1064,7 @@
       "Hypophyseal veins",
       "Drain the secondary plexus"
      ],
-     "k": [
-      {
-       "t": "Hypophyseal Veins",
-       "i": "🩸",
-       "cat": "Histology",
-       "s": "Short veins that carry blood away from the gland.",
-       "m": [
-        "Drain the gland",
-        "Leave the sella"
-       ]
-      }
-     ]
+     "k": []
     }
    ]
   },
@@ -2034,23 +1108,17 @@
       "Midline CNS gland",
       "Covered by pia mater",
       "Pinealocytes in cords",
-      "Rich fenestrated capillary network"
+      "Rich fenestrated capillary network",
+      "Melatonin runs a circadian rhythm tied to light",
+      "Calcium crystal masses in older individuals that mark the gland on imaging"
      ],
      "c": [
-      "Covering is pia mater — a one-word answer that is often missed."
+      "Covering is pia mater — a one-word answer that is often missed.",
+      "Melatonin is an amine, not a peptide.",
+      "Brain sand = Ca++ crystals, age-related, harmless in this lecture."
      ],
      "hy": true,
      "k": [
-      {
-       "t": "Pia Mater Covering",
-       "i": "🛡️",
-       "cat": "Histology",
-       "s": "The gland is covered by pia mater, the innermost meningeal layer.",
-       "m": [
-        "Pia mater",
-        "CNS gland"
-       ]
-      },
       {
        "t": "Pinealocytes",
        "i": "🔆",
@@ -2064,31 +1132,6 @@
        "hy": true
       },
       {
-       "t": "Melatonin Rhythm",
-       "i": "🕰️",
-       "cat": "Histology",
-       "s": "Pinealocytes secrete the amine hormone melatonin with a circadian rhythm.",
-       "m": [
-        "Amine hormone",
-        "Circadian output"
-       ],
-       "c": [
-        "Melatonin is an amine, not a peptide."
-       ],
-       "k": [
-        {
-         "t": "Circadian Signal",
-         "i": "🌙",
-         "cat": "Histology",
-         "s": "Pinealocytes secrete melatonin with a circadian rhythm tied to light.",
-         "m": [
-          "Melatonin",
-          "Circadian"
-         ]
-        }
-       ]
-      },
-      {
        "t": "Interstitial Glia",
        "i": "🌿",
        "cat": "Histology",
@@ -2097,44 +1140,7 @@
         "About 5% of cells",
         "Supporting role"
        ],
-       "k": [
-        {
-         "t": "Minority Cells",
-         "i": "🧫",
-         "cat": "Histology",
-         "s": "Glial cells of the pineal make up about 5% of its cells.",
-         "m": [
-          "5%"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Brain Sand",
-       "i": "🪨",
-       "cat": "Histology",
-       "s": "Masses of calcium crystals (corpora arenacea) in the pineal of older individuals; they increase with age and have no apparent effect on function.",
-       "m": [
-        "Calcium crystal masses",
-        "Increase with age",
-        "No functional effect"
-       ],
-       "c": [
-        "Brain sand = Ca++ crystals, age-related, harmless in this lecture."
-       ],
-       "hy": true,
-       "k": [
-        {
-         "t": "Corpora Arenacea",
-         "i": "🪨",
-         "cat": "Histology",
-         "s": "Calcium crystal masses appear in the pineal of older individuals and mark it on imaging.",
-         "m": [
-          "Calcification",
-          "Ageing"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -2145,20 +1151,9 @@
      "s": "Hormone-producing cells scattered in many organs and systems with endocrine or paracrine functions — the diffuse neuroendocrine system.",
      "m": [
       "Scattered rather than grouped",
-      "Endocrine or paracrine function",
       "Found in gut, lung, heart, kidney"
      ],
      "k": [
-      {
-       "t": "Scattered Cells",
-       "i": "🌐",
-       "cat": "Histology",
-       "s": "DNES cells sit singly or in small groups inside other epithelia.",
-       "m": [
-        "Single cells",
-        "Embedded in epithelia"
-       ]
-      },
       {
        "t": "Dual Function",
        "i": "🔀",
@@ -2168,18 +1163,7 @@
         "Endocrine",
         "Paracrine"
        ],
-       "k": [
-        {
-         "t": "Endocrine or Paracrine",
-         "i": "🔀",
-         "cat": "Histology",
-         "s": "Their output can enter blood or act on neighbours.",
-         "m": [
-          "Endocrine",
-          "Paracrine"
-         ]
-        }
-       ]
+       "k": []
       }
      ]
     },
@@ -2232,8 +1216,6 @@
      "cat": "Histology",
      "s": "G cells in the pylorus secrete gastrin, S cells in the small intestine secrete secretin, I cells in the small intestine secrete cholecystokinin.",
      "m": [
-      "G cells → gastrin (pylorus)",
-      "S cells → secretin (small intestine)",
       "I cells → CCK (small intestine)"
      ],
      "c": [
@@ -2248,34 +1230,15 @@
      "hy": true,
      "k": [
       {
-       "t": "G Cells",
-       "i": "🔥",
-       "cat": "Histology",
-       "s": "Located in the pylorus and secrete gastrin.",
+       "t": "Three Gut Cell Types",
+       "s": "Three named enteroendocrine cells, each with one hormone.",
        "m": [
-        "Pyloric site",
-        "Gastrin output"
-       ]
-      },
-      {
-       "t": "S Cells",
-       "i": "🧪",
+        "G cells in the pylorus secrete gastrin",
+        "S cells in the small intestine secrete secretin",
+        "I cells in the small intestine secrete cholecystokinin"
+       ],
        "cat": "Histology",
-       "s": "Located in the small intestine and secrete secretin.",
-       "m": [
-        "Small intestinal site",
-        "Secretin output"
-       ]
-      },
-      {
-       "t": "I Cells",
-       "i": "🫧",
-       "cat": "Histology",
-       "s": "Located in the small intestine and secrete cholecystokinin.",
-       "m": [
-        "Small intestinal site",
-        "CCK output"
-       ]
+       "i": "🔥"
       }
      ]
     },
@@ -2292,38 +1255,7 @@
      "c": [
       "Three extragut sites: lung, heart, kidney."
      ],
-     "k": [
-      {
-       "t": "Pulmonary Neuroendocrine",
-       "i": "🫁",
-       "cat": "Histology",
-       "s": "Small granule cells of the respiratory epithelium that resemble gut enteroendocrine cells.",
-       "m": [
-        "Small granule cells",
-        "Respiratory epithelium"
-       ]
-      },
-      {
-       "t": "Cardiac ANP Cells",
-       "i": "❤️",
-       "cat": "Histology",
-       "s": "Atrial cardiac muscle cells produce atrial natriuretic peptide.",
-       "m": [
-        "Atrial muscle cells",
-        "ANP output"
-       ]
-      },
-      {
-       "t": "Renal Renin Cells",
-       "i": "💧",
-       "cat": "Histology",
-       "s": "Juxtaglomerular granular cells of the kidney produce renin.",
-       "m": [
-        "Juxtaglomerular cells",
-        "Renin output"
-       ]
-      }
-     ]
+     "k": []
     }
    ]
   }
