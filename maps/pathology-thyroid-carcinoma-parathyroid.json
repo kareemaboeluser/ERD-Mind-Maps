@@ -166,7 +166,7 @@
    ],
    "k": [
     {
-     "t": "Epidemiology",
+     "t": "Epidemiology & Prognosis",
      "i": "📊",
      "s": "Commonest type, more in females, at any age with two peaks: children and young adults, and the 3rd to 5th decades.",
      "m": [
@@ -342,47 +342,20 @@
      ],
      "k": [
       {
-       "t": "Local Spread",
-       "i": "➡️",
-       "s": "Local spread to surrounding structures.",
+       "t": "Lymphatic Route",
+       "i": "🔗",
+       "s": "Papillary carcinoma spreads early by the lymphatic route to local lymph nodes.",
        "m": [
-        "Surrounding structures"
+        "Early lymphatic spread",
+        "Local lymph nodes"
        ]
       },
       {
-       "t": "Blood Spread",
+       "t": "Blood Spread Rare",
        "i": "🩸",
-       "s": "Blood spread is common and early, mainly to lung and bones.",
+       "s": "Blood spread is rare in papillary carcinoma; the tumour spreads by lymphatics instead.",
        "m": [
-        "Common and early",
-        "Lung",
-        "Bones"
-       ],
-       "k": [
-        {
-         "t": "Lung",
-         "i": "🫁",
-         "s": "The lung is a main site of blood spread.",
-         "m": [
-          "Lung"
-         ]
-        },
-        {
-         "t": "Bones",
-         "i": "🦴",
-         "s": "Bones are the other main site of blood spread.",
-         "m": [
-          "Bones"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Lymphatic Spread",
-       "i": "🚫",
-       "s": "Lymphatic spread is rare in follicular carcinoma.",
-       "m": [
-        "Rare"
+        "Blood spread rare"
        ]
       }
      ]
