@@ -116,7 +116,7 @@ html[data-theme="dark"] .seg button[aria-pressed="true"]{background:#1d2942;box-
 .node .ttl{
   font-size:12.4px;font-weight:580;letter-spacing:-.008em;line-height:1.22;color:var(--txt);
   flex:1 1 auto;min-width:0;overflow:hidden;white-space:normal;
-  overflow-wrap:break-word;word-break:normal;hyphens:none;padding-right:22px;
+  overflow-wrap:break-word;word-break:normal;hyphens:auto;-webkit-hyphens:auto;padding-right:22px;
   display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;
 }
 .node.tight .ttl{font-size:11.2px;letter-spacing:-.012em}
@@ -125,7 +125,12 @@ html[data-theme="dark"] .seg button[aria-pressed="true"]{background:#1d2942;box-
   position:absolute;right:-13px;bottom:-13px;
   width:38px;height:38px;border-radius:13px;display:grid;place-items:center;
   font-size:11.5px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.01em;
-  color:var(--bc);background:var(--card);border:1.5px dashed color-mix(in srgb,var(--bc) 70%,transparent);
+  /* the count has to read at a glance in both themes: mix the branch colour toward the body text so it
+     darkens on the light card and lightens on the dark one, and tint the fill so the circle separates
+     from the card surface instead of disappearing into it. */
+  color:color-mix(in srgb,var(--bc) 58%,var(--txt));
+  background:color-mix(in srgb,var(--bc) 12%,var(--card));
+  border:1.5px dashed color-mix(in srgb,var(--bc) 74%,var(--txt));
   box-shadow:0 2px 7px -2px rgba(11,18,32,.3);
   cursor:pointer;transition:transform .16s ease,background-color .18s ease,color .18s ease,border-color .18s ease;
 }
@@ -145,7 +150,7 @@ html[data-theme="dark"] .seg button[aria-pressed="true"]{background:#1d2942;box-
 .node:not(.d1):not(.root) .cnt::after{--hr:var(--h2r,7px);--ht:var(--h2t,7px);--hb:var(--h2b,7px)}
 .node .cnt:hover{transform:scale(1.08);border-color:var(--bc)}
 .node .cnt[data-open="true"]{
-  background:color-mix(in srgb,var(--bc) 12%,var(--card));border:1.5px solid color-mix(in srgb,var(--bc) 70%,transparent);
+  background:color-mix(in srgb,var(--bc) 20%,var(--card));border:1.5px solid color-mix(in srgb,var(--bc) 74%,var(--txt));
 }
 .node:hover{box-shadow:var(--shadow-hi);border-color:color-mix(in srgb,var(--bc) 42%,var(--card-brd))}
 .node.sel{border-color:var(--bc);box-shadow:0 0 0 2px color-mix(in srgb,var(--bc) 30%,transparent),var(--shadow-hi)}

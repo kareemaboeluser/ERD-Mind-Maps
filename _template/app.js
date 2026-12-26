@@ -85,7 +85,7 @@ function buildCard(n){
   if (d === 0) {
     el.innerHTML = '<div class="root-ico">'+esc(n.icon||'🧬')+'</div>'+
       '<div class="root-txt"><div class="root-kicker">'+esc(DATA.lectureLine||'Mind Map')+'</div>'+
-      '<div class="root-title">'+esc(n.title)+'</div>'+
+      '<div class="root-title">'+esc(hyph(n.title))+'</div>'+
       '<div class="root-sub">'+esc(n.__sub||'')+'</div></div>'+
       '<span class="cnt" data-open="true">'+n.children.length+'</span>';
   } else {
@@ -93,7 +93,7 @@ function buildCard(n){
     el.innerHTML = '<span class="acc"></span>'+
       (d === 1 ? '<span class="ord" title="Study order '+(n.__branch+1)+'">'+(n.__branch+1)+'</span>' : '')+
       '<span class="ico">'+esc(n.icon||'•')+'</span>'+
-      '<span class="ttl">'+esc(n.title)+'</span>'+
+      '<span class="ttl">'+esc(hyph(n.title))+'</span>'+
       (kids ? '<span class="cnt" data-open="true">'+kids+'</span>' : '');
   }
   nodesEl.appendChild(el);
@@ -118,6 +118,24 @@ function buildCard(n){
     if (ev.key === 'ArrowLeft' && n.children.length && !n.__collapsed) toggleNode(n);
   });
   return el;
+}
+/* a long single word has to break with a mark, not split bare. Browsers only hyphenate when their
+   dictionary covers the language, so a soft hyphen is placed inside every long word at a sensible
+   boundary; it shows only when the line actually breaks there. */
+function hyph(s){
+  return String(s==null?'':s).replace(/[A-Za-z]{14,}/g, function(w){
+    var mid = w.length * 0.45, best = -1, bestScore = -1;
+    var V = function(c){ return /[aeiouy]/i.test(c || ''); };
+    for (var i = 4; i <= w.length - 4; i++){
+      var beforeCluster = V(w[i-1]) && !V(w[i]) && !V(w[i+1]);             // Cranio|pharyngioma
+      var betweenPair   = V(w[i-2]) && !V(w[i-1]) && !V(w[i]) && V(w[i+1]); // Hyper|prolactinaemia
+      if (!beforeCluster && !betweenPair) continue;
+      var score = (beforeCluster ? 3 : 2.4) - Math.abs(i - mid) / w.length * 2;
+      if (score > bestScore) { bestScore = score; best = i; }
+    }
+    if (best < 0) best = Math.round(mid);
+    return w.slice(0, best) + '\u00ad' + w.slice(best);
+  });
 }
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
 
@@ -717,7 +735,7 @@ function renderResults(){
   hitList.slice(0, 40).forEach(function(n, i){
     var b = BRANCHES[n.__branch];
     html += '<button class="res-item" data-i="'+i+'" style="--bc:'+branchColor(n.__branch)+'">'+
-      '<span class="rdot"></span><span class="rt">'+esc(n.title)+'</span>'+
+      '<span class="rdot"></span><span class="rt">'+esc(hyph(n.title))+'</span>'+
       '<span class="rb">'+esc(b ? b.name : '')+'</span></button>';
   });
   box.innerHTML = html;
@@ -894,7 +912,7 @@ function renderOlNode(n, lv, label){
   var hasKids = n.children.length > 0;
   row.innerHTML = (hasKids ? '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"></path></svg>' : '<span style="width:12px;flex:none"></span>')+
     (label ? '<span class="ol-num">'+esc(label)+'</span>' : '')+
-    (lv===1?'<span class="ico">'+esc(n.icon||'')+'</span>':'')+'<span class="t">'+esc(n.title)+'</span>'+
+    (lv===1?'<span class="ico">'+esc(n.icon||'')+'</span>':'')+'<span class="t">'+esc(hyph(n.title))+'</span>'+
     (hasKids ? '<span class="n">'+countAll(n)+'</span>' : '');
   row.insertAdjacentHTML('beforeend', '<button class="note" aria-label="Open notes" title="Open notes">i</button>');
   row.addEventListener('click', function(ev){

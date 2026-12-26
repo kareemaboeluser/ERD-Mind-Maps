@@ -77,7 +77,6 @@
           "i": "🦴",
           "s": "Parafollicular C cells produce calcitonin, which lowers serum calcium, but in humans it is not usually significant in maintaining calcium homeostasis.",
           "m": [
-            "From parafollicular C cells",
             "Lowers serum calcium",
             "Not usually significant in humans",
             "Source: Produced by the parafollicular C cells of the thyroid.",
@@ -90,9 +89,7 @@
           "i": "🧠",
           "s": "Brain maturation, bone growth, beta-adrenergic effects, and basal metabolic rate increases.",
           "m": [
-            "Brain maturation",
             "Bone growth",
-            "Beta-adrenergic effects",
             "Basal metabolic rate increases",
             "Brain Maturation: T3 supports brain maturation.",
             "Beta-Adrenergic Effects: T3 produces beta-adrenergic effects."
@@ -411,7 +408,6 @@
           "m": [
             "Perchlorates",
             "Thiocyanates",
-            "Aplastic anaemia",
             "Why Abandoned: Aplastic anaemia made them unusable."
           ],
           "k": []
@@ -426,7 +422,6 @@
             "Short half-lives",
             "PTU several doses a day",
             "Methimazole single dose",
-            "Slow onset, not for storm",
             "Relapse may occur",
             "Dosing: Several doses of PTU per day, whereas a single dose of methimazole may be sufficient because of the duration of its effect.",
             "Storm Limitation: Effects are slow in onset, so they are not effective in the treatment of thyroid storm."
@@ -602,8 +597,6 @@
           "s": "Restricted to operation preparation, 7-10 days before the operation, and thyroid crisis together with thioamides, propranolol or diltiazem, and hydrocortisone.",
           "m": [
             "Operation preparation 7-10 days",
-            "Thyroid crisis",
-            "With thioamides, propranolol or diltiazem, hydrocortisone",
             "Crisis Regimen: In thyroid crisis with thioamides and propranolol or diltiazem plus hydrocortisone."
           ],
           "k": []

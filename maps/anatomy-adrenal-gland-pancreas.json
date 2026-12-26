@@ -246,7 +246,6 @@
               "i": "•",
               "s": "The superior suprarenal artery is a branch of the inferior phrenic artery.",
               "m": [
-                "From the inferior phrenic",
                 "Upper vessel",
                 "Phrenic Origin: Its parent is the inferior phrenic artery."
               ],
@@ -268,7 +267,6 @@
               "i": "•",
               "s": "The inferior suprarenal artery is a branch of the renal artery.",
               "m": [
-                "From the renal artery",
                 "Lower vessel",
                 "Renal Origin: Its parent is the renal artery of the same side."
               ],
@@ -316,7 +314,6 @@
               "i": "•",
               "s": "The left suprarenal vein drains into the left renal vein.",
               "m": [
-                "To the left renal vein",
                 "Left side",
                 "Renal Vein Drainage: On the left the vein joins the renal vein rather than the cava."
               ],
@@ -384,7 +381,6 @@
               "s": "After birth the fetal cortex retrogresses.",
               "m": [
                 "Fetal cortex regresses",
-                "After birth",
                 "Regression Timing: The regression happens after birth, leaving the adult cortex."
               ],
               "k": []
@@ -512,8 +508,6 @@
           "s": "Being behind the peritoneum makes the gland retroperitoneal.",
           "m": [
             "Site: The gland lies on the posterior abdominal wall behind the peritoneum.",
-            "Behind peritoneum",
-            "Posterior wall",
             "Fixed Position: Its retroperitoneal site fixes it against the posterior wall."
           ],
           "k": []
@@ -635,7 +629,6 @@
               "i": "•",
               "s": "The splenic artery supplies the body and tail along its course.",
               "m": [
-                "Splenic artery",
                 "Body and tail",
                 "Axial Supply: Running along the gland, the splenic artery gives its axial supply."
               ],
@@ -661,7 +654,6 @@
           "m": [
             "Venous Drainage: The corresponding veins drain into the portal system.",
             "Portal vein",
-            "Corresponding veins",
             "Portal Route: Drainage follows the arteries back to the portal circulation."
           ],
           "k": []
@@ -672,7 +664,6 @@
           "s": "The pancreaticoduodenal nodes are the named destination.",
           "m": [
             "Lymphatic Drainage: Lymph passes to the pancreaticoduodenal lymph nodes.",
-            "Pancreaticoduodenal nodes",
             "Regional chain",
             "Node Position: These nodes sit with the pancreaticoduodenal vessels."
           ],
@@ -836,7 +827,6 @@
               "s": "Side branches canalize to become collecting ducts, with acini appearing at their ends.",
               "m": [
                 "Canalization",
-                "Acini at the ends",
                 "Acini Formation: Secretory acini appear at the ends of the ducts as they canalize."
               ],
               "k": []
@@ -894,8 +884,6 @@
               "s": "Ectopic pancreatic tissue may be found in the submucosa of the stomach or small intestine, including Meckel's diverticulum.",
               "m": [
                 "Stomach submucosa",
-                "Small intestine",
-                "Meckel's diverticulum",
                 "Sites: The submucosa of the stomach and of the small intestine, including Meckel's diverticulum, are the named sites."
               ],
               "k": []
@@ -907,7 +895,6 @@
               "m": [
                 "Abnormal mucus secretion",
                 "Viscid mucus obstructs the duct",
-                "Pancreatitis then fibrosis",
                 "Sequence: The obstruction leads to pancreatitis and then to fibrosis."
               ],
               "k": []

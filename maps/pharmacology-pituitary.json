@@ -1021,7 +1021,6 @@
             "Menotropins hMG: FSH + LH",
             "Urofollitropin: FSH only",
             "Follitropin alfa and beta: recombinant FSH",
-            "hCG: LH-like",
             "Menotropins: FSH plus LH",
             "Urofollitropin: No LH",
             "hCG: Placental hormone",
@@ -1385,8 +1384,7 @@
           "m": [
             "V2-selective synthetic analogue",
             "Four routes including oral",
-            "Central DI and nocturnal enuresis",
-            "Uses: Central DI"
+            "Central DI and nocturnal enuresis"
           ],
           "c": [
             "Desmopressin is not the vasoconstrictor — it has no meaningful V1 action."

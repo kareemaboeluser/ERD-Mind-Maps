@@ -609,7 +609,6 @@
               "s": "Iodide is taken up at the basal surface from capillaries.",
               "m": [
                 "Blood side",
-                "Active transport",
                 "Iodide Pump: Active transport",
                 "Iodide Pump: Concentration"
               ],
@@ -877,7 +876,6 @@
               "s": "They lie between the follicular cells and the basement membrane.",
               "m": [
                 "Basal position",
-                "No lumen",
                 "Basal Position: No lumen contact"
               ],
               "c": [],

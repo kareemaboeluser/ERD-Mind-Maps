@@ -59,7 +59,6 @@
           "s": "Simple goiter is non-toxic and either diffuse or nodular; toxic goiter is either primary (Graves' disease) or secondary (toxic nodular goiter).",
           "m": [
             "Simple goiter: non-toxic",
-            "Toxic goiter",
             "Primary: Graves' disease",
             "Secondary: toxic nodular goiter"
           ],
@@ -123,8 +122,6 @@
               "s": "In endemic areas away from the sea, due to lack of iodine in food.",
               "m": [
                 "Endemic areas",
-                "Away from the sea",
-                "Lack of iodine in food",
                 "Endemic Geography: Away from sea",
                 "Dietary Source: Lack of iodine in food"
               ],
@@ -590,7 +587,6 @@
           "m": [
             "Tachycardia and palpitation",
             "Nervousness",
-            "Excessive sweating",
             "Heat intolerance",
             "Tremors",
             "Diarrhea",
@@ -969,7 +965,6 @@
           "m": [
             "Rough dry skin",
             "Nonpitting edema of face and extremities",
-            "Cold intolerance",
             "Bradycardia",
             "Apathy",
             "Reduced appetite and constipation",

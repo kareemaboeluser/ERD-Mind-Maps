@@ -47,7 +47,6 @@
               "i": "•",
               "s": "The therapeutic preparation is sodium iodide 131, given as the labelled salt.",
               "m": [
-                "Sodium iodide 131",
                 "Single labelled preparation in the handout",
                 "Oral Salt Form: Sodium iodide 131 is the form the handout lists for treatment, given by mouth."
               ],
@@ -504,7 +503,6 @@
               "s": "Propylthiouracil blocks synthesis and potassium iodide adds iodide load.",
               "m": [
                 "Propylthiouracil blocks synthesis",
-                "Potassium iodide",
                 "Iodide in Storm: Potassium iodide is part of the storm regimen in the lecture."
               ],
               "k": []
@@ -590,7 +588,6 @@
               "s": "Methimazole is the alternative but is associated with fetal scalp defects.",
               "m": [
                 "Methimazole alternative",
-                "Fetal scalp defects",
                 "Scalp Defect Risk: Fetal scalp defects are the reason methimazole is the second choice in pregnancy."
               ],
               "k": []
@@ -690,7 +687,6 @@
               "s": "The preparation is more stable than T3 and costs less.",
               "m": [
                 "More stable",
-                "Low cost",
                 "Practical Advantage: Stability and low cost are the reasons it dominates replacement therapy."
               ],
               "k": []
@@ -754,7 +750,6 @@
               "s": "Liothyronine is less stable and more expensive.",
               "m": [
                 "Less stable",
-                "High cost",
                 "Cost Difference: High cost is listed as a disadvantage against levothyroxine's low cost."
               ],
               "k": []
@@ -852,7 +847,6 @@
               "i": "•",
               "s": "Young patients and those with mild disease start on full replacement therapy.",
               "m": [
-                "Full replacement",
                 "Young patients",
                 "Full Dose Start: The lecture gives full replacement as the starting strategy in this group."
               ],
@@ -878,7 +872,6 @@
           "s": "Myxedema coma is named as a medical emergency that requires hormone.",
           "m": [
             "Emergencies: Myxedema coma is the emergency indication for thyroid hormone.",
-            "Emergency indication",
             "Needs prompt hormone",
             "Emergency Use: The second listed use of synthetic hormone is this decompensated state."
           ],
@@ -890,7 +883,6 @@
           "s": "The lecture's rule for pregnancy is that the daily dose must be adequate.",
           "m": [
             "Pregnancy Use: In hypothyroidism during pregnancy, a daily dose that is adequate is the aim.",
-            "Daily dose adequate",
             "Continued through pregnancy",
             "Adequacy Rule: The target in pregnancy is an adequate daily dose rather than a fixed number."
           ],
@@ -923,7 +915,6 @@
               "i": "•",
               "s": "Primary hypothyroidism is characterised by decreased T4 and elevated TSH.",
               "m": [
-                "Low T4",
                 "High TSH",
                 "TSH Rises: TSH rises as a result of the low T4, which is the diagnostic pattern."
               ],
@@ -1121,7 +1112,6 @@
               "s": "Forty percent is bound to plasma proteins.",
               "m": [
                 "40% bound",
-                "Albumin and other proteins",
                 "Albumin Binding: Binding to albumin and other proteins is what makes this fraction unavailable."
               ],
               "k": []
@@ -1132,7 +1122,6 @@
               "s": "Ten percent is complexed with anions such as phosphate and citrate.",
               "m": [
                 "10% complexed",
-                "Phosphate and citrate",
                 "Anion Complexes: Phosphate and citrate are the anions named."
               ],
               "k": []
@@ -1172,7 +1161,6 @@
           "m": [
             "Phosphate Distribution: Only 1% of total body phosphate is extracellular; most of it is in bone.",
             "1% in ECF",
-            "Most in bone",
             "Bone Majority: The remaining phosphate is stored in bone alongside calcium."
           ],
           "k": []
@@ -1229,7 +1217,6 @@
               "s": "The lecture gives postmenopausal osteoporosis, Paget disease and prevention of bone loss on long-term high-dose glucocorticoids.",
               "m": [
                 "Postmenopausal osteoporosis",
-                "Paget disease",
                 "Glucocorticoid-induced bone loss",
                 "Paget Disease: In Paget disease the aim is to reduce bone turnover.",
                 "Steroid Bone Loss: In patients on long-term high-dose glucocorticoids the drug prevents accelerated bone loss."
@@ -1242,8 +1229,6 @@
               "s": "Heartburn, erosive esophagitis, stomach upset, joint and back pain and osteonecrosis of the jaw are listed.",
               "m": [
                 "Heartburn",
-                "Erosive esophagitis",
-                "Osteonecrosis of the jaw",
                 "Upper GI Injury: Heartburn, erosive esophagitis and stomach upset are the gastrointestinal effects.",
                 "Jaw Necrosis: Osteonecrosis of the jaw is the serious listed effect."
               ],
@@ -1289,7 +1274,6 @@
               "s": "It is used in hypercalcemic states and causes runny nose, nasal discomfort and flushing.",
               "m": [
                 "Hypercalcemic states",
-                "Runny nose",
                 "Flushing",
                 "Nasal Effects: Runny nose and nasal discomfort follow the intranasal route."
               ],
@@ -1336,7 +1320,6 @@
               "m": [
                 "Hypercalcemia",
                 "Polyuria",
-                "Weakness and somnolence",
                 "Constipation",
                 "Intoxication Picture: Hypercalcemia with polyuria, weakness, headache, somnolence and constipation is the overdose picture."
               ],
@@ -1371,7 +1354,6 @@
               "i": "•",
               "s": "Teriparatide is injected for severe osteoporosis to increase bone formation.",
               "m": [
-                "Severe osteoporosis",
                 "Injectable form",
                 "Severe Cases: The indication is severe osteoporosis, where formation must be raised."
               ],
@@ -1393,7 +1375,6 @@
               "i": "•",
               "s": "PTH has a very short half-life and is not useful for hypoparathyroidism.",
               "m": [
-                "Short half-life",
                 "Not for hypoparathyroidism",
                 "Half-Life Problem: The short half-life is why PTH cannot serve as replacement in hypoparathyroidism."
               ],

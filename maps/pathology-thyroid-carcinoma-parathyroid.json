@@ -36,7 +36,6 @@
           "i": "📊",
           "s": "Relatively uncommon; more common in females over 50 years.",
           "m": [
-            "Relatively uncommon",
             "Females over 50",
             "Frequency: Relatively uncommon as a tumour."
           ],
@@ -97,7 +96,6 @@
           "s": "Irradiation, especially in the first two decades of life, and genetic abnormalities.",
           "m": [
             "Irradiation in the first 2 decades",
-            "Genetic abnormalities",
             "Genetics: Genetic abnormalities predispose."
           ],
           "k": []
@@ -148,7 +146,6 @@
               "s": "Lesions range from microscopic up to 10 cm.",
               "m": [
                 "Microscopic lesions",
-                "Up to 10 cm",
                 "Microscopic Lesions: Some lesions are microscopic only.",
                 "Up to 10 cm: The largest lesions reach 10 cm."
               ],
@@ -159,8 +156,6 @@
               "i": "🔢",
               "s": "Single or multiple nodules.",
               "m": [
-                "Single nodule",
-                "Multiple nodules",
                 "Single Nodule: A single nodule may be the whole lesion.",
                 "Multiple Nodules: Multiple nodules may be present."
               ],
@@ -190,7 +185,6 @@
                 "Ground-glass appearance",
                 "Distinct nuclear membrane",
                 "Pale chromatin",
-                "Nuclear grooves",
                 "Orphan Annie Eye: Clear nuclei, the classic name for the appearance.",
                 "Grooves: Nuclear grooves are part of the picture."
               ],
@@ -214,7 +208,6 @@
           "s": "Early by the lymphatic route to local lymph nodes; blood spread is rare.",
           "m": [
             "Lymphatic early to local nodes",
-            "Blood spread rare",
             "Lymphatic Route: Papillary carcinoma spreads early by the lymphatic route to local lymph nodes.",
             "Blood Spread Rare: Blood spread is rare in papillary carcinoma; the tumour spreads by lymphatics instead."
           ],
@@ -253,7 +246,6 @@
           "i": "👁️",
           "s": "A whitish infiltrative mass involving the thyroid and surrounding tissues; early cases appear small and capsulated.",
           "m": [
-            "Whitish infiltrative mass",
             "Thyroid and surrounding tissues",
             "Early cases small and capsulated",
             "Infiltrative Mass: A whitish infiltrative mass extending into surrounding tissue."
@@ -266,9 +258,6 @@
           "s": "Follicles of varying size with little or no colloid, lined by large malignant cells with hyperchromatic nuclei; capsular and/or vascular invasion are necessary for diagnosis.",
           "m": [
             "Follicles of varying size",
-            "Little or no colloid",
-            "Large malignant cells",
-            "Hyperchromatic nuclei",
             "Capsular or vascular invasion required",
             "Follicles: Follicles vary in size and hold little or no colloid.",
             "Cells: Large malignant cells with hyperchromatic nuclei line the follicles."
@@ -320,7 +309,6 @@
           "s": "It produces calcitonin, which can be used as a tumour marker.",
           "m": [
             "Produces calcitonin",
-            "Tumour marker",
             "Marker Use: Calcitonin serves as a tumour marker for this carcinoma."
           ],
           "k": []
@@ -339,7 +327,6 @@
           "s": "Most cases arise sporadically, but familial cases occur when associated with the MEN type 2 syndrome.",
           "m": [
             "Mostly sporadic",
-            "Familial with MEN type 2",
             "MEN Type 2: Familial cases occur in association with MEN type 2."
           ],
           "k": []
@@ -399,8 +386,6 @@
               "i": "🔬",
               "s": "Papillary: Orphan Annie nuclei, grooves, psammoma bodies. Follicular: capsular or vascular invasion required. Medullary: amyloid, C-cell origin.",
               "m": [
-                "Orphan Annie nuclei",
-                "Invasion required",
                 "Amyloid",
                 "Papillary Key: Orphan Annie nuclei, nuclear grooves and psammoma bodies.",
                 "Follicular Key: Capsular or vascular invasion required for diagnosis.",
@@ -508,7 +493,6 @@
               "m": [
                 "Calcium oxalate stones",
                 "Nephrocalcinosis",
-                "Renal failure",
                 "Metastatic Calcification: Metastatic calcification of the kidney leads to nephrocalcinosis and eventually renal failure."
               ],
               "k": []
@@ -560,8 +544,6 @@
           "s": "Chronic renal failure, vitamin D deficiency, or malabsorption.",
           "m": [
             "Secondary Hyperparathyroidism: Compensatory hyperplasia in response to a low blood calcium level, leading to increased PTH secretion.",
-            "Chronic renal failure",
-            "Vitamin D deficiency",
             "Malabsorption",
             "Chronic Renal Failure: Chronic renal failure is one of the three causes.",
             "Vitamin D Deficiency: Vitamin D deficiency is another cause.",
@@ -589,7 +571,6 @@
                 "Post-thyroid surgery",
                 "Autoimmune",
                 "Pseudohypoparathyroidism",
-                "DiGeorge syndrome",
                 "Surgical: Following thyroid surgery, when the surgeon accidentally removes or injures the parathyroid glands.",
                 "PTH Resistance: Pseudohypoparathyroidism is due to PTH end-organ resistance.",
                 "DiGeorge: DiGeorge syndrome with underdeveloped parathyroid glands."

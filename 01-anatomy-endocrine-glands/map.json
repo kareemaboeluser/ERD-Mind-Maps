@@ -386,7 +386,6 @@
               "cat": "Anatomy",
               "s": "A temporary endocrine organ of pregnancy secreting hCG, human placental lactogen, estrogen and progesterone.",
               "m": [
-                "hCG maintains the corpus luteum",
                 "hPL adjusts maternal metabolism",
                 "Steroids support the pregnancy",
                 "hCG maintains the corpus luteum and is the basis of pregnancy tests",
@@ -1251,8 +1250,6 @@
           "cat": "Embryology",
           "s": "The whole gland is ectodermal, but from two distinct embryonic sources that meet in the sella.",
           "m": [
-            "Oral ectoderm gives the anterior lobe",
-            "Neural ectoderm gives the posterior lobe",
             "Oral ectoderm, the roof of the mouth, gives the glandular anterior lobe",
             "Neural ectoderm, the diencephalic floor, gives the neural posterior lobe"
           ],
@@ -1503,7 +1500,6 @@
             "Up from mouth = anterior",
             "Down from diencephalon = posterior",
             "Failed separation = pharyngeal pituitary",
-            "Remnant tumour = craniopharyngioma",
             "Separation failure gives pharyngeal pituitary; a remnant tumour gives craniopharyngioma"
           ],
           "k": []

@@ -1,848 +1,847 @@
 {
- "slug": "pathology-pituitary-1",
- "title": "Pituitary Pathology: Adenomas and Hypopituitarism",
- "kicker": "ERD-313 · Mind Map",
- "lectureLine": "ERD-313 · LECTURE 07 · PATHOLOGY",
- "subject": "Pathology",
- "rootIcon": "🧨",
- "summary": "Pituitary tumours, mostly benign adenomas, are the commonest cause of anterior pituitary disease. They are classified by size into micro and macroadenomas and functionally into functioning and non-functioning tumours, each with its own hormone syndrome and its own mass effects. Hypopituitarism follows loss of at least 75% of the parenchyma, from tumours, apoplexy, infections, sarcoidosis, Sheehan necrosis, trauma or treatment.",
- "rootM": [
-  "Classify adenomas by size and by function",
-  "Match each functioning adenoma to its hormone syndrome",
-  "Explain why non-functioning adenomas present larger",
-  "Describe the gross and microscopic picture",
-  "List the clinical effects including apoplexy",
-  "Separate primary from secondary causes of hypopituitarism"
- ],
- "rootC": [
-  "Most common pituitary tumour is the adenoma; most common functioning adenoma is the prolactinoma.",
-  "One adenoma can cause both hyperfunction and hypofunction: hormone excess plus pressure atrophy of the rest."
- ],
- "rootV": [
-  {
-   "l": "Microadenoma",
-   "v": "< 1 cm"
+  "slug": "pathology-pituitary-1",
+  "title": "Pituitary Pathology: Adenomas and Hypopituitarism",
+  "kicker": "ERD-313 · Mind Map",
+  "lectureLine": "ERD-313 · LECTURE 07 · PATHOLOGY",
+  "subject": "Pathology",
+  "rootIcon": "🧨",
+  "summary": "Pituitary tumours, mostly benign adenomas, are the commonest cause of anterior pituitary disease. They are classified by size into micro and macroadenomas and functionally into functioning and non-functioning tumours, each with its own hormone syndrome and its own mass effects. Hypopituitarism follows loss of at least 75% of the parenchyma, from tumours, apoplexy, infections, sarcoidosis, Sheehan necrosis, trauma or treatment.",
+  "rootM": [
+    "Classify adenomas by size and by function",
+    "Match each functioning adenoma to its hormone syndrome",
+    "Explain why non-functioning adenomas present larger",
+    "Describe the gross and microscopic picture",
+    "List the clinical effects including apoplexy",
+    "Separate primary from secondary causes of hypopituitarism"
+  ],
+  "rootC": [
+    "Most common pituitary tumour is the adenoma; most common functioning adenoma is the prolactinoma.",
+    "One adenoma can cause both hyperfunction and hypofunction: hormone excess plus pressure atrophy of the rest."
+  ],
+  "rootV": [
+    {
+      "l": "Microadenoma",
+      "v": "< 1 cm"
+    },
+    {
+      "l": "Macroadenoma",
+      "v": "> 1 cm"
+    },
+    {
+      "l": "Familial adenomas",
+      "v": "< 5% (MEN1)"
+    },
+    {
+      "l": "Hypopituitarism loss",
+      "v": "≥ 75%"
+    }
+  ],
+  "rootF": [
+    {
+      "q": "What is the most common functioning pituitary adenoma?",
+      "a": "The prolactinoma."
+    },
+    {
+      "q": "How much anterior pituitary must be lost for clinical hypopituitarism?",
+      "a": "75% or more of the parenchyma."
+    }
+  ],
+  "banner": {
+    "text": "ادخل القناة و خليك متابع عشان تشوف كل حاجة مفيدة بإذن الله",
+    "url": "https://t.me/Makhzandata",
+    "cta": "انضم للقناة 🚀"
   },
-  {
-   "l": "Macroadenoma",
-   "v": "> 1 cm"
-  },
-  {
-   "l": "Familial adenomas",
-   "v": "< 5% (MEN1)"
-  },
-  {
-   "l": "Hypopituitarism loss",
-   "v": "≥ 75%"
-  }
- ],
- "rootF": [
-  {
-   "q": "What is the most common functioning pituitary adenoma?",
-   "a": "The prolactinoma."
-  },
-  {
-   "q": "How much anterior pituitary must be lost for clinical hypopituitarism?",
-   "a": "75% or more of the parenchyma."
-  }
- ],
- "banner": {
-  "text": "ادخل القناة و خليك متابع عشان تشوف كل حاجة مفيدة بإذن الله",
-  "url": "https://t.me/Makhzandata",
-  "cta": "انضم للقناة 🚀"
- },
- "branches": [
-  {
-   "t": "Adenoma Basics",
-   "i": "🔬",
-   "cat": "Pathology",
-   "s": "The commonest cause of anterior pituitary disorders is pituitary tumour, mostly benign adenomas. They are mostly sporadic, with fewer than 5% familial from a germline MEN1 mutation in MEN-I syndrome, and they are classified by size and by function.",
-   "m": [
-    "Most pituitary tumours are benign adenomas",
-    "Mostly sporadic",
-    "Under 5% familial with germline MEN1 mutation in MEN-I",
-    "Classified by size and by function"
-   ],
-   "c": [
-    "Adenoma first, everything else second: the lecture builds the whole chapter on this tumour."
-   ],
-   "v": [
+  "branches": [
     {
-     "l": "Familial",
-     "v": "< 5%"
-    }
-   ],
-   "f": [
-    {
-     "q": "Which gene is mutated in familial pituitary adenomas?",
-     "a": "MEN1, in multiple endocrine neoplasia type I."
-    }
-   ],
-   "k": [
-    {
-     "t": "Adenoma Definition",
-     "i": "🔬",
-     "cat": "Pathology",
-     "s": "The most common pituitary tumour and the most common cause of anterior pituitary disorders, usually benign.",
-     "m": [
-      "Most common tumour",
-      "Usually benign",
-      "Cause of anterior disorders"
-     ],
-     "k": []
+      "t": "Adenoma Basics",
+      "i": "🔬",
+      "cat": "Pathology",
+      "s": "The commonest cause of anterior pituitary disorders is pituitary tumour, mostly benign adenomas. They are mostly sporadic, with fewer than 5% familial from a germline MEN1 mutation in MEN-I syndrome, and they are classified by size and by function.",
+      "m": [
+        "Most pituitary tumours are benign adenomas",
+        "Mostly sporadic",
+        "Under 5% familial with germline MEN1 mutation in MEN-I",
+        "Classified by size and by function"
+      ],
+      "c": [
+        "Adenoma first, everything else second: the lecture builds the whole chapter on this tumour."
+      ],
+      "v": [
+        {
+          "l": "Familial",
+          "v": "< 5%"
+        }
+      ],
+      "f": [
+        {
+          "q": "Which gene is mutated in familial pituitary adenomas?",
+          "a": "MEN1, in multiple endocrine neoplasia type I."
+        }
+      ],
+      "k": [
+        {
+          "t": "Adenoma Definition",
+          "i": "🔬",
+          "cat": "Pathology",
+          "s": "The most common pituitary tumour and the most common cause of anterior pituitary disorders, usually benign.",
+          "m": [
+            "Most common tumour",
+            "Usually benign",
+            "Cause of anterior disorders"
+          ],
+          "k": []
+        },
+        {
+          "t": "Familial Adenomas",
+          "i": "🧬",
+          "cat": "Pathology",
+          "s": "Fewer than 5% are familial, carrying a germline mutation in the MEN1 gene and occurring as part of multiple endocrine neoplasia type I.",
+          "m": [
+            "Under 5% familial",
+            "MEN-I syndrome",
+            "Germline MEN1 mutation, part of MEN-I",
+            "MEN-I also brings parathyroid and pancreatic tumours"
+          ],
+          "c": [
+            "Under 5% is the number, MEN1 the gene, MEN-I the syndrome."
+          ],
+          "v": [
+            {
+              "l": "Share",
+              "v": "< 5%"
+            }
+          ],
+          "hy": true,
+          "k": []
+        },
+        {
+          "t": "Size Classification",
+          "i": "📏",
+          "cat": "Pathology",
+          "s": "Microadenoma is under 1 cm and macroadenoma is over 1 cm.",
+          "m": [],
+          "c": [
+            "One centimetre is the only cut-off in the lecture."
+          ],
+          "v": [
+            {
+              "l": "Cut-off",
+              "v": "1 cm"
+            }
+          ],
+          "f": [
+            {
+              "q": "What size defines a macroadenoma?",
+              "a": "More than 1 cm."
+            }
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Size Cut-off",
+              "s": "The 1 cm line.",
+              "m": [
+                "Micro: under 1 cm, confined to the sella",
+                "Macro: over 1 cm, suprasellar and parasellar extension",
+                "MRI measures it and predicts the spread"
+              ],
+              "cat": "Pathology",
+              "i": "🔹"
+            }
+          ]
+        },
+        {
+          "t": "Functional Classification",
+          "i": "⚖️",
+          "cat": "Pathology",
+          "s": "Functioning adenomas overproduce at least one hormone and are the most common cause of hyperpituitarism; non-functioning adenomas release no excess hormone.",
+          "m": [
+            "Functioning: hormone excess",
+            "Non-functioning: no excess hormone",
+            "Hyperpituitarism from a functioning adenoma",
+            "Silent variant: clinically silent but the cell type is known"
+          ],
+          "c": [
+            "Function decides the syndrome; size decides the mass effects."
+          ],
+          "k": []
+        }
+      ]
     },
     {
-     "t": "Familial Adenomas",
-     "i": "🧬",
-     "cat": "Pathology",
-     "s": "Fewer than 5% are familial, carrying a germline mutation in the MEN1 gene and occurring as part of multiple endocrine neoplasia type I.",
-     "m": [
-      "Under 5% familial",
-      "Germline MEN1 mutation",
-      "MEN-I syndrome",
-      "Germline MEN1 mutation, part of MEN-I",
-      "MEN-I also brings parathyroid and pancreatic tumours"
-     ],
-     "c": [
-      "Under 5% is the number, MEN1 the gene, MEN-I the syndrome."
-     ],
-     "v": [
-      {
-       "l": "Share",
-       "v": "< 5%"
-      }
-     ],
-     "hy": true,
-     "k": []
+      "t": "Functioning Adenomas",
+      "i": "📈",
+      "cat": "Pathology",
+      "s": "Four functioning types: prolactinoma is the most common and causes galactorrhoea with hypogonadism; somatotroph adenoma causes gigantism or acromegaly; corticotroph adenoma causes Cushing disease; thyrotroph adenoma causes hyperthyroidism.",
+      "m": [
+        "Prolactinoma: prolactin excess, most common functioning adenoma",
+        "Somatotroph: GH excess, gigantism or acromegaly",
+        "Corticotroph: ACTH excess, Cushing disease",
+        "Thyrotroph: TSH excess, hyperthyroidism"
+      ],
+      "c": [
+        "Prolactinoma is the answer to most common functioning adenoma; Cushing disease is the corticotroph one."
+      ],
+      "v": [
+        {
+          "l": "Types",
+          "v": "4"
+        }
+      ],
+      "f": [
+        {
+          "q": "Which adenoma causes Cushing disease?",
+          "a": "The corticotroph adenoma, through excess ACTH and cortisol."
+        }
+      ],
+      "k": [
+        {
+          "t": "Prolactinoma",
+          "i": "🍼",
+          "cat": "Pathology",
+          "s": "The most common functioning pituitary adenoma, with onset at 20–40 years: prolactin excess gives galactorrhoea, and prolactin inhibits GnRH so FSH and LH fall, producing amenorrhoea and infertility in women and impotence in men.",
+          "m": [
+            "Lactotroph cells secrete prolactin",
+            "Hyperprolactinaemia and galactorrhoea",
+            "Prolactin inhibits GnRH",
+            "Low FSH and LH, low estrogen or testosterone",
+            "Bitemporal hemianopia from chiasmal compression"
+          ],
+          "c": [
+            "Hypogonadism is indirect: prolactin suppresses GnRH, not the ovary directly."
+          ],
+          "v": [
+            {
+              "l": "Onset",
+              "v": "20–40 years"
+            }
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Galactorrhoea",
+              "i": "💧",
+              "cat": "Pathology",
+              "s": "Elevated prolactin induces milk secretion from the breast.",
+              "m": [
+                "Prolactin effect",
+                "Milk discharge",
+                "Autonomous secretion, but still suppressible by dopamine agonists"
+              ],
+              "k": []
+            },
+            {
+              "t": "GnRH Inhibition",
+              "i": "🛑",
+              "cat": "Pathology",
+              "s": "Prolactin suppresses GnRH, so FSH and LH fall and gonadal steroids drop.",
+              "m": [
+                "GnRH suppressed",
+                "FSH and LH fall"
+              ],
+              "k": []
+            },
+            {
+              "t": "Sex-Specific Effects",
+              "s": "How prolactin excess presents by sex.",
+              "m": [
+                "Female: amenorrhoea, infertility and bone loss from low oestrogen",
+                "Male: low testosterone, impotence and reduced libido"
+              ],
+              "cat": "Pathology",
+              "i": "♀️"
+            },
+            {
+              "t": "Chiasmal Compression",
+              "i": "👁️",
+              "cat": "Pathology",
+              "s": "A large prolactinoma compresses the optic chiasm and produces bitemporal hemianopia.",
+              "m": [
+                "Optic chiasm",
+                "Bitemporal defect"
+              ],
+              "k": []
+            }
+          ]
+        },
+        {
+          "t": "Somatotroph Adenoma",
+          "i": "📏",
+          "cat": "Pathology",
+          "s": "Elevated growth hormone: gigantism in children before epiphyseal closure with musculoskeletal and visceral overgrowth, and acromegaly in adults after closure with enlarged jaw, tongue, hands, feet and coarsened facial features.",
+          "m": [
+            "GH excess",
+            "Gigantism before closure",
+            "Acromegaly after closure",
+            "Visceral enlargement including liver and heart"
+          ],
+          "c": [
+            "Heart failure is the most common cause of death in acromegaly, not the tumour itself."
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Gigantism",
+              "i": "⬆️",
+              "cat": "Pathology",
+              "s": "Before epiphyseal closure, growth hormone excess produces musculoskeletal and visceral overgrowth with hepatosplenomegaly.",
+              "m": [
+                "Open epiphyses",
+                "Hepatosplenomegaly"
+              ],
+              "k": []
+            },
+            {
+              "t": "Acromegaly",
+              "i": "🖐️",
+              "cat": "Pathology",
+              "s": "After closure the lower jaw, tongue, hands and feet enlarge, facial features coarsen, and nose, forehead and supraorbital ridges expand.",
+              "m": [
+                "Jaw and tongue enlargement",
+                "Hands and feet enlarge"
+              ],
+              "k": []
+            },
+            {
+              "t": "Cardiac Death",
+              "i": "❤️",
+              "cat": "Pathology",
+              "s": "The liver and heart enlarge; cardiomyopathy makes heart failure the most common cause of death in acromegaly.",
+              "m": [
+                "Cardiomyopathy",
+                "Heart failure mortality"
+              ],
+              "hy": true,
+              "k": []
+            }
+          ]
+        },
+        {
+          "t": "Corticotroph Adenoma",
+          "i": "🧂",
+          "cat": "Pathology",
+          "s": "Excess ACTH drives hypersecretion of cortisol from the adrenal cortex, producing Cushing disease.",
+          "m": [
+            "ACTH excess"
+          ],
+          "c": [
+            "Cushing disease means the pituitary is the source — not the adrenal."
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Cushing Disease",
+              "i": "🧂",
+              "cat": "Pathology",
+              "s": "The clinical syndrome of cortisol excess driven by a pituitary corticotroph adenoma.",
+              "m": [
+                "Pituitary source",
+                "Cortisol excess"
+              ],
+              "k": []
+            }
+          ]
+        },
+        {
+          "t": "Thyrotroph Adenoma",
+          "i": "🦋",
+          "cat": "Pathology",
+          "s": "Excess TSH production produces hyperthyroidism.",
+          "m": [
+            "TSH excess"
+          ],
+          "k": [
+            {
+              "t": "Hyperthyroidism",
+              "i": "🔥",
+              "cat": "Pathology",
+              "s": "Raised TSH drives the thyroid to overproduce hormone.",
+              "m": [
+                "TSH-driven",
+                "Thyroid overactivity"
+              ],
+              "k": []
+            }
+          ]
+        }
+      ]
     },
     {
-     "t": "Size Classification",
-     "i": "📏",
-     "cat": "Pathology",
-     "s": "Microadenoma is under 1 cm and macroadenoma is over 1 cm.",
-     "m": [],
-     "c": [
-      "One centimetre is the only cut-off in the lecture."
-     ],
-     "v": [
-      {
-       "l": "Cut-off",
-       "v": "1 cm"
-      }
-     ],
-     "f": [
-      {
-       "q": "What size defines a macroadenoma?",
-       "a": "More than 1 cm."
-      }
-     ],
-     "hy": true,
-     "k": [
-      {
-       "t": "Size Cut-off",
-       "s": "The 1 cm line.",
-       "m": [
-        "Micro: under 1 cm, confined to the sella",
-        "Macro: over 1 cm, suprasellar and parasellar extension",
-        "MRI measures it and predicts the spread"
-       ],
-       "cat": "Pathology",
-       "i": "🔹"
-      }
-     ]
+      "t": "Nonfunctioning and Morphology",
+      "i": "🔍",
+      "cat": "Pathology",
+      "s": "Non-functioning adenomas produce no excess hormone and are therefore larger at presentation, declaring themselves by mass effect and pressure on the optic chiasm. Grossly they are spherical, soft, well circumscribed and encapsulated; microscopically, sheets of uniform cells with delicate scanty stroma.",
+      "m": [
+        "Non-functioning: no hormone excess, larger at presentation",
+        "Gross: spherical, soft, well circumscribed, encapsulated",
+        "Large tumours erode the sella with suprasellar and parasellar extension",
+        "Microscopy: sheets of uniform cells, delicate scanty stroma"
+      ],
+      "c": [
+        "A silent adenoma grows until pressure speaks — that is why it presents larger."
+      ],
+      "f": [
+        {
+          "q": "Why are non-functioning adenomas larger at presentation?",
+          "a": "Because they produce no hormonal syndrome, so they grow until mass effect causes symptoms."
+        }
+      ],
+      "k": [
+        {
+          "t": "Nonfunctioning Adenoma",
+          "i": "➖",
+          "cat": "Pathology",
+          "s": "Produces no excessive hormone into the blood, so it presents later and larger, with mass effects and pressure on adjacent structures such as the optic chiasm.",
+          "m": [
+            "No hormone excess",
+            "Larger at presentation",
+            "Mass effect on chiasm"
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Delayed Presentation",
+              "i": "⏳",
+              "cat": "Pathology",
+              "s": "Without a hormonal signal the tumour is found only when it presses on something.",
+              "m": [
+                "Late detection",
+                "Pressure symptoms"
+              ],
+              "k": []
+            },
+            {
+              "t": "Mass Effect",
+              "i": "🎯",
+              "cat": "Pathology",
+              "s": "Compression of the optic chiasm and adjacent structures dominates the picture.",
+              "m": [
+                "Chiasmal compression",
+                "Adjacent structures"
+              ],
+              "k": []
+            }
+          ]
+        },
+        {
+          "t": "Gross Picture",
+          "i": "🔵",
+          "cat": "Pathology",
+          "s": "Adenomas are spherical, soft, well circumscribed and encapsulated; small ones stay in the sella, large ones compress the chiasm, erode the sella and extend suprasellarly and parasellarly.",
+          "m": [
+            "Spherical and soft",
+            "Well circumscribed and encapsulated",
+            "Sellar erosion with supra and parasellar extension"
+          ],
+          "c": [
+            "Well circumscribed and encapsulated is the gross description to quote."
+          ],
+          "k": [
+            {
+              "t": "Sellar Erosion",
+              "i": "🦴",
+              "cat": "Pathology",
+              "s": "Large adenomas erode the sella turcica as they expand.",
+              "m": [
+                "Bone erosion",
+                "Enlarged sella"
+              ],
+              "k": []
+            },
+            {
+              "t": "Extension Routes",
+              "i": "↗️",
+              "cat": "Pathology",
+              "s": "Suprasellar extension reaches the chiasm; parasellar extension enters the cavernous sinus.",
+              "m": [
+                "Suprasellar",
+                "Parasellar",
+                "Cavernous sinus spread threatens CN III, IV and VI"
+              ],
+              "k": []
+            }
+          ]
+        },
+        {
+          "t": "Microscopic Picture",
+          "i": "🔬",
+          "cat": "Pathology",
+          "s": "The adenoma is composed predominantly of one of the normal anterior pituitary cell types, in sheets of uniform cells with delicate scanty stroma.",
+          "m": [
+            "One predominant cell type",
+            "Sheets of uniform cells",
+            "Delicate scanty stroma"
+          ],
+          "c": [
+            "Uniform cells with scanty stroma — that is the histological answer."
+          ],
+          "f": [
+            {
+              "q": "What is the microscopic appearance of a pituitary adenoma?",
+              "a": "Sheets of uniform cells of one predominant anterior pituitary cell type with delicate scanty stroma."
+            }
+          ],
+          "k": [
+            {
+              "t": "Uniform Cells",
+              "i": "🧱",
+              "cat": "Pathology",
+              "s": "The cells look alike because the tumour derives from a single cell type.",
+              "m": [
+                "Monotonous pattern",
+                "Single lineage"
+              ],
+              "k": []
+            },
+            {
+              "t": "Scanty Stroma",
+              "i": "🕸️",
+              "cat": "Pathology",
+              "s": "There is very little connective tissue between the cells.",
+              "m": [
+                "Delicate stroma",
+                "Few fibres",
+                "The reticulin network is broken, so the acinar architecture is lost"
+              ],
+              "k": []
+            }
+          ]
+        }
+      ]
     },
     {
-     "t": "Functional Classification",
-     "i": "⚖️",
-     "cat": "Pathology",
-     "s": "Functioning adenomas overproduce at least one hormone and are the most common cause of hyperpituitarism; non-functioning adenomas release no excess hormone.",
-     "m": [
-      "Functioning: hormone excess",
-      "Non-functioning: no excess hormone",
-      "Hyperpituitarism from a functioning adenoma",
-      "Silent variant: clinically silent but the cell type is known"
-     ],
-     "c": [
-      "Function decides the syndrome; size decides the mass effects."
-     ],
-     "k": []
-    }
-   ]
-  },
-  {
-   "t": "Functioning Adenomas",
-   "i": "📈",
-   "cat": "Pathology",
-   "s": "Four functioning types: prolactinoma is the most common and causes galactorrhoea with hypogonadism; somatotroph adenoma causes gigantism or acromegaly; corticotroph adenoma causes Cushing disease; thyrotroph adenoma causes hyperthyroidism.",
-   "m": [
-    "Prolactinoma: prolactin excess, most common functioning adenoma",
-    "Somatotroph: GH excess, gigantism or acromegaly",
-    "Corticotroph: ACTH excess, Cushing disease",
-    "Thyrotroph: TSH excess, hyperthyroidism"
-   ],
-   "c": [
-    "Prolactinoma is the answer to most common functioning adenoma; Cushing disease is the corticotroph one."
-   ],
-   "v": [
-    {
-     "l": "Types",
-     "v": "4"
-    }
-   ],
-   "f": [
-    {
-     "q": "Which adenoma causes Cushing disease?",
-     "a": "The corticotroph adenoma, through excess ACTH and cortisol."
-    }
-   ],
-   "k": [
-    {
-     "t": "Prolactinoma",
-     "i": "🍼",
-     "cat": "Pathology",
-     "s": "The most common functioning pituitary adenoma, with onset at 20–40 years: prolactin excess gives galactorrhoea, and prolactin inhibits GnRH so FSH and LH fall, producing amenorrhoea and infertility in women and impotence in men.",
-     "m": [
-      "Lactotroph cells secrete prolactin",
-      "Hyperprolactinaemia and galactorrhoea",
-      "Prolactin inhibits GnRH",
-      "Low FSH and LH, low estrogen or testosterone",
-      "Bitemporal hemianopia from chiasmal compression"
-     ],
-     "c": [
-      "Hypogonadism is indirect: prolactin suppresses GnRH, not the ovary directly."
-     ],
-     "v": [
-      {
-       "l": "Onset",
-       "v": "20–40 years"
-      }
-     ],
-     "hy": true,
-     "k": [
-      {
-       "t": "Galactorrhoea",
-       "i": "💧",
-       "cat": "Pathology",
-       "s": "Elevated prolactin induces milk secretion from the breast.",
-       "m": [
-        "Prolactin effect",
-        "Milk discharge",
-        "Autonomous secretion, but still suppressible by dopamine agonists"
-       ],
-       "k": []
-      },
-      {
-       "t": "GnRH Inhibition",
-       "i": "🛑",
-       "cat": "Pathology",
-       "s": "Prolactin suppresses GnRH, so FSH and LH fall and gonadal steroids drop.",
-       "m": [
-        "GnRH suppressed",
-        "FSH and LH fall"
-       ],
-       "k": []
-      },
-      {
-       "t": "Sex-Specific Effects",
-       "s": "How prolactin excess presents by sex.",
-       "m": [
-        "Female: amenorrhoea, infertility and bone loss from low oestrogen",
-        "Male: low testosterone, impotence and reduced libido"
-       ],
-       "cat": "Pathology",
-       "i": "♀️"
-      },
-      {
-       "t": "Chiasmal Compression",
-       "i": "👁️",
-       "cat": "Pathology",
-       "s": "A large prolactinoma compresses the optic chiasm and produces bitemporal hemianopia.",
-       "m": [
-        "Optic chiasm",
-        "Bitemporal defect"
-       ],
-       "k": []
-      }
-     ]
+      "t": "Clinical Effects",
+      "i": "🩺",
+      "cat": "Pathology",
+      "s": "Five clinical effects: hormonal excess, pressure atrophy of the surrounding gland causing panhypopituitarism, raised intracranial pressure, visual field defect from chiasmal compression, and apoplexy with sudden haemorrhage into the adenoma.",
+      "m": [
+        "Hormonal: excess pituitary hormones and hyperpituitarism syndromes",
+        "Pressure: atrophy of surrounding gland, panhypopituitarism",
+        "Raised intracranial pressure from mass effect",
+        "Visual field defect from optic chiasm compression",
+        "Apoplexy: sudden haemorrhage into the adenoma"
+      ],
+      "c": [
+        "Pressure atrophy means the same tumour can cause both hyperfunction and hypofunction."
+      ],
+      "v": [
+        {
+          "l": "Effects",
+          "v": "5"
+        }
+      ],
+      "f": [
+        {
+          "q": "What is pituitary apoplexy?",
+          "a": "Sudden haemorrhage within the adenoma, causing sudden headache, visual symptoms and hypopituitarism."
+        }
+      ],
+      "k": [
+        {
+          "t": "Hormonal Effects",
+          "i": "📈",
+          "cat": "Pathology",
+          "s": "Depending on cell type, the adenoma produces excess pituitary hormones and the matching hyperpituitarism syndrome.",
+          "m": [
+            "Cell type determines syndrome",
+            "Hormone excess"
+          ],
+          "k": []
+        },
+        {
+          "t": "Pressure Effects",
+          "i": "🗜️",
+          "cat": "Pathology",
+          "s": "Tumour expansion destroys the surrounding glandular tissue by pressure atrophy, which may produce panhypopituitarism with thyroid, adrenal and reproductive abnormalities.",
+          "m": [
+            "Expansion compresses normal gland",
+            "Pressure atrophy",
+            "Panhypopituitarism"
+          ],
+          "c": [
+            "Pressure atrophy is why a prolactinoma can also cause hypothyroidism and hypogonadism."
+          ],
+          "hy": true,
+          "k": []
+        },
+        {
+          "t": "Raised ICP",
+          "i": "🧠",
+          "cat": "Pathology",
+          "s": "Mass effect raises intracranial pressure.",
+          "m": [
+            "Mass effect",
+            "Headache and pressure symptoms"
+          ],
+          "k": []
+        },
+        {
+          "t": "Visual Field Defect",
+          "i": "👁️",
+          "cat": "Pathology",
+          "s": "Compression of the optic chiasm produces a visual field defect, classically bitemporal hemianopia.",
+          "m": [
+            "Chiasmal compression",
+            "Bitemporal defect"
+          ],
+          "k": []
+        },
+        {
+          "t": "Apoplexy",
+          "i": "💥",
+          "cat": "Pathology",
+          "s": "Sudden haemorrhage within the adenoma causes sudden onset of headache, visual symptoms and hypopituitarism.",
+          "m": [
+            "Sudden intratumoural haemorrhage",
+            "Sudden headache",
+            "Visual symptoms",
+            "Hypopituitarism"
+          ],
+          "c": [
+            "Apoplexy is the emergency: headache, visual loss and hypopituitarism together."
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Sudden Headache",
+              "i": "🤕",
+              "cat": "Pathology",
+              "s": "The haemorrhage produces abrupt severe headache.",
+              "m": [
+                "Abrupt onset",
+                "Severe pain"
+              ],
+              "k": []
+            },
+            {
+              "t": "Acute Deficiency",
+              "i": "📉",
+              "cat": "Pathology",
+              "s": "Normal gland destruction during the bleed produces acute hypopituitarism.",
+              "m": [
+                "Acute loss",
+                "Hormone deficiency",
+                "ACTH loss can present as an adrenal crisis with shock"
+              ],
+              "k": []
+            }
+          ]
+        }
+      ]
     },
     {
-     "t": "Somatotroph Adenoma",
-     "i": "📏",
-     "cat": "Pathology",
-     "s": "Elevated growth hormone: gigantism in children before epiphyseal closure with musculoskeletal and visceral overgrowth, and acromegaly in adults after closure with enlarged jaw, tongue, hands, feet and coarsened facial features.",
-     "m": [
-      "GH excess",
-      "Gigantism before closure",
-      "Acromegaly after closure",
-      "Visceral enlargement including liver and heart"
-     ],
-     "c": [
-      "Heart failure is the most common cause of death in acromegaly, not the tumour itself."
-     ],
-     "hy": true,
-     "k": [
-      {
-       "t": "Gigantism",
-       "i": "⬆️",
-       "cat": "Pathology",
-       "s": "Before epiphyseal closure, growth hormone excess produces musculoskeletal and visceral overgrowth with hepatosplenomegaly.",
-       "m": [
-        "Open epiphyses",
-        "Hepatosplenomegaly"
-       ],
-       "k": []
-      },
-      {
-       "t": "Acromegaly",
-       "i": "🖐️",
-       "cat": "Pathology",
-       "s": "After closure the lower jaw, tongue, hands and feet enlarge, facial features coarsen, and nose, forehead and supraorbital ridges expand.",
-       "m": [
-        "Jaw and tongue enlargement",
-        "Hands and feet enlarge"
-       ],
-       "k": []
-      },
-      {
-       "t": "Cardiac Death",
-       "i": "❤️",
-       "cat": "Pathology",
-       "s": "The liver and heart enlarge; cardiomyopathy makes heart failure the most common cause of death in acromegaly.",
-       "m": [
-        "Cardiomyopathy",
-        "Heart failure mortality"
-       ],
-       "hy": true,
-       "k": []
-      }
-     ]
+      "t": "Hypopituitarism",
+      "i": "📉",
+      "cat": "Pathology",
+      "s": "Clinically significant hypopituitarism needs loss of 75% or more of the anterior pituitary parenchyma, presenting with hypothyroidism, hypogonadism and growth failure. Primary causes act on the pituitary, secondary causes on the hypothalamus.",
+      "m": [
+        "75% or more parenchymal loss needed",
+        "Presentation: hypothyroidism, hypogonadism, growth failure",
+        "Primary: tumours (most common), apoplexy, infections, sarcoidosis, Sheehan, trauma, iatrogenic",
+        "Secondary: hypothalamic tumours, surgery, infection or trauma"
+      ],
+      "c": [
+        "Tumours · Apoplexy · Infections · Sarcoidosis · Sheehan · Trauma · Iatrogenic — the primary list in order."
+      ],
+      "v": [
+        {
+          "l": "Threshold",
+          "v": "≥ 75% loss"
+        }
+      ],
+      "f": [
+        {
+          "q": "What is the most common cause of hypopituitarism?",
+          "a": "Destruction by tumour — adenomas."
+        }
+      ],
+      "k": [
+        {
+          "t": "Threshold and Presentation",
+          "i": "📉",
+          "cat": "Pathology",
+          "s": "Clinical hypopituitarism may occur with loss of 75% or more of the anterior pituitary parenchyma, manifesting as hypothyroidism, hypogonadism and growth failure in children.",
+          "m": [
+            "75% or more loss",
+            "Hypothyroidism",
+            "Hypogonadism: amenorrhoea, infertility, impotence",
+            "Growth failure in children"
+          ],
+          "c": [
+            "The gland has huge reserve — three quarters must go before symptoms appear."
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Deficiency Pattern",
+              "i": "📋",
+              "cat": "Pathology",
+              "s": "Thyroid, gonadal and growth axes fail together in proportion to the loss.",
+              "m": [
+                "Multiple axes",
+                "Progressive",
+                "Order of loss: GH first, ACTH last"
+              ],
+              "k": []
+            }
+          ]
+        },
+        {
+          "t": "Primary Causes",
+          "i": "🎯",
+          "cat": "Pathology",
+          "s": "Causes acting directly on the pituitary: destruction by tumour (the most common), apoplexy, infections, granulomatous infiltration by sarcoidosis, ischaemic necrosis in Sheehan syndrome, head trauma and iatrogenic ablation by surgery or radiation.",
+          "m": [
+            "Tumour destruction — most common",
+            "Apoplexy",
+            "Infections and sarcoidosis",
+            "Sheehan ischaemic necrosis",
+            "Trauma and iatrogenic ablation"
+          ],
+          "c": [
+            "Tumours · Apoplexy · Infections · Sarcoidosis · Sheehan · Trauma · Iatrogenic."
+          ],
+          "v": [
+            {
+              "l": "Causes",
+              "v": "7"
+            }
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Cause List",
+              "s": "The primary causes of pituitary failure.",
+              "m": [
+                "Tumour destruction is the most common",
+                "Apoplexy, with haemorrhagic acute loss",
+                "Infections and sarcoidosis, rare and destructive",
+                "Head trauma and iatrogenic surgery or radiation"
+              ],
+              "cat": "Pathology",
+              "i": "🧨"
+            },
+            {
+              "t": "Sheehan Syndrome",
+              "i": "🩸",
+              "cat": "Pathology",
+              "s": "Postpartum haemorrhage causes hypovolaemic shock with arteriolar spasm in the pituitary and subsequent ischaemic necrosis; the gland's increased size and blood demand in pregnancy make it vulnerable, and failure to lactate for days after birth is a strong sign.",
+              "m": [
+                "Postpartum haemorrhage",
+                "Hypovolaemic shock",
+                "Arteriolar spasm",
+                "Ischaemic necrosis",
+                "Failure to lactate is the sign",
+                "The pregnant gland is enlarged with high blood demand, which is why it infarcts"
+              ],
+              "c": [
+                "Failure to lactate after delivery is the bedside clue."
+              ],
+              "hy": true,
+              "k": []
+            }
+          ]
+        },
+        {
+          "t": "Secondary Causes",
+          "i": "🧠",
+          "cat": "Pathology",
+          "s": "Causes acting on the hypothalamus, which are less common: hypothalamic tumours, hypothalamic surgery, and hypothalamic infection or trauma.",
+          "m": [
+            "Hypothalamic tumours",
+            "Hypothalamic surgery",
+            "Hypothalamic infection or trauma",
+            "Hypothalamic tumour, surgery, infection or trauma, with loss of releasing hormones"
+          ],
+          "c": [
+            "Secondary means hypothalamic — less common than primary."
+          ],
+          "k": []
+        }
+      ]
     },
     {
-     "t": "Corticotroph Adenoma",
-     "i": "🧂",
-     "cat": "Pathology",
-     "s": "Excess ACTH drives hypersecretion of cortisol from the adrenal cortex, producing Cushing disease.",
-     "m": [
-      "ACTH excess"
-     ],
-     "c": [
-      "Cushing disease means the pituitary is the source — not the adrenal."
-     ],
-     "hy": true,
-     "k": [
-      {
-       "t": "Cushing Disease",
-       "i": "🧂",
-       "cat": "Pathology",
-       "s": "The clinical syndrome of cortisol excess driven by a pituitary corticotroph adenoma.",
-       "m": [
-        "Pituitary source",
-        "Cortisol excess"
-       ],
-       "k": []
-      }
-     ]
-    },
-    {
-     "t": "Thyrotroph Adenoma",
-     "i": "🦋",
-     "cat": "Pathology",
-     "s": "Excess TSH production produces hyperthyroidism.",
-     "m": [
-      "TSH excess"
-     ],
-     "k": [
-      {
-       "t": "Hyperthyroidism",
-       "i": "🔥",
-       "cat": "Pathology",
-       "s": "Raised TSH drives the thyroid to overproduce hormone.",
-       "m": [
-        "TSH-driven",
-        "Thyroid overactivity"
-       ],
-       "k": []
-      }
-     ]
+      "t": "Traps and Numbers",
+      "i": "🎯",
+      "cat": "Exam Core",
+      "s": "The examinable traps of this lecture: adenoma as the commonest tumour, prolactinoma as the commonest functioning adenoma, Cushing disease as a pituitary lesion, non-functioning tumours presenting larger, epiphyseal closure deciding gigantism against acromegaly, heart failure as the cause of death, apoplexy and Sheehan's mechanism.",
+      "m": [
+        "Commonest tumour: adenoma; commonest functioning adenoma: prolactinoma",
+        "Cushing disease is pituitary, not adrenal",
+        "Non-functioning adenomas present larger",
+        "Heart failure kills in acromegaly"
+      ],
+      "c": [
+        "Every trap is a swap between two adjacent facts — read them in pairs."
+      ],
+      "v": [
+        {
+          "l": "Micro / macro",
+          "v": "1 cm"
+        }
+      ],
+      "f": [
+        {
+          "q": "What is the most common cause of death in acromegaly?",
+          "a": "Heart failure from cardiomyopathy."
+        }
+      ],
+      "k": [
+        {
+          "t": "Who and What Traps",
+          "s": "The first four traps.",
+          "m": [
+            "Adenoma is the commonest pituitary tumour; prolactinoma the commonest functioning one",
+            "Non-functioning adenomas are larger at diagnosis",
+            "The visual defect is pressure, not hormone mediated",
+            "Prolactin suppresses GnRH, so hypogonadism is secondary"
+          ],
+          "cat": "Exam Core",
+          "i": "1️⃣"
+        },
+        {
+          "t": "Outcome Traps",
+          "s": "What happens to these patients.",
+          "m": [
+            "Before epiphyseal closure GH gives height; after, thickness",
+            "Acromegaly kills through cardiomyopathy and heart failure",
+            "Apoplexy is haemorrhage with an acute presentation",
+            "Sheehan is obstetric ischaemia",
+            "Cushing disease is pituitary ACTH, not adrenal"
+          ],
+          "cat": "Exam Core",
+          "i": "📏"
+        },
+        {
+          "t": "Key Numbers",
+          "i": "🔢",
+          "cat": "Exam Core",
+          "s": "Micro under 1 cm, macro over 1 cm, familial under 5% with MEN1, prolactinoma onset 20–40 years, hypopituitarism at 75% loss.",
+          "m": [
+            "1 cm cut-off",
+            "75% loss"
+          ],
+          "v": [
+            {
+              "l": "Numbers",
+              "v": "1 cm · 5% · 20–40 y · 75%"
+            }
+          ],
+          "k": [
+            {
+              "t": "Numbers",
+              "s": "The three numbers to carry.",
+              "m": [
+                "1 cm separates micro from macro",
+                "Under 5% are familial",
+                "Presentation is usually aged 20 to 40"
+              ],
+              "cat": "Exam Core",
+              "i": "📏"
+            }
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "t": "Nonfunctioning and Morphology",
-   "i": "🔍",
-   "cat": "Pathology",
-   "s": "Non-functioning adenomas produce no excess hormone and are therefore larger at presentation, declaring themselves by mass effect and pressure on the optic chiasm. Grossly they are spherical, soft, well circumscribed and encapsulated; microscopically, sheets of uniform cells with delicate scanty stroma.",
-   "m": [
-    "Non-functioning: no hormone excess, larger at presentation",
-    "Gross: spherical, soft, well circumscribed, encapsulated",
-    "Large tumours erode the sella with suprasellar and parasellar extension",
-    "Microscopy: sheets of uniform cells, delicate scanty stroma"
-   ],
-   "c": [
-    "A silent adenoma grows until pressure speaks — that is why it presents larger."
-   ],
-   "f": [
-    {
-     "q": "Why are non-functioning adenomas larger at presentation?",
-     "a": "Because they produce no hormonal syndrome, so they grow until mass effect causes symptoms."
-    }
-   ],
-   "k": [
-    {
-     "t": "Nonfunctioning Adenoma",
-     "i": "➖",
-     "cat": "Pathology",
-     "s": "Produces no excessive hormone into the blood, so it presents later and larger, with mass effects and pressure on adjacent structures such as the optic chiasm.",
-     "m": [
-      "No hormone excess",
-      "Larger at presentation",
-      "Mass effect on chiasm"
-     ],
-     "hy": true,
-     "k": [
-      {
-       "t": "Delayed Presentation",
-       "i": "⏳",
-       "cat": "Pathology",
-       "s": "Without a hormonal signal the tumour is found only when it presses on something.",
-       "m": [
-        "Late detection",
-        "Pressure symptoms"
-       ],
-       "k": []
-      },
-      {
-       "t": "Mass Effect",
-       "i": "🎯",
-       "cat": "Pathology",
-       "s": "Compression of the optic chiasm and adjacent structures dominates the picture.",
-       "m": [
-        "Chiasmal compression",
-        "Adjacent structures"
-       ],
-       "k": []
-      }
-     ]
-    },
-    {
-     "t": "Gross Picture",
-     "i": "🔵",
-     "cat": "Pathology",
-     "s": "Adenomas are spherical, soft, well circumscribed and encapsulated; small ones stay in the sella, large ones compress the chiasm, erode the sella and extend suprasellarly and parasellarly.",
-     "m": [
-      "Spherical and soft",
-      "Well circumscribed and encapsulated",
-      "Sellar erosion with supra and parasellar extension"
-     ],
-     "c": [
-      "Well circumscribed and encapsulated is the gross description to quote."
-     ],
-     "k": [
-      {
-       "t": "Sellar Erosion",
-       "i": "🦴",
-       "cat": "Pathology",
-       "s": "Large adenomas erode the sella turcica as they expand.",
-       "m": [
-        "Bone erosion",
-        "Enlarged sella"
-       ],
-       "k": []
-      },
-      {
-       "t": "Extension Routes",
-       "i": "↗️",
-       "cat": "Pathology",
-       "s": "Suprasellar extension reaches the chiasm; parasellar extension enters the cavernous sinus.",
-       "m": [
-        "Suprasellar",
-        "Parasellar",
-        "Cavernous sinus spread threatens CN III, IV and VI"
-       ],
-       "k": []
-      }
-     ]
-    },
-    {
-     "t": "Microscopic Picture",
-     "i": "🔬",
-     "cat": "Pathology",
-     "s": "The adenoma is composed predominantly of one of the normal anterior pituitary cell types, in sheets of uniform cells with delicate scanty stroma.",
-     "m": [
-      "One predominant cell type",
-      "Sheets of uniform cells",
-      "Delicate scanty stroma"
-     ],
-     "c": [
-      "Uniform cells with scanty stroma — that is the histological answer."
-     ],
-     "f": [
-      {
-       "q": "What is the microscopic appearance of a pituitary adenoma?",
-       "a": "Sheets of uniform cells of one predominant anterior pituitary cell type with delicate scanty stroma."
-      }
-     ],
-     "k": [
-      {
-       "t": "Uniform Cells",
-       "i": "🧱",
-       "cat": "Pathology",
-       "s": "The cells look alike because the tumour derives from a single cell type.",
-       "m": [
-        "Monotonous pattern",
-        "Single lineage"
-       ],
-       "k": []
-      },
-      {
-       "t": "Scanty Stroma",
-       "i": "🕸️",
-       "cat": "Pathology",
-       "s": "There is very little connective tissue between the cells.",
-       "m": [
-        "Delicate stroma",
-        "Few fibres",
-        "The reticulin network is broken, so the acinar architecture is lost"
-       ],
-       "k": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "t": "Clinical Effects",
-   "i": "🩺",
-   "cat": "Pathology",
-   "s": "Five clinical effects: hormonal excess, pressure atrophy of the surrounding gland causing panhypopituitarism, raised intracranial pressure, visual field defect from chiasmal compression, and apoplexy with sudden haemorrhage into the adenoma.",
-   "m": [
-    "Hormonal: excess pituitary hormones and hyperpituitarism syndromes",
-    "Pressure: atrophy of surrounding gland, panhypopituitarism",
-    "Raised intracranial pressure from mass effect",
-    "Visual field defect from optic chiasm compression",
-    "Apoplexy: sudden haemorrhage into the adenoma"
-   ],
-   "c": [
-    "Pressure atrophy means the same tumour can cause both hyperfunction and hypofunction."
-   ],
-   "v": [
-    {
-     "l": "Effects",
-     "v": "5"
-    }
-   ],
-   "f": [
-    {
-     "q": "What is pituitary apoplexy?",
-     "a": "Sudden haemorrhage within the adenoma, causing sudden headache, visual symptoms and hypopituitarism."
-    }
-   ],
-   "k": [
-    {
-     "t": "Hormonal Effects",
-     "i": "📈",
-     "cat": "Pathology",
-     "s": "Depending on cell type, the adenoma produces excess pituitary hormones and the matching hyperpituitarism syndrome.",
-     "m": [
-      "Cell type determines syndrome",
-      "Hormone excess"
-     ],
-     "k": []
-    },
-    {
-     "t": "Pressure Effects",
-     "i": "🗜️",
-     "cat": "Pathology",
-     "s": "Tumour expansion destroys the surrounding glandular tissue by pressure atrophy, which may produce panhypopituitarism with thyroid, adrenal and reproductive abnormalities.",
-     "m": [
-      "Expansion compresses normal gland",
-      "Pressure atrophy",
-      "Panhypopituitarism"
-     ],
-     "c": [
-      "Pressure atrophy is why a prolactinoma can also cause hypothyroidism and hypogonadism."
-     ],
-     "hy": true,
-     "k": []
-    },
-    {
-     "t": "Raised ICP",
-     "i": "🧠",
-     "cat": "Pathology",
-     "s": "Mass effect raises intracranial pressure.",
-     "m": [
-      "Mass effect",
-      "Headache and pressure symptoms"
-     ],
-     "k": []
-    },
-    {
-     "t": "Visual Field Defect",
-     "i": "👁️",
-     "cat": "Pathology",
-     "s": "Compression of the optic chiasm produces a visual field defect, classically bitemporal hemianopia.",
-     "m": [
-      "Chiasmal compression",
-      "Bitemporal defect"
-     ],
-     "k": []
-    },
-    {
-     "t": "Apoplexy",
-     "i": "💥",
-     "cat": "Pathology",
-     "s": "Sudden haemorrhage within the adenoma causes sudden onset of headache, visual symptoms and hypopituitarism.",
-     "m": [
-      "Sudden intratumoural haemorrhage",
-      "Sudden headache",
-      "Visual symptoms",
-      "Hypopituitarism"
-     ],
-     "c": [
-      "Apoplexy is the emergency: headache, visual loss and hypopituitarism together."
-     ],
-     "hy": true,
-     "k": [
-      {
-       "t": "Sudden Headache",
-       "i": "🤕",
-       "cat": "Pathology",
-       "s": "The haemorrhage produces abrupt severe headache.",
-       "m": [
-        "Abrupt onset",
-        "Severe pain"
-       ],
-       "k": []
-      },
-      {
-       "t": "Acute Deficiency",
-       "i": "📉",
-       "cat": "Pathology",
-       "s": "Normal gland destruction during the bleed produces acute hypopituitarism.",
-       "m": [
-        "Acute loss",
-        "Hormone deficiency",
-        "ACTH loss can present as an adrenal crisis with shock"
-       ],
-       "k": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "t": "Hypopituitarism",
-   "i": "📉",
-   "cat": "Pathology",
-   "s": "Clinically significant hypopituitarism needs loss of 75% or more of the anterior pituitary parenchyma, presenting with hypothyroidism, hypogonadism and growth failure. Primary causes act on the pituitary, secondary causes on the hypothalamus.",
-   "m": [
-    "75% or more parenchymal loss needed",
-    "Presentation: hypothyroidism, hypogonadism, growth failure",
-    "Primary: tumours (most common), apoplexy, infections, sarcoidosis, Sheehan, trauma, iatrogenic",
-    "Secondary: hypothalamic tumours, surgery, infection or trauma"
-   ],
-   "c": [
-    "Tumours · Apoplexy · Infections · Sarcoidosis · Sheehan · Trauma · Iatrogenic — the primary list in order."
-   ],
-   "v": [
-    {
-     "l": "Threshold",
-     "v": "≥ 75% loss"
-    }
-   ],
-   "f": [
-    {
-     "q": "What is the most common cause of hypopituitarism?",
-     "a": "Destruction by tumour — adenomas."
-    }
-   ],
-   "k": [
-    {
-     "t": "Threshold and Presentation",
-     "i": "📉",
-     "cat": "Pathology",
-     "s": "Clinical hypopituitarism may occur with loss of 75% or more of the anterior pituitary parenchyma, manifesting as hypothyroidism, hypogonadism and growth failure in children.",
-     "m": [
-      "75% or more loss",
-      "Hypothyroidism",
-      "Hypogonadism: amenorrhoea, infertility, impotence",
-      "Growth failure in children"
-     ],
-     "c": [
-      "The gland has huge reserve — three quarters must go before symptoms appear."
-     ],
-     "hy": true,
-     "k": [
-      {
-       "t": "Deficiency Pattern",
-       "i": "📋",
-       "cat": "Pathology",
-       "s": "Thyroid, gonadal and growth axes fail together in proportion to the loss.",
-       "m": [
-        "Multiple axes",
-        "Progressive",
-        "Order of loss: GH first, ACTH last"
-       ],
-       "k": []
-      }
-     ]
-    },
-    {
-     "t": "Primary Causes",
-     "i": "🎯",
-     "cat": "Pathology",
-     "s": "Causes acting directly on the pituitary: destruction by tumour (the most common), apoplexy, infections, granulomatous infiltration by sarcoidosis, ischaemic necrosis in Sheehan syndrome, head trauma and iatrogenic ablation by surgery or radiation.",
-     "m": [
-      "Tumour destruction — most common",
-      "Apoplexy",
-      "Infections and sarcoidosis",
-      "Sheehan ischaemic necrosis",
-      "Trauma and iatrogenic ablation"
-     ],
-     "c": [
-      "Tumours · Apoplexy · Infections · Sarcoidosis · Sheehan · Trauma · Iatrogenic."
-     ],
-     "v": [
-      {
-       "l": "Causes",
-       "v": "7"
-      }
-     ],
-     "hy": true,
-     "k": [
-      {
-       "t": "Cause List",
-       "s": "The primary causes of pituitary failure.",
-       "m": [
-        "Tumour destruction is the most common",
-        "Apoplexy, with haemorrhagic acute loss",
-        "Infections and sarcoidosis, rare and destructive",
-        "Head trauma and iatrogenic surgery or radiation"
-       ],
-       "cat": "Pathology",
-       "i": "🧨"
-      },
-      {
-       "t": "Sheehan Syndrome",
-       "i": "🩸",
-       "cat": "Pathology",
-       "s": "Postpartum haemorrhage causes hypovolaemic shock with arteriolar spasm in the pituitary and subsequent ischaemic necrosis; the gland's increased size and blood demand in pregnancy make it vulnerable, and failure to lactate for days after birth is a strong sign.",
-       "m": [
-        "Postpartum haemorrhage",
-        "Hypovolaemic shock",
-        "Arteriolar spasm",
-        "Ischaemic necrosis",
-        "Failure to lactate is the sign",
-        "The pregnant gland is enlarged with high blood demand, which is why it infarcts"
-       ],
-       "c": [
-        "Failure to lactate after delivery is the bedside clue."
-       ],
-       "hy": true,
-       "k": []
-      }
-     ]
-    },
-    {
-     "t": "Secondary Causes",
-     "i": "🧠",
-     "cat": "Pathology",
-     "s": "Causes acting on the hypothalamus, which are less common: hypothalamic tumours, hypothalamic surgery, and hypothalamic infection or trauma.",
-     "m": [
-      "Hypothalamic tumours",
-      "Hypothalamic surgery",
-      "Hypothalamic infection or trauma",
-      "Hypothalamic tumour, surgery, infection or trauma, with loss of releasing hormones"
-     ],
-     "c": [
-      "Secondary means hypothalamic — less common than primary."
-     ],
-     "k": []
-    }
-   ]
-  },
-  {
-   "t": "Traps and Numbers",
-   "i": "🎯",
-   "cat": "Exam Core",
-   "s": "The examinable traps of this lecture: adenoma as the commonest tumour, prolactinoma as the commonest functioning adenoma, Cushing disease as a pituitary lesion, non-functioning tumours presenting larger, epiphyseal closure deciding gigantism against acromegaly, heart failure as the cause of death, apoplexy and Sheehan's mechanism.",
-   "m": [
-    "Commonest tumour: adenoma; commonest functioning adenoma: prolactinoma",
-    "Cushing disease is pituitary, not adrenal",
-    "Non-functioning adenomas present larger",
-    "Heart failure kills in acromegaly"
-   ],
-   "c": [
-    "Every trap is a swap between two adjacent facts — read them in pairs."
-   ],
-   "v": [
-    {
-     "l": "Micro / macro",
-     "v": "1 cm"
-    }
-   ],
-   "f": [
-    {
-     "q": "What is the most common cause of death in acromegaly?",
-     "a": "Heart failure from cardiomyopathy."
-    }
-   ],
-   "k": [
-    {
-     "t": "Who and What Traps",
-     "s": "The first four traps.",
-     "m": [
-      "Adenoma is the commonest pituitary tumour; prolactinoma the commonest functioning one",
-      "Non-functioning adenomas are larger at diagnosis",
-      "The visual defect is pressure, not hormone mediated",
-      "Prolactin suppresses GnRH, so hypogonadism is secondary"
-     ],
-     "cat": "Exam Core",
-     "i": "1️⃣"
-    },
-    {
-     "t": "Outcome Traps",
-     "s": "What happens to these patients.",
-     "m": [
-      "Before epiphyseal closure GH gives height; after, thickness",
-      "Acromegaly kills through cardiomyopathy and heart failure",
-      "Apoplexy is haemorrhage with an acute presentation",
-      "Sheehan is obstetric ischaemia",
-      "Cushing disease is pituitary ACTH, not adrenal"
-     ],
-     "cat": "Exam Core",
-     "i": "📏"
-    },
-    {
-     "t": "Key Numbers",
-     "i": "🔢",
-     "cat": "Exam Core",
-     "s": "Micro under 1 cm, macro over 1 cm, familial under 5% with MEN1, prolactinoma onset 20–40 years, hypopituitarism at 75% loss.",
-     "m": [
-      "1 cm cut-off",
-      "75% loss"
-     ],
-     "v": [
-      {
-       "l": "Numbers",
-       "v": "1 cm · 5% · 20–40 y · 75%"
-      }
-     ],
-     "k": [
-      {
-       "t": "Numbers",
-       "s": "The three numbers to carry.",
-       "m": [
-        "1 cm separates micro from macro",
-        "Under 5% are familial",
-        "Presentation is usually aged 20 to 40"
-       ],
-       "cat": "Exam Core",
-       "i": "📏"
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }

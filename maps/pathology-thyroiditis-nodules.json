@@ -230,7 +230,6 @@
             "Lymphoid follicles with germinal centers",
             "Follicle destruction",
             "Hürthle cells",
-            "Variable fibrosis",
             "Fibrosis: A variable degree of fibrosis is present."
           ],
           "k": [
@@ -240,7 +239,6 @@
               "s": "Marked lymphoplasmacytic infiltration with lymphoid follicles and germinal centers, and destruction of thyroid follicles.",
               "m": [
                 "Lymphoplasmacytic",
-                "Germinal centers",
                 "Follicle destruction",
                 "Lymphoid Follicles: Lymphoid follicles with germinal centers form inside the gland."
               ],
@@ -263,10 +261,7 @@
           "i": "🩺",
           "s": "Painless enlargement; early transient hyperthyroidism or a euthyroid level; late hypothyroidism; and an increased incidence of lymphoma.",
           "m": [
-            "Painless enlargement",
-            "Early transient hyperthyroidism or euthyroid",
             "Late hypothyroidism",
-            "Increased incidence of lymphoma",
             "Presentation: Painless enlargement of the gland.",
             "Early Phase: Early in the disease there is transient hyperthyroidism or a normal, euthyroid hormone level.",
             "Lymphoma Risk: Associated with an increased incidence of lymphoma."
@@ -330,7 +325,6 @@
           "s": "Inflammation spills preformed thyroid hormones, giving transient hyperthyroidism and then hypothyroidism.",
           "m": [
             "Clinical Picture: Painful enlargement of the gland with fever; transient hyperthyroidism from spilling of preformed hormones, then hypothyroidism.",
-            "Spilling of preformed hormones",
             "Transient hyperthyroidism",
             "Then hypothyroidism",
             "Spilling: Inflammation of the gland releases preformed hormone into the circulation."
@@ -378,7 +372,6 @@
           "m": [
             "Painless",
             "Enlarged",
-            "Rock-hard",
             "Fixed",
             "Palpation: Rock-hard and fixed on examination."
           ],
@@ -520,7 +513,6 @@
           "s": "Round or oval, rarely exceeding 3 cm.",
           "m": [
             "Gross Picture: Round or oval, firm, capsulated, solitary nodule, rarely exceeding 3 cm.",
-            "Round or oval",
             "Under 3 cm"
           ]
         },

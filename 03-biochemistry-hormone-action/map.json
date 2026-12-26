@@ -244,8 +244,6 @@
           "cat": "Biochemistry",
           "s": "Hormones are classified either by chemical nature or by mechanism of action, and the two schemes cut the same list differently.",
           "m": [
-            "Chemical nature: peptides, steroids, amines",
-            "Mechanism: Group I lipid-soluble, Group II water-soluble",
             "By chemical nature: peptides, steroids, amines; the precursor defines the class",
             "By mechanism: Group I lipid-soluble, Group II water-soluble; the receptor site defines the group"
           ],
