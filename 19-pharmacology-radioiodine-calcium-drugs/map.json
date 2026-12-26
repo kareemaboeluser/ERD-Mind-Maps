@@ -43,9 +43,9 @@
                 {
                   "t": "Same Route as Iodide",
                   "i": "•",
-                  "s": "Radioiodine uses the gland's own iodide transport, which is why the thyroid is the target organ.",
+                  "s": "Radioiodine uses the gland's own iodide uptake, which is why the thyroid is the target organ.",
                   "m": [
-                    "No special transport needed",
+                    "Trapped by the gland's iodide uptake",
                     "Uptake is selective for thyroid tissue"
                   ]
                 }
@@ -108,7 +108,7 @@
             {
               "t": "Penetration Range",
               "i": "•",
-              "s": "Beta particles travel 0.4–2 mm in tissue, roughly the width of a follicle.",
+              "s": "Beta particles travel only 0.4–2 mm in tissue, so the dose stays inside the gland.",
               "m": [
                 "0.4–2 mm range",
                 "Range set by beta energy"
@@ -209,9 +209,9 @@
                 {
                   "t": "Dosing Consequence",
                   "i": "•",
-                  "s": "The 8-day figure is what allows a single oral dose to keep working inside the gland for weeks.",
+                  "s": "The 8-day figure sets how long a dose keeps acting inside the gland.",
                   "m": [
-                    "One dose, prolonged effect",
+                    "Prolonged effect",
                     "Predictable timetable"
                   ]
                 }
@@ -422,19 +422,19 @@
             {
               "t": "Practical Profile",
               "i": "•",
-              "s": "A single oral dose is easy to give and cheap compared with repeated visits.",
+              "s": "Easy administration and low expense are two of the four advantages the handout lists.",
               "m": [
-                "Oral single dose",
+                "Easy administration",
                 "Low expense"
               ],
               "k": [
                 {
                   "t": "Painless",
                   "i": "•",
-                  "s": "The treatment causes no pain at administration.",
+                  "s": "Absence of pain at administration is another of the four advantages.",
                   "m": [
-                    "No procedure pain",
-                    "Outpatient dose"
+                    "Absence of pain",
+                    "Listed with the advantages"
                   ]
                 }
               ]
@@ -497,19 +497,9 @@
               "s": "Radioiodine may precipitate a thyroid crisis.",
               "m": [
                 "Storm can follow the dose",
-                "Pretreatment lowers the risk"
+                "Listed as an adverse effect"
               ],
-              "k": [
-                {
-                  "t": "Prevention by Pretreatment",
-                  "i": "•",
-                  "s": "Pretreating with a thioamide and beta blockade is the way the risk is reduced.",
-                  "m": [
-                    "Thioamide first",
-                    "Beta blockade cover"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -548,7 +538,7 @@
                 {
                   "t": "Symptom Control",
                   "i": "•",
-                  "s": "Tremor, palpitations and tachycardia are the symptoms the blockade addresses.",
+                  "s": "Palpitations and tachycardia are among the hyperthyroid symptoms and signs the blockade relieves.",
                   "m": [
                     "Adrenergic symptoms eased",
                     "Rapid relief"
@@ -797,10 +787,10 @@
                 {
                   "t": "Hydrocortisone Role",
                   "i": "•",
-                  "s": "The steroid is listed as one of the five drugs in the storm regimen.",
+                  "s": "Hydrocortisone is the steroid in the storm regimen; the corticosteroid the handout names elsewhere is prednisone, for Graves' ophthalmopathy.",
                   "m": [
-                    "Given in storm",
-                    "Part of the five"
+                    "Hydrocortisone in the storm regimen",
+                    "Prednisone is listed for ophthalmopathy"
                   ]
                 }
               ]
@@ -929,7 +919,7 @@
                   "i": "•",
                   "s": "Fetal scalp defects are the reason methimazole is the second choice in pregnancy.",
                   "m": [
-                    "Aplasia cutis risk",
+                    "Fetal scalp defects (aplasia cutis)",
                     "Alternative, not first"
                   ]
                 }

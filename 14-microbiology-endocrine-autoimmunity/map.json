@@ -1,0 +1,1146 @@
+{
+  "slug": "microbiology-endocrine-autoimmunity",
+  "title": "Immunological Basis of Endocrine Disorders",
+  "kicker": "ERD-313 · Mind Map",
+  "lectureLine": "ERD-313 · LECTURE 14 · MICROBIOLOGY",
+  "subject": "Microbiology",
+  "rootIcon": "🛡️",
+  "summary": "Three endocrine diseases share one logic: the immune system mistakes a self antigen for a target. Hashimoto thyroiditis destroys the gland through type IV CD8 cells and macrophages, spilling thyroglobulin and peroxidase so anti-TPO and anti-Tg appear, and running from a painless goitre through Hashitoxicosis to hypothyroidism. Graves' disease stimulates instead of destroying, with type II stimulating IgG against the TSH receptor, plus a separate orbital and dermal process. Type I diabetes is a type IV destruction of pancreatic beta cells with anti-GAD as its marker. HLA type and antibody pattern separate the three.",
+  "banner": {
+    "text": "ادخل القناة و خليك متابع عشان تشوف كل حاجة مفيدة بإذن الله",
+    "url": "https://t.me/Makhzandata",
+    "cta": "انضم للقناة 🚀"
+  },
+  "branches": [
+    {
+      "t": "Hashimoto — Pathogenesis",
+      "i": "🛡️",
+      "cat": "Hashimoto",
+      "s": "Chronic lymphocytic thyroiditis is the commonest cause of goitrous hypothyroidism, driven by a type IV reaction: CD8 cells and CD4-attracted macrophages destroy thyroid tissue, the released thyroglobulin and peroxidase are seen as foreign, and autoantibodies follow.",
+      "m": [
+        "Most common cause of goitrous hypothyroidism",
+        "Most common cause of hypothyroidism in iodine-sufficient regions",
+        "Type IV hypersensitivity destroys the gland"
+      ],
+      "c": [
+        "The antibodies are a consequence of the destruction, not its cause: the antigens were never seen by the immune system before the tissue broke."
+      ],
+      "f": [
+        {
+          "q": "Which hypersensitivity type underlies Hashimoto thyroiditis?",
+          "a": "Type IV: CD8 cells directly destroy thyroid tissue, and CD4-attracted macrophages destroy it too."
+        },
+        {
+          "q": "Why are anti-TPO and anti-Tg antibodies formed?",
+          "a": "Tissue destruction releases thyroglobulin and thyroid peroxidase into the blood, and the immune system had never seen them, so it makes antibodies against them."
+        }
+      ],
+      "k": [
+        {
+          "t": "What It Is",
+          "i": "📖",
+          "s": "Chronic lymphocytic thyroiditis, also called chronic autoimmune thyroiditis.",
+          "k": [
+            {
+              "t": "Goitrous Hypothyroidism",
+              "i": "🏆",
+              "s": "It is the most common cause of goitrous hypothyroidism.",
+              "m": [
+                "Commonest goitrous cause"
+              ]
+            },
+            {
+              "t": "Iodine-Sufficient Regions",
+              "i": "🌍",
+              "s": "It is the most common cause of hypothyroidism in iodine-sufficient regions.",
+              "m": [
+                "Commonest where iodine is adequate"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Who Gets It",
+          "i": "👩",
+          "s": "It is commonly seen in middle-aged women.",
+          "m": [
+            "Middle-aged women"
+          ]
+        },
+        {
+          "t": "HLA Association",
+          "i": "🧬",
+          "s": "It is associated with certain HLA types, for example HLA-DR3.",
+          "m": [
+            "HLA-DR3"
+          ]
+        },
+        {
+          "t": "Associated Conditions",
+          "i": "🔗",
+          "s": "There is an increased risk of other autoimmune disease and of one lymphoma.",
+          "k": [
+            {
+              "t": "Other Autoimmune Disease",
+              "i": "♻️",
+              "s": "Increased risk of other autoimmune disease such as Graves' disease, type 1 diabetes and SLE.",
+              "m": [
+                "Graves' disease",
+                "Type 1 diabetes",
+                "SLE"
+              ]
+            },
+            {
+              "t": "Non-Hodgkin Lymphoma",
+              "i": "🧫",
+              "s": "Increased risk of non-Hodgkin lymphoma.",
+              "m": [
+                "Lymphoma risk ↑"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Target Antigen",
+          "i": "❓",
+          "s": "The target antigen is an unknown antigen in the thyroid.",
+          "m": [
+            "Unknown thyroid antigen"
+          ]
+        },
+        {
+          "t": "Type IV Mechanism",
+          "i": "💥",
+          "s": "The main mechanism is a type IV hypersensitivity reaction that destroys the gland and spills its contents.",
+          "k": [
+            {
+              "t": "CD8 Destruction",
+              "i": "⚔️",
+              "s": "CD8 cells directly destroy thyroid tissue.",
+              "m": [
+                "Direct cytotoxicity"
+              ]
+            },
+            {
+              "t": "Macrophages",
+              "i": "🦠",
+              "s": "CD4-attracted macrophages also destroy thyroid tissue.",
+              "m": [
+                "CD4 attracts macrophages"
+              ]
+            },
+            {
+              "t": "Contents Released",
+              "i": "📤",
+              "s": "The destruction releases the contents of the gland into the bloodstream, for example thyroglobulin and thyroid peroxidase.",
+              "m": [
+                "Thyroglobulin",
+                "Thyroid peroxidase"
+              ],
+              "k": [
+                {
+                  "t": "Thyroglobulin",
+                  "i": "🧪",
+                  "s": "Thyroglobulin is one of the contents released into the blood.",
+                  "m": [
+                    "Released antigen"
+                  ]
+                },
+                {
+                  "t": "Thyroid Peroxidase",
+                  "i": "🧪",
+                  "s": "Thyroid peroxidase is the other released component.",
+                  "m": [
+                    "Released antigen"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "Antibodies Follow",
+              "i": "🧷",
+              "s": "The immune system had usually never seen these components, so autoantibodies are made against them.",
+              "m": [
+                "Never-seen antigens",
+                "Autoantibody formation"
+              ]
+            },
+            {
+              "t": "Net Result",
+              "i": "🧨",
+              "s": "The net result is destruction of the thyroid tissue.",
+              "m": [
+                "Gland destroyed"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Triggers",
+          "i": "🎬",
+          "s": "Genetic and environmental factors likely play a role.",
+          "k": [
+            {
+              "t": "Genetic",
+              "i": "🧬",
+              "s": "Genetic factors are likely involved.",
+              "m": [
+                "Inherited risk"
+              ]
+            },
+            {
+              "t": "Environmental",
+              "i": "🌍",
+              "s": "Environmental factors are likely involved.",
+              "m": [
+                "External triggers"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Hashimoto — Course & Laboratory",
+      "i": "📉",
+      "cat": "Hashimoto",
+      "s": "Early disease is silent apart from a painless non-toxic goitre, and a burst of hormone from ruptured follicles gives transient Hashitoxicosis. Later the gland may shrink with fibrosis and hypothyroidism appears. Anti-TPO and anti-Tg are positive, and function moves from normal to low TSH with high T3/T4, then to high TSH with low T3/T4.",
+      "m": [
+        "Early: asymptomatic painless goitre; Hashitoxicosis",
+        "Late: hypothyroidism, gland normal or small if fibrosed",
+        "Anti-TPO and anti-Tg positive; function moves through three stages"
+      ],
+      "f": [
+        {
+          "q": "What is Hashitoxicosis?",
+          "a": "Transient hyperthyroidism in early Hashimoto, caused by follicular rupture releasing stored hormone."
+        }
+      ],
+      "k": [
+        {
+          "t": "Early Stage",
+          "i": "🌅",
+          "s": "The patient is usually asymptomatic and the only sign is a goitre.",
+          "k": [
+            {
+              "t": "Asymptomatic",
+              "i": "🤫",
+              "s": "The early stage is asymptomatic.",
+              "m": [
+                "No symptoms"
+              ]
+            },
+            {
+              "t": "Painless Goitre",
+              "i": "🦋",
+              "s": "There is a painless, non-toxic goitre.",
+              "m": [
+                "Painless",
+                "Non-toxic"
+              ]
+            },
+            {
+              "t": "Hashitoxicosis",
+              "i": "⚡",
+              "s": "Transient hyperthyroidism occurs because hormone-containing tissue is released by follicular rupture.",
+              "m": [
+                "Transient hyperthyroidism",
+                "Follicular rupture"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Late Stage",
+          "i": "🌇",
+          "s": "Fibrosis may shrink the gland and hypothyroidism establishes itself.",
+          "k": [
+            {
+              "t": "Gland Size",
+              "i": "📏",
+              "s": "The gland may be normal or small if fibrosis occurs.",
+              "m": [
+                "Normal or small",
+                "Fibrosis"
+              ]
+            },
+            {
+              "t": "Hypothyroidism",
+              "i": "🥶",
+              "s": "Hypothyroidism appears with its clinical manifestations.",
+              "m": [
+                "Clinical hypothyroidism"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Lab: Immunological Tests",
+          "i": "🧷",
+          "s": "Both standard thyroid antibodies are positive.",
+          "k": [
+            {
+              "t": "Anti-TPO",
+              "i": "✅",
+              "s": "Antithyroid peroxidase is positive.",
+              "m": [
+                "Anti-TPO positive"
+              ]
+            },
+            {
+              "t": "Anti-Tg",
+              "i": "✅",
+              "s": "Antithyroglobulin antibody is positive.",
+              "m": [
+                "Anti-Tg positive"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Lab: Thyroid Function Stages",
+          "i": "📈",
+          "s": "The function tests change as the disease advances through three stages.",
+          "k": [
+            {
+              "t": "Early",
+              "i": "1️⃣",
+              "s": "Values are normal in the early stages.",
+              "m": [
+                "Normal values"
+              ]
+            },
+            {
+              "t": "Hashitoxicosis",
+              "i": "2️⃣",
+              "s": "Then TSH falls while T3 and T4 rise.",
+              "m": [
+                "TSH ↓",
+                "T3 ↑",
+                "T4 ↑"
+              ]
+            },
+            {
+              "t": "Progression",
+              "i": "3️⃣",
+              "s": "On progression TSH rises and T3 and T4 fall.",
+              "m": [
+                "TSH ↑",
+                "T3 ↓",
+                "T4 ↓"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Lab: Other Tests",
+          "i": "🔬",
+          "s": "Two routine tests are added to the panel.",
+          "k": [
+            {
+              "t": "Lipid Profile",
+              "i": "🧈",
+              "s": "A lipid profile is part of the workup.",
+              "m": [
+                "Lipids"
+              ]
+            },
+            {
+              "t": "CBC",
+              "i": "🩸",
+              "s": "A complete blood count is part of the workup.",
+              "m": [
+                "Full blood count"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Graves — Pathogenesis",
+      "i": "🔥",
+      "cat": "Graves",
+      "s": "Graves' disease is the commonest cause of hyperthyroidism and the classic type II hypersensitivity: stimulating IgG against the TSH receptor (TRAb) switches the gland on and makes it grow, giving hyperthyroidism with a toxic diffuse goitre.",
+      "m": [
+        "Most common cause of hyperthyroidism",
+        "Target antigen is the TSH receptor",
+        "Type II hypersensitivity: stimulating IgG (TRAb)"
+      ],
+      "c": [
+        "Antigen mimicry with Yersinia enterocolitica links a bacterial protein to the thyroid autoantigen."
+      ],
+      "f": [
+        {
+          "q": "Which receptor is the target antigen in Graves' disease?",
+          "a": "The TSH receptor, against which stimulating IgG (TRAb) is produced."
+        },
+        {
+          "q": "Which infection is linked to Graves' disease by antigen mimicry?",
+          "a": "Yersinia enterocolitica."
+        }
+      ],
+      "k": [
+        {
+          "t": "Epidemiology",
+          "i": "📊",
+          "s": "It is the commonest cause of hyperthyroidism, and it has a strong female and younger-age bias.",
+          "k": [
+            {
+              "t": "Commonest Cause",
+              "i": "🏆",
+              "s": "It is the most common cause of hyperthyroidism.",
+              "m": [
+                "Most common hyperthyroid cause"
+              ]
+            },
+            {
+              "t": "Toxic Diffuse Goitre",
+              "i": "🦋",
+              "s": "The clinical name of the disease is toxic diffuse goitre.",
+              "m": [
+                "Diffuse goitre"
+              ]
+            },
+            {
+              "t": "Sex Ratio",
+              "i": "♀️",
+              "s": "Females are affected more than males, about 8 to 1.",
+              "m": [
+                "♀ > ♂ 8:1"
+              ]
+            },
+            {
+              "t": "Age",
+              "i": "🎂",
+              "s": "It commonly affects patients aged under 50.",
+              "m": [
+                "Age < 50"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "HLA Association",
+          "i": "🧬",
+          "s": "It is associated with certain HLA types, for example HLA-8.",
+          "m": [
+            "HLA-8"
+          ]
+        },
+        {
+          "t": "Associated Conditions",
+          "i": "🔗",
+          "s": "There is an increased risk of other autoimmune disease such as type 1 diabetes and SLE.",
+          "m": [
+            "Type 1 diabetes",
+            "SLE"
+          ]
+        },
+        {
+          "t": "Triggers",
+          "i": "🎬",
+          "s": "Infection by mimicry, stress, pregnancy and environmental exposures can all set it off.",
+          "k": [
+            {
+              "t": "Yersinia",
+              "i": "🦠",
+              "s": "Infectious agents such as Yersinia enterocolitica act by antigen mimicry, sharing protein constituents with thyroid autoantigens.",
+              "m": [
+                "Antigen mimicry",
+                "Bacterial proteins mimic thyroid antigen"
+              ]
+            },
+            {
+              "t": "Stress",
+              "i": "😰",
+              "s": "Stress is a recognised trigger.",
+              "m": [
+                "Stress"
+              ]
+            },
+            {
+              "t": "Pregnancy",
+              "i": "🤰",
+              "s": "Pregnancy is a recognised trigger.",
+              "m": [
+                "Pregnancy"
+              ]
+            },
+            {
+              "t": "Environment",
+              "i": "🌍",
+              "s": "Smoke, irradiation and drugs are listed environmental factors.",
+              "m": [
+                "Smoke",
+                "Irradiation",
+                "Drugs"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "The Mechanism",
+          "i": "⚙️",
+          "s": "Stimulating immunoglobulin G against the TSH receptor drives both function and growth.",
+          "k": [
+            {
+              "t": "TSH Receptor",
+              "i": "🎯",
+              "s": "The target antigen is the TSH receptor.",
+              "m": [
+                "Receptor target"
+              ]
+            },
+            {
+              "t": "TRAb",
+              "i": "🧷",
+              "s": "Stimulating immunoglobulin G is produced against the TSH receptor, known as TRAb.",
+              "m": [
+                "Stimulating IgG",
+                "TRAb"
+              ]
+            },
+            {
+              "t": "Type II Reaction",
+              "i": "2️⃣",
+              "s": "The reaction is a type II hypersensitivity.",
+              "m": [
+                "Type II"
+              ]
+            },
+            {
+              "t": "Consequence",
+              "i": "📈",
+              "s": "Thyroid function and growth both increase, producing hyperthyroidism and a diffuse goitre.",
+              "m": [
+                "Function ↑",
+                "Growth ↑",
+                "Diffuse goitre"
+              ],
+              "k": [
+                {
+                  "t": "Hyperthyroidism",
+                  "i": "🔥",
+                  "s": "Increased thyroid function produces hyperthyroidism.",
+                  "m": [
+                    "Function ↑"
+                  ]
+                },
+                {
+                  "t": "Diffuse Goitre",
+                  "i": "🦋",
+                  "s": "Increased growth produces a diffuse goitre.",
+                  "m": [
+                    "Growth ↑"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Graves — Eye & Skin",
+      "i": "👁️",
+      "cat": "Graves",
+      "s": "The eye and skin signs are separate autoimmune processes: lymphocytes infiltrate the retro-orbital space, cytokines drive fibroblasts to fat and glycosaminoglycan, and the orbit fills. The same fibroblast and GAG mechanism in the shins gives pretibial myxedema.",
+      "m": [
+        "Retro-orbital B and T cell infiltration with cytokine release",
+        "Fibroblasts proliferate, become adipocytes, secrete hydrophilic GAGs",
+        "Pretibial myxedema: dermal fibroblasts plus GAG deposition"
+      ],
+      "c": [
+        "Exophthalmos, lid retraction and diplopia are one chain: volume in the orbit, retraction of the lid, and restricted eye movement."
+      ],
+      "f": [
+        {
+          "q": "Which cytokines drive the orbital change in Graves' disease?",
+          "a": "TNF-alpha and IFN-gamma, released by activated B and T cells infiltrating the retro-orbital space."
+        },
+        {
+          "q": "What causes pretibial myxedema?",
+          "a": "Stimulation of dermal fibroblasts and deposition of glycosaminoglycan in the connective tissue."
+        }
+      ],
+      "k": [
+        {
+          "t": "Thyroid-Associated Ophthalmopathy",
+          "i": "👁️",
+          "s": "A chain that runs from lymphocyte infiltration to a filled orbit and a damaged eye surface.",
+          "k": [
+            {
+              "t": "Cell Infiltration",
+              "i": "🦠",
+              "s": "Activated B and T cells infiltrate the retro-orbital space.",
+              "m": [
+                "B cells",
+                "T cells"
+              ]
+            },
+            {
+              "t": "Cytokines",
+              "i": "💨",
+              "s": "They release cytokines such as TNF-alpha and IFN gamma.",
+              "m": [
+                "TNF-alpha",
+                "IFN gamma"
+              ]
+            },
+            {
+              "t": "Fibroblast Change",
+              "i": "🧫",
+              "s": "Fibroblasts proliferate and differentiate into adipocytes.",
+              "m": [
+                "Proliferation",
+                "Adipocyte differentiation"
+              ]
+            },
+            {
+              "t": "Orbital Volume",
+              "i": "📦",
+              "s": "The volume of intraorbital fat and muscle tissue increases.",
+              "m": [
+                "Fat volume ↑",
+                "Muscle volume ↑"
+              ]
+            },
+            {
+              "t": "GAG Secretion",
+              "i": "💧",
+              "s": "Fibroblasts secrete more hydrophilic glycosaminoglycans.",
+              "m": [
+                "Hydrophilic GAGs"
+              ]
+            },
+            {
+              "t": "Clinical Result",
+              "i": "👀",
+              "s": "The orbit fills and the eye is pushed forward, the lid retracts, and eye movement is disturbed.",
+              "m": [
+                "Exophthalmos",
+                "Lid retraction",
+                "Ocular motility disturbance",
+                "Diplopia"
+              ],
+              "k": [
+                {
+                  "t": "Exophthalmos",
+                  "i": "👁️",
+                  "s": "The eye is pushed forward.",
+                  "m": [
+                    "Proptosis"
+                  ]
+                },
+                {
+                  "t": "Lid Retraction",
+                  "i": "👁️",
+                  "s": "The lid retracts.",
+                  "m": [
+                    "Lid sign"
+                  ]
+                },
+                {
+                  "t": "Diplopia",
+                  "i": "👀",
+                  "s": "Disturbed ocular motility causes diplopia.",
+                  "m": [
+                    "Double vision"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Pretibial Myxedema",
+          "i": "🦵",
+          "s": "Dermal fibroblasts are stimulated and glycosaminoglycan is deposited in the connective tissue of the shin.",
+          "k": [
+            {
+              "t": "Fibroblast Stimulation",
+              "i": "⚡",
+              "s": "Dermal fibroblasts are stimulated.",
+              "m": [
+                "Dermal fibroblasts"
+              ]
+            },
+            {
+              "t": "GAG Deposition",
+              "i": "🧱",
+              "s": "Glycosaminoglycan is deposited in the connective tissue.",
+              "m": [
+                "GAG in connective tissue"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Graves — Clinical & Lab",
+      "i": "🔬",
+      "cat": "Graves",
+      "s": "The clinical picture is the picture of hyperthyroidism. In the laboratory the specific test is a raised TRAb; TPO and Tg antibodies are raised but non-specific, and thyroid function shows suppressed TSH with high T3 and T4.",
+      "m": [
+        "Clinical picture is that of hyperthyroidism",
+        "↑ TRAbs are specific; ↑ TPO and Tg are non-specific",
+        "↓ or undetectable TSH with ↑ T3/T4"
+      ],
+      "f": [
+        {
+          "q": "Which antibody is specific for Graves' disease?",
+          "a": "TRAb (TSH receptor antibody); TPO and Tg antibodies are raised but non-specific."
+        }
+      ],
+      "k": [
+        {
+          "t": "Clinical Picture",
+          "i": "🩺",
+          "s": "The patient shows the manifestations of hyperthyroidism, together with goitre, eye signs and pretibial myxedema.",
+          "m": [
+            "Hyperthyroid manifestations"
+          ]
+        },
+        {
+          "t": "Antibodies",
+          "i": "🧷",
+          "s": "One antibody is specific and two are not.",
+          "k": [
+            {
+              "t": "TRAb",
+              "i": "✅",
+              "s": "Thyroid antibodies are measured and TRAbs are raised; this is the specific finding.",
+              "m": [
+                "TRAb ↑",
+                "Specific"
+              ]
+            },
+            {
+              "t": "TPO & Tg",
+              "i": "➖",
+              "s": "TPO and Tg antibodies are raised but non-specific.",
+              "m": [
+                "Non-specific"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Thyroid Function",
+          "i": "📉",
+          "s": "TSH is low or undetectable while T3 and T4 are high.",
+          "m": [
+            "TSH ↓ or undetectable",
+            "T3/T4 ↑"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Type I Diabetes — Pathogenesis",
+      "i": "🍬",
+      "cat": "Type I DM",
+      "s": "Insulin-dependent juvenile-onset diabetes starts before 30 and affects the sexes equally. Autoreactive T cells destroy the insulin-producing beta cells in a type IV reaction, with anti-GAD and islet cell cytoplasmic antibodies as markers, on an HLA-DR3/4 background.",
+      "m": [
+        "Age of onset under 30, males equal females",
+        "HLA-DR3/4 association; often follows a viral infection",
+        "Type IV reaction destroys beta cells"
+      ],
+      "c": [
+        "The destruction is T-cell mediated and progressive: the antibodies mark the process but the autoreactive T cells do the killing."
+      ],
+      "f": [
+        {
+          "q": "Which cells destroy the beta cells in type I diabetes?",
+          "a": "Autoreactive T cells, in a type IV hypersensitivity reaction."
+        },
+        {
+          "q": "Name the two autoantibodies listed for type I diabetes.",
+          "a": "Anti-glutamic acid decarboxylase (anti-GAD) and islet cell cytoplasmic antibodies."
+        }
+      ],
+      "k": [
+        {
+          "t": "Who Gets It",
+          "i": "👤",
+          "s": "It is insulin-dependent, juvenile-onset, starting under 30 and affecting both sexes equally.",
+          "k": [
+            {
+              "t": "Age",
+              "i": "🎂",
+              "s": "Age of onset is under 30 years.",
+              "m": [
+                "Age < 30"
+              ]
+            },
+            {
+              "t": "Sex",
+              "i": "⚖️",
+              "s": "Males and females are affected equally.",
+              "m": [
+                "M = F"
+              ]
+            },
+            {
+              "t": "Old Names",
+              "i": "📖",
+              "s": "It is called insulin-dependent (IDDM) and juvenile-onset diabetes.",
+              "m": [
+                "IDDM",
+                "Juvenile-onset"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "HLA",
+          "i": "🧬",
+          "s": "It is associated with HLA-DR3/4.",
+          "m": [
+            "HLA-DR3/4"
+          ]
+        },
+        {
+          "t": "Associations",
+          "i": "🔗",
+          "s": "There is an increased risk of other autoimmune disease such as Hashimoto disease.",
+          "m": [
+            "Hashimoto disease"
+          ]
+        },
+        {
+          "t": "Triggers",
+          "i": "🎬",
+          "s": "A previous viral infection is the usual trigger, with genetic predisposition in relatives.",
+          "k": [
+            {
+              "t": "Viral Infection",
+              "i": "🦠",
+              "s": "It is often associated with a previous viral infection.",
+              "m": [
+                "Preceding virus"
+              ]
+            },
+            {
+              "t": "Genetics",
+              "i": "🧬",
+              "s": "There is a genetic predisposition, seen in relatives.",
+              "m": [
+                "Family history"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "The Mechanism",
+          "i": "⚙️",
+          "s": "Autoantibodies mark insulin-producing cells and autoreactive T cells destroy them.",
+          "k": [
+            {
+              "t": "Autoantibodies",
+              "i": "🧷",
+              "s": "Anti-GAD and islet cell cytoplasmic antibodies target insulin-producing cells.",
+              "m": [
+                "Anti-GAD",
+                "Islet cell cytoplasmic antibodies"
+              ],
+              "k": [
+                {
+                  "t": "Anti-GAD",
+                  "i": "🧷",
+                  "s": "Anti-glutamic acid decarboxylase antibody is one of the two.",
+                  "m": [
+                    "Anti-GAD"
+                  ]
+                },
+                {
+                  "t": "Islet Cell Cytoplasmic",
+                  "i": "🧷",
+                  "s": "Islet cell cytoplasmic antibodies are the other.",
+                  "m": [
+                    "ICA"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "Beta Cell Loss",
+              "i": "📉",
+              "s": "There is progressive destruction of insulin-producing beta cells in the pancreatic islets by autoreactive T cells.",
+              "m": [
+                "Progressive",
+                "Beta cells in islets",
+                "Autoreactive T cells"
+              ]
+            },
+            {
+              "t": "Type IV",
+              "i": "4️⃣",
+              "s": "The reaction is a type IV hypersensitivity.",
+              "m": [
+                "Type IV"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Type I Diabetes — Diagnosis",
+      "i": "🧪",
+      "cat": "Type I DM",
+      "s": "The specific test is the diabetes antibody panel, mainly anti-GAD. The rest is ordinary diabetes workup: hyperglycemia on random, fasting or HbA1C testing, and urine for microalbuminuria, glucosuria and ketone bodies.",
+      "m": [
+        "Specific autoantibodies, mostly anti-GAD",
+        "Hyperglycemia: random, fasting, HbA1C",
+        "Urine: microalbuminuria, glucosuria, ketone bodies"
+      ],
+      "f": [
+        {
+          "q": "Which antibody is the main specific test for type I diabetes?",
+          "a": "Anti-GAD antibodies."
+        }
+      ],
+      "k": [
+        {
+          "t": "Immunological",
+          "i": "🧷",
+          "s": "Specific autoantibodies for type 1 diabetes, mostly anti-GAD.",
+          "m": [
+            "Anti-GAD antibodies"
+          ]
+        },
+        {
+          "t": "Hyperglycemia",
+          "i": "📈",
+          "s": "Blood glucose is raised on any of the three standard measurements.",
+          "k": [
+            {
+              "t": "Random",
+              "i": "🎲",
+              "s": "A random blood glucose is raised.",
+              "m": [
+                "Random glucose"
+              ]
+            },
+            {
+              "t": "Fasting",
+              "i": "🌙",
+              "s": "A fasting blood glucose is raised.",
+              "m": [
+                "Fasting glucose"
+              ]
+            },
+            {
+              "t": "HbA1C",
+              "i": "📊",
+              "s": "HbA1C is raised.",
+              "m": [
+                "Glycated haemoglobin"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Urine Tests",
+          "i": "🚽",
+          "s": "Three urine findings complete the picture.",
+          "k": [
+            {
+              "t": "Microalbuminuria",
+              "i": "🔹",
+              "s": "Microalbuminuria is tested for.",
+              "m": [
+                "Albumin in urine"
+              ]
+            },
+            {
+              "t": "Glucosuria",
+              "i": "🍬",
+              "s": "Glucose appears in the urine.",
+              "m": [
+                "Glucose in urine"
+              ]
+            },
+            {
+              "t": "Ketone Bodies",
+              "i": "⚗️",
+              "s": "Ketone bodies are tested for.",
+              "m": [
+                "Ketones in urine"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Hypersensitivity Types",
+      "i": "🔀",
+      "cat": "Comparison",
+      "s": "Two hypersensitivity types cover the whole lecture: Graves' stimulates through a type II antibody against the TSH receptor, while Hashimoto and type I diabetes destroy tissue through type IV T cells. The HLA and antibody patterns separate the three diseases.",
+      "m": [
+        "Graves' = type II stimulating antibody (TRAb)",
+        "Hashimoto and type I diabetes = type IV T-cell destruction",
+        "HLA-DR3 Hashimoto, HLA-8 Graves', HLA-DR3/4 diabetes"
+      ],
+      "c": [
+        "Graves' stimulates, the others destroy: that single line sorts the hypersensitivity type of all three diseases."
+      ],
+      "f": [
+        {
+          "q": "Which hypersensitivity type is each disease?",
+          "a": "Graves' disease is type II; Hashimoto thyroiditis and type I diabetes are type IV."
+        },
+        {
+          "q": "Which HLA type goes with which disease?",
+          "a": "Hashimoto HLA-DR3, Graves' HLA-8, type I diabetes HLA-DR3/4."
+        }
+      ],
+      "k": [
+        {
+          "t": "Type II — Stimulating",
+          "i": "2️⃣",
+          "s": "Antibody against a receptor switches the target cell on rather than destroying it.",
+          "k": [
+            {
+              "t": "Disease",
+              "i": "🔥",
+              "s": "Graves' disease is the type II example.",
+              "m": [
+                "Graves' disease"
+              ]
+            },
+            {
+              "t": "Antibody",
+              "i": "🧷",
+              "s": "Stimulating IgG against the TSH receptor, TRAb.",
+              "m": [
+                "TRAb"
+              ]
+            },
+            {
+              "t": "Effect",
+              "i": "📈",
+              "s": "The gland is stimulated to over-function and to grow.",
+              "m": [
+                "Hyperfunction",
+                "Growth"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Type IV — Destructive",
+          "i": "4️⃣",
+          "s": "T cells destroy the target tissue directly, and macrophages follow.",
+          "k": [
+            {
+              "t": "Hashimoto",
+              "i": "🛡️",
+              "s": "CD8 cells and CD4-attracted macrophages destroy thyroid tissue.",
+              "m": [
+                "CD8",
+                "Macrophages"
+              ]
+            },
+            {
+              "t": "Type I Diabetes",
+              "i": "🍬",
+              "s": "Autoreactive T cells destroy pancreatic beta cells.",
+              "m": [
+                "Beta cell destruction"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "HLA Map",
+          "i": "🧬",
+          "s": "Each disease carries its own HLA association.",
+          "k": [
+            {
+              "t": "Hashimoto",
+              "i": "1️⃣",
+              "s": "HLA-DR3.",
+              "m": [
+                "HLA-DR3"
+              ]
+            },
+            {
+              "t": "Graves'",
+              "i": "2️⃣",
+              "s": "HLA-8.",
+              "m": [
+                "HLA-8"
+              ]
+            },
+            {
+              "t": "Type I DM",
+              "i": "3️⃣",
+              "s": "HLA-DR3/4.",
+              "m": [
+                "HLA-DR3/4"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Antibody Map",
+          "i": "🧪",
+          "s": "The antibodies differ in specificity across the three diseases.",
+          "k": [
+            {
+              "t": "Hashimoto",
+              "i": "1️⃣",
+              "s": "Anti-TPO and anti-Tg, both positive.",
+              "m": [
+                "Anti-TPO",
+                "Anti-Tg"
+              ]
+            },
+            {
+              "t": "Graves'",
+              "i": "2️⃣",
+              "s": "TRAb is specific; TPO and Tg are non-specific.",
+              "m": [
+                "TRAb specific"
+              ]
+            },
+            {
+              "t": "Type I DM",
+              "i": "3️⃣",
+              "s": "Anti-GAD and islet cell cytoplasmic antibodies.",
+              "m": [
+                "Anti-GAD"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Case Vignette",
+          "i": "🩺",
+          "s": "An elderly woman with fatigue, poor sleep, a rapid heartbeat and bulging eyes, with autoantibodies to TSH, has Graves' disease.",
+          "m": [
+            "Fatigue and insomnia",
+            "Rapid heartbeat",
+            "Bulging eyes",
+            "TSH receptor autoantibodies"
+          ],
+          "k": [
+            {
+              "t": "Answer",
+              "i": "✅",
+              "s": "Graves' disease, not Hashimoto, thyroid cancer or pernicious anemia.",
+              "m": [
+                "Graves' disease"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

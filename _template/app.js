@@ -345,15 +345,16 @@ function drawEdges(vis){
 /* The number button is DOM inside the scaled canvas, so at 69% its circle is only 23-27px on screen.
    The circle itself stays exactly as designed; the tap box around it is an invisible overlay whose
    insets are computed here in canvas units, so on screen it is at least 44px while the zoom is at or
-   above 45%. It grows up, right and down (70% of the extra height below), never left into the card
-   body, so a tap on the title still opens the card. Below 45% it shrinks with the map. */
+   above 45%. It grows right and down only, so its top edge never rises above the badge and it never
+   reaches up over the end of the card's title; never left into the card body either. Below 45% it
+   shrinks with the map. */
 var HIT_FLOOR = 48, HIT_FULL_ZOOM = 0.45;
 var BADGE_BOX = { 1: {w:40,h:40}, 2: {w:34,h:34} };
 function hitInsets(box){
   var s = view.s > 0 ? view.s : 1;
   var target = Math.max(HIT_FLOOR * Math.min(1, s / HIT_FULL_ZOOM), box.w * s);
   var ex = Math.max(0, target/s - box.w), ey = Math.max(0, target/s - box.h);
-  return { r:ex, t:ey*0.7, b:ey*0.3 };
+  return { r:ex, t:0, b:ey };
 }
 var lastHitS = null;
 function applyBadgeHit(){

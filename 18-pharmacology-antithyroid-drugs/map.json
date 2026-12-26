@@ -903,31 +903,12 @@
             {
               "t": "Others",
               "i": "🤒",
-              "s": "Fever, nausea and gastrointestinal distress.",
+              "s": "Fever, nausea and gastrointestinal distress; edema is listed among the relatively rare effects.",
               "m": [
                 "Fever",
                 "Nausea",
-                "GI distress"
-              ]
-            },
-            {
-              "t": "Minor Effects",
-              "i": "🤒",
-              "s": "Relatively minor: sore mouth and throat, swelling of the tongue or larynx, rashes, ulcerations of mucous membranes, and a metallic taste.",
-              "m": [
-                "Sore mouth and throat",
-                "Swelling of tongue or larynx",
-                "Rashes",
-                "Mucosal ulcerations",
-                "Metallic taste"
-              ]
-            },
-            {
-              "t": "Route",
-              "i": "💊",
-              "s": "Iodide is administered orally.",
-              "m": [
-                "Oral"
+                "GI distress",
+                "Edema"
               ]
             }
           ]
@@ -1043,6 +1024,18 @@
               "m": [
                 "Swollen salivary glands",
                 "Ulcerations"
+              ]
+            },
+            {
+              "t": "Minor Effects",
+              "i": "🤒",
+              "s": "Relatively minor: sore mouth and throat, swelling of the tongue or larynx, rashes, ulcerations of mucous membranes, and a metallic taste.",
+              "m": [
+                "Sore mouth and throat",
+                "Swelling of tongue or larynx",
+                "Rashes",
+                "Mucosal ulcerations",
+                "Metallic taste"
               ]
             }
           ]

@@ -1,0 +1,1717 @@
+{
+  "slug": "pharmacology-pituitary",
+  "title": "Hypothalamic and Pituitary Hormones",
+  "kicker": "ERD-313 · Mind Map",
+  "lectureLine": "ERD-313 · LECTURE 09 · PHARMACOLOGY",
+  "subject": "Pharmacology",
+  "rootIcon": "💊",
+  "summary": "Peptide hormones of the hypothalamic-pituitary axis cannot be swallowed, so every drug here is injected or sniffed, except desmopressin which is also oral. Treatment works by replacing a hormone (somatropin), blocking its receptor (pegvisomant), silencing its secretion (octreotide), or exploiting receptor down-regulation (continuous GnRH). Prolactin runs on dopamine, the posterior lobe runs on V1 and V2 receptors, and the exam runs on route and receptor traps.",
+  "rootM": [
+    "Routes: IM, SC or intranasal for anterior and posterior peptides; posterior hormones IV with short half-lives",
+    "GH deficiency replaced, acromegaly blocked at four different levels",
+    "Dopamine D2 inhibits prolactin; agonists treat, antagonists cause",
+    "GnRH pulsatile stimulates, continuous suppresses",
+    "TSH and ACTH are mainly diagnostic",
+    "Posterior lobe: oxytocin, vasopressin by receptor, desmopressin V2-selective, V2 antagonists for SIADH"
+  ],
+  "rootC": [
+    "Route trap: peptides die in the gut — IM, SC or intranasal, with oral desmopressin the stated exception.",
+    "Pattern trap: every drug question in this lecture is answered by naming the receptor or the direction of the feedback."
+  ],
+  "rootV": [
+    {
+      "l": "Bromocriptine half-life",
+      "v": "2–8 hours"
+    },
+    {
+      "l": "Cabergoline dosing",
+      "v": "once or twice weekly"
+    }
+  ],
+  "rootF": [
+    {
+      "q": "Which drug treats acromegaly by blocking the GH receptor rather than lowering GH?",
+      "a": "Pegvisomant."
+    },
+    {
+      "q": "Which posterior pituitary drug is active orally?",
+      "a": "Desmopressin."
+    }
+  ],
+  "banner": {
+    "text": "ادخل القناة و خليك متابع عشان تشوف كل حاجة مفيدة بإذن الله",
+    "url": "https://t.me/Makhzandata",
+    "cta": "انضم للقناة 🚀"
+  },
+  "branches": [
+    {
+      "t": "Routes and Principles",
+      "i": "🧭",
+      "cat": "Principles",
+      "s": "The hypothalamus, anterior pituitary and target glands form an axis of feedback loops. Hypothalamic releasing hormones reach the anterior pituitary through the hypophyseal portal system; posterior lobe hormones are made in the hypothalamus and travel down the stalk. All of them are peptides, so gut proteases destroy them and they are given IM, SC or intranasally.",
+      "m": [
+        "Three-level axis with feedback at each level",
+        "Anterior pituitary: hypothalamic hormones via the portal system",
+        "Posterior pituitary: hormones synthesised in the hypothalamus, released from nerve endings",
+        "Peptide nature: destroyed by gut proteases, so not oral"
+      ],
+      "c": [
+        "Anatomy of the route is the first exam question: portal for the anterior lobe, axonal transport for the posterior."
+      ],
+      "k": [
+        {
+          "t": "Axis Control",
+          "i": "🔁",
+          "cat": "Principles",
+          "s": "Hypothalamic releasing hormones drive anterior pituitary hormones, which drive target gland hormones, and each product feeds back.",
+          "m": [
+            "Hypothalamus releases",
+            "Pituitary secretes",
+            "Target gland secretes",
+            "Feedback closes the loop"
+          ],
+          "k": [
+            {
+              "t": "Hypothalamic Level",
+              "i": "🧠",
+              "cat": "Principles",
+              "s": "Releasing and inhibiting hormones such as GnRH, TRH, CRH, GHRH and dopamine set the pituitary's output.",
+              "m": [
+                "Releasing hormones",
+                "Inhibiting hormones"
+              ]
+            },
+            {
+              "t": "Pituitary Level",
+              "i": "🎯",
+              "cat": "Principles",
+              "s": "Anterior pituitary hormones — GH, prolactin, FSH, LH, TSH, ACTH — act on glands or tissues.",
+              "m": [
+                "Six anterior hormones",
+                "Trophic actions"
+              ]
+            },
+            {
+              "t": "Feedback",
+              "i": "↩️",
+              "cat": "Principles",
+              "s": "Target gland hormones suppress both hypothalamic and pituitary secretion, which is why TSH measures levothyroxine replacement.",
+              "m": [
+                "Long-loop feedback",
+                "Used to monitor therapy"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Anterior Transport",
+          "i": "🩸",
+          "cat": "Principles",
+          "s": "Hypothalamic hormones reach the anterior pituitary through the hypophyseal portal system, a capillary link from the median eminence to the gland.",
+          "m": [
+            "Median eminence capillaries",
+            "Portal veins to the gland"
+          ],
+          "c": [
+            "Portal system, not nerves — the anterior lobe has no direct nerve supply from the hypothalamus."
+          ],
+          "k": [
+            {
+              "t": "Median Eminence",
+              "i": "🕸️",
+              "cat": "Principles",
+              "s": "Releasing hormones enter the primary capillary plexus here.",
+              "m": [
+                "Primary plexus",
+                "Hormone entry"
+              ]
+            },
+            {
+              "t": "Portal Veins",
+              "i": "🔗",
+              "cat": "Principles",
+              "s": "Short portal vessels carry the hormones to the anterior lobe sinusoids.",
+              "m": [
+                "Short vessels",
+                "High local concentration"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Posterior Transport",
+          "i": "⬇️",
+          "cat": "Principles",
+          "s": "Oxytocin and vasopressin are synthesised in hypothalamic neurons and transported down the stalk to be released from the posterior lobe, which makes no hormones of its own.",
+          "m": [
+            "Synthesis in hypothalamus",
+            "Axonal transport",
+            "Release from posterior lobe"
+          ],
+          "k": [
+            {
+              "t": "Neurohypophysis",
+              "i": "🧠",
+              "cat": "Principles",
+              "s": "The posterior lobe is neural tissue storing hormone made above it.",
+              "m": [
+                "Neural lobe",
+                "Storage site"
+              ]
+            },
+            {
+              "t": "Release Triggers",
+              "i": "⚡",
+              "cat": "Principles",
+              "s": "High plasma osmolarity releases vasopressin and parturition releases oxytocin.",
+              "m": [
+                "Osmolarity",
+                "Parturition"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Peptide Route",
+          "i": "💉",
+          "cat": "Principles",
+          "s": "Because all these hormones are peptidyl they are destroyed by the proteolytic enzymes of the digestive tract, so they are given intramuscularly, subcutaneously or intranasally; posterior hormones are given IV and have very short half-lives.",
+          "m": [
+            "Destroyed by gut proteases",
+            "IM, SC or intranasal",
+            "Posterior hormones IV, short half-life"
+          ],
+          "c": [
+            "Only desmopressin is stated as usable orally."
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Why Not Oral",
+              "i": "🚫",
+              "cat": "Principles",
+              "s": "Gastric and pancreatic proteases break the peptide before it can act.",
+              "m": [
+                "Proteolysis",
+                "No oral bioavailability"
+              ]
+            },
+            {
+              "t": "Chosen Routes",
+              "i": "💉",
+              "cat": "Principles",
+              "s": "IM, SC and intranasal delivery bypass the gut; intranasal suits chronic replacement.",
+              "m": [
+                "IM",
+                "SC",
+                "Intranasal"
+              ]
+            },
+            {
+              "t": "Posterior Exceptions",
+              "i": "⚡",
+              "cat": "Principles",
+              "s": "Vasopressin and oxytocin are given IV and act briefly, so infusions are used when sustained effect is needed.",
+              "m": [
+                "IV route",
+                "Very short half-life"
+              ]
+            },
+            {
+              "t": "Oral Exception",
+              "i": "💊",
+              "cat": "Principles",
+              "s": "Desmopressin is the stated exception and can be given orally as well as IV, SC or intranasally.",
+              "m": [
+                "Desmopressin oral",
+                "Four routes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Growth Hormone Drugs",
+      "i": "📈",
+      "cat": "Pharmacology",
+      "s": "GH acts directly and through IGF-1 and IGF-2. Deficiency is replaced with recombinant somatropin or somatrem; acromegaly is treated at four points — somatostatin analogues that inhibit secretion, pegvisomant which blocks the receptor, cabergoline which is a dopamine agonist, and surgery as the non-drug alternative.",
+      "m": [
+        "GH effects partly via somatomedins IGF-1 and IGF-2",
+        "Somatropin and somatrem: recombinant human GH for deficiency",
+        "Octreotide and lanreotide: SST analogues, lower GH and shrink tumour",
+        "Pegvisomant: GH receptor antagonist, SC, for SST non-responders",
+        "Cabergoline: oral dopamine agonist for acromegaly"
+      ],
+      "c": [
+        "Acromegaly has one inhibitor of secretion, one receptor blocker and one dopamine agonist — three mechanisms, not three alternatives."
+      ],
+      "v": [
+        {
+          "l": "Acromegaly drug classes",
+          "v": "3"
+        }
+      ],
+      "f": [
+        {
+          "q": "Which drug is a GH receptor antagonist?",
+          "a": "Pegvisomant, given subcutaneously when somatostatin analogues fail."
+        }
+      ],
+      "k": [
+        {
+          "t": "GH Physiology",
+          "i": "🧬",
+          "cat": "Pharmacology",
+          "s": "Many effects of GH are direct, but others are mediated through the somatomedins, insulin-like growth factors 1 and 2.",
+          "m": [
+            "Direct effects",
+            "IGF-1 and IGF-2 mediation"
+          ],
+          "k": [
+            {
+              "t": "Direct Actions",
+              "i": "🎯",
+              "cat": "Pharmacology",
+              "s": "GH acts on liver, muscle, bone and adipose tissue directly.",
+              "m": [
+                "Hepatic",
+                "Skeletal",
+                "Adipose"
+              ]
+            },
+            {
+              "t": "Somatomedin Route",
+              "i": "🔗",
+              "cat": "Pharmacology",
+              "s": "IGF-1 and IGF-2 carry the growth-promoting effects, chiefly through the liver.",
+              "m": [
+                "IGF-1",
+                "IGF-2"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Somatropin",
+          "i": "💉",
+          "cat": "Pharmacology",
+          "s": "Synthetic human growth hormone made by recombinant DNA technology, given by subcutaneous or intramuscular injection to replace GH in children and adults.",
+          "m": [
+            "Recombinant DNA product",
+            "SC or IM injection",
+            "Replacement therapy"
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Indications",
+              "i": "📋",
+              "cat": "Pharmacology",
+              "s": "Four: GH deficiency or growth failure in children, GH deficiency in adults, off-label anti-aging and athletic use, and AIDS wasting.",
+              "m": [
+                "Childhood deficiency",
+                "Adult deficiency",
+                "Anti-aging off-label",
+                "AIDS wasting"
+              ],
+              "c": [
+                "In adults GH raises lean mass, bone density and skin thickness and lowers adipose tissue — the basis of the off-label use."
+              ],
+              "k": [
+                {
+                  "t": "Childhood Deficiency",
+                  "i": "🧒",
+                  "cat": "Pharmacology",
+                  "s": "Growth failure in children is treated with somatropin or somatrem.",
+                  "m": [
+                    "Growth failure",
+                    "Somatropin or somatrem"
+                  ]
+                },
+                {
+                  "t": "Adult Deficiency",
+                  "i": "🧑",
+                  "cat": "Pharmacology",
+                  "s": "Adults with documented GH deficiency also receive replacement.",
+                  "m": [
+                    "Adult replacement"
+                  ]
+                },
+                {
+                  "t": "Anti-Aging Use",
+                  "i": "🏋️",
+                  "cat": "Pharmacology",
+                  "s": "Off-label use by older people and athletes: lean mass up, adipose down, bone density and skin thickness up.",
+                  "m": [
+                    "Lean mass up",
+                    "Fat down",
+                    "Athletes and older adults"
+                  ]
+                },
+                {
+                  "t": "AIDS Wasting",
+                  "i": "🩺",
+                  "cat": "Pharmacology",
+                  "s": "GH is used to reverse wasting in patients with AIDS.",
+                  "m": [
+                    "Wasting",
+                    "Weight gain"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "Adverse Effects",
+              "i": "⚠️",
+              "cat": "Pharmacology",
+              "s": "In children, intracranial hypertension with papilledema and visual changes, and leukemia has been reported; in adults, peripheral oedema, carpal tunnel syndrome, insulin resistance, arthralgias and myalgias.",
+              "m": [
+                "Children: intracranial hypertension, papilledema, leukemia reported",
+                "Adults: oedema, carpal tunnel, insulin resistance, arthralgia"
+              ],
+              "c": [
+                "Paediatric and adult adverse effects are different lists — the exam separates them."
+              ],
+              "k": [
+                {
+                  "t": "In Children",
+                  "i": "🧒",
+                  "cat": "Pharmacology",
+                  "s": "Intracranial hypertension with papilledema and visual changes; leukemia reported in some children.",
+                  "m": [
+                    "Intracranial hypertension",
+                    "Papilledema",
+                    "Leukemia reported"
+                  ]
+                },
+                {
+                  "t": "In Adults",
+                  "i": "🧑",
+                  "cat": "Pharmacology",
+                  "s": "Peripheral oedema, carpal tunnel syndrome, insulin resistance, arthralgias and myalgias.",
+                  "m": [
+                    "Oedema",
+                    "Carpal tunnel",
+                    "Insulin resistance"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "Contraindications",
+              "i": "🚫",
+              "cat": "Pharmacology",
+              "s": "Four: paediatric patients with closed epiphyses, an active intracranial lesion, active malignancy, and diabetic retinopathy.",
+              "m": [
+                "Closed epiphyses",
+                "Active intracranial lesion",
+                "Active malignancy",
+                "Diabetic retinopathy"
+              ],
+              "c": [
+                "Closed epiphyses means no growth is possible, so giving GH only produces acromegalic harm."
+              ],
+              "k": [
+                {
+                  "t": "Closed Epiphyses",
+                  "i": "🦴",
+                  "cat": "Pharmacology",
+                  "s": "Once the growth plates fuse, GH cannot lengthen bone.",
+                  "m": [
+                    "Fused plates",
+                    "No growth benefit"
+                  ]
+                },
+                {
+                  "t": "Intracranial Lesion",
+                  "i": "🧠",
+                  "cat": "Pharmacology",
+                  "s": "An active intracranial lesion is a contraindication because of the intracranial pressure effect.",
+                  "m": [
+                    "Raised pressure risk"
+                  ]
+                },
+                {
+                  "t": "Malignancy",
+                  "i": "🧨",
+                  "cat": "Pharmacology",
+                  "s": "Active malignancy is a contraindication given the growth-promoting action.",
+                  "m": [
+                    "Mitogenic risk"
+                  ]
+                },
+                {
+                  "t": "Retinopathy",
+                  "i": "👁️",
+                  "cat": "Pharmacology",
+                  "s": "Diabetic retinopathy is a contraindication.",
+                  "m": [
+                    "Retinal risk"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Somatostatin Analogues",
+          "i": "🛑",
+          "cat": "Pharmacology",
+          "s": "Octreotide and lanreotide bind somatostatin receptors, inhibiting GH secretion and reducing pituitary tumour size, given by injection with longer half-lives than natural somatostatin. They also inhibit insulin, glucagon, gastrin, VIP and secretin, which gives them their gut uses.",
+          "m": [
+            "Bind SST receptors",
+            "Inhibit GH and shrink tumour",
+            "Longer half-life than somatostatin",
+            "Inhibit insulin, glucagon, gastrin, VIP, secretin"
+          ],
+          "c": [
+            "Octreotide is the answer to \"which drug treats acromegaly\" — somatrem treats deficiency, tolvaptan SIADH, cosyntropin the adrenal."
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Mechanism",
+              "i": "🎯",
+              "cat": "Pharmacology",
+              "s": "Binding somatostatin receptors inhibits GH secretion and reduces pituitary tumour size.",
+              "m": [
+                "SST receptor binding",
+                "GH down",
+                "Tumour shrinkage"
+              ]
+            },
+            {
+              "t": "Pharmacokinetics",
+              "i": "⏱️",
+              "cat": "Pharmacology",
+              "s": "Given by injection; half-lives are longer than the natural compound.",
+              "m": [
+                "Injection",
+                "Longer half-life"
+              ]
+            },
+            {
+              "t": "Gut Uses",
+              "i": "🫄",
+              "cat": "Pharmacology",
+              "s": "Beyond GH they inhibit insulin, glucagon, gastrin, VIP and secretin, so they control carcinoid flushing and diarrhoea and stop acute variceal bleeding by IV infusion.",
+              "m": [
+                "Carcinoid syndrome symptoms",
+                "Acute variceal bleeding IV",
+                "Secretory GIT tumours"
+              ],
+              "k": [
+                {
+                  "t": "Carcinoid Syndrome",
+                  "i": "🌊",
+                  "cat": "Pharmacology",
+                  "s": "Flushing and diarrhoea of carcinoid and other secretory GIT tumours are controlled.",
+                  "m": [
+                    "Flushing",
+                    "Diarrhoea"
+                  ]
+                },
+                {
+                  "t": "Variceal Bleeding",
+                  "i": "🩸",
+                  "cat": "Pharmacology",
+                  "s": "Intravenous octreotide infusion is used in acute variceal bleeding.",
+                  "m": [
+                    "IV infusion",
+                    "Acute bleed"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "Adverse Effects",
+              "i": "⚠️",
+              "cat": "Pharmacology",
+              "s": "Injection site pain, diarrhoea, abdominal pain, flatulence, nausea and steatorrhoea; gallbladder emptying is delayed so asymptomatic cholesterol gallstones can form with long-term use.",
+              "m": [
+                "GI upset",
+                "Steatorrhoea",
+                "Delayed gallbladder emptying",
+                "Cholesterol gallstones"
+              ],
+              "c": [
+                "Gallstones are the long-term adverse effect to remember."
+              ],
+              "k": [
+                {
+                  "t": "GI Effects",
+                  "i": "🤢",
+                  "cat": "Pharmacology",
+                  "s": "Diarrhoea, abdominal pain, flatulence, nausea and steatorrhoea from pancreatic enzyme inhibition.",
+                  "m": [
+                    "Diarrhoea",
+                    "Steatorrhoea"
+                  ]
+                },
+                {
+                  "t": "Gallstones",
+                  "i": "🪨",
+                  "cat": "Pharmacology",
+                  "s": "Delayed gallbladder emptying produces asymptomatic cholesterol gallstones on long-term treatment.",
+                  "m": [
+                    "Stasis",
+                    "Asymptomatic stones"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Pegvisomant",
+          "i": "🔒",
+          "cat": "Pharmacology",
+          "s": "A growth hormone antagonist used for acromegaly in patients who have not responded to somatostatin analogues, given by subcutaneous injection.",
+          "m": [
+            "GH receptor antagonist",
+            "For SST analogue non-responders",
+            "Subcutaneous"
+          ],
+          "c": [
+            "It blocks the receptor, so it does not lower GH levels — a favourite trap."
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Mechanism",
+              "i": "🔒",
+              "cat": "Pharmacology",
+              "s": "It occupies the GH receptor without activating it, blocking IGF-1 generation peripherally.",
+              "m": [
+                "Receptor blockade",
+                "IGF-1 falls"
+              ]
+            },
+            {
+              "t": "Place in Therapy",
+              "i": "🥈",
+              "cat": "Pharmacology",
+              "s": "Reserved for patients not responding to somatostatin analogues.",
+              "m": [
+                "Second line",
+                "Non-responders"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Cabergoline in Acromegaly",
+          "i": "💊",
+          "cat": "Pharmacology",
+          "s": "A dopamine agonist effective in acromegaly, given orally — the only oral drug in this group.",
+          "m": [
+            "Dopamine agonist",
+            "Oral route"
+          ],
+          "c": [
+            "Oral is the discriminator: octreotide and pegvisomant are injected, cabergoline is a tablet."
+          ],
+          "k": [
+            {
+              "t": "Oral Advantage",
+              "i": "💊",
+              "cat": "Pharmacology",
+              "s": "Oral dosing makes it the convenient option among acromegaly drugs.",
+              "m": [
+                "Tablet",
+                "Adherence"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Prolactin Drugs",
+      "i": "🍼",
+      "cat": "Pharmacology",
+      "s": "Dopamine inhibits prolactin release through D2 receptors at the hypothalamic-pituitary level. Hyperprolactinaemia causes amenorrhoea, galactorrhoea and infertility and is treated with D2 agonists — bromocriptine and cabergoline. Dopamine antagonists, or drugs that block dopamine synthesis or secretion, cause it.",
+      "m": [
+        "Dopamine inhibits prolactin via D2 receptors",
+        "Hyperprolactinaemia: amenorrhoea, galactorrhoea, infertility",
+        "Treated with D2 agonists: bromocriptine, cabergoline",
+        "Caused by metoclopramide, amphetamine, risperidone, amoxapine, cimetidine"
+      ],
+      "c": [
+        "Dopamine is the brake; take the brake off and prolactin rises."
+      ],
+      "v": [
+        {
+          "l": "Bromocriptine half-life",
+          "v": "2–8 h"
+        }
+      ],
+      "f": [
+        {
+          "q": "Why is cabergoline dosed once or twice weekly?",
+          "a": "Its half-life is longer than bromocriptine's."
+        }
+      ],
+      "k": [
+        {
+          "t": "D2 Control",
+          "i": "🅿️",
+          "cat": "Pharmacology",
+          "s": "Dopamine binds D2 dopaminergic receptors at the hypothalamic-pituitary level and inhibits prolactin release, so D2 agonism lowers prolactin and D2 blockade raises it.",
+          "m": [
+            "D2 receptors",
+            "Tonic inhibition of prolactin"
+          ],
+          "k": [
+            {
+              "t": "Tonic Brake",
+              "i": "🛑",
+              "cat": "Pharmacology",
+              "s": "Dopamine provides continuous inhibition, so prolactin secretion is high only when the brake is released.",
+              "m": [
+                "Continuous inhibition",
+                "Release raises prolactin"
+              ]
+            },
+            {
+              "t": "Receptor Logic",
+              "i": "🔁",
+              "cat": "Pharmacology",
+              "s": "Agonist treats, antagonist causes — one receptor, two opposite clinical outcomes.",
+              "m": [
+                "Agonist: prolactin down",
+                "Antagonist: prolactin up"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Causing Drugs",
+          "i": "⬆️",
+          "cat": "Pharmacology",
+          "s": "Dopamine receptor antagonists and drugs inhibiting dopamine synthesis or secretion: metoclopramide, amphetamine, some antipsychotics such as risperidone, the antidepressant amoxapine, and cimetidine.",
+          "m": [
+            "Metoclopramide",
+            "Amphetamine",
+            "Risperidone and other antipsychotics",
+            "Amoxapine",
+            "Cimetidine"
+          ],
+          "c": [
+            "Five named culprits — learn them as a list, because the question asks which drug does NOT cause it."
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Metoclopramide",
+              "i": "🤢",
+              "cat": "Pharmacology",
+              "s": "A dopamine antagonist antiemetic that raises prolactin.",
+              "m": [
+                "D2 blockade",
+                "Antiemetic"
+              ]
+            },
+            {
+              "t": "Amphetamine",
+              "i": "⚡",
+              "cat": "Pharmacology",
+              "s": "Inhibits dopamine handling and can raise prolactin.",
+              "m": [
+                "Dopamine interference"
+              ]
+            },
+            {
+              "t": "Antipsychotics",
+              "i": "🧠",
+              "cat": "Pharmacology",
+              "s": "D2-blocking antipsychotics such as risperidone raise prolactin markedly.",
+              "m": [
+                "Risperidone",
+                "D2 blockade"
+              ]
+            },
+            {
+              "t": "Amoxapine",
+              "i": "💊",
+              "cat": "Pharmacology",
+              "s": "The antidepressant amoxapine has dopamine-blocking action and raises prolactin.",
+              "m": [
+                "Antidepressant",
+                "Dopamine blockade"
+              ]
+            },
+            {
+              "t": "Cimetidine",
+              "i": "🫃",
+              "cat": "Pharmacology",
+              "s": "The H2 blocker cimetidine is listed among drugs causing hyperprolactinaemia.",
+              "m": [
+                "H2 blocker",
+                "Prolactin up"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Bromocriptine",
+          "i": "🌾",
+          "cat": "Pharmacology",
+          "s": "An ergot derivative and dopamine receptor agonist binding D2 receptors to inhibit prolactin production. Short half-life of 2–8 hours with extensive first-pass metabolism, so it is given in divided daily doses. Used in hyperprolactinaemia of any cause, acromegaly and parkinsonism.",
+          "m": [
+            "Ergot derivative",
+            "D2 agonist",
+            "Half-life 2–8 h, divided doses",
+            "Uses: hyperprolactinaemia, acromegaly, parkinsonism"
+          ],
+          "c": [
+            "Short half-life plus first-pass metabolism is why bromocriptine is dosed repeatedly and cabergoline is not."
+          ],
+          "v": [
+            {
+              "l": "Half-life",
+              "v": "2–8 h"
+            }
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Mechanism",
+              "i": "🎯",
+              "cat": "Pharmacology",
+              "s": "Binds D2 dopaminergic receptors and inhibits prolactin production.",
+              "m": [
+                "D2 agonism",
+                "Prolactin synthesis down"
+              ]
+            },
+            {
+              "t": "Kinetics",
+              "i": "⏱️",
+              "cat": "Pharmacology",
+              "s": "Short half-life with extensive first-pass metabolism forces divided daily dosing.",
+              "m": [
+                "2–8 h",
+                "First-pass loss",
+                "Divided doses"
+              ]
+            },
+            {
+              "t": "Uses",
+              "i": "📋",
+              "cat": "Pharmacology",
+              "s": "Hyperprolactinaemia whatever its cause, acromegaly, and parkinsonism.",
+              "m": [
+                "Hyperprolactinaemia",
+                "Acromegaly",
+                "Parkinsonism"
+              ],
+              "k": [
+                {
+                  "t": "Hyperprolactinaemia",
+                  "i": "🍼",
+                  "cat": "Pharmacology",
+                  "s": "First-line use regardless of cause.",
+                  "m": [
+                    "Any cause"
+                  ]
+                },
+                {
+                  "t": "Parkinsonism",
+                  "i": "🧠",
+                  "cat": "Pharmacology",
+                  "s": "Dopamine agonism also treats parkinsonism.",
+                  "m": [
+                    "Nigrostriatal dopamine"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "Side Effects",
+              "i": "⚠️",
+              "cat": "Pharmacology",
+              "s": "Nausea, vomiting, headache and postural hypotension; CNS effects such as hallucinations and insomnia.",
+              "m": [
+                "Nausea and vomiting",
+                "Headache",
+                "Postural hypotension",
+                "Hallucinations, insomnia"
+              ],
+              "k": [
+                {
+                  "t": "Gut and Pressure",
+                  "i": "🤢",
+                  "cat": "Pharmacology",
+                  "s": "Nausea, vomiting and postural hypotension are the common early effects.",
+                  "m": [
+                    "Nausea",
+                    "Postural hypotension"
+                  ]
+                },
+                {
+                  "t": "CNS Effects",
+                  "i": "🌀",
+                  "cat": "Pharmacology",
+                  "s": "Hallucinations and insomnia occur from central dopamine agonism.",
+                  "m": [
+                    "Hallucinations",
+                    "Insomnia"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Cabergoline",
+          "i": "💊",
+          "cat": "Pharmacology",
+          "s": "An ergot derivative dopamine agonist that inhibits prolactin production and is used in hyperprolactinaemia; its longer half-life than bromocriptine allows dosing once or twice weekly.",
+          "m": [
+            "Ergot derivative",
+            "D2 agonist",
+            "Once or twice weekly"
+          ],
+          "c": [
+            "Weekly dosing is the single most tested fact about cabergoline."
+          ],
+          "v": [
+            {
+              "l": "Dosing",
+              "v": "1–2×/week"
+            }
+          ],
+          "k": [
+            {
+              "t": "Dosing Advantage",
+              "i": "📅",
+              "cat": "Pharmacology",
+              "s": "Longer half-life means once or twice weekly administration and better adherence.",
+              "m": [
+                "Long half-life",
+                "Weekly dosing"
+              ]
+            },
+            {
+              "t": "Shared Uses",
+              "i": "🔁",
+              "cat": "Pharmacology",
+              "s": "Like bromocriptine it treats hyperprolactinaemia and acromegaly, and it is oral.",
+              "m": [
+                "Hyperprolactinaemia",
+                "Acromegaly",
+                "Oral"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Hyperprolactinaemia Effects",
+          "i": "🍼",
+          "cat": "Pharmacology",
+          "s": "Prolactin excess inhibits ovulation and produces amenorrhoea, galactorrhoea and infertility in women.",
+          "m": [
+            "Inhibits ovulation",
+            "Amenorrhoea",
+            "Galactorrhoea",
+            "Infertility"
+          ],
+          "k": [
+            {
+              "t": "Ovulatory Block",
+              "i": "🚫",
+              "cat": "Pharmacology",
+              "s": "Prolactin suppresses GnRH pulsatility, so ovulation stops.",
+              "m": [
+                "GnRH suppression",
+                "Anovulation"
+              ]
+            },
+            {
+              "t": "Clinical Triad",
+              "i": "📋",
+              "cat": "Pharmacology",
+              "s": "Amenorrhoea, galactorrhoea and infertility are the presenting features in women.",
+              "m": [
+                "Amenorrhoea",
+                "Galactorrhoea",
+                "Infertility"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "GnRH and Gonadotropins",
+      "i": "🔄",
+      "cat": "Pharmacology",
+      "s": "Pulsatile GnRH is essential for FSH and LH release; continuous administration down-regulates pituitary GnRH receptors and suppresses them. Continuous analogues — leuprolide, goserelin, nafarelin — are used in prostate cancer, endometriosis and precocious puberty. Gonadotropins themselves come in four preparations and induce ovulation or treat hypogonadotropic infertility.",
+      "m": [
+        "Pulsatile GnRH stimulates FSH and LH",
+        "Continuous GnRH down-regulates receptors and suppresses",
+        "Leuprolide, goserelin, nafarelin; implantable forms give continuous delivery",
+        "Uses: prostate cancer, endometriosis, precocious puberty",
+        "Gonadotropins: menotropins, urofollitropin, follitropins, hCG"
+      ],
+      "c": [
+        "The same molecule stimulates or suppresses depending only on whether it is pulsatile or continuous."
+      ],
+      "v": [
+        {
+          "l": "GnRH analogues",
+          "v": "3 named"
+        }
+      ],
+      "f": [
+        {
+          "q": "Why does continuous GnRH suppress gonadotropins?",
+          "a": "Receptor down-regulation on the pituitary."
+        }
+      ],
+      "k": [
+        {
+          "t": "Pulsatile GnRH",
+          "i": "⏱️",
+          "cat": "Pharmacology",
+          "s": "Pulsatile secretion from the hypothalamus is essential for release of FSH and LH from the anterior pituitary.",
+          "m": [
+            "Pulsatile pattern",
+            "FSH and LH release"
+          ],
+          "k": [
+            {
+              "t": "Physiological Rhythm",
+              "i": "🥁",
+              "cat": "Pharmacology",
+              "s": "GnRH is released in pulses, and only a pulsatile signal drives gonadotrophs.",
+              "m": [
+                "Pulse generator",
+                "Gonadotroph response"
+              ]
+            },
+            {
+              "t": "Therapeutic Mimicry",
+              "i": "💉",
+              "cat": "Pharmacology",
+              "s": "Pulsatile pumps can be used to induce ovulation by mimicking the natural rhythm.",
+              "m": [
+                "Pulse pump",
+                "Ovulation induction"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Continuous GnRH",
+          "i": "🛑",
+          "cat": "Pharmacology",
+          "s": "Continuous administration inhibits gonadotropin release through down-regulation of GnRH receptors on the pituitary.",
+          "m": [
+            "Continuous exposure",
+            "Receptor down-regulation",
+            "Gonadotropins suppressed"
+          ],
+          "c": [
+            "Continuous = contraceptive and castrating effect; pulsatile = fertility."
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Down-Regulation",
+              "i": "⬇️",
+              "cat": "Pharmacology",
+              "s": "Sustained occupancy reduces receptor number, so the pituitary stops responding.",
+              "m": [
+                "Receptor loss",
+                "Desensitisation"
+              ]
+            },
+            {
+              "t": "Chemical Castration",
+              "i": "🔒",
+              "cat": "Pharmacology",
+              "s": "Suppression of LH lowers gonadal steroids, the basis of prostate cancer therapy.",
+              "m": [
+                "LH down",
+                "Testosterone down"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "GnRH Analogues",
+          "i": "💊",
+          "cat": "Pharmacology",
+          "s": "Leuprolide, goserelin and nafarelin given continuously suppress gonadotropin production; implantable formulations provide convenient continuous delivery.",
+          "m": [
+            "Leuprolide",
+            "Goserelin",
+            "Nafarelin",
+            "Depot implants for continuous delivery"
+          ],
+          "k": [
+            {
+              "t": "Named Agents",
+              "i": "🏷️",
+              "cat": "Pharmacology",
+              "s": "Three: leuprolide, goserelin and nafarelin.",
+              "m": [
+                "Leuprolide",
+                "Goserelin",
+                "Nafarelin"
+              ]
+            },
+            {
+              "t": "Depot Delivery",
+              "i": "📦",
+              "cat": "Pharmacology",
+              "s": "Implantable formulations give the continuous exposure that down-regulates receptors.",
+              "m": [
+                "Implant",
+                "Continuous exposure"
+              ]
+            },
+            {
+              "t": "Indications",
+              "i": "📋",
+              "cat": "Pharmacology",
+              "s": "Prostate cancer, endometriosis and precocious puberty.",
+              "m": [
+                "Prostate cancer",
+                "Endometriosis",
+                "Precocious puberty"
+              ],
+              "k": [
+                {
+                  "t": "Prostate Cancer",
+                  "i": "🎯",
+                  "cat": "Pharmacology",
+                  "s": "Androgen deprivation by LH suppression shrinks androgen-dependent tumour.",
+                  "m": [
+                    "Androgen deprivation"
+                  ]
+                },
+                {
+                  "t": "Endometriosis",
+                  "i": "🌸",
+                  "cat": "Pharmacology",
+                  "s": "Ovarian suppression causes endometrial deposits to regress.",
+                  "m": [
+                    "Ovarian suppression"
+                  ]
+                },
+                {
+                  "t": "Precocious Puberty",
+                  "i": "🧒",
+                  "cat": "Pharmacology",
+                  "s": "Suppression halts premature pubertal development.",
+                  "m": [
+                    "Pubertal arrest"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "Adverse Effects",
+              "i": "⚠️",
+              "cat": "Pharmacology",
+              "s": "In women hot flushes, depression and ovarian cysts, with contraindication in pregnancy and breast-feeding; in men an initial testosterone rise causing bone pain and gynaecomastia.",
+              "m": [
+                "Women: flushes, depression, ovarian cysts",
+                "Contraindicated in pregnancy and lactation",
+                "Men: initial testosterone flare, bone pain, gynaecomastia"
+              ],
+              "c": [
+                "The male flare is a paradox: suppression begins with stimulation."
+              ],
+              "k": [
+                {
+                  "t": "In Women",
+                  "i": "🌸",
+                  "cat": "Pharmacology",
+                  "s": "Hot flushes, depression and ovarian cysts; contraindicated in pregnancy and breast-feeding.",
+                  "m": [
+                    "Flushes",
+                    "Depression",
+                    "Ovarian cysts"
+                  ]
+                },
+                {
+                  "t": "In Men",
+                  "i": "♂️",
+                  "cat": "Pharmacology",
+                  "s": "An initial rise in testosterone causes bone pain and gynaecomastia before suppression sets in.",
+                  "m": [
+                    "Testosterone flare",
+                    "Bone pain",
+                    "Gynaecomastia"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Gonadotropin Preparations",
+          "i": "🧪",
+          "cat": "Pharmacology",
+          "s": "Menotropins (hMG) from postmenopausal urine contain both FSH and LH; urofollitropin is FSH without LH; follitropin alfa and beta are recombinant FSH; hCG from pregnancy urine has effects identical to LH.",
+          "m": [
+            "Menotropins hMG: FSH + LH",
+            "Urofollitropin: FSH only",
+            "Follitropin alfa and beta: recombinant FSH",
+            "hCG: LH-like"
+          ],
+          "c": [
+            "hCG equals LH; urofollitropin is the one devoid of LH."
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Menotropins",
+              "i": "🧪",
+              "cat": "Pharmacology",
+              "s": "Human menopausal gonadotropins from postmenopausal urine, containing both FSH and LH.",
+              "m": [
+                "Postmenopausal urine",
+                "FSH plus LH"
+              ]
+            },
+            {
+              "t": "Urofollitropin",
+              "i": "🧪",
+              "cat": "Pharmacology",
+              "s": "FSH from postmenopausal women, devoid of LH.",
+              "m": [
+                "FSH only",
+                "No LH"
+              ]
+            },
+            {
+              "t": "Follitropins",
+              "i": "🧬",
+              "cat": "Pharmacology",
+              "s": "Follitropin alfa and follitropin beta are human FSH products made by recombinant DNA technology.",
+              "m": [
+                "Recombinant FSH",
+                "Alfa and beta"
+              ]
+            },
+            {
+              "t": "hCG",
+              "i": "🤰",
+              "cat": "Pharmacology",
+              "s": "A placental hormone excreted in the urine of pregnant women whose effects are essentially identical to LH.",
+              "m": [
+                "Placental hormone",
+                "LH-like action"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Gonadotropin Uses",
+          "i": "🎯",
+          "cat": "Pharmacology",
+          "s": "All are injected IM or subcutaneously. Injecting hMG or FSH grows and matures ovarian follicles, then hCG triggers ovulation. Uses are male infertility from hypogonadotropic hypogonadism and assisted reproduction in women.",
+          "m": [
+            "IM or SC injection",
+            "FSH grows follicles, hCG triggers ovulation",
+            "Male hypogonadotropic infertility",
+            "Assisted reproduction"
+          ],
+          "k": [
+            {
+              "t": "Ovulation Induction",
+              "i": "🥚",
+              "cat": "Pharmacology",
+              "s": "FSH products grow and mature the follicle, then hCG completes maturation and triggers ovulation.",
+              "m": [
+                "Follicular growth",
+                "hCG trigger"
+              ]
+            },
+            {
+              "t": "Male Infertility",
+              "i": "♂️",
+              "cat": "Pharmacology",
+              "s": "Used in infertility due to hypogonadotropic hypogonadism.",
+              "m": [
+                "Hypogonadotropic cause",
+                "Spermatogenesis"
+              ]
+            },
+            {
+              "t": "Adverse Effects",
+              "i": "⚠️",
+              "cat": "Pharmacology",
+              "s": "Ovarian hyperstimulation syndrome which may be life threatening, multiple births, and gynaecomastia in males.",
+              "m": [
+                "Ovarian hyperstimulation syndrome",
+                "Multiple births",
+                "Gynaecomastia"
+              ],
+              "c": [
+                "Hyperstimulation is the life-threatening one."
+              ],
+              "k": [
+                {
+                  "t": "Hyperstimulation",
+                  "i": "🚨",
+                  "cat": "Pharmacology",
+                  "s": "Ovarian hyperstimulation syndrome may be life threatening.",
+                  "m": [
+                    "Ovarian enlargement",
+                    "Fluid shifts"
+                  ]
+                },
+                {
+                  "t": "Multiple Births",
+                  "i": "👶",
+                  "cat": "Pharmacology",
+                  "s": "Multiple follicles ovulating raises the multiple pregnancy rate.",
+                  "m": [
+                    "Multifollicular ovulation"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "TSH and ACTH",
+      "i": "🧪",
+      "cat": "Pharmacology",
+      "s": "TSH measurement assesses levothyroxine replacement because thyroid hormones feed back on TSH. ACTH is mainly diagnostic: synthetic cosyntropin is injected and cortisol measured, a rise indicating a normal adrenal cortex. Therapeutic ACTH is limited because it also drives mineralocorticoid and adrenal androgen secretion.",
+      "m": [
+        "TSH level monitors levothyroxine replacement via feedback",
+        "Cosyntropin: synthetic ACTH for adrenal insufficiency testing",
+        "Cortisol rise means a normal adrenal response",
+        "Therapeutic ACTH limited by salt and water retention and virilisation"
+      ],
+      "c": [
+        "TSH is a monitoring test, ACTH is a stimulation test — neither is a treatment of first choice."
+      ],
+      "f": [
+        {
+          "q": "What does a rise in cortisol after cosyntropin indicate?",
+          "a": "A normal response of the adrenal cortex to ACTH."
+        }
+      ],
+      "k": [
+        {
+          "t": "TSH Monitoring",
+          "i": "📊",
+          "cat": "Pharmacology",
+          "s": "Estimating patient TSH levels assesses levothyroxine replacement therapy in hypothyroidism, because of the feedback mechanism between thyroid hormones and TSH.",
+          "m": [
+            "TSH measures replacement adequacy",
+            "Feedback basis"
+          ],
+          "c": [
+            "High TSH on treatment means under-replacement."
+          ],
+          "k": [
+            {
+              "t": "Feedback Basis",
+              "i": "↩️",
+              "cat": "Pharmacology",
+              "s": "Thyroid hormones suppress TSH, so the TSH level reports the tissue thyroid state.",
+              "m": [
+                "Negative feedback",
+                "Sensitive marker"
+              ]
+            },
+            {
+              "t": "Clinical Reading",
+              "i": "📈",
+              "cat": "Pharmacology",
+              "s": "TSH above range means too little levothyroxine; below range means too much.",
+              "m": [
+                "High TSH: under-treated",
+                "Low TSH: over-treated"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Cosyntropin Test",
+          "i": "🧪",
+          "cat": "Pharmacology",
+          "s": "A synthetic human ACTH preparation is injected and blood cortisol measured; a rise in circulating cortisol indicates a normal response of the adrenal cortex to ACTH.",
+          "m": [
+            "Synthetic ACTH injected",
+            "Cortisol measured",
+            "Rise = normal adrenal cortex"
+          ],
+          "c": [
+            "It tests the adrenal, not the pituitary — that distinction is the trap."
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Procedure",
+              "i": "💉",
+              "cat": "Pharmacology",
+              "s": "Cosyntropin is given and cortisol sampled afterwards.",
+              "m": [
+                "Inject",
+                "Sample cortisol"
+              ]
+            },
+            {
+              "t": "Interpretation",
+              "i": "✅",
+              "cat": "Pharmacology",
+              "s": "A cortisol rise excludes primary adrenal insufficiency; no rise points to adrenal failure.",
+              "m": [
+                "Rise: normal",
+                "No rise: adrenal failure"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Therapeutic ACTH",
+          "i": "⚕️",
+          "cat": "Pharmacology",
+          "s": "ACTH may be effective in conditions such as multiple sclerosis, but use is limited because it stimulates mineralocorticoids causing salt and water retention and adrenal androgens causing virilisation.",
+          "m": [
+            "Multiple sclerosis",
+            "Mineralocorticoid: salt and water retention",
+            "Androgen: virilising"
+          ],
+          "k": [
+            {
+              "t": "Limited Role",
+              "i": "🥉",
+              "cat": "Pharmacology",
+              "s": "Steroids are used directly instead, because ACTH's extra effects are unwanted.",
+              "m": [
+                "Narrow use",
+                "Steroid preferred"
+              ]
+            },
+            {
+              "t": "Extra Adrenal Effects",
+              "i": "⚠️",
+              "cat": "Pharmacology",
+              "s": "Salt and water retention plus virilisation come from the other adrenal zones.",
+              "m": [
+                "Fluid retention",
+                "Virilisation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Posterior Pituitary Drugs",
+      "i": "💧",
+      "cat": "Pharmacology",
+      "s": "Oxytocin contracts the uterus and is antagonised by atosiban. Vasopressin acts on V2 receptors in the kidney for antidiuresis, on extra-renal V2 receptors to release coagulation factors, and on V1 receptors to contract smooth muscle. Desmopressin is V2-selective, and demeclocycline and tolvaptan are V2 antagonists used in SIADH.",
+      "m": [
+        "Oxytocin: labour induction; atosiban is its antagonist tocolytic",
+        "V1: smooth muscle contraction — ileus, variceal bleeding",
+        "Renal V2: antidiuresis — central DI, nocturnal enuresis",
+        "Extra-renal V2: coagulation factor release",
+        "Demeclocycline and tolvaptan: V2 antagonists for SIADH"
+      ],
+      "c": [
+        "V1 is the vessel and gut receptor, V2 is the water receptor, and the antagonists sit on V2."
+      ],
+      "v": [
+        {
+          "l": "Vasopressin receptors",
+          "v": "V1, V2 renal, V2 extra-renal"
+        }
+      ],
+      "f": [
+        {
+          "q": "Which drugs antagonise V2 receptors in SIADH?",
+          "a": "Demeclocycline and tolvaptan."
+        }
+      ],
+      "k": [
+        {
+          "t": "Oxytocin",
+          "i": "👶",
+          "cat": "Pharmacology",
+          "s": "Used in obstetrics to stimulate uterine contraction and induce labour; adverse effects include hypertension, uterine rupture, water retention and fetal death.",
+          "m": [
+            "Uterine contraction",
+            "Labour induction",
+            "Hypertension, uterine rupture, water retention, fetal death"
+          ],
+          "k": [
+            {
+              "t": "Obstetric Use",
+              "i": "👶",
+              "cat": "Pharmacology",
+              "s": "It stimulates uterine contraction to induce or augment labour.",
+              "m": [
+                "Contraction",
+                "Induction"
+              ]
+            },
+            {
+              "t": "Adverse Effects",
+              "i": "⚠️",
+              "cat": "Pharmacology",
+              "s": "Hypertension, uterine rupture, water retention and fetal death have been reported.",
+              "m": [
+                "Hypertension",
+                "Uterine rupture",
+                "Fetal death"
+              ]
+            },
+            {
+              "t": "Atosiban",
+              "i": "🛑",
+              "cat": "Pharmacology",
+              "s": "An oxytocin receptor antagonist approved for preterm labour as a tocolytic — the mirror image of oxytocin.",
+              "m": [
+                "Receptor antagonist",
+                "Tocolytic"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Vasopressin Actions",
+          "i": "🎯",
+          "cat": "Pharmacology",
+          "s": "Renal V2 receptors mediate the antidiuretic effect, extra-renal V2 receptors mediate release of coagulation factors, and V1 receptors in smooth muscle cause contraction of vascular and non-vascular smooth muscle. Secretion is controlled by plasma osmolarity through hypothalamic osmoreceptors.",
+          "m": [
+            "Renal V2: antidiuresis",
+            "Extra-renal V2: coagulation factors",
+            "V1: smooth muscle contraction",
+            "Osmolarity control via osmoreceptors"
+          ],
+          "c": [
+            "Three receptor sites, three clinical uses — the cleanest mapping in the lecture."
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Renal V2",
+              "i": "💧",
+              "cat": "Pharmacology",
+              "s": "Action on V2 receptors in the kidney mediates the antidiuretic effect.",
+              "m": [
+                "Water reabsorption",
+                "Antidiuresis"
+              ]
+            },
+            {
+              "t": "Extra-renal V2",
+              "i": "🩸",
+              "cat": "Pharmacology",
+              "s": "Action on extra-renal V2 receptors mediates release of coagulation factors.",
+              "m": [
+                "Factor VIII release",
+                "Haemostasis"
+              ]
+            },
+            {
+              "t": "V1 Receptors",
+              "i": "💪",
+              "cat": "Pharmacology",
+              "s": "V1 receptors in smooth muscle contract vascular and non-vascular smooth muscle.",
+              "m": [
+                "Vasoconstriction",
+                "Gut contraction"
+              ]
+            },
+            {
+              "t": "Osmotic Control",
+              "i": "🧂",
+              "cat": "Pharmacology",
+              "s": "Secretion is controlled by plasma osmolarity acting on hypothalamic osmoreceptors.",
+              "m": [
+                "Osmoreceptors",
+                "Osmolarity feedback"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Vasopressin Indications",
+          "i": "📋",
+          "cat": "Pharmacology",
+          "s": "V1-mediated: postoperative paralytic ileus and abdominal distension, and control of bleeding from oesophageal varices. V2-mediated: central diabetes insipidus, bleeding disorders from coagulation factor defects, and primary nocturnal enuresis.",
+          "m": [
+            "V1: ileus and variceal bleeding",
+            "V2: central DI, coagulation defects, nocturnal enuresis"
+          ],
+          "c": [
+            "Match the use to the receptor before answering: ileus and varices are V1, water and factors are V2."
+          ],
+          "k": [
+            {
+              "t": "V1 Uses",
+              "i": "💪",
+              "cat": "Pharmacology",
+              "s": "Postoperative paralytic ileus and abdominal distension, and control of bleeding from oesophageal varices.",
+              "m": [
+                "Paralytic ileus",
+                "Variceal bleeding"
+              ]
+            },
+            {
+              "t": "V2 Uses",
+              "i": "💧",
+              "cat": "Pharmacology",
+              "s": "Central diabetes insipidus, bleeding disorders from coagulation factor defects, and primary nocturnal enuresis.",
+              "m": [
+                "Central DI",
+                "Coagulation defects",
+                "Nocturnal enuresis"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Desmopressin",
+          "i": "💊",
+          "cat": "Pharmacology",
+          "s": "A synthetic vasopressin with selective action on V2 receptors, given IV, SC, intranasally or orally, used for central diabetes insipidus and primary nocturnal enuresis.",
+          "m": [
+            "V2-selective synthetic analogue",
+            "Four routes including oral",
+            "Central DI and nocturnal enuresis"
+          ],
+          "c": [
+            "Desmopressin is not the vasoconstrictor — it has no meaningful V1 action."
+          ],
+          "v": [
+            {
+              "l": "Routes",
+              "v": "IV, SC, intranasal, oral"
+            }
+          ],
+          "hy": true,
+          "k": [
+            {
+              "t": "Selectivity",
+              "i": "🎯",
+              "cat": "Pharmacology",
+              "s": "V2 selectivity gives antidiuresis without vasoconstriction or gut contraction.",
+              "m": [
+                "V2 only",
+                "No V1 effect"
+              ]
+            },
+            {
+              "t": "Uses",
+              "i": "📋",
+              "cat": "Pharmacology",
+              "s": "Central diabetes insipidus and primary nocturnal enuresis.",
+              "m": [
+                "Central DI",
+                "Nocturnal enuresis"
+              ]
+            },
+            {
+              "t": "Routes",
+              "i": "🚪",
+              "cat": "Pharmacology",
+              "s": "IV, subcutaneous, intranasal or oral — the stated oral exception among pituitary peptides.",
+              "m": [
+                "Intranasal",
+                "Oral"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Vasopressin Adverse",
+          "i": "⚠️",
+          "cat": "Pharmacology",
+          "s": "Large doses cause peripheral vasoconstriction and a rise in blood pressure with marked pallor of the face and skin, plus hyponatraemia and water intoxication, and coronary vasospasm with chest pain and infarction. Precautions: coronary artery disease, heart failure and oedema, epilepsy and migraine.",
+          "m": [
+            "Vasoconstriction, hypertension, pallor",
+            "Hyponatraemia and water intoxication",
+            "Coronary vasospasm and infarction",
+            "Caution: coronary disease, heart failure, epilepsy, migraine"
+          ],
+          "k": [
+            {
+              "t": "Haemodynamic",
+              "i": "🩸",
+              "cat": "Pharmacology",
+              "s": "Large doses cause peripheral vasoconstriction with hypertension and marked pallor.",
+              "m": [
+                "Vasoconstriction",
+                "Pallor"
+              ]
+            },
+            {
+              "t": "Water Intoxication",
+              "i": "💧",
+              "cat": "Pharmacology",
+              "s": "Excess antidiuresis produces hyponatraemia and water intoxication.",
+              "m": [
+                "Hyponatraemia",
+                "Water retention"
+              ]
+            },
+            {
+              "t": "Coronary Risk",
+              "i": "🫀",
+              "cat": "Pharmacology",
+              "s": "Coronary vasospasm can cause chest pain and infarction.",
+              "m": [
+                "Vasospasm",
+                "Infarction"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "V2 Antagonists",
+          "i": "🚰",
+          "cat": "Pharmacology",
+          "s": "Demeclocycline and tolvaptan block V2 receptors on collecting tubule cells, diminishing responsiveness to ADH, increasing free water clearance with minimal effect on electrolyte excretion, and are useful in SIADH.",
+          "m": [
+            "Block collecting tubule V2 receptors",
+            "Increase free water clearance",
+            "Minimal electrolyte effect",
+            "Used in SIADH"
+          ],
+          "c": [
+            "The antagonists treat the opposite state to desmopressin: too much water instead of too little."
+          ],
+          "k": [
+            {
+              "t": "Mechanism",
+              "i": "🔒",
+              "cat": "Pharmacology",
+              "s": "They block V2 receptors on collecting tubule cells so ADH cannot insert water channels.",
+              "m": [
+                "Receptor blockade",
+                "No water reabsorption"
+              ]
+            },
+            {
+              "t": "SIADH Use",
+              "i": "🧪",
+              "cat": "Pharmacology",
+              "s": "In SIADH they raise free water clearance and correct dilutional hyponatraemia.",
+              "m": [
+                "Free water clearance",
+                "Hyponatraemia correction"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

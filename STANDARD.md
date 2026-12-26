@@ -53,8 +53,9 @@ with no summary/detail/children, a child whose title repeats its parent, or dept
   the free area. Tapping it again, once its children are already on screen, folds it.
 - The circle keeps that size on screen. The tap box around it is an invisible overlay driven by the
   camera zoom, so the target is at least 44 px on screen at the load zoom and at every zoom above it,
-  and shrinks with the map below 45%. It opens up, right and down, so it never covers the card's text
-  and never takes a tap meant for a neighbouring card.
+  and shrinks with the map below 45%. It opens right and down only, so its top edge never rises above
+  the badge: it never covers the end of the card's title, never reaches left into the card body, and
+  never takes a tap meant for a neighbouring card.
 - Tapping the card body opens the reading drawer. On a phone the drawer tops out at 62% of the viewport
   height, and the map above it stays live.
 - No scrim anywhere. A tap on the map while the drawer is open dismisses the drawer and the same tap

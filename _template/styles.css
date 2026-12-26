@@ -131,8 +131,9 @@ html[data-theme="dark"] .seg button[aria-pressed="true"]{background:#1d2942;box-
 }
 /* the button keeps the size it has always had on screen. The tap box around it is an invisible
    overlay whose insets app.js drives from the camera zoom, so the target stays >=44px on screen
-   without the circle growing over the card's text. It opens up, right and down; never left into
-   the card body, so a tap on the title still opens the card. */
+   without the circle growing over the card's text. It opens right and down only: its top edge never
+   rises above the badge, so it never covers the end of the card's title, and it never reaches left
+   into the card body. */
 .node .cnt::after{
   content:"";position:absolute;left:0;top:0;width:100%;height:100%;
   border-radius:12px;pointer-events:auto;

@@ -23,6 +23,16 @@
       ],
       "k": [
         {
+          "t": "Paired Organs & Site",
+          "i": "📍",
+          "s": "The adrenal (suprarenal) glands are paired organs lying just medial to the upper pole of each kidney.",
+          "m": [
+            "Paired organs",
+            "Just medial to the upper pole of the kidney"
+          ],
+          "k": []
+        },
+        {
           "t": "Stroma",
           "i": "🛡️",
           "s": "The stroma is a strong fibrous connective tissue capsule that sends thin septae into the gland.",
@@ -772,6 +782,26 @@
                   ]
                 }
               ]
+            },
+            {
+              "t": "Adrenaline Share",
+              "i": "•",
+              "s": "About 80% of the catecholamine secreted from the medulla is adrenaline.",
+              "m": [
+                "80% adrenaline",
+                "Minority noradrenaline"
+              ],
+              "k": [
+                {
+                  "t": "Majority Adrenaline",
+                  "i": "•",
+                  "s": "The 80% figure makes adrenaline the dominant medullary output.",
+                  "m": [
+                    "Dominant hormone",
+                    "Adrenaline"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -802,26 +832,6 @@
                   "m": [
                     "Protein binding",
                     "Stored form"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Adrenaline Share",
-              "i": "•",
-              "s": "About 80% of the catecholamine secreted from the medulla is adrenaline.",
-              "m": [
-                "80% adrenaline",
-                "Minority noradrenaline"
-              ],
-              "k": [
-                {
-                  "t": "Majority Adrenaline",
-                  "i": "•",
-                  "s": "The 80% figure makes adrenaline the dominant medullary output.",
-                  "m": [
-                    "Dominant hormone",
-                    "Adrenaline"
                   ]
                 }
               ]
@@ -1080,7 +1090,7 @@
       "t": "Islets of Langerhans",
       "i": "🧫",
       "cat": "Histology",
-      "s": "Less than 5% of pancreatic cells are endocrine, forming islets of pale-staining cells with fenestrated capillaries and a thin reticular capsule: beta cells 70% in the centre making insulin, alpha 20% at the periphery making glucagon, delta under 5% making somatostatin and PP cells making pancreatic polypeptide.",
+      "s": "The pancreas is a mixed exocrine and endocrine organ, and less than 5% of its cells are endocrine, forming islets of pale-staining cells with fenestrated capillaries and a thin reticular capsule: beta cells 70% in the centre making insulin, alpha 20% at the periphery making glucagon, delta under 5% making somatostatin and PP cells making pancreatic polypeptide.",
       "m": [
         "Islets are under 5% of pancreatic cells",
         "Thin reticular capsule separates islets from acini",
@@ -1324,9 +1334,9 @@
                 {
                   "t": "Rare Cells",
                   "i": "•",
-                  "s": "They are the least numerous of the four types.",
+                  "s": "They are present in small number, the fourth cell type in the lecture's order.",
                   "m": [
-                    "Few",
+                    "Few in number",
                     "Polypeptide output"
                   ]
                 }

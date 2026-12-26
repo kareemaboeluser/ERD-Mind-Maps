@@ -15,7 +15,7 @@
       "t": "Adrenal Function & Site",
       "i": "🏛️",
       "cat": "Anatomy",
-      "s": "The suprarenal gland is two glands in one: a cortex secreting mineralocorticoids, glucocorticoids and sex hormones around a medulla secreting epinephrine and norepinephrine, sitting on the upper pole of each kidney inside the renal fascia but separated from it by perirenal fat.",
+      "s": "The suprarenal gland is two glands in one: a cortex secreting mineralocorticoids, glucocorticoids and sex hormones around a medulla secreting epinephrine and norepinephrine, sitting on the upper pole of each kidney, surrounded by renal fascia but separated from the kidney by perirenal fat.",
       "m": [
         "Cortex: mineralocorticoids, glucocorticoids, sex hormones",
         "Medulla: epinephrine and norepinephrine",
@@ -297,17 +297,7 @@
                 "Liver anteriorly",
                 "Right side"
               ],
-              "k": [
-                {
-                  "t": "Liver Cover",
-                  "i": "•",
-                  "s": "The liver is the structure in front of the right gland.",
-                  "m": [
-                    "Hepatic relation",
-                    "Right lobe"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Left Anterior Relations",
@@ -318,17 +308,7 @@
                 "Lesser sac",
                 "Stomach"
               ],
-              "k": [
-                {
-                  "t": "Three Structures",
-                  "i": "•",
-                  "s": "Three structures sit anterior to the left gland in the handout's list.",
-                  "m": [
-                    "Pancreas first",
-                    "Stomach too"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -349,17 +329,7 @@
                 "Diaphragm posteriorly",
                 "Right and left alike"
               ],
-              "k": [
-                {
-                  "t": "Shared Relation",
-                  "i": "•",
-                  "s": "The only posterior relation the lecture gives for both sides.",
-                  "m": [
-                    "Common to both",
-                    "Posterior rest"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -538,28 +508,7 @@
             "Paraaortic nodes",
             "Single drainage route"
           ],
-          "k": [
-            {
-              "t": "Paraaortic Route",
-              "i": "•",
-              "s": "The paraaortic nodes are the named lymphatic destination.",
-              "m": [
-                "Paraaortic nodes",
-                "Along the aorta"
-              ],
-              "k": [
-                {
-                  "t": "Central Drainage",
-                  "i": "•",
-                  "s": "Drainage follows the vessels to the paraaortic chain.",
-                  "m": [
-                    "Perivascular nodes",
-                    "Central chain"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         }
       ]
     },
@@ -912,29 +861,7 @@
             "Lesser sac",
             "Stomach"
           ],
-          "k": [
-            {
-              "t": "Three Structures",
-              "i": "•",
-              "s": "Three structures are named anteriorly: transverse colon, lesser sac and stomach.",
-              "m": [
-                "Transverse colon",
-                "Lesser sac",
-                "Stomach"
-              ],
-              "k": [
-                {
-                  "t": "Anterior Set",
-                  "i": "•",
-                  "s": "The anterior set is what a surgeon meets first approaching the gland.",
-                  "m": [
-                    "Front of gland",
-                    "Three structures"
-                  ]
-                }
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Posterior Relations",
@@ -1183,7 +1110,7 @@
                 {
                   "t": "Higher Origin",
                   "i": "•",
-                  "s": "Its higher origin is what lets rotation bring the two together.",
+                  "s": "The dorsal bud starts above the ventral bud, so rotation carries the ventral bud up to meet it.",
                   "m": [
                     "Superior start",
                     "Rotation-dependent"
@@ -1203,10 +1130,10 @@
                 {
                   "t": "Hepatic Company",
                   "i": "•",
-                  "s": "It starts life attached to the hepatic bud, which is why its duct system links to the bile duct region.",
+                  "s": "The ventral bud arises in common with the hepatic bud, near the junction of the foregut with the midgut.",
                   "m": [
                     "Hepatic bud",
-                    "Junction site"
+                    "Foregut-midgut junction"
                   ]
                 }
               ]
