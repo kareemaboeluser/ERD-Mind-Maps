@@ -15,7 +15,7 @@
       "t": "Thyroid Hormone Function",
       "i": "⚙️",
       "cat": "Pharmacology",
-      "s": "The gland regulates growth and metabolic rate through thyroxine (T4) and triiodothyronine (T3). Parafollicular C cells make calcitonin, which lowers serum calcium but is not usually significant in human calcium homeostasis. T3 acts on the four B's: brain maturation, bone growth, beta-adrenergic effects and basal metabolic rate.",
+      "s": "The gland regulates growth and metabolic rate through thyroxine (T4) and triiodothyronine (T3). Parafollicular C cells make calcitonin, which lowers serum calcium but is not usually significant in human calcium homeostasis. T3 acts on brain, bone, beta receptors and basal metabolic rate.",
       "m": [
         "Regulates growth and metabolic rate",
         "T4 and T3",
@@ -39,6 +39,146 @@
             "High T3 and T4, low TSH",
             "Negative RAIU scan",
             "No tenderness on palpation"
+          ],
+          "k": [
+            {
+              "t": "Presentation",
+              "i": "🩺",
+              "s": "Weight loss, hyperactivity, diarrhea and heat intolerance.",
+              "m": [
+                "Weight loss",
+                "Hyperactivity",
+                "Diarrhea",
+                "Heat intolerance"
+              ]
+            },
+            {
+              "t": "Labs",
+              "i": "🧪",
+              "s": "High T3 and T4 with a low TSH.",
+              "m": [
+                "High T3 and T4",
+                "Low TSH"
+              ]
+            },
+            {
+              "t": "Scan",
+              "i": "📷",
+              "s": "A radioactive iodine uptake (RAIU) thyroid scan comes back negative.",
+              "m": [
+                "Negative RAIU"
+              ]
+            },
+            {
+              "t": "Examination",
+              "i": "🖐️",
+              "s": "The patient denies tenderness on thyroid palpation.",
+              "m": [
+                "No tenderness"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Main Hormones",
+          "i": "🧪",
+          "s": "Thyroxine (T4) and triiodothyronine (T3) regulate growth and metabolic rate.",
+          "m": [
+            "T4 thyroxine",
+            "T3 triiodothyronine",
+            "Growth and metabolic rate"
+          ],
+          "k": [
+            {
+              "t": "T4",
+              "i": "4️⃣",
+              "s": "Thyroxine, one of the two major hormones.",
+              "m": [
+                "Thyroxine"
+              ]
+            },
+            {
+              "t": "T3",
+              "i": "3️⃣",
+              "s": "Triiodothyronine, the other major hormone.",
+              "m": [
+                "Triiodothyronine"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Calcitonin",
+          "i": "🦴",
+          "s": "Parafollicular C cells produce calcitonin, which lowers serum calcium, but in humans it is not usually significant in maintaining calcium homeostasis.",
+          "m": [
+            "From parafollicular C cells",
+            "Lowers serum calcium",
+            "Not usually significant in humans"
+          ],
+          "k": [
+            {
+              "t": "Source",
+              "i": "🦋",
+              "s": "Produced by the parafollicular C cells of the thyroid.",
+              "m": [
+                "C cells"
+              ]
+            },
+            {
+              "t": "Calcium Role",
+              "i": "📉",
+              "s": "It lowers serum calcium but is not usually significant in human calcium homeostasis.",
+              "m": [
+                "Lowers calcium",
+                "Not significant"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "T3 Functions: 4 B's",
+          "i": "🧠",
+          "s": "Brain maturation, bone growth, beta-adrenergic effects, and basal metabolic rate increases.",
+          "m": [
+            "Brain maturation",
+            "Bone growth",
+            "Beta-adrenergic effects",
+            "Basal metabolic rate increases"
+          ],
+          "k": [
+            {
+              "t": "Brain Maturation",
+              "i": "🧠",
+              "s": "T3 supports brain maturation.",
+              "m": [
+                "Brain maturation"
+              ]
+            },
+            {
+              "t": "Bone Growth",
+              "i": "🦴",
+              "s": "T3 supports bone growth.",
+              "m": [
+                "Bone growth"
+              ]
+            },
+            {
+              "t": "Beta-Adrenergic Effects",
+              "i": "❤️",
+              "s": "T3 produces beta-adrenergic effects.",
+              "m": [
+                "Beta-adrenergic"
+              ]
+            },
+            {
+              "t": "Basal Metabolic Rate",
+              "i": "🔥",
+              "s": "T3 increases the basal metabolic rate.",
+              "m": [
+                "BMR increases"
+              ]
+            }
           ]
         }
       ]
@@ -47,7 +187,7 @@
       "t": "Hormone Synthesis Steps",
       "i": "⛓️",
       "cat": "Pharmacology",
-      "s": "Thyroid hormones are T3 and T4, made from iodine and tyrosine in six steps: iodide trapping by the sodium-iodide symporter, oxidation by thyroidal peroxidase, iodination of tyrosine in thyroglobulin to MIT and DIT, coupling to T3 and T4, storage in the follicle, then proteolytic release. Thioamides act on steps 2 to 4.",
+      "s": "Thyroid hormones are T3 and T4, made from iodine and tyrosine in six steps: iodide trapping by the sodium-iodide symporter, oxidation by thyroidal peroxidase, iodination of tyrosine to MIT and DIT, coupling to T3 and T4, storage, then proteolytic release. Thioamides act on steps 2 to 4.",
       "m": [
         "Made from iodine and tyrosine",
         "Six steps from trapping to release",
@@ -61,12 +201,92 @@
       ],
       "k": [
         {
+          "t": "Materials",
+          "i": "🧂",
+          "s": "Iodine and tyrosine.",
+          "m": [
+            "Iodine",
+            "Tyrosine"
+          ],
+          "k": [
+            {
+              "t": "Iodine",
+              "i": "🧂",
+              "s": "Iodine is the raw material that gets trapped, oxidized and attached.",
+              "m": [
+                "Iodine"
+              ]
+            },
+            {
+              "t": "Tyrosine",
+              "i": "🧬",
+              "s": "Tyrosine residues in thyroglobulin carry the iodine.",
+              "m": [
+                "Tyrosine in thyroglobulin"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Step 1: Trapping",
+          "i": "1️⃣",
+          "s": "Iodide is trapped by the sodium-iodide symporter.",
+          "m": [
+            "Sodium-iodide symporter"
+          ]
+        },
+        {
+          "t": "Step 2: Oxidation",
+          "i": "2️⃣",
+          "s": "Iodide is oxidized by thyroidal peroxidase to iodine.",
+          "m": [
+            "Thyroidal peroxidase",
+            "Iodide to iodine"
+          ]
+        },
+        {
+          "t": "Step 3: Iodination",
+          "i": "3️⃣",
+          "s": "Tyrosine in thyroglobulin is iodinated, forming MIT and DIT.",
+          "m": [
+            "Tyrosine iodinated",
+            "MIT monoiodotyrosine",
+            "DIT diiodotyrosine"
+          ]
+        },
+        {
           "t": "Step 4: Coupling",
           "i": "4️⃣",
           "s": "MIT plus DIT gives T3, and DIT plus DIT gives T4.",
           "m": [
             "MIT + DIT gives T3",
             "DIT + DIT gives T4"
+          ]
+        },
+        {
+          "t": "Step 5: Storage",
+          "i": "5️⃣",
+          "s": "The hormones are stored in the follicle.",
+          "m": [
+            "Storage"
+          ]
+        },
+        {
+          "t": "Step 6: Release",
+          "i": "6️⃣",
+          "s": "Release by proteolysis.",
+          "m": [
+            "Proteolysis"
+          ]
+        },
+        {
+          "t": "Where Thioamides Act",
+          "i": "🎯",
+          "s": "Thioamide drugs act on steps 2 to 4: oxidation, iodination and coupling.",
+          "m": [
+            "Step 2 oxidation",
+            "Step 3 iodination",
+            "Step 4 coupling"
           ]
         },
         {
@@ -78,6 +298,32 @@
             "TSH from pituitary",
             "Thyroid hormone output",
             "Negative feedback"
+          ],
+          "k": [
+            {
+              "t": "TRH",
+              "i": "🧠",
+              "s": "Hypothalamic TRH drives the axis.",
+              "m": [
+                "Hypothalamic"
+              ]
+            },
+            {
+              "t": "TSH",
+              "i": "⬆️",
+              "s": "Pituitary TSH stimulates the gland.",
+              "m": [
+                "Pituitary"
+              ]
+            },
+            {
+              "t": "Negative Feedback",
+              "i": "↩️",
+              "s": "Thyroid hormones feed back negatively on the axis.",
+              "m": [
+                "Feedback by T3 and T4"
+              ]
+            }
           ]
         }
       ]
@@ -95,6 +341,15 @@
       ],
       "k": [
         {
+          "t": "Goal",
+          "i": "🎯",
+          "s": "Decrease the synthesis and/or release of additional hormone.",
+          "m": [
+            "Decrease synthesis",
+            "Decrease release"
+          ]
+        },
+        {
           "t": "Removal of the Gland",
           "i": "✂️",
           "s": "Surgery, or destruction of the gland by beta particles from radioactive iodine 131I, which is selectively taken up by thyroid follicular cells.",
@@ -104,6 +359,14 @@
             "Selective uptake by follicular cells"
           ],
           "k": [
+            {
+              "t": "Surgery",
+              "i": "🔪",
+              "s": "Surgical removal of part or all of the thyroid.",
+              "m": [
+                "Partial or total removal"
+              ]
+            },
             {
               "t": "Radioactive Iodine",
               "i": "☢️",
@@ -151,6 +414,24 @@
             "Inhibit oxidative iodination",
             "Inhibit coupling",
             "PTU also blocks T4 to T3"
+          ],
+          "k": [
+            {
+              "t": "Concentration",
+              "i": "🎯",
+              "s": "Thioamides are concentrated in the thyroid gland.",
+              "m": [
+                "Concentrated in the gland"
+              ]
+            },
+            {
+              "t": "PTU Extra Action",
+              "i": "➕",
+              "s": "Propylthiouracil can also block the conversion of T4 to T3.",
+              "m": [
+                "Blocks T4 to T3"
+              ]
+            }
           ]
         }
       ]
@@ -185,6 +466,14 @@
           ],
           "k": [
             {
+              "t": "Propranolol",
+              "i": "💊",
+              "s": "The beta-blocker named in the lecture for this purpose.",
+              "m": [
+                "Propranolol"
+              ]
+            },
+            {
               "t": "Alternative",
               "i": "🫀",
               "s": "Diltiazem, a calcium channel blocker, is the alternative in severe heart failure or asthma.",
@@ -203,6 +492,32 @@
             "PTU for peripheral conversion",
             "Iodides",
             "Glucocorticoids against shock"
+          ],
+          "k": [
+            {
+              "t": "PTU",
+              "i": "💊",
+              "s": "Used because it inhibits peripheral conversion of T4 to T3, which methimazole does not.",
+              "m": [
+                "Inhibits T4 to T3"
+              ]
+            },
+            {
+              "t": "Iodides",
+              "i": "🧂",
+              "s": "Iodides are part of the storm regimen.",
+              "m": [
+                "Iodide"
+              ]
+            },
+            {
+              "t": "Glucocorticoids",
+              "i": "🛡️",
+              "s": "Glucocorticoids protect against shock.",
+              "m": [
+                "Protect against shock"
+              ]
+            }
           ]
         },
         {
@@ -213,6 +528,25 @@
             "Wolff-Chaikoff effect",
             "Lasts a few days",
             "Inhibits release from thyroglobulin"
+          ],
+          "k": [
+            {
+              "t": "Wolff-Chaikoff",
+              "i": "⏱️",
+              "s": "Iodide inhibits iodination of tyrosines, an acute effect that lasts only a few days.",
+              "m": [
+                "Acute",
+                "A few days"
+              ]
+            },
+            {
+              "t": "Release Block",
+              "i": "🔒",
+              "s": "Iodide inhibits release of thyroid hormones from thyroglobulin by mechanisms not yet understood.",
+              "m": [
+                "Mechanism unknown"
+              ]
+            }
           ]
         },
         {
@@ -225,6 +559,24 @@
             "Decreases vascularity",
             "Stops working in a few weeks",
             "Oral"
+          ],
+          "k": [
+            {
+              "t": "Pre-Surgery Use",
+              "i": "🔪",
+              "s": "Used before surgery because it decreases the vascularity of the thyroid gland.",
+              "m": [
+                "Decreases vascularity"
+              ]
+            },
+            {
+              "t": "Tolerance",
+              "i": "⌛",
+              "s": "Not useful long term, because the thyroid ceases to respond after a few weeks.",
+              "m": [
+                "Ceases to respond"
+              ]
+            }
           ]
         },
         {
@@ -254,6 +606,35 @@
       ],
       "k": [
         {
+          "t": "Ionic Inhibitors",
+          "i": "🚫",
+          "s": "Perchlorates and thiocyanates, not used any more because of aplastic anaemia.",
+          "m": [
+            "Perchlorates",
+            "Thiocyanates",
+            "Aplastic anaemia"
+          ],
+          "k": [
+            {
+              "t": "Members",
+              "i": "🧪",
+              "s": "Perchlorates and thiocyanates.",
+              "m": [
+                "Perchlorates",
+                "Thiocyanates"
+              ]
+            },
+            {
+              "t": "Why Abandoned",
+              "i": "⚠️",
+              "s": "Aplastic anaemia made them unusable.",
+              "m": [
+                "Aplastic anaemia"
+              ]
+            }
+          ]
+        },
+        {
           "t": "Thioamides",
           "i": "💊",
           "s": "Propylthiouracil, methimazole and carbimazole.",
@@ -263,6 +644,16 @@
             "Carbimazole"
           ],
           "k": [
+            {
+              "t": "Members",
+              "i": "🧪",
+              "s": "Propylthiouracil, methimazole, carbimazole.",
+              "m": [
+                "PTU",
+                "Methimazole",
+                "Carbimazole"
+              ]
+            },
             {
               "t": "Pharmacokinetics & Limits",
               "i": "⏱️",
@@ -274,8 +665,70 @@
                 "Methimazole single dose",
                 "Slow onset, not for storm",
                 "Relapse may occur"
+              ],
+              "k": [
+                {
+                  "t": "Absorption",
+                  "i": "💊",
+                  "s": "Well absorbed from the gastrointestinal tract, but with short half-lives.",
+                  "m": [
+                    "Well absorbed",
+                    "Short half-lives"
+                  ]
+                },
+                {
+                  "t": "Dosing",
+                  "i": "📅",
+                  "s": "Several doses of PTU per day, whereas a single dose of methimazole may be sufficient because of the duration of its effect.",
+                  "m": [
+                    "PTU several doses",
+                    "Methimazole once"
+                  ]
+                },
+                {
+                  "t": "Storm Limitation",
+                  "i": "⚡",
+                  "s": "Effects are slow in onset, so they are not effective in the treatment of thyroid storm.",
+                  "m": [
+                    "Slow onset",
+                    "Not for storm"
+                  ]
+                },
+                {
+                  "t": "Relapse",
+                  "i": "🔁",
+                  "s": "Relapse may occur.",
+                  "m": [
+                    "Relapse may occur"
+                  ]
+                }
               ]
             }
+          ]
+        },
+        {
+          "t": "Iodides",
+          "i": "🧂",
+          "s": "Potassium iodide and sodium iodide.",
+          "m": [
+            "KI",
+            "NaI"
+          ]
+        },
+        {
+          "t": "Radioactive Iodine",
+          "i": "☢️",
+          "s": "131I, taken up selectively by the follicular cells.",
+          "m": [
+            "131I"
+          ]
+        },
+        {
+          "t": "Beta-Blockers",
+          "i": "❤️",
+          "s": "Propranolol, used for the sympathetic effects.",
+          "m": [
+            "Propranolol"
           ]
         }
       ]
@@ -300,6 +753,51 @@
       ],
       "k": [
         {
+          "t": "Mechanism",
+          "i": "🔬",
+          "s": "All thioamides inhibit peroxidase-catalysed iodine organification and iodotyrosine condensation, act as immunosuppressants, and PTU also inhibits T4 conversion to T3.",
+          "m": [
+            "Inhibit organification",
+            "Inhibit iodotyrosine condensation",
+            "Immunosuppressant",
+            "PTU blocks T4 to T3"
+          ],
+          "k": [
+            {
+              "t": "Organification",
+              "i": "🚫",
+              "s": "Peroxidase-catalysed iodine organification is inhibited.",
+              "m": [
+                "Peroxidase blocked"
+              ]
+            },
+            {
+              "t": "Condensation",
+              "i": "🚫",
+              "s": "Iodotyrosine condensation is inhibited.",
+              "m": [
+                "Coupling blocked"
+              ]
+            },
+            {
+              "t": "Immunosuppression",
+              "i": "🛡️",
+              "s": "They also act as immunosuppressants.",
+              "m": [
+                "Immunosuppressant"
+              ]
+            },
+            {
+              "t": "PTU Extra Step",
+              "i": "➕",
+              "s": "Propylthiouracil also inhibits the conversion of T4 to T3.",
+              "m": [
+                "Blocks T4 to T3"
+              ]
+            }
+          ]
+        },
+        {
           "t": "Characteristics",
           "i": "⏳",
           "s": "Effect appears slowly, in 3-4 weeks hyperthyroidism is ameliorated and in 2-3 months the BMR is normalized; long-term use gives thyroid hyperplasia; methimazole is 10 times as potent as PTU.",
@@ -310,6 +808,23 @@
             "Methimazole 10x PTU"
           ],
           "k": [
+            {
+              "t": "Time Course",
+              "i": "📅",
+              "s": "In 3-4 weeks hyperthyroidism is ameliorated, and in 2-3 months the BMR is normalized.",
+              "m": [
+                "3-4 weeks",
+                "2-3 months"
+              ]
+            },
+            {
+              "t": "Potency",
+              "i": "⚖️",
+              "s": "Methimazole is 10 times as potent as propylthiouracil.",
+              "m": [
+                "Methimazole 10x"
+              ]
+            },
             {
               "t": "Stored Hormone",
               "i": "🗄️",
@@ -330,17 +845,72 @@
             "When 131I is not permitted",
             "Operation preparation",
             "Thyroid crisis with PTU"
+          ],
+          "k": [
+            {
+              "t": "Mild Disease",
+              "i": "🩺",
+              "s": "Used in mild hyperthyroidism and when 131I is not permitted.",
+              "m": [
+                "Mild disease"
+              ]
+            },
+            {
+              "t": "Preparation",
+              "i": "🔪",
+              "s": "Used for operation preparation.",
+              "m": [
+                "Pre-operative"
+              ]
+            },
+            {
+              "t": "Crisis",
+              "i": "⚡",
+              "s": "Used in thyroid crisis, propylthiouracil.",
+              "m": [
+                "PTU in crisis"
+              ]
+            }
           ]
         },
         {
           "t": "Adverse Reactions",
           "i": "⚠️",
-          "s": "Long-term use gives thyroid hyperplasia, pruritic skin rash is the most common reaction, agranulocytosis is the severe one, and fever, nausea and gastrointestinal distress occur; edema is listed among the relatively rare effects.",
+          "s": "Long-term use gives thyroid hyperplasia, pruritic skin rash is the most common reaction, agranulocytosis is the severe one, and fever, nausea and gastrointestinal distress occur.",
           "m": [
             "Thyroid hyperplasia long term",
             "Pruritic rash commonest",
             "Agranulocytosis severe",
             "Fever, nausea, GI distress"
+          ],
+          "k": [
+            {
+              "t": "Commonest",
+              "i": "🔴",
+              "s": "Pruritic skin rash is the most common adverse reaction.",
+              "m": [
+                "Pruritic rash"
+              ]
+            },
+            {
+              "t": "Severe",
+              "i": "☠️",
+              "s": "Agranulocytosis is the severe adverse reaction.",
+              "m": [
+                "Agranulocytosis"
+              ]
+            },
+            {
+              "t": "Others",
+              "i": "🤒",
+              "s": "Fever, nausea and gastrointestinal distress; edema is listed among the relatively rare effects.",
+              "m": [
+                "Fever",
+                "Nausea",
+                "GI distress",
+                "Edema"
+              ]
+            }
           ]
         },
         {
@@ -368,6 +938,37 @@
       ],
       "k": [
         {
+          "t": "Action",
+          "i": "🎯",
+          "s": "Inhibition of T3 and T4 synthesis and release, and decrease of size and vascularity of the hyperplastic gland, with a response within 24 hours and a maximum within 10-15 days.",
+          "m": [
+            "Inhibit synthesis and release",
+            "Decrease size and vascularity",
+            "Response within 24 h",
+            "Maximum 10-15 days"
+          ],
+          "k": [
+            {
+              "t": "Speed",
+              "i": "⚡",
+              "s": "Response within 24 hours, maximum within 10-15 days, the fastest of the classes.",
+              "m": [
+                "24 hours",
+                "10-15 days"
+              ]
+            },
+            {
+              "t": "Vascularity",
+              "i": "🩸",
+              "s": "The gland shrinks and becomes less vascular.",
+              "m": [
+                "Size decreases",
+                "Vascularity decreases"
+              ]
+            }
+          ]
+        },
+        {
           "t": "Clinical Use",
           "i": "🏥",
           "s": "Restricted to operation preparation, 7-10 days before the operation, and thyroid crisis together with thioamides, propranolol or diltiazem, and hydrocortisone.",
@@ -375,6 +976,26 @@
             "Operation preparation 7-10 days",
             "Thyroid crisis",
             "With thioamides, propranolol or diltiazem, hydrocortisone"
+          ],
+          "k": [
+            {
+              "t": "Preparation Window",
+              "i": "📅",
+              "s": "7-10 days before operation.",
+              "m": [
+                "7-10 days"
+              ]
+            },
+            {
+              "t": "Crisis Regimen",
+              "i": "⚡",
+              "s": "In thyroid crisis with thioamides and propranolol or diltiazem plus hydrocortisone.",
+              "m": [
+                "Thioamides",
+                "Propranolol or diltiazem",
+                "Hydrocortisone"
+              ]
+            }
           ]
         },
         {
@@ -388,6 +1009,23 @@
             "Mucous membrane ulceration"
           ],
           "k": [
+            {
+              "t": "Acneiform Rash",
+              "i": "🔴",
+              "s": "An acneiform rash is one adverse reaction.",
+              "m": [
+                "Acneiform"
+              ]
+            },
+            {
+              "t": "Iodism",
+              "i": "🧂",
+              "s": "Iodism: swollen salivary glands and mucous membrane ulcerations.",
+              "m": [
+                "Swollen salivary glands",
+                "Ulcerations"
+              ]
+            },
             {
               "t": "Minor Effects",
               "i": "🤒",
@@ -410,6 +1048,36 @@
             "Lugol's solution",
             "10% KI",
             "5% iodine"
+          ]
+        },
+        {
+          "t": "Thioamides vs Iodides",
+          "i": "⚖️",
+          "s": "Thioamides inhibit synthesis and act slowly in weeks; iodides inhibit synthesis and release, act within 24 hours, and are used for preparation and crisis.",
+          "m": [
+            "Thioamides slow, weeks",
+            "Iodides fastest, 24 hours",
+            "Different adverse reactions"
+          ],
+          "k": [
+            {
+              "t": "Speed",
+              "i": "⏱️",
+              "s": "Thioamides are slow, 3-4 weeks with BMR normal in 2-3 months; iodides respond within 24 hours, maximum 10-15 days.",
+              "m": [
+                "Thioamides slow",
+                "Iodides fast"
+              ]
+            },
+            {
+              "t": "Adverse",
+              "i": "⚠️",
+              "s": "Thioamides: pruritic rash commonest, agranulocytosis severe. Iodides: acneiform rash and iodism.",
+              "m": [
+                "Rash and agranulocytosis",
+                "Rash and iodism"
+              ]
+            }
           ]
         }
       ]

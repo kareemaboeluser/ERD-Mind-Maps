@@ -15,7 +15,7 @@
    "t": "Adrenal Architecture",
    "i": "🏛️",
    "cat": "Histology",
-   "s": "A strong fibrous capsule sends septa and delicate strands carrying arterioles into the gland, reticular fibers support the parenchyma, and the two parenchymal populations differ in origin - mesodermal steroid-secreting cortical cells and neural-crest chromaffin medullary cells, the same lineage as sympathetic ganglion cells.",
+   "s": "A strong fibrous capsule sends septa and delicate strands carrying arterioles into the gland, reticular fibers support the parenchyma, and the two parenchymal populations differ in origin - mesodermal steroid-secreting cortical cells and neural-crest chromaffin medullary cells.",
    "m": [
     "Fibrous capsule with septa and delicate strands carrying vessels",
     "Parenchyma supported by reticular fibers",
@@ -29,6 +29,202 @@
      "m": [
       "Paired organs",
       "Just medial to the upper pole of the kidney"
+     ],
+     "k": []
+    },
+    {
+     "t": "Stroma",
+     "i": "🛡️",
+     "s": "The stroma is a strong fibrous connective tissue capsule that sends thin septae into the gland.",
+     "m": [
+      "Strong fibrous capsule",
+      "Thin septae into the gland"
+     ],
+     "k": [
+      {
+       "t": "Fibrous Capsule",
+       "i": "•",
+       "s": "A strong fibrous capsule encloses the gland.",
+       "m": [
+        "Fibrous nature",
+        "Outer covering"
+       ],
+       "k": [
+        {
+         "t": "Strength",
+         "i": "•",
+         "s": "The capsule is described as strong, which is why it holds the gland's shape.",
+         "m": [
+          "Dense tissue",
+          "Outer shell"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Septa",
+       "i": "•",
+       "s": "The capsule sends thin septae into the gland.",
+       "m": [
+        "Thin septae",
+        "Inward extensions"
+       ],
+       "k": [
+        {
+         "t": "Internal Partition",
+         "i": "•",
+         "s": "The septa are thin, so they divide without forming thick trabeculae.",
+         "m": [
+          "Delicate division",
+          "Into the cortex"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Vascular Strands",
+       "i": "•",
+       "s": "The capsule extends into the cortex as delicate strands carrying arterioles and capillaries.",
+       "m": [
+        "Delicate strands",
+        "Arterioles and capillaries"
+       ],
+       "k": [
+        {
+         "t": "Vessel Route",
+         "i": "•",
+         "s": "These strands are the route by which vessels enter the cortex.",
+         "m": [
+          "Vessels carried in",
+          "Cortical entry"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Reticular Fibers",
+       "i": "•",
+       "s": "The parenchymal cells of the cortex are supported by reticular fibers.",
+       "m": [
+        "Reticular fiber network",
+        "Support for cortical cells"
+       ],
+       "k": [
+        {
+         "t": "Support Network",
+         "i": "•",
+         "s": "A fine reticular mesh holds the cortical cells in place.",
+         "m": [
+          "Fine mesh",
+          "Cortical support"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Two Cell Populations",
+     "i": "🧬",
+     "s": "The parenchymal cells come from two embryological origins, and the difference in origin is reflected in different endocrine function.",
+     "m": [
+      "Two origins",
+      "Origin matches function"
+     ],
+     "k": [
+      {
+       "t": "Cortical Cells",
+       "i": "•",
+       "s": "Adrenal cortical cells are steroid-secreting cells derived from mesodermal mesenchyme.",
+       "m": [
+        "Steroid-secreting",
+        "Mesodermal mesenchyme"
+       ],
+       "k": [
+        {
+         "t": "Mesodermal Lineage",
+         "i": "•",
+         "s": "The cortex is mesodermal, which fits its steroid output.",
+         "m": [
+          "Mesoderm",
+          "Steroid cells"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Medullary Cells",
+       "i": "•",
+       "s": "Adrenal medullary chromaffin cells secrete catecholamines and derive from the neural crest, the source of sympathetic ganglion cells.",
+       "m": [
+        "Chromaffin cells",
+        "Catecholamines",
+        "Neural crest"
+       ],
+       "k": [
+        {
+         "t": "Neural-Crest Lineage",
+         "i": "•",
+         "s": "Sharing an origin with sympathetic ganglion cells is what makes the medulla a modified sympathetic tissue.",
+         "m": [
+          "Sympathetic link",
+          "Neural crest"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Two Parts",
+     "i": "⚖️",
+     "s": "The gland divides into an outer cortex and an inner medulla that differ in origin, structure and function.",
+     "m": [
+      "Outer cortex",
+      "Inner medulla",
+      "Different origin, structure and function"
+     ],
+     "k": [
+      {
+       "t": "Outer Cortex",
+       "i": "•",
+       "s": "The cortex is the outer part and carries the steroid-secreting cells.",
+       "m": [
+        "Outer position",
+        "Steroid output"
+       ],
+       "k": [
+        {
+         "t": "Cortical Position",
+         "i": "•",
+         "s": "Being outer is what places the cortex against the capsule.",
+         "m": [
+          "Against capsule",
+          "Outer zone"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Inner Medulla",
+       "i": "•",
+       "s": "The medulla is the inner part and carries the chromaffin cells.",
+       "m": [
+        "Inner position",
+        "Catecholamine output"
+       ],
+       "k": [
+        {
+         "t": "Medullary Position",
+         "i": "•",
+         "s": "The medulla sits at the centre of the gland.",
+         "m": [
+          "Central position",
+          "Catecholamines"
+         ]
+        }
+       ]
+      }
      ]
     }
    ]
@@ -37,36 +233,631 @@
    "t": "Steroid Cell Design",
    "i": "🔬",
    "cat": "Histology",
-   "s": "Steroid-secreting cells have pale euchromatic nuclei, abundant smooth endoplasmic reticulum and mitochondria carrying the steroid enzymes, the mitochondria also making ATP, and many lipid droplets storing cholesterol; the enzymes convert cholesterol and pregnenolone into active steroid, they make steroid on demand and let it diffuse out rather than storing it in granules.",
+   "s": "Steroid-secreting cells have pale euchromatic nuclei, abundant smooth endoplasmic reticulum and mitochondria carrying the steroid enzymes, and many lipid droplets storing cholesterol; they make steroid on demand and let it diffuse out rather than storing it in granules.",
    "m": [
     "Pale euchromatic nuclei for transcription",
     "Abundant sER and mitochondria carry the steroid enzymes",
     "Lipid droplets store cholesterol; steroid is made on demand and diffuses out"
+   ],
+   "k": [
+    {
+     "t": "Nuclear Feature",
+     "i": "🧠",
+     "s": "The nuclei are pale and euchromatic, consistent with transcription of the many genes needed for steroid synthesis.",
+     "m": [
+      "Pale nuclei",
+      "Euchromatic",
+      "Many genes transcribed"
+     ],
+     "k": [
+      {
+       "t": "Euchromatin",
+       "i": "•",
+       "s": "Euchromatin signals active transcription.",
+       "m": [
+        "Open chromatin",
+        "Active genes"
+       ],
+       "k": [
+        {
+         "t": "Transcription Load",
+         "i": "•",
+         "s": "Steroid synthesis needs many enzymes, so the cells keep their chromatin open.",
+         "m": [
+          "Many enzymes",
+          "Open chromatin"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Organelles",
+     "i": "⚙️",
+     "s": "Abundant smooth endoplasmic reticulum and mitochondria hold the enzymes for cholesterol synthesis and for converting pregnenolone into active steroids, and mitochondria also make ATP.",
+     "m": [
+      "Abundant sER",
+      "Many mitochondria",
+      "Enzymes for cholesterol and pregnenolone conversion"
+     ],
+     "k": [
+      {
+       "t": "Smooth ER",
+       "i": "•",
+       "s": "The smooth endoplasmic reticulum is abundant and carries steroid enzymes.",
+       "m": [
+        "Abundant sER",
+        "Enzyme site"
+       ],
+       "k": [
+        {
+         "t": "Enzyme Location",
+         "i": "•",
+         "s": "The sER is where cholesterol synthesis and steroid conversion enzymes sit.",
+         "m": [
+          "Cholesterol synthesis",
+          "Conversion steps"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Mitochondria",
+       "i": "•",
+       "s": "Mitochondria synthesize ATP and contain enzymes for steroid synthesis.",
+       "m": [
+        "ATP production",
+        "Steroid enzymes"
+       ],
+       "k": [
+        {
+         "t": "Dual Role",
+         "i": "•",
+         "s": "The mitochondrion both powers the cell and contributes steroid enzymes.",
+         "m": [
+          "Energy and enzymes",
+          "Two functions"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Lipid Droplets",
+     "i": "💧",
+     "s": "Many lipid droplets store cholesterol, the precursor molecule for steroids.",
+     "m": [
+      "Many lipid droplets",
+      "Cholesterol store"
+     ],
+     "f": [
+      {
+       "q": "Which cells carry many large lipid droplets in the adrenal cortex?",
+       "a": "The cells of the zona fasciculata, the spongiocytes."
+      }
+     ],
+     "k": [
+      {
+       "t": "Cholesterol Store",
+       "i": "•",
+       "s": "The droplets hold cholesterol as the precursor for steroid synthesis.",
+       "m": [
+        "Cholesterol",
+        "Precursor pool"
+       ],
+       "k": [
+        {
+         "t": "Readily Available Precursor",
+         "i": "•",
+         "s": "Storing cholesterol in droplets keeps precursor available for on-demand synthesis.",
+         "m": [
+          "Precursor on hand",
+          "Droplet pool"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "On-Demand Synthesis",
+     "i": "🔁",
+     "s": "Steroids are synthesized on demand from cholesterol, not stored in granules, and are not released by exocytosis.",
+     "m": [
+      "Made on demand",
+      "Not stored in granules",
+      "No exocytosis"
+     ],
+     "c": [
+      "Because nothing is stored, the rate of synthesis is the rate of secretion - the cell cannot release a pre-made stock."
+     ],
+     "k": [
+      {
+       "t": "No Granule Store",
+       "i": "•",
+       "s": "Unlike protein hormones, steroids are not held in secretory granules.",
+       "m": [
+        "No granules",
+        "No stored product"
+       ],
+       "k": [
+        {
+         "t": "Contrast with Proteins",
+         "i": "•",
+         "s": "Protein hormones are stored and released by exocytosis; steroids are not.",
+         "m": [
+          "Protein contrast",
+          "No storage"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Free Diffusion",
+       "i": "•",
+       "s": "As small lipid-soluble molecules, steroids diffuse freely through the plasma membrane.",
+       "m": [
+        "Lipid soluble",
+        "Diffuse out"
+       ],
+       "k": [
+        {
+         "t": "Exit Route",
+         "i": "•",
+         "s": "Diffusion replaces exocytosis as the way the hormone leaves the cell.",
+         "m": [
+          "Passive exit",
+          "Membrane crossing"
+         ]
+        }
+       ]
+      }
+     ]
+    }
    ]
-  ,
-   "c": ["Because nothing is stored, the rate of synthesis is the rate of secretion - the cell cannot release a pre-made stock."]},
+  },
   {
    "t": "Cortical Zones",
    "i": "🎨",
    "cat": "Histology",
-   "s": "The cortex is divided by cell arrangement into glomerulosa (15%, outermost, rounded clusters of columnar cells on fenestrated capillaries, aldosterone), fasciculata (75%, the thick middle zone, long cords of large polyhedral spongiocytes whose lipid droplets dissolve in preparation, cortisol) and reticularis (10%, innermost, irregular cords of smaller polyhedral cells, weak androgens).",
+   "s": "The cortex is divided by cell arrangement into glomerulosa (15%, rounded clusters of columnar cells, aldosterone), fasciculata (75%, long cords of large spongiocytes, cortisol) and reticularis (10%, irregular cords of smaller cells, weak androgens).",
    "m": [
     "Glomerulosa 15%: rounded clusters, mineralocorticoids",
     "Fasciculata 75%: long cords of spongiocytes, glucocorticoids",
     "Reticularis 10%: irregular network, weak androgens"
+   ],
+   "k": [
+    {
+     "t": "Zona Glomerulosa",
+     "i": "🟢",
+     "s": "The outermost zone is 15% of the cortex and consists of rounded or arched clusters of columnar cells with fenestrated capillaries, making mineralocorticoids, mainly aldosterone.",
+     "m": [
+      "15% of cortex",
+      "Outermost",
+      "Rounded or arched clusters",
+      "Aldosterone"
+     ],
+     "v": [
+      {
+       "l": "Zona glomerulosa share",
+       "v": "15% of the cortex"
+      }
+     ],
+     "k": [
+      {
+       "t": "Arrangement",
+       "i": "•",
+       "s": "The cells form rounded or arched clusters under the capsule.",
+       "m": [
+        "Rounded clusters",
+        "Arched groups"
+       ],
+       "k": [
+        {
+         "t": "Cluster Pattern",
+         "i": "•",
+         "s": "The cluster arrangement is what gives the zone its name.",
+         "m": [
+          "Glomerular look",
+          "Outer zone"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Product",
+       "i": "•",
+       "s": "Its cells synthesize mineralocorticoids, mainly aldosterone.",
+       "m": [
+        "Mineralocorticoids",
+        "Aldosterone"
+       ],
+       "k": [
+        {
+         "t": "Aldosterone Output",
+         "i": "•",
+         "s": "Aldosterone is the main product of this zone.",
+         "m": [
+          "Main mineralocorticoid",
+          "Sodium handling"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Zona Fasciculata",
+     "i": "🟡",
+     "s": "The thick middle zone is 75% of the cortex, made of long cords of large polyhedral cells full of lipid droplets that dissolve in preparation, leaving spongiocytes that make glucocorticoids, especially cortisol.",
+     "m": [
+      "75% of cortex",
+      "Thick middle zone",
+      "Long cords of large polyhedral cells",
+      "Cortisol"
+     ],
+     "v": [
+      {
+       "l": "Zona fasciculata share",
+       "v": "75% of the cortex"
+      }
+     ],
+     "f": [
+      {
+       "q": "Why are fasciculata cells called spongiocytes?",
+       "a": "Their many large lipid droplets dissolve during preparation, leaving the cells looking spongy."
+      }
+     ],
+     "k": [
+      {
+       "t": "Cord Arrangement",
+       "i": "•",
+       "s": "The cells form long cords or fascicles separated by fenestrated capillaries.",
+       "m": [
+        "Long cords",
+        "Fascicles"
+       ],
+       "k": [
+        {
+         "t": "Fascicle Name",
+         "i": "•",
+         "s": "The fascicular arrangement is what names the zone.",
+         "m": [
+          "Cord pattern",
+          "Middle zone"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Spongiocytes",
+       "i": "•",
+       "s": "The cells are large and polyhedral with many large lipid droplets; the lipid dissolves during preparation, so they look spongy.",
+       "m": [
+        "Large polyhedral cells",
+        "Lipid droplets dissolve",
+        "Spongy appearance"
+       ],
+       "k": [
+        {
+         "t": "Spongy Cytoplasm",
+         "i": "•",
+         "s": "The dissolved lipid leaves a spongy cytoplasm, hence the name spongiocyte.",
+         "m": [
+          "Spongy look",
+          "Lipid loss"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Product",
+       "i": "•",
+       "s": "These cells synthesize glucocorticoids, especially cortisol.",
+       "m": [
+        "Glucocorticoids",
+        "Cortisol"
+       ],
+       "k": [
+        {
+         "t": "Cortisol Output",
+         "i": "•",
+         "s": "Cortisol is the main glucocorticoid of this zone.",
+         "m": [
+          "Main glucocorticoid",
+          "Metabolic effects"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Zona Reticularis",
+     "i": "🔴",
+     "s": "The innermost zone is 10% of the cortex, polyhedral cells smaller than those of the fasciculata arranged in a network of irregular cords, making adrenal sex steroids that are weak androgens.",
+     "m": [
+      "10% of cortex",
+      "Innermost zone",
+      "Network of irregular cords",
+      "Weak androgens"
+     ],
+     "v": [
+      {
+       "l": "Zona reticularis share",
+       "v": "10% of the cortex"
+      }
+     ],
+     "k": [
+      {
+       "t": "Network Arrangement",
+       "i": "•",
+       "s": "Its cells are arranged in a network of irregular cords separated by fenestrated capillaries.",
+       "m": [
+        "Irregular cords",
+        "Network pattern"
+       ],
+       "k": [
+        {
+         "t": "Reticular Name",
+         "i": "•",
+         "s": "The net-like arrangement gives the zone its name.",
+         "m": [
+          "Net pattern",
+          "Inner zone"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Cell Size",
+       "i": "•",
+       "s": "The polyhedral cells are smaller than those of the zona fasciculata.",
+       "m": [
+        "Smaller cells",
+        "Polyhedral"
+       ],
+       "k": [
+        {
+         "t": "Size Contrast",
+         "i": "•",
+         "s": "Comparing the cells with the fasciculata is how the two zones are told apart.",
+         "m": [
+          "Smaller than fasciculata",
+          "Inner zone"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Product",
+       "i": "•",
+       "s": "The cells synthesize adrenal sex steroids, which are weak androgens.",
+       "m": [
+        "Sex steroids",
+        "Weak androgens"
+       ],
+       "k": [
+        {
+         "t": "Weak Androgens",
+         "i": "•",
+         "s": "The androgens of this zone are weak, which limits their effect.",
+         "m": [
+          "Low potency",
+          "Sex steroids"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Zone Comparison",
+     "i": "📋",
+     "s": "The three zones differ in share, arrangement and product, and the order outside-in runs glomerulosa, fasciculata, reticularis.",
+     "m": [
+      "15-75-10 shares",
+      "Outside in: glomerulosa, fasciculata, reticularis",
+      "Aldosterone, cortisol, androgens"
+     ],
+     "v": [
+      {
+       "l": "Shares",
+       "v": "15% / 75% / 10%"
+      }
+     ],
+     "k": [
+      {
+       "t": "Shares",
+       "i": "•",
+       "s": "The shares are 15% glomerulosa, 75% fasciculata and 10% reticularis.",
+       "m": [
+        "15% outer",
+        "75% middle",
+        "10% inner"
+       ],
+       "k": [
+        {
+         "t": "Middle Dominates",
+         "i": "•",
+         "s": "The fasciculata holds three quarters of the cortex, which is why it is the thick zone.",
+         "m": [
+          "75% share",
+          "Thick middle"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Product Order",
+       "i": "•",
+       "s": "The products follow the zones: aldosterone, cortisol, then weak androgens.",
+       "m": [
+        "Aldosterone",
+        "Cortisol",
+        "Androgens"
+       ],
+       "k": [
+        {
+         "t": "Zone to Hormone",
+         "i": "•",
+         "s": "Each zone's product maps to one class of steroid.",
+         "m": [
+          "One zone, one class",
+          "Order outside in"
+         ]
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
    "t": "Adrenal Medulla",
    "i": "⚡",
    "cat": "Histology",
-   "s": "The medulla is made of neural-crest chromaffin cells, so called because chromium salt stains them brown; they are large, pale, basophilic polyhedral cells in cords between wide fenestrated capillaries, storing catecholamines with calcium, ATP and chromogranins in granules, the chromogranins binding the contents into a storage complex; about 80% of output is adrenaline, and noradrenaline granules stain darker and denser.",
+   "s": "The medulla is made of neural-crest chromaffin cells, so called because chromium salt stains them brown; they store catecholamines with calcium, ATP and chromogranins in granules, about 80% of output is adrenaline, and noradrenaline granules stain darker.",
    "m": [
     "Chromaffin reaction: brown with chromium salt",
     "Catecholamines stored with Ca2+, ATP and chromogranins",
     "About 80% of output is adrenaline; noradrenaline granules are darker"
    ],
    "k": [
+    {
+     "t": "Chromaffin Cells",
+     "i": "🟤",
+     "s": "The medulla is mainly chromaffin cells derived from neural crest, named for their affinity for chromium salt, which stains them brown.",
+     "m": [
+      "Neural crest origin",
+      "Chromium affinity",
+      "Brown chromaffin reaction"
+     ],
+     "f": [
+      {
+       "q": "Why are medullary cells called chromaffin cells?",
+       "a": "They have affinity for chromium salt and stain brown with it - the chromaffin reaction."
+      }
+     ],
+     "k": [
+      {
+       "t": "Chromaffin Reaction",
+       "i": "•",
+       "s": "Chromium salt stains the cells brown, which is the reaction that names them.",
+       "m": [
+        "Brown staining",
+        "Chromium salt"
+       ],
+       "k": [
+        {
+         "t": "Naming Basis",
+         "i": "•",
+         "s": "The name comes directly from that staining behaviour.",
+         "m": [
+          "Stain-based name",
+          "Chromium affinity"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Cell Shape",
+       "i": "•",
+       "s": "The cells are large, pale and basophilic polyhedral cells arranged in cords separated by wide fenestrated capillaries.",
+       "m": [
+        "Large pale basophilic cells",
+        "Cords",
+        "Wide fenestrated capillaries"
+       ],
+       "k": [
+        {
+         "t": "Cord Arrangement",
+         "i": "•",
+         "s": "Cords separated by wide capillaries are the medullary pattern.",
+         "m": [
+          "Cords",
+          "Wide capillaries"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Adrenaline Share",
+       "i": "•",
+       "s": "About 80% of the catecholamine secreted from the medulla is adrenaline.",
+       "m": [
+        "80% adrenaline",
+        "Minority noradrenaline"
+       ],
+       "k": [
+        {
+         "t": "Majority Adrenaline",
+         "i": "•",
+         "s": "The 80% figure makes adrenaline the dominant medullary output.",
+         "m": [
+          "Dominant hormone",
+          "Adrenaline"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Secretory Granules",
+     "i": "💠",
+     "s": "Chromaffin cells synthesize catecholamines and store them in secretory granules together with calcium, ATP and chromogranins.",
+     "m": [
+      "Catecholamines stored in granules",
+      "Ca2+ and ATP",
+      "Chromogranins"
+     ],
+     "k": [
+      {
+       "t": "Granule Content",
+       "i": "•",
+       "s": "The granules hold catecholamine with calcium and ATP bound as storage complexes with chromogranins.",
+       "m": [
+        "Catecholamine",
+        "Ca2+ and ATP",
+        "Chromogranins"
+       ],
+       "k": [
+        {
+         "t": "Storage Complex",
+         "i": "•",
+         "s": "Chromogranins bind the contents into a storage complex inside the granule.",
+         "m": [
+          "Protein binding",
+          "Stored form"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Staining Difference",
+       "i": "•",
+       "s": "Granules containing noradrenaline stain more darkly, that is more electron dense, than those containing adrenaline.",
+       "m": [
+        "Noradrenaline granules darker",
+        "More electron dense"
+       ],
+       "k": [
+        {
+         "t": "Cell Identification",
+         "i": "•",
+         "s": "The difference lets adrenaline-secreting and noradrenaline-secreting cells be told apart.",
+         "m": [
+          "Distinguishes cells",
+          "Electron density"
+         ]
+        }
+       ]
+      }
+     ]
+    },
     {
      "t": "Ganglion Cells",
      "i": "🔵",
@@ -75,6 +866,48 @@
       "Few in number",
       "Larger than chromaffin cells",
       "Neuron-like cytoplasm"
+     ],
+     "k": [
+      {
+       "t": "Neuron-Like Features",
+       "i": "•",
+       "s": "They have a large nucleus and basophilic cytoplasm typical of neurons.",
+       "m": [
+        "Large nucleus",
+        "Basophilic cytoplasm"
+       ],
+       "k": [
+        {
+         "t": "Neuronal Appearance",
+         "i": "•",
+         "s": "Their appearance is that of nerve cells rather than secretory cells.",
+         "m": [
+          "Neuron-like",
+          "Different lineage fate"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Possible Origin",
+       "i": "•",
+       "s": "They may represent a small fraction of neural-crest cells that failed to differentiate into mature chromaffin cells.",
+       "m": [
+        "Failed differentiation",
+        "Neural-crest remnant"
+       ],
+       "k": [
+        {
+         "t": "Arrested Development",
+         "i": "•",
+         "s": "The failure to mature into chromaffin cells explains their persistence.",
+         "m": [
+          "Incomplete maturation",
+          "Remnant cells"
+         ]
+        }
+       ]
+      }
      ]
     }
    ]
@@ -83,22 +916,467 @@
    "t": "Adrenal Circulation",
    "i": "🩸",
    "cat": "Histology",
-   "s": "The three suprarenal arteries form a subcapsular plexus from which cortical and medullary arterioles arise separately; cortical capillaries anastomose in the reticularis and drain into the medulla, so the medulla has a double supply and receives glucocorticoid-rich blood, and that high glucocorticoid level regulates catecholamine production.",
+   "s": "The three suprarenal arteries form a subcapsular plexus from which cortical and medullary arterioles arise separately; cortical capillaries anastomose in the reticularis and drain into the medulla, so the medulla has a double supply and receives glucocorticoid-rich blood.",
    "m": [
     "Subcapsular arterial plexus from three suprarenal arteries",
     "Cortical and medullary arterioles arise separately",
     "Medulla receives systemic arterial blood and steroid-rich cortical blood"
+   ],
+   "k": [
+    {
+     "t": "Arterial Entry",
+     "i": "🔺",
+     "s": "Superior, middle and inferior suprarenal arteries penetrate the capsule and branch at once into a subcapsular arterial plexus.",
+     "m": [
+      "Three arteries",
+      "Subcapsular plexus"
+     ],
+     "k": [
+      {
+       "t": "Subcapsular Plexus",
+       "i": "•",
+       "s": "The arteries branch immediately beneath the capsule into a plexus.",
+       "m": [
+        "Immediate branching",
+        "Beneath the capsule"
+       ],
+       "k": [
+        {
+         "t": "Plexus Position",
+         "i": "•",
+         "s": "Its subcapsular site is what lets cortical and medullary vessels arise separately.",
+         "m": [
+          "Under the capsule",
+          "Distribution point"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Two Arteriolar Routes",
+     "i": "🔀",
+     "s": "From the plexus, cortical arterioles and medullary arterioles emerge separately.",
+     "m": [
+      "Cortical arterioles",
+      "Medullary arterioles",
+      "Separate origins"
+     ],
+     "k": [
+      {
+       "t": "Cortical Arterioles",
+       "i": "•",
+       "s": "Cortical arterioles branch into fenestrated capillaries that supply the cortical cells, anastomose in the zona reticularis and then enter the medulla.",
+       "m": [
+        "Fenestrated cortical capillaries",
+        "Anastomose in the reticularis",
+        "Then enter the medulla"
+       ],
+       "k": [
+        {
+         "t": "Cortical Path",
+         "i": "•",
+         "s": "The cortical route passes through the cortex and then continues into the medulla.",
+         "m": [
+          "Through cortex",
+          "Into medulla"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Medullary Arterioles",
+       "i": "•",
+       "s": "Medullary arterioles enter the medulla directly and form a network of fenestrated capillaries there.",
+       "m": [
+        "Direct entry",
+        "Fenestrated network"
+       ],
+       "k": [
+        {
+         "t": "Direct Route",
+         "i": "•",
+         "s": "This route bypasses the cortex entirely.",
+         "m": [
+          "Straight to medulla",
+          "No cortical passage"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Double Supply",
+     "i": "💧",
+     "s": "The medulla therefore has a double blood supply: systemic arterial blood from medullary arterioles and venous blood rich in steroid hormones from cortical capillaries.",
+     "m": [
+      "Systemic arterial supply",
+      "Steroid-rich cortical supply"
+     ],
+     "f": [
+      {
+       "q": "What are the two blood supplies of the adrenal medulla?",
+       "a": "Systemic arterial blood from medullary arterioles, and venous blood rich in steroid hormones from the cortical capillaries."
+      }
+     ],
+     "k": [
+      {
+       "t": "Systemic Component",
+       "i": "•",
+       "s": "Medullary arterioles bring systemic arterial blood.",
+       "m": [
+        "Arterial blood",
+        "Direct supply"
+       ],
+       "k": [
+        {
+         "t": "Arterial Limb",
+         "i": "•",
+         "s": "This is the oxygenated limb of the double supply.",
+         "m": [
+          "Oxygenated",
+          "Direct arterial"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Cortical Component",
+       "i": "•",
+       "s": "Cortical capillaries irrigate the cortex and then drain into the medullary microvasculature.",
+       "m": [
+        "Cortical drainage",
+        "Into the medulla"
+       ],
+       "k": [
+        {
+         "t": "Steroid-Rich Blood",
+         "i": "•",
+         "s": "The blood arriving from the cortex is rich in steroid hormones.",
+         "m": [
+          "High steroid content",
+          "Cortical origin"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Functional Meaning",
+       "i": "•",
+       "s": "The high glucocorticoid concentration reaching the medulla is important for regulating catecholamine production.",
+       "m": [
+        "High glucocorticoids at medulla",
+        "Regulates catecholamine production"
+       ],
+       "k": [
+        {
+         "t": "Regulatory Link",
+         "i": "•",
+         "s": "Cortical blood flow is how the cortex controls the medulla's hormone production.",
+         "m": [
+          "Cortex controls medulla",
+          "Vascular link"
+         ]
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
    "t": "Islets of Langerhans",
    "i": "🧫",
    "cat": "Histology",
-   "s": "The pancreas is a mixed exocrine and endocrine organ, and less than 5% of its cells are endocrine, forming islets of pale-staining polygonal cells, smaller than the acinar cells and with fine granules, on fenestrated capillaries with a thin reticular capsule: beta cells 70% in the centre making insulin, alpha 20% at the periphery making glucagon, delta under 5% with a variable location making somatostatin, and PP cells making pancreatic polypeptide - the lecture's order is beta, alpha, delta, PP.",
+   "s": "The pancreas is a mixed exocrine and endocrine organ, and less than 5% of its cells are endocrine, forming islets of pale-staining cells with fenestrated capillaries and a thin reticular capsule: beta cells 70% in the centre making insulin, alpha 20% at the periphery making glucagon, delta under 5% making somatostatin and PP cells making pancreatic polypeptide.",
    "m": [
     "Islets are under 5% of pancreatic cells",
     "Thin reticular capsule separates islets from acini",
     "Beta 70% centre, alpha 20% periphery, delta <5%, PP cells few"
+   ],
+   "k": [
+    {
+     "t": "Islet Definition",
+     "i": "🔵",
+     "s": "Islets are masses or clusters of pale-staining endocrine cells with intervening fenestrated capillaries, surrounded by a very thin capsule of reticular fibers that separates them from the acinar cells.",
+     "m": [
+      "Pale-staining clusters",
+      "Fenestrated capillaries",
+      "Thin reticular capsule"
+     ],
+     "k": [
+      {
+       "t": "Capsule",
+       "i": "•",
+       "s": "A very thin capsule of reticular fibers surrounds each islet.",
+       "m": [
+        "Reticular capsule",
+        "Very thin"
+       ],
+       "k": [
+        {
+         "t": "Separation",
+         "i": "•",
+         "s": "The capsule separates the islet from the surrounding acinar tissue.",
+         "m": [
+          "Boundary",
+          "Distinct from acini"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Cell Appearance",
+       "i": "•",
+       "s": "Islet cells are polygonal or rounded, smaller and paler than the surrounding acinar cells, with fine secretory granules.",
+       "m": [
+        "Smaller than acinar cells",
+        "Paler",
+        "Fine granules"
+       ],
+       "k": [
+        {
+         "t": "Contrast with Acini",
+         "i": "•",
+         "s": "Paler staining and smaller size are what make the islets stand out in an H&E section.",
+         "m": [
+          "Pale islands",
+          "Smaller cells"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Share of Gland",
+       "i": "•",
+       "s": "Less than 5% of pancreatic cells are endocrine.",
+       "m": [
+        "Under 5%",
+        "Minority population"
+       ],
+       "k": [
+        {
+         "t": "Small Minority",
+         "i": "•",
+         "s": "The endocrine tissue is a small fraction of the gland, most of which is exocrine.",
+         "m": [
+          "Minor fraction",
+          "Exocrine majority"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Beta Cells",
+     "i": "🟠",
+     "s": "Beta cells secrete insulin, occupy the centre of the islets, are the most numerous and make up 70% of the islet endocrine cells.",
+     "m": [
+      "Insulin",
+      "Centre of islet",
+      "70% of islet cells"
+     ],
+     "v": [
+      {
+       "l": "Beta cell share",
+       "v": "70% of islet cells"
+      }
+     ],
+     "f": [
+      {
+       "q": "Which islet cells are the most numerous and where do they sit?",
+       "a": "Beta cells, 70% of islet endocrine cells, occupying the centre of the islet."
+      }
+     ],
+     "k": [
+      {
+       "t": "Position and Number",
+       "i": "•",
+       "s": "They occupy the centre and are the most numerous, at 70%.",
+       "m": [
+        "Central",
+        "70%"
+       ],
+       "k": [
+        {
+         "t": "Dominant Population",
+         "i": "•",
+         "s": "Being both central and the largest population makes the beta cell the islet's main cell.",
+         "m": [
+          "Centre",
+          "70% share"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Product",
+       "i": "•",
+       "s": "Beta cells secrete insulin.",
+       "m": [
+        "Insulin",
+        "Glucose lowering"
+       ],
+       "k": [
+        {
+         "t": "Insulin Output",
+         "i": "•",
+         "s": "Insulin is the hormone of the beta cell.",
+         "m": [
+          "Insulin",
+          "Beta marker"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Alpha Cells",
+     "i": "🟡",
+     "s": "Alpha cells secrete glucagon, sit at the periphery of the islets and make up 20% of the islet endocrine cells.",
+     "m": [
+      "Glucagon",
+      "Periphery",
+      "20% of islet cells"
+     ],
+     "v": [
+      {
+       "l": "Alpha cell share",
+       "v": "20% of islet cells"
+      }
+     ],
+     "k": [
+      {
+       "t": "Peripheral Position",
+       "i": "•",
+       "s": "Alpha cells are found at the periphery of the islets.",
+       "m": [
+        "Periphery",
+        "Outer ring"
+       ],
+       "k": [
+        {
+         "t": "Edge Placement",
+         "i": "•",
+         "s": "Their peripheral site contrasts with the central beta cells.",
+         "m": [
+          "Edge of islet",
+          "Not central"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Product",
+       "i": "•",
+       "s": "Alpha cells secrete glucagon.",
+       "m": [
+        "Glucagon",
+        "Glucose raising"
+       ],
+       "k": [
+        {
+         "t": "Glucagon Output",
+         "i": "•",
+         "s": "Glucagon is the alpha cell's hormone.",
+         "m": [
+          "Glucagon",
+          "Alpha marker"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Delta and PP Cells",
+     "i": "🟣",
+     "s": "Delta cells secrete somatostatin and are under 5% with variable location; PP or F cells secrete pancreatic polypeptide and are present in small number.",
+     "m": [
+      "Delta: somatostatin, <5%, variable location",
+      "PP/F: pancreatic polypeptide, few"
+     ],
+     "k": [
+      {
+       "t": "Delta Cells",
+       "i": "•",
+       "s": "Delta cells secrete somatostatin, have variable location and constitute under 5% of islet cells.",
+       "m": [
+        "Somatostatin",
+        "Under 5%",
+        "Variable location"
+       ],
+       "k": [
+        {
+         "t": "Small Share",
+         "i": "•",
+         "s": "Being under 5% makes the delta cell a minor population.",
+         "m": [
+          "Minor fraction",
+          "Variable site"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "PP Cells",
+       "i": "•",
+       "s": "PP or F cells secrete pancreatic polypeptide and are present in small number.",
+       "m": [
+        "Pancreatic polypeptide",
+        "Few in number"
+       ],
+       "k": [
+        {
+         "t": "Rare Cells",
+         "i": "•",
+         "s": "They are present in small number, the fourth cell type in the lecture's order.",
+         "m": [
+          "Few in number",
+          "Polypeptide output"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cell Comparison",
+     "i": "📋",
+     "s": "The four cell types differ in hormone, position and share, and the order in the lecture is beta, alpha, delta, PP.",
+     "m": [
+      "Beta 70% centre",
+      "Alpha 20% periphery",
+      "Delta under 5%",
+      "PP few"
+     ],
+     "k": [
+      {
+       "t": "Order",
+       "i": "•",
+       "s": "The lecture's order is beta, alpha, delta, PP.",
+       "m": [
+        "Beta first",
+        "PP last"
+       ],
+       "k": [
+        {
+         "t": "Study Order",
+         "i": "•",
+         "s": "Following the lecture's own order keeps the shares and positions together.",
+         "m": [
+          "Sequence",
+          "Four types"
+         ]
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -110,6 +1388,90 @@
     "Arterial blood passes the islets first",
     "Primary network in the islet, secondary in exocrine tissue",
     "Islet hormones reach and control the exocrine pancreas"
+   ],
+   "k": [
+    {
+     "t": "Primary Network",
+     "i": "1️⃣",
+     "s": "Most pancreatic arterial blood passes first through the islet endocrine cells and branches into fenestrated capillaries there.",
+     "m": [
+      "Blood through islets first",
+      "Fenestrated primary network"
+     ],
+     "k": [
+      {
+       "t": "Islet First",
+       "i": "•",
+       "s": "The islets receive the arterial blood before the exocrine tissue does.",
+       "m": [
+        "Endocrine first",
+        "Exocrine second"
+       ],
+       "k": [
+        {
+         "t": "Order of Perfusion",
+         "i": "•",
+         "s": "This order is the unique feature of pancreatic circulation.",
+         "m": [
+          "Endocrine precedence",
+          "Unique arrangement"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Secondary Network",
+     "i": "2️⃣",
+     "s": "Blood leaves the islet as efferent capillaries and passes to the neighbouring exocrine tissue.",
+     "m": [
+      "Efferent capillaries",
+      "To exocrine tissue"
+     ],
+     "k": [
+      {
+       "t": "Efferent Route",
+       "i": "•",
+       "s": "Efferent capillaries carry the blood from islet to acini.",
+       "m": [
+        "Islet to acini",
+        "Efferent vessels"
+       ],
+       "k": [
+        {
+         "t": "Local Transfer",
+         "i": "•",
+         "s": "The transfer is local, from the islet straight to adjacent exocrine tissue.",
+         "m": [
+          "Neighbouring tissue",
+          "Short route"
+         ]
+        }
+       ]
+      },
+      {
+       "t": "Functional Meaning",
+       "i": "•",
+       "s": "This local vascular system allows islet hormones to control the secretion of the exocrine pancreas.",
+       "m": [
+        "Hormones reach acini",
+        "Exocrine secretion controlled"
+       ],
+       "k": [
+        {
+         "t": "Insulo-Acinar Axis",
+         "i": "•",
+         "s": "The arrangement is how endocrine output regulates exocrine function.",
+         "m": [
+          "Endocrine controls exocrine",
+          "Vascular mediation"
+         ]
+        }
+       ]
+      }
+     ]
+    }
    ]
   }
  ]
