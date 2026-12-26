@@ -523,7 +523,7 @@ var $ = function(s,r){return (r||document).querySelector(s)};
 var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 
 /* ── geometry ── */
-var COL = 258, ROW = 72, SIB_GAP = 6, BR_GAP = 40, TRUNK = 24;
+var COL = 214, ROW = 72, SIB_GAP = 6, BR_GAP = 40, TRUNK = 14;
 var SIZE = { 0:{w:252,h:94}, 1:{w:200,h:64}, 2:{w:196,h:60}, 3:{w:190,h:58}, 4:{w:186,h:58} };
 var MINZOOM = 0.22, MAXZOOM = 2.6;
 function sizeFor(d){ return SIZE[Math.min(d,4)]; }
@@ -1323,10 +1323,20 @@ function applyInitialView(){
   var s2 = workingScale();
   view.s = s2;
   view.x = r.width / 2 - root.__x * s2;
-  view.y = r.height / 2 - root.__y * s2 - 6;
+  var ins = frameInsets();
+  var midY = ins.top + (r.height - ins.top - ins.bottom) * 0.36;
+  view.y = midY - root.__y * s2;
+  /* keep the root centred, but nudge sideways so a neighbouring child card is not half cut */
+  var nudge = 0;
+  root.children.forEach(function(b){
+    var cx = view.x + b.__x * s2, half = (b.__w * s2) / 2;
+    var left = cx - half, right = cx + half;
+    if (left < 6) nudge = Math.max(nudge, Math.min(56, 6 - left));
+    if (right > r.width - 6) nudge = Math.min(nudge, -(Math.min(56, right - (r.width - 6))));
+  });
+  view.x += nudge;
   applyView();
 }
-collapseToOverview();
 applyInitialView();
 window.addEventListener('resize', function(){ if (!window.__userMovedView) applyInitialView(); });
 vp.addEventListener('pointerdown', function(){ window.__userMovedView = true; });
