@@ -1,0 +1,751 @@
+{
+  "slug": "physiology-adrenal-cortex-2",
+  "title": "Adrenal Cortex Function 2",
+  "kicker": "ERD-313 · Mind Map",
+  "lectureLine": "ERD-313 · LECTURE 23 · PHYSIOLOGY",
+  "subject": "Physiology",
+  "summary": "Lecture 23 is cortisol, its control and its disorders. Cortisol is the dominant glucocorticoid: it raises hepatic glucose output, breaks down extrahepatic protein, mobilises fat, and in large doses suppresses inflammation, allergy and fever; it also raises resistance to stress, shifts the blood count, increases gastric HCl, promotes water excretion and has mild mineralocorticoid activity. CRH drives ACTH, which drives the zona fasciculata, with negative feedback, a circadian peak in the early morning and an override by stress. ACTH does six jobs and the adrenal androgens are weak. Excess gives Cushing's syndrome or adrenogenital syndrome; loss gives Addison's disease, its crisis, and a secondary form that differs by low ACTH and no pigmentation.",
+  "banner": {
+    "text": "ادخل القناة و خليك متابع عشان تشوف كل حاجة مفيدة بإذن الله",
+    "url": "https://t.me/Makhzandata",
+    "cta": "انضم للقناة 🚀"
+  },
+  "branches": [
+    {
+      "t": "The Dominant Glucocorticoid",
+      "i": "🧬",
+      "cat": "Physiology",
+      "s": "Cortisol is the dominant glucocorticoid in humans; corticosterone, which is also a mineralocorticoid, and cortisone are produced in small amounts. Its metabolic actions run on all three fuels: hepatic glucose output rises, extrahepatic protein is broken down and fat is mobilised.",
+      "m": [
+        "Cortisol: dominant glucocorticoid in humans",
+        "Corticosterone: glucocorticoid and mineralocorticoid, small amounts",
+        "Cortisone: glucocorticoid, small amounts"
+      ],
+      "k": [
+        {
+          "t": "Three Glucocorticoids",
+          "i": "🧪",
+          "s": "In humans cortisol is the dominant glucocorticoid, while corticosterone and cortisone are produced in small amounts; corticosterone acts as a mineralocorticoid as well as a glucocorticoid.",
+          "m": [
+            "Cortisol: dominant in humans",
+            "Corticosterone: glucocorticoid plus mineralocorticoid, small amounts",
+            "Cortisone: glucocorticoid, small amounts"
+          ]
+        },
+        {
+          "t": "Carbohydrate Metabolism",
+          "i": "🍞",
+          "s": "Cortisol raises blood glucose by increasing hepatic gluconeogenesis and by decreasing glucose uptake in the tissues, so excess produces hyperglycaemia and adrenal diabetes.",
+          "m": [
+            "Gluconeogenesis up in the liver",
+            "Glucose uptake by tissues down: anti-insulin effect",
+            "Hyperglycaemia and adrenal diabetes"
+          ],
+          "k": [
+            {
+              "t": "Gluconeogenesis Up",
+              "i": "⚙️",
+              "s": "Hepatic gluconeogenesis rises because cortisol increases the activity of the liver enzymes that convert amino acids into glucose, and mobilises amino acids from extrahepatic tissues, mainly the muscles, to the liver.",
+              "m": [
+                "Liver enzymes converting amino acids to glucose: activity up",
+                "Amino acids mobilised from extrahepatic tissues, mainly muscle"
+              ]
+            },
+            {
+              "t": "Anti-Insulin Effect",
+              "i": "🚫",
+              "s": "Cortisol decreases glucose uptake by the tissues, an anti-insulin action, and that is why blood glucose climbs in cortisol excess.",
+              "m": [
+                "Glucose uptake by tissues down",
+                "Anti-insulin action",
+                "Blood glucose rises"
+              ],
+              "v": [
+                {
+                  "l": "Result of excess",
+                  "v": "Hyperglycaemia, adrenal diabetes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Protein Metabolism",
+          "i": "🥩",
+          "s": "Cortisol pulls protein apart in extrahepatic tissues and builds it in the liver: catabolism rises in bone and muscle, while hepatic amino acid uptake, protein synthesis and plasma protein formation all rise.",
+          "m": [
+            "Extrahepatic: catabolism up, amino acid uptake and synthesis down",
+            "Hepatic: amino acid uptake, synthesis and plasma proteins up"
+          ],
+          "k": [
+            {
+              "t": "Extrahepatic Catabolism",
+              "i": "🔥",
+              "s": "In bone and muscle cortisol increases protein catabolism, which supplies amino acids for gluconeogenesis, decreases amino acid transport into extrahepatic tissues, especially the muscles, and decreases protein synthesis.",
+              "m": [
+                "Protein catabolism up in bone and muscle",
+                "Amino acids released for gluconeogenesis",
+                "Amino acid transport into muscle down",
+                "Protein synthesis down"
+              ]
+            },
+            {
+              "t": "Hepatic Anabolism",
+              "i": "🏭",
+              "s": "In the liver the opposite happens: cortisol increases amino acid transport into liver cells, protein synthesis, formation of plasma proteins, and conversion of amino acids to glucose.",
+              "m": [
+                "Amino acid transport into liver cells up",
+                "Protein synthesis up",
+                "Plasma protein formation up",
+                "Amino acids converted to glucose"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Fat Metabolism",
+          "i": "🫒",
+          "s": "Cortisol increases lipolysis with release of free fatty acids from adipose tissue and increases fatty acid oxidation by the cells as a source of energy.",
+          "m": [
+            "Lipolysis up, free fatty acids released from adipose tissue",
+            "Fatty acid oxidation by the cells up",
+            "Fat used as an energy source"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Anti-inflammatory & Anti-allergic",
+      "i": "🛡️",
+      "cat": "Physiology",
+      "s": "In large or pharmacological doses cortisol suppresses inflammation at four points, capillary leak, neutrophil entry, lysosomal enzyme release and fever, and it blocks histamine release from mast cells in the antigen-antibody reaction.",
+      "m": [
+        "Effective in large or pharmacological dose",
+        "Four anti-inflammatory actions",
+        "One anti-allergic action"
+      ],
+      "k": [
+        {
+          "t": "Capillary Permeability",
+          "i": "💧",
+          "s": "Cortisol decreases capillary permeability and so decreases edema formation at the inflamed site.",
+          "m": [
+            "Capillary permeability down",
+            "Edema formation down"
+          ]
+        },
+        {
+          "t": "Neutrophil Migration",
+          "i": "🚧",
+          "s": "Cortisol decreases neutrophil migration into the inflamed area, so fewer white cells reach the site.",
+          "m": [
+            "Neutrophil migration into the inflamed area down",
+            "Fewer cells at the site"
+          ]
+        },
+        {
+          "t": "Lysosomal Membrane",
+          "i": "🧱",
+          "s": "Cortisol stabilizes the lysosomal membrane, which prevents the release of the proteolytic enzymes stored in lysosomes.",
+          "m": [
+            "Lysosomal membrane stabilised",
+            "Proteolytic enzymes not released"
+          ]
+        },
+        {
+          "t": "Fever & Interleukin-1",
+          "i": "🌡️",
+          "s": "Cortisol decreases fever production because it reduces the release of interleukin-1 from WBCs, the substance that stimulates the hypothalamic temperature control system.",
+          "m": [
+            "Interleukin-1 release from WBCs down",
+            "Hypothalamic temperature control less stimulated",
+            "Fever production down"
+          ]
+        },
+        {
+          "t": "Histamine Block",
+          "i": "🌿",
+          "s": "The anti-allergic effect: cortisol prevents histamine release from mast cells as a result of the antigen-antibody reaction.",
+          "m": [
+            "Histamine release from mast cells prevented",
+            "Trigger: antigen-antibody reaction"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Anti-stress, Blood & Other",
+      "i": "🩸",
+      "cat": "Physiology",
+      "s": "Cortisol raises resistance to stress by supplying glucose, free fatty acids and amino acids, shifts the blood count, increases gastric HCl, promotes water excretion and carries mild mineralocorticoid activity.",
+      "m": [
+        "Mild mineralocorticoid activity",
+        "Effects beyond metabolism: stress, blood, GIT, water, fetal lung"
+      ],
+      "k": [
+        {
+          "t": "Anti-stress Response",
+          "i": "🪖",
+          "s": "Cortisol increases resistance to stress by increasing blood glucose and free fatty acids as a source of energy, and by increasing the amino acids used by damaged tissue to form new proteins.",
+          "m": [
+            "Blood glucose and free fatty acids up: energy for the stress response",
+            "Amino acids up: new protein for damaged tissue"
+          ]
+        },
+        {
+          "t": "Blood Cell Shift",
+          "i": "🧫",
+          "s": "Cortisol increases the number of RBCs and neutrophils and decreases lymphocytes, eosinophils and basophils.",
+          "m": [
+            "RBCs up",
+            "Neutrophils up",
+            "Lymphocytes, eosinophils and basophils down"
+          ]
+        },
+        {
+          "t": "Water Excretion",
+          "i": "🚰",
+          "s": "Cortisol promotes water excretion in urine by increasing the glomerular filtration rate and by accelerating inactivation of ADH in the liver, so the ADH effect falls.",
+          "m": [
+            "GFR up",
+            "ADH inactivated faster in the liver",
+            "ADH effect down, water excreted"
+          ]
+        },
+        {
+          "t": "GIT & Fetal Lung",
+          "i": "🫁",
+          "s": "Cortisol increases gastric HCl secretion, and it accelerates the maturation of surfactant in the lungs of the fetus.",
+          "m": [
+            "Gastric HCl secretion up",
+            "Fetal surfactant maturation accelerated"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Control of Cortisol Secretion",
+      "i": "🎛️",
+      "cat": "Physiology",
+      "s": "Cortisol secretion runs on the hypothalamic-pituitary-adrenal axis: CRH drives ACTH and ACTH drives the zona fasciculata, cortisol feeds back on both, and the axis is reset within minutes by stress and follows a circadian rhythm.",
+      "m": [
+        "CRH, then ACTH, then cortisol from the zona fasciculata",
+        "Negative feedback on hypothalamus and anterior pituitary",
+        "Stress and circadian rhythm both act through CRH"
+      ],
+      "k": [
+        {
+          "t": "HPA Axis",
+          "i": "🔗",
+          "s": "The hypothalamus secretes CRH, which stimulates the anterior pituitary to secrete ACTH, which stimulates the zona fasciculata to secrete cortisol.",
+          "m": [
+            "Hypothalamus: CRH",
+            "Anterior pituitary: ACTH",
+            "Zona fasciculata: cortisol"
+          ]
+        },
+        {
+          "t": "Negative Feedback",
+          "i": "↩️",
+          "s": "Cortisol produces negative feedback inhibition on the hypothalamus and on the anterior pituitary.",
+          "m": [
+            "Cortisol inhibits the hypothalamus",
+            "Cortisol inhibits the anterior pituitary"
+          ]
+        },
+        {
+          "t": "Stress Overrides Rhythm",
+          "i": "⚡",
+          "s": "The normal rhythm of cortisol release is interrupted by acute stress of any kind through direct stimulation of CRH secretion; almost any physical or mental stress, such as trauma, can within minutes greatly enhance ACTH and cortisol secretion.",
+          "m": [
+            "Direct stimulation of CRH secretion",
+            "Any physical or mental stress, for example trauma",
+            "ACTH and cortisol greatly enhanced within minutes"
+          ]
+        },
+        {
+          "t": "Circadian Rhythm",
+          "i": "🕕",
+          "s": "The pattern of glucocorticoid secretion is a circadian rhythm: the secretory rates of CRF, ACTH and cortisol are high in the early morning and low in the late evening.",
+          "m": [
+            "CRF, ACTH and cortisol all follow the same curve",
+            "Early morning: high",
+            "Late evening: low"
+          ],
+          "v": [
+            {
+              "l": "Peak",
+              "v": "Early morning"
+            },
+            {
+              "l": "Trough",
+              "v": "Late evening"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Adrenal Androgens & ACTH",
+      "i": "🧷",
+      "cat": "Physiology",
+      "s": "The adrenal androgens androstenedione and DHEA are far weaker than testosterone and matter for puberty and female secondary sexual characteristics, while ACTH does six jobs: it grows the cortex, drives glucocorticoid and androgen output, permits aldosterone, darkens melanin and mobilises fat.",
+      "m": [
+        "Androgens: androstenedione and DHEA, much weaker than testosterone",
+        "ACTH: six actions, from cortical growth to fat mobilisation"
+      ],
+      "k": [
+        {
+          "t": "Weak Androgens",
+          "i": "🪶",
+          "s": "Androstenedione and dehydroepiandrosterone are much weaker than testosterone.",
+          "m": [
+            "Androstenedione",
+            "Dehydroepiandrosterone (DHEA)",
+            "Both much weaker than testosterone"
+          ]
+        },
+        {
+          "t": "Androgen Functions",
+          "i": "🌱",
+          "s": "They may help growth at puberty, are important in the development of certain female secondary sexual characteristics, particularly pubic and axillary hair, maintain female sexual desire and cause enlargement of the clitoris.",
+          "m": [
+            "Growth at puberty",
+            "Female pubic and axillary hair",
+            "Female sexual desire",
+            "Clitoral enlargement"
+          ],
+          "k": [
+            {
+              "t": "Puberty & Hair",
+              "i": "•",
+              "s": "They may help growth at puberty, and they are important in the development of certain female secondary sexual characteristics, particularly the growth of pubic and axillary hair.",
+              "m": [
+                "Growth at puberty",
+                "Female pubic and axillary hair"
+              ]
+            },
+            {
+              "t": "Desire & Clitoris",
+              "i": "•",
+              "s": "They are responsible for maintenance of female sexual desire and for enlargement of the clitoris.",
+              "m": [
+                "Maintenance of female sexual desire",
+                "Enlargement of the clitoris"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "ACTH Trophic Actions",
+          "i": "📈",
+          "s": "ACTH increases the size and weight of the adrenal cortex, increases the synthesis and release of glucocorticoids, and increases the production of adrenal androgens.",
+          "m": [
+            "Cortex size and weight up",
+            "Glucocorticoid synthesis and release up",
+            "Adrenal androgen production up"
+          ]
+        },
+        {
+          "t": "ACTH Side Actions",
+          "i": "🌗",
+          "s": "ACTH has a permissive effect on aldosterone secretion, a melanocyte stimulating effect because its structure is similar to that of melanocyte stimulating hormone, and it causes mobilisation of fatty acids from adipose tissues.",
+          "m": [
+            "Permissive effect on aldosterone secretion",
+            "Melanocyte stimulating effect: structure similar to MSH",
+            "Fatty acid mobilisation from adipose tissues"
+          ]
+        }
+      ],
+      "f": [
+        {
+          "q": "Recall ACTH's six jobs in lecture order.",
+          "a": "Size up, steroids out, androgens up, aldosterone permitted, melanin darkened, fat mobilized."
+        }
+      ]
+    },
+    {
+      "t": "Cushing's Syndrome",
+      "i": "🌕",
+      "cat": "Physiology",
+      "s": "Cushing's syndrome is cortisol excess from a primary adrenal tumour, from secondary overproduction of ACTH or CRH, or from steroid medication; it shows as hypertension, hyperglycaemia, fat redistribution, muscle and bone loss, hypokalaemia, poor healing, infection, peptic ulcer, a raised red cell count and thin skin with purple striae.",
+      "m": [
+        "Cortisol excess: primary, secondary or exogenous",
+        "Hypertension, hyperglycaemia, fat redistribution",
+        "Skin, blood, immunity and bone all affected"
+      ],
+      "k": [
+        {
+          "t": "Causes",
+          "i": "🎯",
+          "s": "Cushing's syndrome is excess cortisol secretion, produced by a primary adrenal tumour, by secondary hyperfunction of the axis, or by over-administration of steroid medication.",
+          "m": [
+            "Primary hyperfunction: adrenal tumour",
+            "Secondary hyperfunction: ACTH or CRH excess",
+            "Exogenous steroid medication"
+          ],
+          "k": [
+            {
+              "t": "Primary Hyperfunction",
+              "i": "•",
+              "s": "A tumour of the adrenal gland itself, which mainly secretes cortisol.",
+              "m": [
+                "Tumour of the adrenal gland itself",
+                "Mainly secretes cortisol"
+              ]
+            },
+            {
+              "t": "Secondary Hyperfunction",
+              "i": "•",
+              "s": "The cortex overproduces because ACTH output is increased, or because CRH is hypersecreted from the hypothalamus.",
+              "m": [
+                "Driven by excess ACTH",
+                "Or by hypothalamic CRH"
+              ],
+              "k": [
+                {
+                  "t": "Pituitary Tumour",
+                  "i": "•",
+                  "s": "Increased output of ACTH resulting from a pituitary tumour; in this case it is called Cushing's disease.",
+                  "m": [
+                    "ACTH output increased",
+                    "Pituitary tumour",
+                    "Named Cushing's disease"
+                  ]
+                },
+                {
+                  "t": "Hypothalamic CRH",
+                  "i": "•",
+                  "s": "Hypersecretion of CRH from the hypothalamus drives the same secondary picture.",
+                  "m": [
+                    "CRH hypersecretion from the hypothalamus",
+                    "ACTH and cortisol follow"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "Steroid Therapy",
+              "i": "•",
+              "s": "It may also occur following the over-administration of steroid medications.",
+              "m": [
+                "Over-administration of steroid medications",
+                "Cortisol excess from outside the body"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Blood Pressure & Glucose",
+          "i": "🫀",
+          "s": "Excess cortisol retains salt and water and raises blood pressure, and it drives blood glucose up.",
+          "m": [
+            "Salt and water retention",
+            "Hyperglycaemia and glucosuria"
+          ],
+          "k": [
+            {
+              "t": "Hypertension",
+              "i": "•",
+              "s": "Hypertension caused by excess salt and water retention.",
+              "m": [
+                "Excess salt and water retention",
+                "Blood pressure up"
+              ]
+            },
+            {
+              "t": "Adrenal Diabetes",
+              "i": "•",
+              "s": "Hyperglycemia, glucosuria and impaired glucose tolerance, leading to an insulin-resistant type of diabetes mellitus.",
+              "m": [
+                "Hyperglycemia and glucosuria",
+                "Impaired glucose tolerance",
+                "Insulin-resistant diabetes mellitus"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Fat Redistribution",
+          "i": "🌛",
+          "s": "Moon face, buffalo hump and truncal obesity, caused by abnormal fat redistribution.",
+          "m": [
+            "Moon face",
+            "Buffalo hump",
+            "Truncal obesity",
+            "Cause: abnormal fat redistribution"
+          ]
+        },
+        {
+          "t": "Muscle & Bone Loss",
+          "i": "🦴",
+          "s": "Muscle weakness, and osteoporosis, which is softening and demineralization of the bone.",
+          "m": [
+            "Muscle weakness",
+            "Osteoporosis: bone softened and demineralised"
+          ]
+        },
+        {
+          "t": "Potassium & Wound Healing",
+          "i": "🩹",
+          "s": "Hypokalaemia, and delayed wound healing.",
+          "m": [
+            "Hypokalaemia",
+            "Delayed wound healing"
+          ]
+        },
+        {
+          "t": "Immunity & Peptic Ulcer",
+          "i": "🦠",
+          "s": "Increased susceptibility to infection due to decreased immunity, and peptic ulcer caused by increased HCl secretion.",
+          "m": [
+            "Infection susceptibility up: immunity down",
+            "Peptic ulcer from increased HCl secretion"
+          ]
+        },
+        {
+          "t": "Blood Counts & Skin",
+          "i": "🧴",
+          "s": "Polycythaemia with decreased eosinophils and lymphocytes; the abdominal skin is stretched by fat deposition and thinned, exposing subcutaneous vascular tissue as purple striae, and minimal trauma causes bruising.",
+          "m": [
+            "Polycythaemia",
+            "Eosinophils and lymphocytes down",
+            "Abdominal skin stretched by fat, thinned",
+            "Purple striae: subcutaneous vascular tissue exposed",
+            "Minimal trauma causes bruising"
+          ]
+        },
+        {
+          "t": "ACTH Pigmentation",
+          "i": "🟤",
+          "s": "In secondary hypercorticism there is skin pigmentation due to excess ACTH.",
+          "m": [
+            "Skin pigmentation",
+            "Cause: excess ACTH",
+            "Only in the secondary form"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Adrenogenital Syndrome",
+      "i": "⚗️",
+      "cat": "Physiology",
+      "s": "Adrenogenital syndrome is androgen excess, from an adrenocortical tumour or from 21-alpha-hydroxylase deficiency, and its signs depend on sex and age: virilisation in the adult woman, pseudohermaphroditism in the girl, precocious puberty in the boy, and virile signs obscured by testicular testosterone in the adult man.",
+      "m": [
+        "Androgen excess from tumour or 21-alpha-hydroxylase deficiency",
+        "Presentation depends on sex and age"
+      ],
+      "k": [
+        {
+          "t": "Two Causes",
+          "i": "🧯",
+          "s": "Sometimes an adrenocortical tumour secretes excessive quantities of androgens, or there is a deficiency of the 21-alpha-hydroxylase enzyme leading to decreased synthesis of cortisol and aldosterone and increased synthesis of androgens.",
+          "m": [
+            "Adrenocortical tumour secreting excessive androgens",
+            "21-alpha-hydroxylase deficiency: cortisol and aldosterone down",
+            "Androgen synthesis up"
+          ]
+        },
+        {
+          "t": "Adult Female",
+          "i": "👩",
+          "s": "She develops virile characteristics: frontal baldness with recession of the scalp hair, a beard and moustache, a deeper voice, atrophy of the breast and external genitalia, menstrual disturbance, body and pubic hair growth, clitoral growth to resemble a penis, and protein deposition in skin and muscles giving masculine characteristics.",
+          "m": [
+            "Frontal baldness: scalp hair recedes",
+            "Beard and moustache, deeper voice",
+            "Breast and external genitalia atrophy",
+            "Menstrual cycle disturbed",
+            "Body and pubic hair grow",
+            "Clitoris grows to resemble a penis",
+            "Protein deposited in skin and muscles: masculine build"
+          ]
+        },
+        {
+          "t": "Female Child",
+          "i": "👧",
+          "s": "Female pseudohermaphroditism: a big clitoris and labia majora that are big and fused simulating a scrotum, but she has a vagina and ovaries.",
+          "m": [
+            "Big clitoris",
+            "Labia majora big and fused, simulating a scrotum",
+            "Vagina and ovaries present"
+          ]
+        },
+        {
+          "t": "Prepubertal Male",
+          "i": "👦",
+          "s": "A virilizing adrenal tumour causes the same virile characteristics plus rapid development of the male sexual organs: precocious puberty without testicular growth or spermatogenesis.",
+          "m": [
+            "Same virile characteristics as the adult",
+            "Rapid development of the male sexual organs",
+            "Precocious puberty",
+            "No testicular growth or spermatogenesis"
+          ]
+        },
+        {
+          "t": "Adult Male",
+          "i": "👨",
+          "s": "The virilizing characteristics of adrenogenital syndrome are usually obscured by the normal virilizing characteristics of the testosterone secreted by the testes; there is increased masculinization.",
+          "m": [
+            "Obscured by normal testicular testosterone",
+            "Increased masculinization"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Adrenal Insufficiency",
+      "i": "🩺",
+      "cat": "Physiology",
+      "s": "Addison's disease is failure of the cortex itself: without aldosterone sodium falls and potassium rises, without cortisol glucose falls, and elevated ACTH darkens the skin; the crisis is its aggravated form, and secondary insufficiency differs by low ACTH and no pigmentation.",
+      "m": [
+        "Primary: the cortex fails",
+        "Secondary: the pituitary cannot respond to CRH",
+        "Crisis: aggravated by stress or steroid withdrawal"
+      ],
+      "k": [
+        {
+          "t": "Addison's Causes",
+          "i": "🧨",
+          "s": "Failure of the adrenal cortices to produce adrenocortical hormones, due to atrophy of the adrenal cortex or destruction of the cortex by cancer or autoimmune disease; total adrenal insufficiency is rapidly fatal.",
+          "m": [
+            "Atrophy of the adrenal cortex",
+            "Destruction by cancer or autoimmune disease",
+            "Total adrenal insufficiency is rapidly fatal"
+          ]
+        },
+        {
+          "t": "Aldosterone Lack",
+          "i": "🧂",
+          "s": "Lack of aldosterone lowers sodium and raises potassium, causes severe dehydration and hypotension, and produces metabolic acidosis.",
+          "m": [
+            "Sodium down, potassium up",
+            "Severe dehydration and hypotension",
+            "Metabolic acidosis"
+          ],
+          "k": [
+            {
+              "t": "Sodium Down, Potassium Up",
+              "i": "•",
+              "s": "Sodium levels decrease while potassium levels rise.",
+              "m": [
+                "Sodium decreases",
+                "Potassium rises"
+              ]
+            },
+            {
+              "t": "Dehydration & Hypotension",
+              "i": "•",
+              "s": "Severe dehydration and hypotension follow the sodium loss.",
+              "m": [
+                "Severe dehydration",
+                "Hypotension"
+              ]
+            },
+            {
+              "t": "Metabolic Acidosis",
+              "i": "•",
+              "s": "Acidosis develops because hydrogen ions fail to be excreted in exchange for sodium reabsorption.",
+              "m": [
+                "Hydrogen ions not excreted in exchange for sodium",
+                "Metabolic acidosis"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Cortisol Lack",
+          "i": "🍬",
+          "s": "Lack of cortisol drops plasma glucose, depresses metabolic activity and lowers resistance to stress.",
+          "m": [
+            "Plasma glucose drops",
+            "Metabolic activity depressed",
+            "Resistance to stress down"
+          ],
+          "k": [
+            {
+              "t": "Hypoglycemia",
+              "i": "•",
+              "s": "Plasma glucose levels drop.",
+              "m": [
+                "Plasma glucose falls",
+                "Hypoglycemia"
+              ]
+            },
+            {
+              "t": "Metabolic Depression",
+              "i": "•",
+              "s": "Metabolic activity is depressed by the reduction in protein and fat mobilization and the lack of energy substrates.",
+              "m": [
+                "Protein and fat mobilisation reduced",
+                "Energy substrates lacking"
+              ]
+            },
+            {
+              "t": "Poor Stress Resistance",
+              "i": "•",
+              "s": "Resistance to stress is decreased.",
+              "m": [
+                "Decreased resistance to stress"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Androgen Lack",
+          "i": "🌾",
+          "s": "Adrenal androgen deficiency has no effect in men because of testicular androgen production, but in women it causes loss of axillary and pubic hair.",
+          "m": [
+            "Men: no effect, testicular androgens remain",
+            "Women: loss of axillary and pubic hair"
+          ]
+        },
+        {
+          "t": "Hyperpigmentation",
+          "i": "🟫",
+          "s": "Hyperpigmentation of the skin and of the mucosal membranes of the mouth: in Addison's disease and in Cushing's disease, where CRH and ACTH are increased, it comes from excess melanin deposition through the melanocyte stimulating activity of the elevated ACTH.",
+          "m": [
+            "Skin and oral mucosa pigmented",
+            "Excess melanin deposition",
+            "Cause: melanocyte stimulating activity of elevated ACTH"
+          ]
+        },
+        {
+          "t": "Addisonian Crisis",
+          "i": "🚨",
+          "s": "Aggravated manifestations of Addison's disease on exposure to stress such as trauma, infection or surgery, giving hypovolemic shock, hypoglycemia, diarrhea, vomiting, dehydration and severe muscle weakness; it needs emergency medical treatment and also occurs with sudden withdrawal of glucocorticoids after long-term therapy.",
+          "m": [
+            "Trigger: trauma, infection, surgery",
+            "Hypovolemic shock, hypoglycemia",
+            "Diarrhea, vomiting, dehydration",
+            "Severe muscle weakness",
+            "Emergency medical treatment required",
+            "Also on sudden withdrawal of glucocorticoids after long-term therapy"
+          ]
+        },
+        {
+          "t": "Secondary Insufficiency",
+          "i": "🔻",
+          "s": "Low plasma cortisol with low ACTH and no hyperpigmentation, because the pituitary cannot respond to CRH.",
+          "m": [
+            "Low plasma cortisol",
+            "Low ACTH",
+            "No hyperpigmentation",
+            "Pituitary cannot respond to CRH"
+          ],
+          "f": [
+            {
+              "q": "What separates primary from secondary adrenal insufficiency?",
+              "a": "ACTH is elevated with pigmentation in the primary form, and low without pigmentation in the secondary form, where the pituitary cannot respond to CRH."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rootM": [
+    "Hypersecretion: hyperaldosteronism, Cushing's syndrome, adrenogenital syndrome",
+    "Hyposecretion: Addison's disease, Addisonian crisis",
+    "Two directions: too much cortical hormone, or too little"
+  ]
+}
