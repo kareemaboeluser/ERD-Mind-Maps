@@ -300,7 +300,9 @@
           "m": [
             "Recombinant DNA product",
             "SC or IM injection",
-            "Replacement therapy"
+            "Replacement therapy",
+            "Adverse Effects: Children: intracranial hypertension, papilledema, leukemia reported",
+            "Adverse Effects: Adults: oedema, carpal tunnel, insulin resistance, arthralgia"
           ],
           "hy": true,
           "k": [
@@ -313,90 +315,19 @@
                 "Childhood deficiency",
                 "Adult deficiency",
                 "Anti-aging off-label",
-                "AIDS wasting"
+                "AIDS wasting",
+                "Childhood Deficiency: Somatropin or somatrem",
+                "Adult Deficiency: Adult replacement",
+                "Anti-Aging Use: Lean mass up",
+                "Anti-Aging Use: Fat down",
+                "Anti-Aging Use: Athletes and older adults",
+                "Anti-Aging Use: Off-label use by older people and athletes: lean mass up, adipose down, bone density and skin thickness up.",
+                "AIDS Wasting: Weight gain"
               ],
               "c": [
                 "In adults GH raises lean mass, bone density and skin thickness and lowers adipose tissue — the basis of the off-label use."
               ],
-              "k": [
-                {
-                  "t": "Childhood Deficiency",
-                  "i": "🧒",
-                  "cat": "Pharmacology",
-                  "s": "Growth failure in children is treated with somatropin or somatrem.",
-                  "m": [
-                    "Growth failure",
-                    "Somatropin or somatrem"
-                  ]
-                },
-                {
-                  "t": "Adult Deficiency",
-                  "i": "🧑",
-                  "cat": "Pharmacology",
-                  "s": "Adults with documented GH deficiency also receive replacement.",
-                  "m": [
-                    "Adult replacement"
-                  ]
-                },
-                {
-                  "t": "Anti-Aging Use",
-                  "i": "🏋️",
-                  "cat": "Pharmacology",
-                  "s": "Off-label use by older people and athletes: lean mass up, adipose down, bone density and skin thickness up.",
-                  "m": [
-                    "Lean mass up",
-                    "Fat down",
-                    "Athletes and older adults"
-                  ]
-                },
-                {
-                  "t": "AIDS Wasting",
-                  "i": "🩺",
-                  "cat": "Pharmacology",
-                  "s": "GH is used to reverse wasting in patients with AIDS.",
-                  "m": [
-                    "Wasting",
-                    "Weight gain"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Adverse Effects",
-              "i": "⚠️",
-              "cat": "Pharmacology",
-              "s": "In children, intracranial hypertension with papilledema and visual changes, and leukemia has been reported; in adults, peripheral oedema, carpal tunnel syndrome, insulin resistance, arthralgias and myalgias.",
-              "m": [
-                "Children: intracranial hypertension, papilledema, leukemia reported",
-                "Adults: oedema, carpal tunnel, insulin resistance, arthralgia"
-              ],
-              "c": [
-                "Paediatric and adult adverse effects are different lists — the exam separates them."
-              ],
-              "k": [
-                {
-                  "t": "In Children",
-                  "i": "🧒",
-                  "cat": "Pharmacology",
-                  "s": "Intracranial hypertension with papilledema and visual changes; leukemia reported in some children.",
-                  "m": [
-                    "Intracranial hypertension",
-                    "Papilledema",
-                    "Leukemia reported"
-                  ]
-                },
-                {
-                  "t": "In Adults",
-                  "i": "🧑",
-                  "cat": "Pharmacology",
-                  "s": "Peripheral oedema, carpal tunnel syndrome, insulin resistance, arthralgias and myalgias.",
-                  "m": [
-                    "Oedema",
-                    "Carpal tunnel",
-                    "Insulin resistance"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Contraindications",
@@ -452,6 +383,9 @@
                 }
               ]
             }
+          ],
+          "c": [
+            "Paediatric and adult adverse effects are different lists — the exam separates them."
           ]
         },
         {
@@ -607,23 +541,14 @@
           "s": "A dopamine agonist effective in acromegaly, given orally — the only oral drug in this group.",
           "m": [
             "Dopamine agonist",
-            "Oral route"
+            "Oral route",
+            "Oral Advantage: Tablet",
+            "Oral Advantage: Adherence"
           ],
           "c": [
             "Oral is the discriminator: octreotide and pegvisomant are injected, cabergoline is a tablet."
           ],
-          "k": [
-            {
-              "t": "Oral Advantage",
-              "i": "💊",
-              "cat": "Pharmacology",
-              "s": "Oral dosing makes it the convenient option among acromegaly drugs.",
-              "m": [
-                "Tablet",
-                "Adherence"
-              ]
-            }
-          ]
+          "k": []
         }
       ]
     },
@@ -696,63 +621,17 @@
             "Amphetamine",
             "Risperidone and other antipsychotics",
             "Amoxapine",
-            "Cimetidine"
+            "Cimetidine",
+            "Metoclopramide: D2 blockade",
+            "Metoclopramide: Antiemetic",
+            "Amphetamine: Dopamine interference",
+            "Cimetidine: Prolactin up"
           ],
           "c": [
             "Five named culprits — learn them as a list, because the question asks which drug does NOT cause it."
           ],
           "hy": true,
-          "k": [
-            {
-              "t": "Metoclopramide",
-              "i": "🤢",
-              "cat": "Pharmacology",
-              "s": "A dopamine antagonist antiemetic that raises prolactin.",
-              "m": [
-                "D2 blockade",
-                "Antiemetic"
-              ]
-            },
-            {
-              "t": "Amphetamine",
-              "i": "⚡",
-              "cat": "Pharmacology",
-              "s": "Inhibits dopamine handling and can raise prolactin.",
-              "m": [
-                "Dopamine interference"
-              ]
-            },
-            {
-              "t": "Antipsychotics",
-              "i": "🧠",
-              "cat": "Pharmacology",
-              "s": "D2-blocking antipsychotics such as risperidone raise prolactin markedly.",
-              "m": [
-                "Risperidone",
-                "D2 blockade"
-              ]
-            },
-            {
-              "t": "Amoxapine",
-              "i": "💊",
-              "cat": "Pharmacology",
-              "s": "The antidepressant amoxapine has dopamine-blocking action and raises prolactin.",
-              "m": [
-                "Antidepressant",
-                "Dopamine blockade"
-              ]
-            },
-            {
-              "t": "Cimetidine",
-              "i": "🫃",
-              "cat": "Pharmacology",
-              "s": "The H2 blocker cimetidine is listed among drugs causing hyperprolactinaemia.",
-              "m": [
-                "H2 blocker",
-                "Prolactin up"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Bromocriptine",
@@ -1050,20 +929,10 @@
             "Leuprolide",
             "Goserelin",
             "Nafarelin",
-            "Depot implants for continuous delivery"
+            "Depot implants for continuous delivery",
+            "Named Agents: Leuprolide"
           ],
           "k": [
-            {
-              "t": "Named Agents",
-              "i": "🏷️",
-              "cat": "Pharmacology",
-              "s": "Three: leuprolide, goserelin and nafarelin.",
-              "m": [
-                "Leuprolide",
-                "Goserelin",
-                "Nafarelin"
-              ]
-            },
             {
               "t": "Depot Delivery",
               "i": "📦",
@@ -1129,17 +998,6 @@
               ],
               "k": [
                 {
-                  "t": "In Women",
-                  "i": "🌸",
-                  "cat": "Pharmacology",
-                  "s": "Hot flushes, depression and ovarian cysts; contraindicated in pregnancy and breast-feeding.",
-                  "m": [
-                    "Flushes",
-                    "Depression",
-                    "Ovarian cysts"
-                  ]
-                },
-                {
                   "t": "In Men",
                   "i": "♂️",
                   "cat": "Pharmacology",
@@ -1163,54 +1021,17 @@
             "Menotropins hMG: FSH + LH",
             "Urofollitropin: FSH only",
             "Follitropin alfa and beta: recombinant FSH",
-            "hCG: LH-like"
+            "hCG: LH-like",
+            "Menotropins: FSH plus LH",
+            "Urofollitropin: No LH",
+            "hCG: Placental hormone",
+            "hCG: LH-like action"
           ],
           "c": [
             "hCG equals LH; urofollitropin is the one devoid of LH."
           ],
           "hy": true,
-          "k": [
-            {
-              "t": "Menotropins",
-              "i": "🧪",
-              "cat": "Pharmacology",
-              "s": "Human menopausal gonadotropins from postmenopausal urine, containing both FSH and LH.",
-              "m": [
-                "Postmenopausal urine",
-                "FSH plus LH"
-              ]
-            },
-            {
-              "t": "Urofollitropin",
-              "i": "🧪",
-              "cat": "Pharmacology",
-              "s": "FSH from postmenopausal women, devoid of LH.",
-              "m": [
-                "FSH only",
-                "No LH"
-              ]
-            },
-            {
-              "t": "Follitropins",
-              "i": "🧬",
-              "cat": "Pharmacology",
-              "s": "Follitropin alfa and follitropin beta are human FSH products made by recombinant DNA technology.",
-              "m": [
-                "Recombinant FSH",
-                "Alfa and beta"
-              ]
-            },
-            {
-              "t": "hCG",
-              "i": "🤰",
-              "cat": "Pharmacology",
-              "s": "A placental hormone excreted in the urine of pregnant women whose effects are essentially identical to LH.",
-              "m": [
-                "Placental hormone",
-                "LH-like action"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Gonadotropin Uses",
@@ -1548,34 +1369,13 @@
           "s": "V1-mediated: postoperative paralytic ileus and abdominal distension, and control of bleeding from oesophageal varices. V2-mediated: central diabetes insipidus, bleeding disorders from coagulation factor defects, and primary nocturnal enuresis.",
           "m": [
             "V1: ileus and variceal bleeding",
-            "V2: central DI, coagulation defects, nocturnal enuresis"
+            "V2: central DI, coagulation defects, nocturnal enuresis",
+            "V1 Uses: Paralytic ileus"
           ],
           "c": [
             "Match the use to the receptor before answering: ileus and varices are V1, water and factors are V2."
           ],
-          "k": [
-            {
-              "t": "V1 Uses",
-              "i": "💪",
-              "cat": "Pharmacology",
-              "s": "Postoperative paralytic ileus and abdominal distension, and control of bleeding from oesophageal varices.",
-              "m": [
-                "Paralytic ileus",
-                "Variceal bleeding"
-              ]
-            },
-            {
-              "t": "V2 Uses",
-              "i": "💧",
-              "cat": "Pharmacology",
-              "s": "Central diabetes insipidus, bleeding disorders from coagulation factor defects, and primary nocturnal enuresis.",
-              "m": [
-                "Central DI",
-                "Coagulation defects",
-                "Nocturnal enuresis"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Desmopressin",
@@ -1585,7 +1385,8 @@
           "m": [
             "V2-selective synthetic analogue",
             "Four routes including oral",
-            "Central DI and nocturnal enuresis"
+            "Central DI and nocturnal enuresis",
+            "Uses: Central DI"
           ],
           "c": [
             "Desmopressin is not the vasoconstrictor — it has no meaningful V1 action."
@@ -1609,16 +1410,6 @@
               ]
             },
             {
-              "t": "Uses",
-              "i": "📋",
-              "cat": "Pharmacology",
-              "s": "Central diabetes insipidus and primary nocturnal enuresis.",
-              "m": [
-                "Central DI",
-                "Nocturnal enuresis"
-              ]
-            },
-            {
               "t": "Routes",
               "i": "🚪",
               "cat": "Pharmacology",
@@ -1639,19 +1430,11 @@
             "Vasoconstriction, hypertension, pallor",
             "Hyponatraemia and water intoxication",
             "Coronary vasospasm and infarction",
-            "Caution: coronary disease, heart failure, epilepsy, migraine"
+            "Caution: coronary disease, heart failure, epilepsy, migraine",
+            "Haemodynamic: Vasoconstriction",
+            "Coronary Risk: Vasospasm"
           ],
           "k": [
-            {
-              "t": "Haemodynamic",
-              "i": "🩸",
-              "cat": "Pharmacology",
-              "s": "Large doses cause peripheral vasoconstriction with hypertension and marked pallor.",
-              "m": [
-                "Vasoconstriction",
-                "Pallor"
-              ]
-            },
             {
               "t": "Water Intoxication",
               "i": "💧",
@@ -1660,16 +1443,6 @@
               "m": [
                 "Hyponatraemia",
                 "Water retention"
-              ]
-            },
-            {
-              "t": "Coronary Risk",
-              "i": "🫀",
-              "cat": "Pharmacology",
-              "s": "Coronary vasospasm can cause chest pain and infarction.",
-              "m": [
-                "Vasospasm",
-                "Infarction"
               ]
             }
           ]

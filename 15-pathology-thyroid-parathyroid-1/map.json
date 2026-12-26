@@ -36,7 +36,8 @@
           "m": [
             "Enlargement of the gland",
             "Not inflammatory",
-            "Not neoplastic"
+            "Not neoplastic",
+            "Exam Wording: Quote both exclusions"
           ],
           "k": [
             {
@@ -45,26 +46,10 @@
               "s": "Inflammation of the gland and neoplasia are excluded at the outset, so thyroiditis and carcinoma are not goiters.",
               "m": [
                 "Not inflammatory",
-                "Not neoplastic"
+                "Not neoplastic",
+                "Enlargement Is the Only Criterion: Enlargement alone"
               ],
-              "k": [
-                {
-                  "t": "Enlargement Is the Only Criterion",
-                  "i": "📏",
-                  "s": "Once inflammation and neoplasia are excluded, enlargement itself defines the condition.",
-                  "m": [
-                    "Enlargement alone"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Exam Wording",
-              "i": "✍️",
-              "s": "The definition is asked as a quiz question in the lecture, so the two exclusions must be stated.",
-              "m": [
-                "Quote both exclusions"
-              ]
+              "k": []
             }
           ]
         },
@@ -94,26 +79,11 @@
               "s": "Enlargement with overproduction of thyroid hormone, primary or secondary.",
               "m": [
                 "Primary",
-                "Secondary"
+                "Secondary",
+                "Primary Toxic Goiter: Graves' disease",
+                "Secondary Toxic Goiter: Toxic nodular goiter"
               ],
-              "k": [
-                {
-                  "t": "Primary Toxic Goiter",
-                  "i": "1️⃣",
-                  "s": "Graves' disease, an autoimmune hyperthyroidism with diffuse enlargement.",
-                  "m": [
-                    "Graves' disease"
-                  ]
-                },
-                {
-                  "t": "Secondary Toxic Goiter",
-                  "i": "2️⃣",
-                  "s": "Toxic nodular goiter, arising on a background of nodular goiter.",
-                  "m": [
-                    "Toxic nodular goiter"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -154,26 +124,11 @@
               "m": [
                 "Endemic areas",
                 "Away from the sea",
-                "Lack of iodine in food"
+                "Lack of iodine in food",
+                "Endemic Geography: Away from sea",
+                "Dietary Source: Lack of iodine in food"
               ],
-              "k": [
-                {
-                  "t": "Endemic Geography",
-                  "i": "🗺️",
-                  "s": "Areas away from the sea carry the deficiency, because the food grown there lacks iodine.",
-                  "m": [
-                    "Away from sea"
-                  ]
-                },
-                {
-                  "t": "Dietary Source",
-                  "i": "🍽️",
-                  "s": "The deficiency is dietary: food in those areas does not supply enough iodine.",
-                  "m": [
-                    "Lack of iodine in food"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Relative Deficiency",
@@ -184,25 +139,7 @@
                 "Pregnancy",
                 "Lactation"
               ],
-              "k": [
-                {
-                  "t": "Puberty",
-                  "i": "🧑",
-                  "s": "Growth in puberty raises the demand for thyroid hormone beyond the iodine available.",
-                  "m": [
-                    "Increased demand"
-                  ]
-                },
-                {
-                  "t": "Pregnancy and Lactation",
-                  "i": "🤱",
-                  "s": "Both states raise demand, so an intake that was adequate becomes deficient.",
-                  "m": [
-                    "Pregnancy",
-                    "Lactation"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -223,37 +160,20 @@
               "i": "🧂",
               "s": "Without iodine the gland cannot make its hormones in adequate amounts.",
               "m": [
-                "Deficient production of thyroid hormones"
+                "Deficient production of thyroid hormones",
+                "Deficient Hormone Output: Low T3 and T4 output"
               ],
-              "k": [
-                {
-                  "t": "Deficient Hormone Output",
-                  "i": "📉",
-                  "s": "Production of thyroid hormones falls because the raw material is missing.",
-                  "m": [
-                    "Low T3 and T4 output"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "TSH Rise",
               "i": "⬆️",
               "s": "The fall in thyroid hormones raises TSH, which drives the gland to grow.",
               "m": [
-                "Increased production of TSH"
+                "Increased production of TSH",
+                "Hyperplasia and Enlargement: Hyperplasia of the thyroid gland"
               ],
-              "k": [
-                {
-                  "t": "Hyperplasia and Enlargement",
-                  "i": "🔬",
-                  "s": "TSH-driven hyperplasia of the gland is what presents as goiter.",
-                  "m": [
-                    "Hyperplasia of the thyroid gland",
-                    "Enlargement"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -285,26 +205,11 @@
               "i": "🧂",
               "s": "Correction of the deficiency by more iodine in the diet starts the involution.",
               "m": [
-                "Increased iodine in diet"
+                "Increased iodine in diet",
+                "Involution: Follicles involute",
+                "Colloid Increase: Colloid accumulates"
               ],
-              "k": [
-                {
-                  "t": "Involution",
-                  "i": "↩️",
-                  "s": "Follicles shrink back once the stimulus of deficiency is removed.",
-                  "m": [
-                    "Follicles involute"
-                  ]
-                },
-                {
-                  "t": "Colloid Increase",
-                  "i": "💧",
-                  "s": "Involution leaves the follicles filled with more colloid.",
-                  "m": [
-                    "Colloid accumulates"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Gross Picture",
@@ -313,29 +218,10 @@
               "m": [
                 "Diffuse symmetrical enlargement",
                 "Brownish cut section",
-                "Cystic spaces with gelatinous colloid"
+                "Cystic spaces with gelatinous colloid",
+                "Cut Section: Brownish colour"
               ],
-              "k": [
-                {
-                  "t": "Symmetry",
-                  "i": "⚖️",
-                  "s": "The whole gland enlarges evenly, without nodules.",
-                  "m": [
-                    "Diffuse",
-                    "Symmetrical"
-                  ]
-                },
-                {
-                  "t": "Cut Section",
-                  "i": "🔪",
-                  "s": "Brownish gland with cystic spaces holding gelatinous colloid material.",
-                  "m": [
-                    "Brownish colour",
-                    "Cystic spaces",
-                    "Gelatinous colloid"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Microscopic Picture",
@@ -345,36 +231,10 @@
                 "Markedly enlarged follicles",
                 "Variable size",
                 "Deeply stained colloid",
-                "Flat epithelium"
+                "Flat epithelium",
+                "Follicle Size: Variable diameter"
               ],
-              "k": [
-                {
-                  "t": "Follicle Size",
-                  "i": "📐",
-                  "s": "Follicles are markedly enlarged and vary in diameter.",
-                  "m": [
-                    "Enlarged",
-                    "Variable diameter"
-                  ]
-                },
-                {
-                  "t": "Colloid",
-                  "i": "🎨",
-                  "s": "Deeply stained colloid distends each follicle.",
-                  "m": [
-                    "Deeply stained",
-                    "Distension"
-                  ]
-                },
-                {
-                  "t": "Epithelium",
-                  "i": "➖",
-                  "s": "The lining is flat, the picture of low epithelial activity.",
-                  "m": [
-                    "Flat epithelium"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -407,24 +267,7 @@
                 "Excessive response in some areas",
                 "Refractory in others"
               ],
-              "k": [
-                {
-                  "t": "Excessive Responders",
-                  "i": "📈",
-                  "s": "The areas that respond excessively become the nodule-forming regions.",
-                  "m": [
-                    "Excessive response"
-                  ]
-                },
-                {
-                  "t": "Refractory Areas",
-                  "i": "📉",
-                  "s": "Areas that do not respond lag behind, so growth becomes patchy.",
-                  "m": [
-                    "Refractory"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Nodules and Fibrous Bands",
@@ -432,26 +275,10 @@
               "s": "The nodules compress nearby tissues and fibrous bands form between them.",
               "m": [
                 "Nodules compress nearby tissues",
-                "Fibrous bands separate nodules"
+                "Fibrous bands separate nodules",
+                "Fibrous Bands: Fibrous septa"
               ],
-              "k": [
-                {
-                  "t": "Compression",
-                  "i": "🗜️",
-                  "s": "Expanding nodules press on the surrounding gland and neck structures.",
-                  "m": [
-                    "Compression of nearby tissues"
-                  ]
-                },
-                {
-                  "t": "Fibrous Bands",
-                  "i": "🧵",
-                  "s": "Fibrous tissue grows between the nodules and separates them.",
-                  "m": [
-                    "Fibrous septa"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Gross Picture",
@@ -489,14 +316,6 @@
                   "m": [
                     "Hemorrhage common"
                   ]
-                },
-                {
-                  "t": "Calcification",
-                  "i": "🪨",
-                  "s": "Calcification is common in the nodules.",
-                  "m": [
-                    "Calcification common"
-                  ]
                 }
               ]
             },
@@ -511,14 +330,6 @@
                 "Others tall columnar with little colloid"
               ],
               "k": [
-                {
-                  "t": "Colloid-Rich Follicles",
-                  "i": "💧",
-                  "s": "Some follicles are filled with abundant colloid.",
-                  "m": [
-                    "Abundant colloid"
-                  ]
-                },
                 {
                   "t": "Active Follicles",
                   "i": "🔺",
@@ -542,7 +353,9 @@
       "m": [
         "Pressure symptoms",
         "Cosmetic deformity",
-        "Secondary toxic change"
+        "Secondary toxic change",
+        "Mnemonic: Trachea, Esophagus, Veins, Voice: Trachea",
+        "Mnemonic: Trachea, Esophagus, Veins, Voice: The four structures the enlarged gland presses on in the neck, in that order."
       ],
       "k": [
         {
@@ -555,51 +368,7 @@
             "Neck veins: head congestion",
             "Recurrent laryngeal nerve: hoarseness"
           ],
-          "k": [
-            {
-              "t": "Trachea",
-              "i": "🫁",
-              "s": "Compression of the trachea causes dyspnea.",
-              "m": [
-                "Dyspnea"
-              ]
-            },
-            {
-              "t": "Esophagus",
-              "i": "🍽️",
-              "s": "Compression of the esophagus causes dysphagia.",
-              "m": [
-                "Dysphagia"
-              ]
-            },
-            {
-              "t": "Neck Veins",
-              "i": "🩸",
-              "s": "Compression of the neck veins congests the head.",
-              "m": [
-                "Congestion in head"
-              ]
-            },
-            {
-              "t": "Recurrent Laryngeal Nerve",
-              "i": "🗣️",
-              "s": "Compression of the recurrent laryngeal nerve causes hoarseness of voice.",
-              "m": [
-                "Hoarseness of voice"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Mnemonic: Trachea, Esophagus, Veins, Voice",
-          "i": "🧠",
-          "s": "The four structures the enlarged gland presses on in the neck, in that order.",
-          "m": [
-            "Trachea",
-            "Esophagus",
-            "Veins",
-            "Voice"
-          ]
+          "k": []
         },
         {
           "t": "Cosmetic Deformity",
@@ -615,18 +384,10 @@
           "s": "Change to secondary toxic goiter leads to hyperthyroidism.",
           "m": [
             "Gland becomes toxic",
-            "Hyperthyroidism follows"
+            "Hyperthyroidism follows",
+            "Hyperthyroidism: Excess T3 and T4"
           ],
-          "k": [
-            {
-              "t": "Hyperthyroidism",
-              "i": "⬆️",
-              "s": "The long-standing nodular gland begins to overproduce thyroid hormones.",
-              "m": [
-                "Excess T3 and T4"
-              ]
-            }
-          ]
+          "k": []
         }
       ]
     },
@@ -817,14 +578,6 @@
                   "m": [
                     "Almost all patients"
                   ]
-                },
-                {
-                  "t": "Specificity",
-                  "i": "🎯",
-                  "s": "TSI is relatively specific for Graves' disease.",
-                  "m": [
-                    "Relatively specific"
-                  ]
                 }
               ]
             }
@@ -841,36 +594,12 @@
             "Heat intolerance",
             "Tremors",
             "Diarrhea",
-            "Weight loss with good appetite"
+            "Weight loss with good appetite",
+            "Cardiac: Tachycardia",
+            "Neurologic: Nervousness",
+            "Thermoregulatory: Excessive sweating"
           ],
           "k": [
-            {
-              "t": "Cardiac",
-              "i": "❤️",
-              "s": "Tachycardia and palpitation.",
-              "m": [
-                "Tachycardia",
-                "Palpitation"
-              ]
-            },
-            {
-              "t": "Neurologic",
-              "i": "🧠",
-              "s": "Nervousness and tremors.",
-              "m": [
-                "Nervousness",
-                "Tremors"
-              ]
-            },
-            {
-              "t": "Thermoregulatory",
-              "i": "🌡️",
-              "s": "Excessive sweating and heat intolerance.",
-              "m": [
-                "Excessive sweating",
-                "Heat intolerance"
-              ]
-            },
             {
               "t": "Gastrointestinal",
               "i": "🍽️",
@@ -958,15 +687,6 @@
               "m": [
                 "Intact capsule"
               ]
-            },
-            {
-              "t": "Cut Section",
-              "i": "🔪",
-              "s": "Reddish and fleshy on section.",
-              "m": [
-                "Reddish",
-                "Fleshy"
-              ]
             }
           ]
         },
@@ -1045,7 +765,9 @@
         "Secondary to nodular goiter",
         "Elderly, especially women",
         "No exophthalmos",
-        "Cardiovascular manifestations common"
+        "Cardiovascular manifestations common",
+        "Background: Follows nodular goiter",
+        "Patient: Elderly"
       ],
       "f": [
         {
@@ -1054,23 +776,6 @@
         }
       ],
       "k": [
-        {
-          "t": "Background",
-          "i": "🔁",
-          "s": "Secondary to nodular goiter.",
-          "m": [
-            "Follows nodular goiter"
-          ]
-        },
-        {
-          "t": "Patient",
-          "i": "🧓",
-          "s": "More common in the elderly, especially women.",
-          "m": [
-            "Elderly",
-            "Women"
-          ]
-        },
         {
           "t": "Morphology",
           "i": "🔬",
@@ -1082,15 +787,6 @@
             "Asymmetrical enlargement"
           ],
           "k": [
-            {
-              "t": "Nodules",
-              "i": "🪨",
-              "s": "One or more nodules separated by fibrous tissue.",
-              "m": [
-                "One or more nodules",
-                "Fibrous tissue"
-              ]
-            },
             {
               "t": "Asymmetry",
               "i": "⚖️",
@@ -1236,28 +932,10 @@
           "m": [
             "Intrauterine iodine deficiency",
             "Endemic areas",
-            "Aplasia or hypoplasia of the gland"
+            "Aplasia or hypoplasia of the gland",
+            "Gland Defect: Aplasia"
           ],
-          "k": [
-            {
-              "t": "Iodine Deficiency",
-              "i": "🧂",
-              "s": "Deficiency during intrauterine life in endemic areas.",
-              "m": [
-                "Intrauterine",
-                "Endemic"
-              ]
-            },
-            {
-              "t": "Gland Defect",
-              "i": "🫥",
-              "s": "Aplasia or hypoplasia of the thyroid gland.",
-              "m": [
-                "Aplasia",
-                "Hypoplasia"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Cretinism Features",
@@ -1269,42 +947,7 @@
             "Enlarged protruding tongue",
             "Protruding abdomen"
           ],
-          "k": [
-            {
-              "t": "Retardation",
-              "i": "🧠",
-              "s": "Physical and mental retardation.",
-              "m": [
-                "Physical",
-                "Mental"
-              ]
-            },
-            {
-              "t": "Dwarfism",
-              "i": "📏",
-              "s": "Dwarfism with short arms.",
-              "m": [
-                "Short arms"
-              ]
-            },
-            {
-              "t": "Tongue",
-              "i": "👅",
-              "s": "Enlarged protruding tongue.",
-              "m": [
-                "Enlarged",
-                "Protruding"
-              ]
-            },
-            {
-              "t": "Abdomen",
-              "i": "🫃",
-              "s": "Protruding abdomen.",
-              "m": [
-                "Protruding"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Myxedema Causes",
@@ -1314,28 +957,10 @@
             "Thyroiditis, especially Hashimoto's",
             "Following surgical removal",
             "Radioactive iodine therapy",
-            "Antithyroid drugs"
+            "Antithyroid drugs",
+            "Iatrogenic: Surgery"
           ],
-          "k": [
-            {
-              "t": "Thyroiditis",
-              "i": "🛡️",
-              "s": "Especially Hashimoto's thyroiditis.",
-              "m": [
-                "Hashimoto's"
-              ]
-            },
-            {
-              "t": "Iatrogenic",
-              "i": "⚕️",
-              "s": "Following surgical removal, therapy with radioactive iodine, and antithyroid drugs.",
-              "m": [
-                "Surgery",
-                "Radioactive iodine",
-                "Antithyroid drugs"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Myxedema Features",
@@ -1349,7 +974,8 @@
             "Apathy",
             "Reduced appetite and constipation",
             "Hypercholesterolemia",
-            "Low T3 and T4 with high TSH"
+            "Low T3 and T4 with high TSH",
+            "Systemic: Cold intolerance"
           ],
           "k": [
             {
@@ -1361,18 +987,6 @@
                 "Nonpitting edema",
                 "Face and extremities",
                 "Mucopolysaccharides"
-              ]
-            },
-            {
-              "t": "Systemic",
-              "i": "🐢",
-              "s": "Cold intolerance, bradycardia, apathy, reduced appetite and constipation.",
-              "m": [
-                "Cold intolerance",
-                "Bradycardia",
-                "Apathy",
-                "Reduced appetite",
-                "Constipation"
               ]
             },
             {

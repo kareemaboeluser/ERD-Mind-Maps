@@ -54,62 +54,20 @@
           "t": "Three Compartments",
           "i": "🗂️",
           "s": "Body calcium sits in an extracellular, an intracellular and a bone compartment of very unequal size.",
-          "k": [
-            {
-              "t": "Extracellular",
-              "i": "💧",
-              "s": "Extracellular calcium is only 0.1% of the total.",
-              "m": [
-                "0.1% of body calcium"
-              ]
-            },
-            {
-              "t": "Intracellular",
-              "i": "🔬",
-              "s": "Intracellular calcium is 0.9% of the total.",
-              "m": [
-                "0.9% of body calcium"
-              ]
-            },
-            {
-              "t": "Bone Reservoir",
-              "i": "🦴",
-              "s": "The bone reservoir holds 99% of body calcium.",
-              "m": [
-                "99% of body calcium"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Bone Reservoir: 99% of body calcium"
           ]
         },
         {
           "t": "Extracellular Split",
           "i": "🧪",
           "s": "That small extracellular fraction is divided into three forms by how the calcium is carried.",
-          "k": [
-            {
-              "t": "Plasma Bound",
-              "i": "🔗",
-              "s": "40% of extracellular calcium is bound to plasma protein.",
-              "m": [
-                "40%"
-              ]
-            },
-            {
-              "t": "Free Ionized",
-              "i": "⚡",
-              "s": "50% is free and ionized.",
-              "m": [
-                "50%"
-              ]
-            },
-            {
-              "t": "Complexed to Anions",
-              "i": "🧷",
-              "s": "10% is complexed to anions.",
-              "m": [
-                "10%"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Plasma Bound: 40%",
+            "Free Ionized: 50%",
+            "Complexed to Anions: 10%"
           ]
         },
         {
@@ -153,33 +111,12 @@
           "m": [
             "Parathyroid hormone",
             "Thyrocalcitonin",
-            "Active vitamin D"
+            "Active vitamin D",
+            "Parathyroid Hormone: Raises plasma Ca++",
+            "Thyrocalcitonin: Lowers plasma Ca++",
+            "Active Vitamin D: Absorption of calcium"
           ],
           "k": [
-            {
-              "t": "Parathyroid Hormone",
-              "i": "🔺",
-              "s": "The first regulator, and the one that raises plasma calcium.",
-              "m": [
-                "Raises plasma Ca++"
-              ]
-            },
-            {
-              "t": "Thyrocalcitonin",
-              "i": "🔻",
-              "s": "The second regulator, from the thyroid C cells, which lowers plasma calcium.",
-              "m": [
-                "Lowers plasma Ca++"
-              ]
-            },
-            {
-              "t": "Active Vitamin D",
-              "i": "☀️",
-              "s": "The third regulator, working mainly through intestinal absorption.",
-              "m": [
-                "Absorption of calcium"
-              ]
-            },
             {
               "t": "Mnemonic",
               "i": "🧠",
@@ -266,54 +203,21 @@
           "t": "Net Effect",
           "i": "⚖️",
           "s": "The hormone's two headline numbers move in opposite directions.",
-          "k": [
-            {
-              "t": "Calcium Up",
-              "i": "⬆️",
-              "s": "PTH increases the plasma level of ionized calcium.",
-              "m": [
-                "Ionized Ca++ ↑"
-              ]
-            },
-            {
-              "t": "Phosphate Down",
-              "i": "⬇️",
-              "s": "PTH reduces the plasma level of phosphate.",
-              "m": [
-                "Plasma PO4 ↓"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Calcium Up: Ionized Ca++ ↑",
+            "Phosphate Down: Plasma PO4 ↓"
           ]
         },
         {
           "t": "Three Targets",
           "i": "🎯",
           "s": "PTH exerts its effects on the intestine, the kidneys and bone.",
-          "k": [
-            {
-              "t": "Intestine",
-              "i": "🥛",
-              "s": "The gut responds indirectly, through vitamin D.",
-              "m": [
-                "Indirect effect"
-              ]
-            },
-            {
-              "t": "Kidneys",
-              "i": "🫘",
-              "s": "The kidney adjusts both calcium and phosphate reabsorption.",
-              "m": [
-                "Tubular reabsorption"
-              ]
-            },
-            {
-              "t": "Bone",
-              "i": "🦴",
-              "s": "Bone releases calcium in a fast phase and a slow phase.",
-              "m": [
-                "Two phases"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Intestine: Indirect effect",
+            "Kidneys: Tubular reabsorption",
+            "Bone: Two phases"
           ]
         }
       ]
@@ -336,80 +240,24 @@
           "t": "Intestine",
           "i": "🥛",
           "s": "The gut effect is indirect: PTH raises 1α-hydroxylase in the kidney, and the calcitriol that follows does the absorbing.",
-          "k": [
-            {
-              "t": "Indirect Route",
-              "i": "🔁",
-              "s": "PTH increases both calcium and phosphate absorption from the intestine indirectly.",
-              "m": [
-                "No direct gut action"
-              ]
-            },
-            {
-              "t": "1α-Hydroxylase",
-              "i": "⚗️",
-              "s": "PTH increases the activity of 1α-hydroxylase in the kidney.",
-              "m": [
-                "Kidney enzyme activity ↑"
-              ]
-            },
-            {
-              "t": "Calcitriol Rises",
-              "i": "☀️",
-              "s": "The result is increased levels of 1,25-dihydroxycholecalciferol.",
-              "m": [
-                "1,25-DHCC ↑"
-              ]
-            },
-            {
-              "t": "Calcium Absorption",
-              "i": "⬆️",
-              "s": "Intestinal absorption of calcium increases.",
-              "m": [
-                "Ca absorption ↑"
-              ]
-            },
-            {
-              "t": "Phosphate Absorption",
-              "i": "⬆️",
-              "s": "Intestinal absorption of phosphate increases too.",
-              "m": [
-                "PO4 absorption ↑"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Indirect Route: No direct gut action",
+            "1α-Hydroxylase: Kidney enzyme activity ↑",
+            "Calcitriol Rises: 1,25-DHCC ↑",
+            "Phosphate Absorption: PO4 absorption ↑"
           ]
         },
         {
           "t": "Kidney",
           "i": "🫘",
           "s": "The kidney is where the calcium-in, phosphate-out split happens, at two different tubular sites.",
-          "k": [
-            {
-              "t": "Calcium Reabsorption",
-              "i": "🔒",
-              "s": "PTH stimulates calcium reabsorption in the distal tubules.",
-              "m": [
-                "Distal tubules",
-                "Ca reabsorption ↑"
-              ]
-            },
-            {
-              "t": "Phosphate Reabsorption",
-              "i": "🚪",
-              "s": "At the same time it decreases phosphate reabsorption in the proximal tubules.",
-              "m": [
-                "Proximal tubules",
-                "PO4 reabsorption ↓"
-              ]
-            },
-            {
-              "t": "Vitamin D Activation",
-              "i": "🧬",
-              "s": "It increases the formation of 1,25-dihydroxycholecalciferol in the kidney.",
-              "m": [
-                "1,25-DHCC formation ↑"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Calcium Reabsorption: Distal tubules",
+            "Phosphate Reabsorption: Proximal tubules",
+            "Phosphate Reabsorption: PO4 reabsorption ↓",
+            "Vitamin D Activation: 1,25-DHCC formation ↑"
           ]
         },
         {
@@ -423,84 +271,27 @@
               "s": "Osteolysis, occurring within minutes, run through the osteocytic membrane system.",
               "m": [
                 "Osteolysis",
-                "Within minutes"
+                "Within minutes",
+                "Osteocytic Membrane: Osteoblasts and osteocytes",
+                "Osteocytic Membrane: Interconnected network",
+                "Osteocytic Membrane: Separates bone from ECF",
+                "Osteocytic Membrane: Osteoblasts and osteocytes form interconnected cells spreading through the bone, a membrane believed to separate the bone itself from the extracellular fluid.",
+                "Bone Fluid: Small volume",
+                "Bone Fluid: Holds the labile pool",
+                "Calcium Pump: Bone fluid → ECF",
+                "PTH Activates Pump: Pump switched on by PTH"
               ],
-              "k": [
-                {
-                  "t": "Osteocytic Membrane",
-                  "i": "🕸️",
-                  "s": "Osteoblasts and osteocytes form interconnected cells spreading through the bone, a membrane believed to separate the bone itself from the extracellular fluid.",
-                  "m": [
-                    "Osteoblasts and osteocytes",
-                    "Interconnected network",
-                    "Separates bone from ECF"
-                  ]
-                },
-                {
-                  "t": "Bone Fluid",
-                  "i": "💧",
-                  "s": "Between the osteocytic membrane and the bone lies a small amount of bone fluid containing the rapidly exchangeable labile pool of calcium.",
-                  "m": [
-                    "Small volume",
-                    "Holds the labile pool"
-                  ]
-                },
-                {
-                  "t": "Calcium Pump",
-                  "i": "🔋",
-                  "s": "The osteocytic membrane pumps calcium ions from bone fluid into the extracellular fluid.",
-                  "m": [
-                    "Bone fluid → ECF"
-                  ]
-                },
-                {
-                  "t": "PTH Activates Pump",
-                  "i": "🔑",
-                  "s": "PTH can activate that calcium pump.",
-                  "m": [
-                    "Pump switched on by PTH"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Slow Phase",
               "i": "🐢",
               "s": "Activation of osteoclasts, or formation of new ones, resorbs bone mineral over days to weeks.",
-              "k": [
-                {
-                  "t": "Osteoclast Activation",
-                  "i": "🦠",
-                  "s": "Existing osteoclasts are activated.",
-                  "m": [
-                    "Activation"
-                  ]
-                },
-                {
-                  "t": "New Osteoclasts",
-                  "i": "🧫",
-                  "s": "New osteoclasts are formed.",
-                  "m": [
-                    "New formation"
-                  ]
-                },
-                {
-                  "t": "Ca & PO4 Released",
-                  "i": "📤",
-                  "s": "Increased resorption of bone mineral releases both calcium and phosphate into the extracellular space.",
-                  "m": [
-                    "Calcium released",
-                    "Phosphate released"
-                  ]
-                },
-                {
-                  "t": "Timing",
-                  "i": "⏳",
-                  "s": "The slow phase takes several days or weeks.",
-                  "m": [
-                    "Days to weeks"
-                  ]
-                }
+              "k": [],
+              "m": [
+                "Ca & PO4 Released: Calcium released",
+                "Ca & PO4 Released: Phosphate released",
+                "Timing: Days to weeks"
               ]
             }
           ]
@@ -542,26 +333,11 @@
           "i": "⬇️",
           "s": "A fall in plasma calcium ion concentration is the primary stimulus for PTH secretion.",
           "m": [
-            "Primary stimulus"
+            "Primary stimulus",
+            "Pregnancy: Example of low Ca++",
+            "Lactation: Example of low Ca++"
           ],
-          "k": [
-            {
-              "t": "Pregnancy",
-              "i": "🤰",
-              "s": "Pregnancy is one of the lecture's examples of the low-calcium state that drives PTH.",
-              "m": [
-                "Example of low Ca++"
-              ]
-            },
-            {
-              "t": "Lactation",
-              "i": "🍼",
-              "s": "Lactation is the other example.",
-              "m": [
-                "Example of low Ca++"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "High Calcium",
@@ -650,118 +426,28 @@
               "i": "🫨",
               "s": "Plasma calcium drops below 7 mg/100 ml and the spasms are visible.",
               "m": [
-                "Ca below 7 mg/100 ml"
+                "Ca below 7 mg/100 ml",
+                "Fibrillary Twitches: Twitching",
+                "Tonic & Clonic: Tonic contraction",
+                "Carpal Spasm: Hands",
+                "Pedal Spasm: Feet",
+                "Laryngeal Spasm: Laryngeal muscle spasm",
+                "Respiratory Distress: Distress",
+                "Respiratory Distress: Cyanosis",
+                "Laryngeal Stridor: Stridor",
+                "Death by Asphyxia: Asphyxia"
               ],
-              "k": [
-                {
-                  "t": "Fibrillary Twitches",
-                  "i": "💥",
-                  "s": "The muscle shows fibrillary twitches.",
-                  "m": [
-                    "Twitching"
-                  ]
-                },
-                {
-                  "t": "Tonic & Clonic",
-                  "i": "🌀",
-                  "s": "Tonic and clonic contractions occur.",
-                  "m": [
-                    "Tonic contraction",
-                    "Clonic contraction"
-                  ]
-                },
-                {
-                  "t": "Carpal Spasm",
-                  "i": "✋",
-                  "s": "Tetany of the hands is called carpal spasm.",
-                  "m": [
-                    "Hands"
-                  ]
-                },
-                {
-                  "t": "Pedal Spasm",
-                  "i": "🦶",
-                  "s": "Tetany of the feet is called pedal spasm.",
-                  "m": [
-                    "Feet"
-                  ]
-                },
-                {
-                  "t": "Laryngeal Spasm",
-                  "i": "🫁",
-                  "s": "Spasmodic contraction of the laryngeal muscles obstructs the airway; this is the mechanism behind the respiratory distress, stridor and asphyxia.",
-                  "m": [
-                    "Laryngeal muscle spasm"
-                  ]
-                },
-                {
-                  "t": "Respiratory Distress",
-                  "i": "😮‍💨",
-                  "s": "The spasm causes respiratory distress and cyanosis.",
-                  "m": [
-                    "Distress",
-                    "Cyanosis"
-                  ]
-                },
-                {
-                  "t": "Laryngeal Stridor",
-                  "i": "🔊",
-                  "s": "The obstruction produces laryngeal stridor.",
-                  "m": [
-                    "Stridor"
-                  ]
-                },
-                {
-                  "t": "Death by Asphyxia",
-                  "i": "☠️",
-                  "s": "If severe or prolonged, the spasm kills by asphyxia.",
-                  "m": [
-                    "Asphyxia"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "Latent Tetany",
               "i": "🫥",
               "s": "Plasma calcium above 7 and below 9 mg/100 ml: no tetanic symptoms at rest, but a tendency for them under stress such as emotions, pregnancy and lactation.",
               "m": [
-                "Ca above 7, below 9 mg/100 ml"
+                "Ca above 7, below 9 mg/100 ml",
+                "Silent At Rest: Asymptomatic"
               ],
-              "k": [
-                {
-                  "t": "Silent At Rest",
-                  "i": "🤫",
-                  "s": "No tetanic symptoms are present at rest.",
-                  "m": [
-                    "Asymptomatic"
-                  ]
-                },
-                {
-                  "t": "Emotions",
-                  "i": "😖",
-                  "s": "Emotional stress can bring out the signs.",
-                  "m": [
-                    "Emotional stress"
-                  ]
-                },
-                {
-                  "t": "Pregnancy",
-                  "i": "🤰",
-                  "s": "Pregnancy is one of the listed stress states.",
-                  "m": [
-                    "Pregnancy"
-                  ]
-                },
-                {
-                  "t": "Lactation",
-                  "i": "🍼",
-                  "s": "Lactation is the other listed stress state.",
-                  "m": [
-                    "Lactation"
-                  ]
-                }
-              ]
+              "k": []
             }
           ]
         }
@@ -807,14 +493,6 @@
                 "12–15 mg/100 ml"
               ]
             }
-          ]
-        },
-        {
-          "t": "Primary Cause",
-          "i": "🧫",
-          "s": "It is mostly caused by a tumour of the parathyroid gland, primary hyperparathyroidism.",
-          "m": [
-            "Parathyroid tumour"
           ]
         },
         {
@@ -876,40 +554,11 @@
           "t": "Bone Disease",
           "i": "🦴",
           "s": "X-rays show decalcification and cystic areas, and the weakened bones fracture on slight trauma.",
-          "k": [
-            {
-              "t": "Decalcification",
-              "i": "📷",
-              "s": "X-rays of bone show decalcification.",
-              "m": [
-                "X-ray finding"
-              ]
-            },
-            {
-              "t": "Cystic Areas",
-              "i": "⚪",
-              "s": "Cystic areas appear in the bone on X-ray.",
-              "m": [
-                "X-ray finding"
-              ]
-            },
-            {
-              "t": "Fractures",
-              "i": "💔",
-              "s": "Multiple fractures of the weakened bones can result from slight trauma.",
-              "m": [
-                "Slight trauma",
-                "Multiple fractures"
-              ]
-            },
-            {
-              "t": "Osteitis Fibrosa Cystica",
-              "i": "🧫",
-              "s": "The cystic bone disease of hyperparathyroidism carries this name.",
-              "m": [
-                "Cystic bone disease"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Decalcification: X-ray finding",
+            "Multiple fractures",
+            "Osteitis Fibrosa Cystica: Cystic bone disease"
           ]
         },
         {
@@ -933,14 +582,6 @@
                 "Stone formation"
               ]
             }
-          ]
-        },
-        {
-          "t": "Secondary Form",
-          "i": "🫘",
-          "s": "Secondary hyperparathyroidism may be due to chronic kidney failure.",
-          "m": [
-            "Chronic kidney failure"
           ]
         }
       ]
@@ -969,14 +610,6 @@
           "m": [
             "Parafollicular C cells",
             "Thyroid gland"
-          ]
-        },
-        {
-          "t": "Stimulus",
-          "i": "📣",
-          "s": "The main stimulus for secretion is increased plasma calcium ion concentration.",
-          "m": [
-            "Plasma Ca++ ↑"
           ]
         },
         {

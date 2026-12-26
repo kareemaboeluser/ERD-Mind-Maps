@@ -51,24 +51,13 @@
               "s": "A connective tissue capsule covers the whole gland.",
               "m": [
                 "Outer covering",
-                "Fibrous nature"
+                "Fibrous nature",
+                "Capsule Origin: Condensed tissue"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Capsule Origin",
-                  "i": "🛡️",
-                  "s": "The capsule is condensed connective tissue continuous with the septa.",
-                  "m": [
-                    "Condensed tissue"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Septa",
@@ -76,24 +65,13 @@
               "s": "Extensions of the capsule run into the gland and separate lobules.",
               "m": [
                 "Inward extensions",
-                "Lobule boundaries"
+                "Lobule boundaries",
+                "Vascular Route: Vessels in septa"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Vascular Route",
-                  "i": "🩸",
-                  "s": "Septa carry vessels and nerves into the gland between lobules.",
-                  "m": [
-                    "Vessels in septa"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Lobules",
@@ -101,25 +79,14 @@
               "s": "The lobules contain the packed follicles that make up the parenchyma.",
               "m": [
                 "Parenchymal units",
-                "Follicle containers"
+                "Follicle containers",
+                "Follicle Packing: Follicle clusters",
+                "Follicle Packing: No ducts"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Follicle Packing",
-                  "i": "⭕",
-                  "s": "Each lobule is a compact cluster of follicles with no separate duct system.",
-                  "m": [
-                    "Follicle clusters",
-                    "No ducts"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -150,19 +117,7 @@
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Variable Diameter",
-                  "i": "📏",
-                  "s": "Follicle diameter varies with activity, so the gland looks uneven across a section.",
-                  "m": [
-                    "Variable size"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Packing",
@@ -175,19 +130,7 @@
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Minimal Stroma",
-                  "i": "🕸️",
-                  "s": "Very little interstitial tissue separates follicles, which is why the parenchyma dominates.",
-                  "m": [
-                    "Little stroma"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Interfollicular Tissue",
@@ -195,25 +138,13 @@
               "s": "Only sparse connective tissue and fenestrated capillaries lie between follicles.",
               "m": [
                 "Sparse stroma",
-                "Fenestrated capillaries"
+                "Fenestrated capillaries",
+                "Fenestrated Capillaries: Rapid uptake"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Fenestrated Capillaries",
-                  "i": "🩸",
-                  "s": "Fenestrated capillaries sit against the follicles to take up hormone quickly.",
-                  "m": [
-                    "Fenestrated",
-                    "Rapid uptake"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -239,25 +170,13 @@
               "s": "Colloid is acidophilic, taking up acidic dyes in H&E.",
               "m": [
                 "Acidophilic",
-                "Pink on H&E"
+                "Pink on H&E",
+                "Acidophilic Why: Eosinophilic"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Acidophilic Why",
-                  "i": "🎨",
-                  "s": "The glycoprotein content binds acidic dye, giving pink colloid on H&E.",
-                  "m": [
-                    "Eosinophilic",
-                    "H&E pink"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Thyroglobulin",
@@ -265,25 +184,13 @@
               "s": "The glycoprotein makes up most of the colloid and is the hormone precursor.",
               "m": [
                 "Glycoprotein",
-                "Precursor role"
+                "Precursor role",
+                "Precursor Role: Tyrosine residues"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Precursor Role",
-                  "i": "🧬",
-                  "s": "It is the glycoprotein precursor whose tyrosine residues are iodinated to make hormone.",
-                  "m": [
-                    "Precursor",
-                    "Tyrosine residues"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Storage Function",
@@ -291,25 +198,13 @@
               "s": "Large amounts of iodinated thyroglobulin wait in colloid until reabsorbed.",
               "m": [
                 "Extracellular store",
-                "Available reserve"
+                "Available reserve",
+                "Extracellular Store: Weeks of reserve"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Extracellular Store",
-                  "i": "🏦",
-                  "s": "The colloid is an extracellular reserve of inactive hormone, enough for weeks of demand.",
-                  "m": [
-                    "Extracellular",
-                    "Weeks of reserve"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -331,26 +226,15 @@
               "s": "One layer of cells only, so every cell touches the lumen or the basement membrane.",
               "m": [
                 "Single layer",
-                "Simple epithelium"
+                "Simple epithelium",
+                "Single Layer: Follicular cells span the layer",
+                "Single Layer: C cells basal only",
+                "Single Layer: One layer of cells: follicular cells span from basement membrane to lumen, while C cells are confined to the base and never reach the lumen."
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Single Layer",
-                  "i": "1️⃣",
-                  "s": "One layer of cells: follicular cells span from basement membrane to lumen, while C cells are confined to the base and never reach the lumen.",
-                  "m": [
-                    "One layer",
-                    "Follicular cells span the layer",
-                    "C cells basal only"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Two Cell Types",
@@ -358,25 +242,13 @@
               "s": "Follicular cells and parafollicular C cells share the lining.",
               "m": [
                 "Thyrocytes",
-                "C cells"
+                "C cells",
+                "Two Populations: Follicular"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Two Populations",
-                  "i": "🔀",
-                  "s": "Follicular cells make thyroid hormone; parafollicular C cells make calcitonin.",
-                  "m": [
-                    "Follicular",
-                    "C cells"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -449,24 +321,13 @@
               "s": "Follicular cells are the principal cells of the follicular epithelium.",
               "m": [
                 "Most numerous",
-                "Principal cell"
+                "Principal cell",
+                "Thyrocyte"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Thyrocyte",
-                  "i": "🧫",
-                  "s": "The thyrocyte is the follicular cell, the most numerous cell of the gland.",
-                  "m": [
-                    "Thyrocyte"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Nucleus",
@@ -474,25 +335,13 @@
               "s": "Round and centrally placed.",
               "m": [
                 "Round",
-                "Central"
+                "Central",
+                "Central Round: Round nucleus"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Central Round",
-                  "i": "⭕",
-                  "s": "A round centrally placed nucleus with dispersed chromatin indicates active protein synthesis.",
-                  "m": [
-                    "Round nucleus",
-                    "Central"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Cytoplasm",
@@ -500,25 +349,13 @@
               "s": "Basophilic, reflecting abundant rough ER for protein synthesis.",
               "m": [
                 "Basophilic",
-                "Protein synthesis"
+                "Protein synthesis",
+                "Basophilia Source: Rough ER"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Basophilia Source",
-                  "i": "🎨",
-                  "s": "The blue tint comes from abundant rough ER packed with ribosomes.",
-                  "m": [
-                    "Rough ER",
-                    "Basophilic"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Shape Variation",
@@ -526,25 +363,13 @@
               "s": "The cells range from squamous to low columnar according to gland activity.",
               "m": [
                 "Squamous to columnar",
-                "Activity-dependent"
+                "Activity-dependent",
+                "Activity Marker: Squamous resting"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Activity Marker",
-                  "i": "📐",
-                  "s": "Cell height reports gland activity: squamous when resting, columnar when stimulated.",
-                  "m": [
-                    "Squamous resting",
-                    "Columnar active"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Basement Membrane",
@@ -552,24 +377,13 @@
               "s": "They rest on a thin basement membrane at the basal pole.",
               "m": [
                 "Thin membrane",
-                "Basal support"
+                "Basal support",
+                "Basal Pole: Anchors cells"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Basal Pole",
-                  "i": "🧱",
-                  "s": "The thin basement membrane anchors the cells to the perifollicular capillary space.",
-                  "m": [
-                    "Anchors cells"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Apical Surface",
@@ -577,24 +391,13 @@
               "s": "The apex of the cell reaches the follicular lumen.",
               "m": [
                 "Apex at lumen",
-                "Secretory surface"
+                "Secretory surface",
+                "Luminal Pole: Faces lumen"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Luminal Pole",
-                  "i": "⬆️",
-                  "s": "The apex faces the colloid and releases thyroglobulin there.",
-                  "m": [
-                    "Faces lumen"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -621,24 +424,13 @@
               "s": "Extensive rough ER reflects heavy protein synthesis of thyroglobulin.",
               "m": [
                 "Protein synthesis",
-                "Abundant"
+                "Abundant",
+                "Protein Factory: Thyroglobulin synthesis"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Protein Factory",
-                  "i": "🏭",
-                  "s": "Extensive rough ER supports the heavy synthesis of thyroglobulin.",
-                  "m": [
-                    "Thyroglobulin synthesis"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Golgi Bodies",
@@ -651,20 +443,7 @@
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Packaging",
-                  "i": "📦",
-                  "s": "Well-developed Golgi glycosylates and packages the glycoprotein into granules.",
-                  "m": [
-                    "Glycosylation",
-                    "Packaging"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Secretory Granules",
@@ -672,25 +451,13 @@
               "s": "Granules carry thyroglobulin to the apical surface.",
               "m": [
                 "Transport vesicles",
-                "Apical release"
+                "Apical release",
+                "Thyroglobulin Store: Thyroglobulin granules"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Thyroglobulin Store",
-                  "i": "📦",
-                  "s": "The thyrocyte granules carry thyroglobulin to the apex for release into colloid; calcitonin is made in the parafollicular C cells, not here.",
-                  "m": [
-                    "Thyroglobulin granules",
-                    "Apical release"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Lysosomes",
@@ -724,25 +491,14 @@
               "s": "Lipid droplets and colloid resorption droplets appear in the cytoplasm.",
               "m": [
                 "Resorption droplets",
-                "Lipid droplets"
+                "Lipid droplets",
+                "Resorption Evidence: Droplets",
+                "Resorption Evidence: Active resorption"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Resorption Evidence",
-                  "i": "💧",
-                  "s": "Lipid and colloid resorption droplets in the cytoplasm show the cell is taking colloid back.",
-                  "m": [
-                    "Droplets",
-                    "Active resorption"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -808,24 +564,13 @@
               "s": "Tyrosine residues are the backbone that will later be iodinated.",
               "m": [
                 "Amino acid source",
-                "Iodination sites"
+                "Iodination sites",
+                "Iodination Sites: MIT and DIT"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Iodination Sites",
-                  "i": "🧬",
-                  "s": "Specific tyrosine residues become monoiodotyrosine and diiodotyrosine.",
-                  "m": [
-                    "MIT and DIT"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Luminal Release",
@@ -838,19 +583,7 @@
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Exocytosis",
-                  "i": "🚪",
-                  "s": "Granules discharge thyroglobulin into the lumen by exocytosis.",
-                  "m": [
-                    "Exocytosis"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -876,25 +609,14 @@
               "s": "Iodide is taken up at the basal surface from capillaries.",
               "m": [
                 "Blood side",
-                "Active transport"
+                "Active transport",
+                "Iodide Pump: Active transport",
+                "Iodide Pump: Concentration"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Iodide Pump",
-                  "i": "⬆️",
-                  "s": "An active iodide pump concentrates iodide inside the cell against a gradient.",
-                  "m": [
-                    "Active transport",
-                    "Concentration"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Apical Release",
@@ -902,24 +624,13 @@
               "s": "It leaves the apical surface into the colloid.",
               "m": [
                 "Lumen side",
-                "Release into colloid"
+                "Release into colloid",
+                "Pendrin Step: Apical exit"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Pendrin Step",
-                  "i": "⬇️",
-                  "s": "Iodide leaves the apical surface into the colloid to meet thyroglobulin.",
-                  "m": [
-                    "Apical exit"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -944,25 +655,13 @@
               "s": "Iodide must be oxidised to iodine before it can attach to tyrosine.",
               "m": [
                 "Oxidation",
-                "Reactive iodine"
+                "Reactive iodine",
+                "Thyroid peroxidase"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Peroxidase",
-                  "i": "⚡",
-                  "s": "Thyroid peroxidase oxidises iodide to iodine and attaches it to tyrosine.",
-                  "m": [
-                    "Thyroid peroxidase",
-                    "Oxidation"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Inactive Storage",
@@ -1042,24 +741,13 @@
             "Synthesise thyroglobulin",
             "Store iodinated colloid",
             "Phagocytose",
-            "Digest in lysosomes"
+            "Digest in lysosomes",
+            "Sequence: Four steps"
           ],
           "c": [],
           "v": [],
           "f": [],
-          "k": [
-            {
-              "t": "Sequence",
-              "i": "4️⃣",
-              "s": "Make it, store it, take it back, digest it — the four moves of thyroid hormone production.",
-              "m": [
-                "Four steps"
-              ],
-              "c": [],
-              "v": [],
-              "f": []
-            }
-          ]
+          "k": []
         },
         {
           "t": "Hormone Products",
@@ -1112,20 +800,7 @@
           "c": [],
           "v": [],
           "f": [],
-          "k": [
-            {
-              "t": "Neural Crest",
-              "i": "🧬",
-              "s": "Neural crest origin separates C cells from the endodermal follicular cells.",
-              "m": [
-                "Neural crest",
-                "Not endoderm"
-              ],
-              "c": [],
-              "v": [],
-              "f": []
-            }
-          ]
+          "k": []
         },
         {
           "t": "Calcitonin",
@@ -1151,20 +826,7 @@
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Granule Storage",
-                  "i": "📦",
-                  "s": "As a peptide it is stored in granules and released by exocytosis rather than stored extracellularly.",
-                  "m": [
-                    "Granules",
-                    "Exocytosis"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Calcium Effect",
@@ -1201,24 +863,13 @@
               "s": "C cells are fewer than the follicular cells.",
               "m": [
                 "Minority population",
-                "Scattered"
+                "Scattered",
+                "Minority Population: Few cells"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Minority Population",
-                  "i": "🔢",
-                  "s": "C cells are far fewer than follicular cells and are easy to miss.",
-                  "m": [
-                    "Few cells"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Position",
@@ -1226,25 +877,13 @@
               "s": "They lie between the follicular cells and the basement membrane.",
               "m": [
                 "Basal position",
-                "No lumen"
+                "No lumen",
+                "Basal Position: No lumen contact"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Basal Position",
-                  "i": "⬇️",
-                  "s": "They sit between follicular cells and the basement membrane and never reach the lumen.",
-                  "m": [
-                    "Basal",
-                    "No lumen contact"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Size and Staining",
@@ -1252,25 +891,13 @@
               "s": "They are larger and paler than the surrounding thyrocytes.",
               "m": [
                 "Larger",
-                "Paler cytoplasm"
+                "Paler cytoplasm",
+                "Pale and Large: Larger"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Pale and Large",
-                  "i": "🎨",
-                  "s": "They are larger and paler than thyrocytes, which helps identification.",
-                  "m": [
-                    "Larger",
-                    "Paler"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             }
           ]
         },
@@ -1353,24 +980,13 @@
           "s": "Follicular cells are the main type; C cells are fewer.",
           "m": [
             "Main versus fewer",
-            "Two populations"
+            "Two populations",
+            "Ratio: Majority vs minority"
           ],
           "c": [],
           "v": [],
           "f": [],
-          "k": [
-            {
-              "t": "Ratio",
-              "i": "🔢",
-              "s": "Follicular cells dominate; C cells are a small minority.",
-              "m": [
-                "Majority vs minority"
-              ],
-              "c": [],
-              "v": [],
-              "f": []
-            }
-          ]
+          "k": []
         },
         {
           "t": "Secretion Row",
@@ -1391,24 +1007,13 @@
           "s": "Cuboidal, columnar or squamous with activity against larger cells.",
           "m": [
             "Variable shape",
-            "Larger C cells"
+            "Larger C cells",
+            "Variable height"
           ],
           "c": [],
           "v": [],
           "f": [],
-          "k": [
-            {
-              "t": "Height",
-              "i": "📐",
-              "s": "Follicular cells vary from squamous to columnar; C cells stay larger and paler.",
-              "m": [
-                "Variable height"
-              ],
-              "c": [],
-              "v": [],
-              "f": []
-            }
-          ]
+          "k": []
         },
         {
           "t": "Position Row",
@@ -1416,25 +1021,13 @@
           "s": "Apex reaches the follicular cavity against a basal position that never reaches it.",
           "m": [
             "Luminal contact",
-            "No luminal contact"
+            "No luminal contact",
+            "Lumen Contact: Reaches lumen"
           ],
           "c": [],
           "v": [],
           "f": [],
-          "k": [
-            {
-              "t": "Lumen Contact",
-              "i": "🎯",
-              "s": "Follicular cells reach the follicular cavity; C cells never do.",
-              "m": [
-                "Reaches lumen",
-                "Never reaches"
-              ],
-              "c": [],
-              "v": [],
-              "f": []
-            }
-          ]
+          "k": []
         },
         {
           "t": "Cytoplasm Row",
@@ -1442,25 +1035,14 @@
           "s": "Basophilic cytoplasm with lipid and colloid resorption droplets against lightly stained cytoplasm with dense granules.",
           "m": [
             "Basophilic",
-            "Lightly stained"
+            "Lightly stained",
+            "Staining Difference: Basophilic",
+            "Staining Difference: Pale"
           ],
           "c": [],
           "v": [],
           "f": [],
-          "k": [
-            {
-              "t": "Staining Difference",
-              "i": "🎨",
-              "s": "Basophilic cytoplasm with droplets against lightly stained cytoplasm with granules.",
-              "m": [
-                "Basophilic",
-                "Pale"
-              ],
-              "c": [],
-              "v": [],
-              "f": []
-            }
-          ]
+          "k": []
         },
         {
           "t": "Electron Microscopy Row",
@@ -1516,20 +1098,7 @@
           "c": [],
           "v": [],
           "f": [],
-          "k": [
-            {
-              "t": "Four Glands",
-              "i": "4️⃣",
-              "s": "Four small glands attach to the posterior aspect of the thyroid, each with its own capsule.",
-              "m": [
-                "Four",
-                "Posterior thyroid"
-              ],
-              "c": [],
-              "v": [],
-              "f": []
-            }
-          ]
+          "k": []
         },
         {
           "t": "Chief Cells",
@@ -1565,25 +1134,13 @@
               "s": "Cells are arranged in cords separated by fenestrated capillaries.",
               "m": [
                 "Cords",
-                "Fenestrated capillaries"
+                "Fenestrated capillaries",
+                "Capillary Contact: Cords"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Capillary Contact",
-                  "i": "🩸",
-                  "s": "Cords separated by fenestrated capillaries allow rapid hormone exchange.",
-                  "m": [
-                    "Cords",
-                    "Fenestrated"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Pale Cytoplasm",
@@ -1679,25 +1236,13 @@
               "s": "Chief cells predominate; oxyphils are a much smaller population.",
               "m": [
                 "Predominant versus minor",
-                "Two populations"
+                "Two populations",
+                "Ratio: Chief majority"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Ratio",
-                  "i": "🔢",
-                  "s": "Chief cells are the predominant population; oxyphils are a much smaller one.",
-                  "m": [
-                    "Chief majority",
-                    "Oxyphil minority"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Arrangement Row",
@@ -1717,25 +1262,14 @@
               "s": "Pale staining with few granules against very acidophilic cytoplasm.",
               "m": [
                 "Pale versus acidophilic",
-                "Granules versus mitochondria"
+                "Granules versus mitochondria",
+                "Staining Difference: Chief pale",
+                "Staining Difference: Oxyphil acidophilic"
               ],
               "c": [],
               "v": [],
               "f": [],
-              "k": [
-                {
-                  "t": "Staining Difference",
-                  "i": "🎨",
-                  "s": "Chief cells stain pale with few secretory granules; oxyphils are very acidophilic from abundant mitochondria.",
-                  "m": [
-                    "Chief pale",
-                    "Oxyphil acidophilic"
-                  ],
-                  "c": [],
-                  "v": [],
-                  "f": []
-                }
-              ]
+              "k": []
             },
             {
               "t": "Function Row",

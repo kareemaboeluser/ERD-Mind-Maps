@@ -54,65 +54,24 @@
           "t": "The C Cells",
           "i": "🫧",
           "s": "Parafollicular cells sit between the follicles and are a separate endocrine population.",
-          "k": [
-            {
-              "t": "Position",
-              "i": "📍",
-              "s": "They lie between the follicles of the gland.",
-              "m": [
-                "Between follicles"
-              ]
-            },
-            {
-              "t": "Calcitonin",
-              "i": "🦴",
-              "s": "Their product is calcitonin, the calcium-lowering hormone.",
-              "m": [
-                "Secrete calcitonin",
-                "Discussed with calcium homeostasis"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Position: Between follicles",
+            "Secrete calcitonin",
+            "Calcitonin: Discussed with calcium homeostasis"
           ]
         },
         {
           "t": "Energy Homeostasis",
           "i": "🌡️",
           "s": "The hormones regulate how much energy the body spends at rest.",
-          "k": [
-            {
-              "t": "Basal Metabolic Rate",
-              "i": "📊",
-              "s": "They regulate the basal metabolic rate, the resting energy expenditure.",
-              "m": [
-                "Regulate BMR"
-              ]
-            },
-            {
-              "t": "Metabolic Activity",
-              "i": "🔥",
-              "s": "They raise metabolic activities, so oxygen consumption and heat production both go up.",
-              "m": [
-                "Oxygen consumption ↑",
-                "Heat production ↑"
-              ]
-            },
-            {
-              "t": "Mitochondria",
-              "i": "⚙️",
-              "s": "They increase both the number and the activity of mitochondria.",
-              "m": [
-                "Number ↑",
-                "Activity ↑"
-              ]
-            },
-            {
-              "t": "Na/K-ATPase",
-              "i": "🔋",
-              "s": "They increase the activity of the sodium-potassium pump, a major user of resting energy.",
-              "m": [
-                "Na/K-ATPase activity ↑"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Basal Metabolic Rate: Regulate BMR",
+            "Metabolic Activity: Oxygen consumption ↑",
+            "Metabolic Activity: Heat production ↑",
+            "Mitochondria: Number ↑",
+            "Na/K-ATPase: Na/K-ATPase activity ↑"
           ]
         }
       ]
@@ -132,26 +91,10 @@
           "s": "They are essential for normal growth and for the skeleton in particular.",
           "m": [
             "Essential for normal growth",
-            "Promote bone growth and skeletal development"
+            "Promote bone growth and skeletal development",
+            "Bone Over Soft Tissue: Bone > soft tissue"
           ],
-          "k": [
-            {
-              "t": "Bone Over Soft Tissue",
-              "i": "📐",
-              "s": "Bone growth is promoted more than soft tissue growth.",
-              "m": [
-                "Bone > soft tissue"
-              ]
-            },
-            {
-              "t": "Skeletal Development",
-              "i": "🦴",
-              "s": "Skeletal development depends on the hormone.",
-              "m": [
-                "Skeletal development"
-              ]
-            }
-          ]
+          "k": []
         },
         {
           "t": "Growth Hormone",
@@ -175,32 +118,12 @@
               "t": "Brain Differentiation",
               "i": "🔬",
               "s": "They act on the terminal stages of brain differentiation, not just on gross growth.",
-              "k": [
-                {
-                  "t": "Synaptogenesis",
-                  "i": "🔗",
-                  "s": "Formation of synapses is a thyroid-dependent terminal step.",
-                  "m": [
-                    "Synapse formation"
-                  ]
-                },
-                {
-                  "t": "Dendrites & Axons",
-                  "i": "🌿",
-                  "s": "Growth of dendrites and axons depends on the hormone.",
-                  "m": [
-                    "Dendrite growth",
-                    "Axon growth"
-                  ]
-                },
-                {
-                  "t": "Myelination",
-                  "i": "🧵",
-                  "s": "Myelination of the developing brain is a terminal thyroid-dependent stage.",
-                  "m": [
-                    "Myelin formation"
-                  ]
-                }
+              "k": [],
+              "m": [
+                "Synaptogenesis: Synapse formation",
+                "Dendrites & Axons: Dendrite growth",
+                "Dendrites & Axons: Axon growth",
+                "Myelination: Myelin formation"
               ]
             }
           ]
@@ -238,27 +161,17 @@
           "s": "Every cardiac property is increased, and the vascular response splits the two blood pressures in opposite directions.",
           "k": [
             {
-              "t": "Heart Rate",
+              "_m": 1,
+              "t": "Five Cardiac Changes",
               "i": "💓",
-              "s": "Heart rate is increased.",
+              "cat": "",
+              "s": "Rate, contractility and output all rise; systolic pressure rises and diastolic falls.",
               "m": [
-                "Tachycardia"
-              ]
-            },
-            {
-              "t": "Contraction Strength",
-              "i": "💪",
-              "s": "The strength of myocardial contraction is increased.",
-              "m": [
-                "Contractility ↑"
-              ]
-            },
-            {
-              "t": "Cardiac Output",
-              "i": "🩸",
-              "s": "Cardiac output rises with the rate and the contractility.",
-              "m": [
-                "CO ↑"
+                "Heart Rate: Tachycardia",
+                "Contraction Strength: Contractility ↑",
+                "Cardiac Output: CO ↑",
+                "Systolic Pressure: Stroke volume ↑",
+                "Diastolic Pressure: Peripheral vasodilatation"
               ]
             },
             {
@@ -268,22 +181,6 @@
               "m": [
                 "Thermogenesis",
                 "Catecholamine sensitivity ↑"
-              ]
-            },
-            {
-              "t": "Systolic Pressure",
-              "i": "⬆️",
-              "s": "Systolic blood pressure is elevated because of the increased stroke volume.",
-              "m": [
-                "Stroke volume ↑"
-              ]
-            },
-            {
-              "t": "Diastolic Pressure",
-              "i": "⬇️",
-              "s": "Diastolic blood pressure is decreased because of peripheral vasodilatation.",
-              "m": [
-                "Peripheral vasodilatation"
               ]
             }
           ]
@@ -375,41 +272,11 @@
           "t": "Carbohydrate",
           "i": "🍞",
           "s": "Absorption, cellular uptake and hepatic glucose release all increase, so blood glucose tends to rise.",
-          "k": [
-            {
-              "t": "Absorption",
-              "i": "⬆️",
-              "s": "The rate of carbohydrate absorption from the gastrointestinal tract is increased.",
-              "m": [
-                "GIT absorption ↑"
-              ]
-            },
-            {
-              "t": "Cellular Uptake",
-              "i": "🚪",
-              "s": "They stimulate rapid uptake and utilization of glucose by the cells.",
-              "m": [
-                "Uptake ↑",
-                "Utilization ↑"
-              ]
-            },
-            {
-              "t": "Glycogenolysis",
-              "i": "⚡",
-              "s": "They enhance glycogen breakdown.",
-              "m": [
-                "Glycogenolysis ↑"
-              ]
-            },
-            {
-              "t": "Gluconeogenesis",
-              "i": "🏭",
-              "s": "They enhance glucose synthesis, so blood glucose rises.",
-              "m": [
-                "Gluconeogenesis ↑",
-                "Blood glucose ↑"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Absorption: GIT absorption ↑",
+            "Cellular Uptake: Utilization ↑",
+            "Glycogenolysis: Glycogenolysis ↑"
           ]
         },
         {
@@ -425,80 +292,22 @@
           "t": "Fat",
           "i": "🛢️",
           "s": "They enhance every aspect of fat metabolism, from mobilization to oxidation, and end by lowering cholesterol.",
-          "k": [
-            {
-              "t": "Mobilization",
-              "i": "📤",
-              "s": "Fats are mobilized from their stores.",
-              "m": [
-                "Fat stores → plasma"
-              ]
-            },
-            {
-              "t": "Free Fatty Acids",
-              "i": "🩸",
-              "s": "Plasma free fatty acid concentration increases.",
-              "m": [
-                "Plasma FFA ↑"
-              ]
-            },
-            {
-              "t": "Store Depletion",
-              "i": "📉",
-              "s": "Prolonged excess depletes the fat stores.",
-              "m": [
-                "Fat stores ↓"
-              ]
-            },
-            {
-              "t": "Oxidation",
-              "i": "🔥",
-              "s": "Oxidation of free fatty acids by the cells is accelerated.",
-              "m": [
-                "FFA oxidation ↑"
-              ]
-            },
-            {
-              "t": "Cholesterol",
-              "i": "🧈",
-              "s": "Plasma cholesterol falls because liver LDL receptors increase.",
-              "m": [
-                "Plasma cholesterol ↓",
-                "LDL receptor on liver ↑"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Mobilization: Fat stores → plasma",
+            "Free Fatty Acids: Plasma FFA ↑",
+            "Store Depletion: Fat stores ↓",
+            "Cholesterol: LDL receptor on liver ↑"
           ]
         },
         {
           "t": "Vitamins",
           "i": "💊",
           "s": "They are needed for hepatic conversion of carotene to vitamin A, and they raise the vitamin requirement by increasing enzyme quantities.",
-          "k": [
-            {
-              "t": "Carotene to Vitamin A",
-              "i": "🥕",
-              "s": "Hepatic conversion of carotene into vitamin A requires thyroid hormone.",
-              "m": [
-                "Hepatic conversion"
-              ]
-            },
-            {
-              "t": "Vitamin Need",
-              "i": "📈",
-              "s": "More enzymes means more vitamin cofactors are needed.",
-              "m": [
-                "Enzyme quantities ↑",
-                "Vitamin requirement ↑"
-              ]
-            },
-            {
-              "t": "Deficiency Risk",
-              "i": "⚠️",
-              "s": "Vitamin deficiency can therefore appear when excess hormone is secreted.",
-              "m": [
-                "Deficiency in thyrotoxicosis"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Vitamin Need: Enzyme quantities ↑",
+            "Deficiency Risk: Deficiency in thyrotoxicosis"
           ]
         }
       ]
@@ -530,14 +339,6 @@
           "s": "Thyrotropin comes from the anterior pituitary and is the direct trophic driver of the gland.",
           "k": [
             {
-              "t": "Source",
-              "i": "🧠",
-              "s": "Released from the anterior pituitary.",
-              "m": [
-                "Anterior pituitary"
-              ]
-            },
-            {
               "t": "Gland Growth",
               "i": "🌱",
               "s": "TSH is essential for growth of the thyroid gland.",
@@ -554,6 +355,9 @@
                 "Release ↑"
               ]
             }
+          ],
+          "m": [
+            "Source: Anterior pituitary"
           ]
         },
         {
@@ -562,14 +366,6 @@
           "s": "Thyrotropin releasing hormone from the hypothalamus controls TSH.",
           "k": [
             {
-              "t": "Source",
-              "i": "📍",
-              "s": "TRH comes from the hypothalamus.",
-              "m": [
-                "Hypothalamus"
-              ]
-            },
-            {
               "t": "Cold Stimulus",
               "i": "❄️",
               "s": "TRH secretion is increased especially by cold.",
@@ -577,29 +373,19 @@
                 "Cold → TRH ↑"
               ]
             }
+          ],
+          "m": [
+            "Source: Hypothalamus"
           ]
         },
         {
           "t": "Negative Feedback",
           "i": "🔄",
           "s": "The axis is closed by thyroid hormone acting back on TSH release.",
-          "k": [
-            {
-              "t": "Hormone High",
-              "i": "⬆️",
-              "s": "Increased plasma thyroid hormone decreases TSH secretion.",
-              "m": [
-                "TH ↑ → TSH ↓"
-              ]
-            },
-            {
-              "t": "Hormone Low",
-              "i": "⬇️",
-              "s": "A drop in plasma thyroid hormone stimulates TSH secretion.",
-              "m": [
-                "TH ↓ → TSH ↑"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Hormone High: TH ↑ → TSH ↓",
+            "Hormone Low: TH ↓ → TSH ↑"
           ]
         },
         {
@@ -615,65 +401,21 @@
           "t": "Fasting & Leptin",
           "i": "🍽️",
           "s": "Prolonged fasting lowers plasma leptin, and the fall in leptin inhibits TRH, so TSH and thyroid hormone drop and metabolic rate falls to conserve energy.",
-          "k": [
-            {
-              "t": "Leptin Falls",
-              "i": "📉",
-              "s": "Prolonged fasting reduces plasma leptin levels.",
-              "m": [
-                "Prolonged fasting",
-                "Leptin ↓"
-              ]
-            },
-            {
-              "t": "TRH Inhibited",
-              "i": "🚫",
-              "s": "The fall in leptin inhibits TRH.",
-              "m": [
-                "Leptin ↓ → TRH ↓"
-              ]
-            },
-            {
-              "t": "Energy Saved",
-              "i": "🔋",
-              "s": "TSH and thyroid hormones fall, lowering metabolic rate and conserving energy when food is scarce.",
-              "m": [
-                "TSH ↓",
-                "TH ↓",
-                "Metabolic rate ↓"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Energy Saved: TSH ↓",
+            "Energy Saved: TSH and thyroid hormones fall, lowering metabolic rate and conserving energy when food is scarce."
           ]
         },
         {
           "t": "Excitement & Anxiety",
           "i": "😰",
           "s": "Strong sympathetic states suppress TSH, because the heat they generate feeds back on the heat control centre.",
-          "k": [
-            {
-              "t": "Sympathetic Surge",
-              "i": "⚡",
-              "s": "Excitement and anxiety greatly stimulate the sympathetic nervous system.",
-              "m": [
-                "Sympathetic stimulation"
-              ]
-            },
-            {
-              "t": "TSH Falls",
-              "i": "📉",
-              "s": "TSH secretion decreases in these states.",
-              "m": [
-                "TSH ↓"
-              ]
-            },
-            {
-              "t": "Heat Feedback",
-              "i": "🌡️",
-              "s": "The increased metabolic rate and body heat exert an inverse effect on the heat control centre.",
-              "m": [
-                "Heat ↑ → inverse effect"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Sympathetic Surge: Sympathetic stimulation",
+            "TSH Falls: TSH ↓",
+            "Heat Feedback: Heat ↑ → inverse effect"
           ]
         }
       ]
@@ -724,22 +466,6 @@
           "s": "A high plasma iodide load temporarily switches the gland off.",
           "k": [
             {
-              "t": "The Effect",
-              "i": "⬇️",
-              "s": "High plasma iodide decreases the activity of the thyroid gland.",
-              "m": [
-                "Iodide load → gland activity ↓"
-              ]
-            },
-            {
-              "t": "Duration",
-              "i": "⏳",
-              "s": "The suppression lasts only a few weeks, then the gland escapes.",
-              "m": [
-                "A few weeks only"
-              ]
-            },
-            {
               "t": "In Thyrotoxicosis",
               "i": "🔥",
               "s": "The effect is greater and more prolonged in thyrotoxic patients than in normal people.",
@@ -758,6 +484,10 @@
                 "Vascularity ↓"
               ]
             }
+          ],
+          "m": [
+            "The Effect: Iodide load → gland activity ↓",
+            "Duration: A few weeks only"
           ]
         },
         {
@@ -795,31 +525,10 @@
               "t": "Naturally Occurring Goitrogens",
               "i": "🥬",
               "s": "Vegetables, particularly cabbage and cauliflower, carry a precursor that becomes active in the intestine.",
-              "k": [
-                {
-                  "t": "Progoitrin",
-                  "i": "🥬",
-                  "s": "Cabbage and cauliflower contain progoitrin, an antithyroid substance.",
-                  "m": [
-                    "In cabbage & cauliflower"
-                  ]
-                },
-                {
-                  "t": "Activation",
-                  "i": "⚗️",
-                  "s": "Progoitrin is activated in the intestine to the active agent goitrin.",
-                  "m": [
-                    "Intestinal activation"
-                  ]
-                },
-                {
-                  "t": "Goitrin",
-                  "i": "🚫",
-                  "s": "Goitrin decreases iodine uptake by the gland.",
-                  "m": [
-                    "Iodine uptake ↓"
-                  ]
-                }
+              "k": [],
+              "m": [
+                "Progoitrin: In cabbage & cauliflower",
+                "Goitrin: Iodine uptake ↓"
               ]
             }
           ]
@@ -895,65 +604,28 @@
               "t": "Delayed Physical Growth",
               "i": "📏",
               "s": "Skeletal growth is inhibited more than soft tissue growth, so the child ends up obese and short.",
-              "k": [
-                {
-                  "t": "Disproportion",
-                  "i": "📐",
-                  "s": "Skeletal growth in a cretin is characteristically more inhibited than soft tissue growth.",
-                  "m": [
-                    "Bone < soft tissue growth"
-                  ]
-                },
-                {
-                  "t": "Dwarf Appearance",
-                  "i": "🧍",
-                  "s": "The disproportionate growth enlarges soft tissues excessively, giving an obese and short appearance.",
-                  "m": [
-                    "Obese",
-                    "Short (dwarf)"
-                  ]
-                }
+              "k": [],
+              "m": [
+                "Disproportion: Bone < soft tissue growth",
+                "Dwarf Appearance: Obese"
               ]
             },
             {
               "t": "Mental Retardation",
               "i": "🧠",
               "s": "The cretin is an idiot, with speech defects and loss of sphincter control.",
-              "k": [
-                {
-                  "t": "Speech Defects",
-                  "i": "🗣️",
-                  "s": "Speech is defective.",
-                  "m": [
-                    "Impaired speech"
-                  ]
-                },
-                {
-                  "t": "Incontinence",
-                  "i": "🚽",
-                  "s": "Urine and feces incontinence occur.",
-                  "m": [
-                    "Urinary incontinence",
-                    "Fecal incontinence"
-                  ]
-                }
+              "k": [],
+              "m": [
+                "Speech Defects: Impaired speech",
+                "Urinary incontinence",
+                "Fecal incontinence"
               ]
             },
             {
               "t": "Delayed Sexual Growth",
               "i": "⚧",
               "s": "Sexual maturation may be completely arrested and puberty delayed.",
-              "k": [
-                {
-                  "t": "Puberty Delayed",
-                  "i": "⏳",
-                  "s": "Maturation can be arrested outright, and puberty is delayed.",
-                  "m": [
-                    "Maturation arrested",
-                    "Puberty delayed"
-                  ]
-                }
-              ]
+              "k": []
             },
             {
               "t": "General Features",
@@ -999,25 +671,11 @@
               "t": "Treatment Timing",
               "i": "⏰",
               "s": "Physical growth comes back at any age with iodine or thyroxine, but the brain does not.",
-              "k": [
-                {
-                  "t": "Physical Growth",
-                  "i": "✅",
-                  "s": "Treatment at any time with adequate iodine or thyroxine usually returns physical growth to normal.",
-                  "m": [
-                    "Iodine or thyroxine",
-                    "Physical growth normal"
-                  ]
-                },
-                {
-                  "t": "Mental Growth",
-                  "i": "❌",
-                  "s": "Unless treated within a few weeks after birth, mental growth remains permanently retarded.",
-                  "m": [
-                    "Treated within weeks of birth",
-                    "Otherwise permanent"
-                  ]
-                }
+              "k": [],
+              "m": [
+                "Physical growth normal",
+                "Mental Growth: Treated within weeks of birth",
+                "Mental Growth: Otherwise permanent"
               ]
             }
           ]
@@ -1131,82 +789,35 @@
               "t": "Metabolic Picture",
               "i": "🌡️",
               "s": "Everything slows and weight rises.",
-              "k": [
-                {
-                  "t": "Cold Intolerance",
-                  "i": "🥶",
-                  "s": "Cold intolerance from the decreased basal metabolic rate.",
-                  "m": [
-                    "BMR ↓"
-                  ]
-                },
-                {
-                  "t": "Weight Gain",
-                  "i": "⚖️",
-                  "s": "Body weight increases.",
-                  "m": [
-                    "Weight ↑"
-                  ]
-                },
-                {
-                  "t": "Cholesterol",
-                  "i": "🧈",
-                  "s": "Elevated blood cholesterol leads to arteriosclerosis.",
-                  "m": [
-                    "Cholesterol ↑",
-                    "Arteriosclerosis"
-                  ]
-                }
+              "k": [],
+              "m": [
+                "Cold Intolerance: BMR ↓",
+                "Weight Gain: Weight ↑",
+                "Cholesterol ↑",
+                "Cholesterol: Arteriosclerosis"
               ]
             },
             {
               "t": "Neuropsychiatric",
               "i": "😴",
               "s": "The mind and the reflexes slow down.",
-              "k": [
-                {
-                  "t": "Memory & Reflexes",
-                  "i": "🐢",
-                  "s": "Memory is poor and reflexes are depressed.",
-                  "m": [
-                    "Poor memory",
-                    "Reflexes depressed"
-                  ]
-                },
-                {
-                  "t": "Somnolence",
-                  "i": "😴",
-                  "s": "Extreme somnolence with long sleeping hours.",
-                  "m": [
-                    "Extreme sleepiness",
-                    "Long sleep"
-                  ]
-                }
+              "k": [],
+              "m": [
+                "Memory & Reflexes: Poor memory",
+                "Memory & Reflexes: Reflexes depressed",
+                "Somnolence: Extreme sleepiness",
+                "Somnolence: Long sleep"
               ]
             },
             {
               "t": "Cardiac & Gut",
               "i": "🫀",
               "s": "All cardiac properties fall, and the gut slows.",
-              "k": [
-                {
-                  "t": "Cardiac Properties",
-                  "i": "💔",
-                  "s": "All cardiac properties are decreased.",
-                  "m": [
-                    "All cardiac properties ↓"
-                  ]
-                },
-                {
-                  "t": "Gut & Appetite",
-                  "i": "🚻",
-                  "s": "Decreased intestinal movement, loss of appetite and constipation.",
-                  "m": [
-                    "Motility ↓",
-                    "Appetite ↓",
-                    "Constipation"
-                  ]
-                }
+              "k": [],
+              "m": [
+                "Gut & Appetite: Motility ↓",
+                "Gut & Appetite: Constipation",
+                "Gut & Appetite: Decreased intestinal movement, loss of appetite and constipation."
               ]
             },
             {
@@ -1214,14 +825,6 @@
               "i": "⚧",
               "s": "Raised TRH drives prolactin up, and the gonadal picture differs between the sexes.",
               "k": [
-                {
-                  "t": "Hyperprolactinemia",
-                  "i": "🔁",
-                  "s": "Increased TRH drives a hyperprolactinemia.",
-                  "m": [
-                    "TRH ↑ → prolactin ↑"
-                  ]
-                },
                 {
                   "t": "Women",
                   "i": "♀️",
@@ -1242,6 +845,9 @@
                     "Gynecomastia"
                   ]
                 }
+              ],
+              "m": [
+                "Hyperprolactinemia: TRH ↑ → prolactin ↑"
               ]
             }
           ]
@@ -1256,7 +862,11 @@
       "m": [
         "Graves' disease: TSI mimics TSH with a prolonged effect",
         "Thyroid tumour: high T3/T4 with low TSH",
-        "TSH-secreting pituitary tumour: high TSH with high T3/T4"
+        "TSH-secreting pituitary tumour: high TSH with high T3/T4",
+        "Thermoregulation: Hot intolerance",
+        "Thermoregulation: BMR ↑",
+        "Thermoregulation: Excessive sweating",
+        "Thermoregulation: The patient is hot and sweats excessively, and the metabolic rate is raised."
       ],
       "c": [
         "Exophthalmos damages the eyes because the lids do not close, so the cornea dries, ulcerates and infects."
@@ -1324,68 +934,25 @@
           "t": "Nervous System",
           "i": "⚡",
           "s": "Thinking speeds up and so does every reflex.",
-          "k": [
-            {
-              "t": "Nervousness",
-              "i": "😰",
-              "s": "Nervousness, anxiety and extreme worry, because the hormone increases the rapidity of cerebration.",
-              "m": [
-                "Rapidity of thinking ↑"
-              ]
-            },
-            {
-              "t": "Insomnia",
-              "i": "🌙",
-              "s": "Insomnia from the excitable effect of the hormone on synapses.",
-              "m": [
-                "Synaptic excitation"
-              ]
-            },
-            {
-              "t": "Tremor & Reflexes",
-              "i": "🤝",
-              "s": "Fine tremors and exaggerated reflexes from increased reactivity of spinal cord synapses controlling muscle tone.",
-              "m": [
-                "Fine tremor",
-                "Exaggerated reflexes"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Nervousness: Rapidity of thinking ↑",
+            "Insomnia: Synaptic excitation",
+            "Tremor & Reflexes: Fine tremor",
+            "Tremor & Reflexes: Exaggerated reflexes"
           ]
         },
         {
           "t": "Cardiovascular",
           "i": "💓",
           "s": "Fast, forceful and irregular.",
-          "k": [
-            {
-              "t": "Rate & Rhythm",
-              "i": "💓",
-              "s": "Increased heart rate, palpitations and arrhythmias.",
-              "m": [
-                "Tachycardia",
-                "Palpitations",
-                "Arrhythmias"
-              ]
-            },
-            {
-              "t": "Blood Pressure",
-              "i": "🩸",
-              "s": "Systolic pressure rises and diastolic pressure falls.",
-              "m": [
-                "Systolic ↑",
-                "Diastolic ↓"
-              ]
-            }
-          ]
-        },
-        {
-          "t": "Thermoregulation",
-          "i": "🥵",
-          "s": "The patient is hot and sweats excessively, and the metabolic rate is raised.",
+          "k": [],
           "m": [
-            "Hot intolerance",
-            "BMR ↑",
-            "Excessive sweating"
+            "Rate & Rhythm: Tachycardia",
+            "Rate & Rhythm: Palpitations",
+            "Rate & Rhythm: Arrhythmias",
+            "Blood Pressure: Systolic ↑",
+            "Blood Pressure: Diastolic ↓"
           ]
         },
         {
@@ -1447,23 +1014,10 @@
           "t": "Goitre & Periods",
           "i": "🦋",
           "s": "The neck swells, and menstrual bleeding is reduced.",
-          "k": [
-            {
-              "t": "Neck Swelling",
-              "i": "🦋",
-              "s": "Goitre, enlargement of the gland in the neck.",
-              "m": [
-                "Thyroid enlargement"
-              ]
-            },
-            {
-              "t": "Oligomenorrhea",
-              "i": "🩸",
-              "s": "Oligomenorrhea, reduced menstrual bleeding, is common.",
-              "m": [
-                "Reduced menstrual bleeding"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Neck Swelling: Thyroid enlargement",
+            "Oligomenorrhea: Reduced menstrual bleeding"
           ]
         }
       ]

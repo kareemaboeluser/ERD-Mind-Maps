@@ -40,23 +40,10 @@
           "t": "What It Is",
           "i": "📖",
           "s": "Chronic lymphocytic thyroiditis, also called chronic autoimmune thyroiditis.",
-          "k": [
-            {
-              "t": "Goitrous Hypothyroidism",
-              "i": "🏆",
-              "s": "It is the most common cause of goitrous hypothyroidism.",
-              "m": [
-                "Commonest goitrous cause"
-              ]
-            },
-            {
-              "t": "Iodine-Sufficient Regions",
-              "i": "🌍",
-              "s": "It is the most common cause of hypothyroidism in iodine-sufficient regions.",
-              "m": [
-                "Commonest where iodine is adequate"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Goitrous Hypothyroidism: Commonest goitrous cause",
+            "Iodine-Sufficient Regions: Commonest where iodine is adequate"
           ]
         },
         {
@@ -79,25 +66,12 @@
           "t": "Associated Conditions",
           "i": "🔗",
           "s": "There is an increased risk of other autoimmune disease and of one lymphoma.",
-          "k": [
-            {
-              "t": "Other Autoimmune Disease",
-              "i": "♻️",
-              "s": "Increased risk of other autoimmune disease such as Graves' disease, type 1 diabetes and SLE.",
-              "m": [
-                "Graves' disease",
-                "Type 1 diabetes",
-                "SLE"
-              ]
-            },
-            {
-              "t": "Non-Hodgkin Lymphoma",
-              "i": "🧫",
-              "s": "Increased risk of non-Hodgkin lymphoma.",
-              "m": [
-                "Lymphoma risk ↑"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Other Autoimmune Disease: Graves' disease",
+            "Other Autoimmune Disease: Type 1 diabetes",
+            "Other Autoimmune Disease: SLE",
+            "Non-Hodgkin Lymphoma: Lymphoma risk ↑"
           ]
         },
         {
@@ -179,23 +153,10 @@
           "t": "Triggers",
           "i": "🎬",
           "s": "Genetic and environmental factors likely play a role.",
-          "k": [
-            {
-              "t": "Genetic",
-              "i": "🧬",
-              "s": "Genetic factors are likely involved.",
-              "m": [
-                "Inherited risk"
-              ]
-            },
-            {
-              "t": "Environmental",
-              "i": "🌍",
-              "s": "Environmental factors are likely involved.",
-              "m": [
-                "External triggers"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Genetic: Inherited risk",
+            "Environmental: External triggers"
           ]
         }
       ]
@@ -221,80 +182,32 @@
           "t": "Early Stage",
           "i": "🌅",
           "s": "The patient is usually asymptomatic and the only sign is a goitre.",
-          "k": [
-            {
-              "t": "Asymptomatic",
-              "i": "🤫",
-              "s": "The early stage is asymptomatic.",
-              "m": [
-                "No symptoms"
-              ]
-            },
-            {
-              "t": "Painless Goitre",
-              "i": "🦋",
-              "s": "There is a painless, non-toxic goitre.",
-              "m": [
-                "Painless",
-                "Non-toxic"
-              ]
-            },
-            {
-              "t": "Hashitoxicosis",
-              "i": "⚡",
-              "s": "Transient hyperthyroidism occurs because hormone-containing tissue is released by follicular rupture.",
-              "m": [
-                "Transient hyperthyroidism",
-                "Follicular rupture"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Asymptomatic: No symptoms",
+            "Painless Goitre: Painless",
+            "Painless Goitre: Non-toxic",
+            "Hashitoxicosis: Transient hyperthyroidism",
+            "Hashitoxicosis: Follicular rupture"
           ]
         },
         {
           "t": "Late Stage",
           "i": "🌇",
           "s": "Fibrosis may shrink the gland and hypothyroidism establishes itself.",
-          "k": [
-            {
-              "t": "Gland Size",
-              "i": "📏",
-              "s": "The gland may be normal or small if fibrosis occurs.",
-              "m": [
-                "Normal or small",
-                "Fibrosis"
-              ]
-            },
-            {
-              "t": "Hypothyroidism",
-              "i": "🥶",
-              "s": "Hypothyroidism appears with its clinical manifestations.",
-              "m": [
-                "Clinical hypothyroidism"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Gland Size: Normal or small",
+            "Clinical hypothyroidism"
           ]
         },
         {
           "t": "Lab: Immunological Tests",
           "i": "🧷",
           "s": "Both standard thyroid antibodies are positive.",
-          "k": [
-            {
-              "t": "Anti-TPO",
-              "i": "✅",
-              "s": "Antithyroid peroxidase is positive.",
-              "m": [
-                "Anti-TPO positive"
-              ]
-            },
-            {
-              "t": "Anti-Tg",
-              "i": "✅",
-              "s": "Antithyroglobulin antibody is positive.",
-              "m": [
-                "Anti-Tg positive"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Anti-TPO: Anti-TPO positive"
           ]
         },
         {
@@ -336,23 +249,10 @@
           "t": "Lab: Other Tests",
           "i": "🔬",
           "s": "Two routine tests are added to the panel.",
-          "k": [
-            {
-              "t": "Lipid Profile",
-              "i": "🧈",
-              "s": "A lipid profile is part of the workup.",
-              "m": [
-                "Lipids"
-              ]
-            },
-            {
-              "t": "CBC",
-              "i": "🩸",
-              "s": "A complete blood count is part of the workup.",
-              "m": [
-                "Full blood count"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Lipid Profile: Lipids",
+            "CBC: Full blood count"
           ]
         }
       ]
@@ -385,39 +285,11 @@
           "t": "Epidemiology",
           "i": "📊",
           "s": "It is the commonest cause of hyperthyroidism, and it has a strong female and younger-age bias.",
-          "k": [
-            {
-              "t": "Commonest Cause",
-              "i": "🏆",
-              "s": "It is the most common cause of hyperthyroidism.",
-              "m": [
-                "Most common hyperthyroid cause"
-              ]
-            },
-            {
-              "t": "Toxic Diffuse Goitre",
-              "i": "🦋",
-              "s": "The clinical name of the disease is toxic diffuse goitre.",
-              "m": [
-                "Diffuse goitre"
-              ]
-            },
-            {
-              "t": "Sex Ratio",
-              "i": "♀️",
-              "s": "Females are affected more than males, about 8 to 1.",
-              "m": [
-                "♀ > ♂ 8:1"
-              ]
-            },
-            {
-              "t": "Age",
-              "i": "🎂",
-              "s": "It commonly affects patients aged under 50.",
-              "m": [
-                "Age < 50"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Commonest Cause: Most common hyperthyroid cause",
+            "Toxic Diffuse Goitre: Diffuse goitre",
+            "Sex Ratio: ♀ > ♂ 8:1"
           ]
         },
         {
@@ -452,22 +324,6 @@
               ]
             },
             {
-              "t": "Stress",
-              "i": "😰",
-              "s": "Stress is a recognised trigger.",
-              "m": [
-                "Stress"
-              ]
-            },
-            {
-              "t": "Pregnancy",
-              "i": "🤰",
-              "s": "Pregnancy is a recognised trigger.",
-              "m": [
-                "Pregnancy"
-              ]
-            },
-            {
               "t": "Environment",
               "i": "🌍",
               "s": "Smoke, irradiation and drugs are listed environmental factors.",
@@ -485,31 +341,6 @@
           "s": "Stimulating immunoglobulin G against the TSH receptor drives both function and growth.",
           "k": [
             {
-              "t": "TSH Receptor",
-              "i": "🎯",
-              "s": "The target antigen is the TSH receptor.",
-              "m": [
-                "Receptor target"
-              ]
-            },
-            {
-              "t": "TRAb",
-              "i": "🧷",
-              "s": "Stimulating immunoglobulin G is produced against the TSH receptor, known as TRAb.",
-              "m": [
-                "Stimulating IgG",
-                "TRAb"
-              ]
-            },
-            {
-              "t": "Type II Reaction",
-              "i": "2️⃣",
-              "s": "The reaction is a type II hypersensitivity.",
-              "m": [
-                "Type II"
-              ]
-            },
-            {
               "t": "Consequence",
               "i": "📈",
               "s": "Thyroid function and growth both increase, producing hyperthyroidism and a diffuse goitre.",
@@ -518,25 +349,13 @@
                 "Growth ↑",
                 "Diffuse goitre"
               ],
-              "k": [
-                {
-                  "t": "Hyperthyroidism",
-                  "i": "🔥",
-                  "s": "Increased thyroid function produces hyperthyroidism.",
-                  "m": [
-                    "Function ↑"
-                  ]
-                },
-                {
-                  "t": "Diffuse Goitre",
-                  "i": "🦋",
-                  "s": "Increased growth produces a diffuse goitre.",
-                  "m": [
-                    "Growth ↑"
-                  ]
-                }
-              ]
+              "k": []
             }
+          ],
+          "m": [
+            "TSH Receptor: Receptor target",
+            "TRAb: Stimulating IgG",
+            "Type II Reaction: Type II"
           ]
         }
       ]
@@ -570,50 +389,6 @@
           "i": "👁️",
           "s": "A chain that runs from lymphocyte infiltration to a filled orbit and a damaged eye surface.",
           "k": [
-            {
-              "t": "Cell Infiltration",
-              "i": "🦠",
-              "s": "Activated B and T cells infiltrate the retro-orbital space.",
-              "m": [
-                "B cells",
-                "T cells"
-              ]
-            },
-            {
-              "t": "Cytokines",
-              "i": "💨",
-              "s": "They release cytokines such as TNF-alpha and IFN gamma.",
-              "m": [
-                "TNF-alpha",
-                "IFN gamma"
-              ]
-            },
-            {
-              "t": "Fibroblast Change",
-              "i": "🧫",
-              "s": "Fibroblasts proliferate and differentiate into adipocytes.",
-              "m": [
-                "Proliferation",
-                "Adipocyte differentiation"
-              ]
-            },
-            {
-              "t": "Orbital Volume",
-              "i": "📦",
-              "s": "The volume of intraorbital fat and muscle tissue increases.",
-              "m": [
-                "Fat volume ↑",
-                "Muscle volume ↑"
-              ]
-            },
-            {
-              "t": "GAG Secretion",
-              "i": "💧",
-              "s": "Fibroblasts secrete more hydrophilic glycosaminoglycans.",
-              "m": [
-                "Hydrophilic GAGs"
-              ]
-            },
             {
               "t": "Clinical Result",
               "i": "👀",
@@ -651,6 +426,16 @@
                 }
               ]
             }
+          ],
+          "m": [
+            "Cell Infiltration: B cells",
+            "Cytokines: TNF-alpha",
+            "Cytokines: IFN gamma",
+            "Fibroblast Change: Proliferation",
+            "Fibroblast Change: Adipocyte differentiation",
+            "Orbital Volume: Fat volume ↑",
+            "Orbital Volume: Muscle volume ↑",
+            "GAG Secretion: Hydrophilic GAGs"
           ]
         },
         {
@@ -658,14 +443,6 @@
           "i": "🦵",
           "s": "Dermal fibroblasts are stimulated and glycosaminoglycan is deposited in the connective tissue of the shin.",
           "k": [
-            {
-              "t": "Fibroblast Stimulation",
-              "i": "⚡",
-              "s": "Dermal fibroblasts are stimulated.",
-              "m": [
-                "Dermal fibroblasts"
-              ]
-            },
             {
               "t": "GAG Deposition",
               "i": "🧱",
@@ -707,24 +484,10 @@
           "t": "Antibodies",
           "i": "🧷",
           "s": "One antibody is specific and two are not.",
-          "k": [
-            {
-              "t": "TRAb",
-              "i": "✅",
-              "s": "Thyroid antibodies are measured and TRAbs are raised; this is the specific finding.",
-              "m": [
-                "TRAb ↑",
-                "Specific"
-              ]
-            },
-            {
-              "t": "TPO & Tg",
-              "i": "➖",
-              "s": "TPO and Tg antibodies are raised but non-specific.",
-              "m": [
-                "Non-specific"
-              ]
-            }
+          "k": [],
+          "m": [
+            "TRAb ↑",
+            "TPO & Tg: Non-specific"
           ]
         },
         {
@@ -766,32 +529,11 @@
           "t": "Who Gets It",
           "i": "👤",
           "s": "It is insulin-dependent, juvenile-onset, starting under 30 and affecting both sexes equally.",
-          "k": [
-            {
-              "t": "Age",
-              "i": "🎂",
-              "s": "Age of onset is under 30 years.",
-              "m": [
-                "Age < 30"
-              ]
-            },
-            {
-              "t": "Sex",
-              "i": "⚖️",
-              "s": "Males and females are affected equally.",
-              "m": [
-                "M = F"
-              ]
-            },
-            {
-              "t": "Old Names",
-              "i": "📖",
-              "s": "It is called insulin-dependent (IDDM) and juvenile-onset diabetes.",
-              "m": [
-                "IDDM",
-                "Juvenile-onset"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Age < 30",
+            "Sex: M = F",
+            "Old Names: IDDM"
           ]
         },
         {
@@ -814,23 +556,10 @@
           "t": "Triggers",
           "i": "🎬",
           "s": "A previous viral infection is the usual trigger, with genetic predisposition in relatives.",
-          "k": [
-            {
-              "t": "Viral Infection",
-              "i": "🦠",
-              "s": "It is often associated with a previous viral infection.",
-              "m": [
-                "Preceding virus"
-              ]
-            },
-            {
-              "t": "Genetics",
-              "i": "🧬",
-              "s": "There is a genetic predisposition, seen in relatives.",
-              "m": [
-                "Family history"
-              ]
-            }
+          "k": [],
+          "m": [
+            "Viral Infection: Preceding virus",
+            "Genetics: Family history"
           ]
         },
         {
@@ -844,45 +573,16 @@
               "s": "Anti-GAD and islet cell cytoplasmic antibodies target insulin-producing cells.",
               "m": [
                 "Anti-GAD",
-                "Islet cell cytoplasmic antibodies"
+                "Islet cell cytoplasmic antibodies",
+                "Islet Cell Cytoplasmic: ICA"
               ],
-              "k": [
-                {
-                  "t": "Anti-GAD",
-                  "i": "🧷",
-                  "s": "Anti-glutamic acid decarboxylase antibody is one of the two.",
-                  "m": [
-                    "Anti-GAD"
-                  ]
-                },
-                {
-                  "t": "Islet Cell Cytoplasmic",
-                  "i": "🧷",
-                  "s": "Islet cell cytoplasmic antibodies are the other.",
-                  "m": [
-                    "ICA"
-                  ]
-                }
-              ]
-            },
-            {
-              "t": "Beta Cell Loss",
-              "i": "📉",
-              "s": "There is progressive destruction of insulin-producing beta cells in the pancreatic islets by autoreactive T cells.",
-              "m": [
-                "Progressive",
-                "Beta cells in islets",
-                "Autoreactive T cells"
-              ]
-            },
-            {
-              "t": "Type IV",
-              "i": "4️⃣",
-              "s": "The reaction is a type IV hypersensitivity.",
-              "m": [
-                "Type IV"
-              ]
+              "k": []
             }
+          ],
+          "m": [
+            "Beta Cell Loss: Progressive",
+            "Beta Cell Loss: Beta cells in islets",
+            "Type IV"
           ]
         }
       ]

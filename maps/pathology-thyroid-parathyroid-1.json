@@ -1,1401 +1,1015 @@
 {
- "slug": "pathology-thyroid-parathyroid-1",
- "title": "Thyroid & Parathyroid Pathology I",
- "kicker": "ERD-313 · Mind Map",
- "lectureLine": "ERD-313 · LECTURE 15 · PATHOLOGY",
- "subject": "Pathology",
- "summary": "Goiter is enlargement of the thyroid that is neither inflammatory nor neoplastic: simple (diffuse or nodular) from iodine deficiency, or toxic (primary Graves' disease, secondary toxic nodular goiter). Graves' is autoimmune, driven by TSI against the TSH receptor, with hyperthyroidism, diffuse goiter, exophthalmos and pretibial myxedema. Hypothyroidism gives cretinism in infancy and myxedema in adults.",
- "banner": {
-  "text": "ادخل القناة و خليك متابع عشان تشوف كل حاجة مفيدة بإذن الله",
-  "url": "https://t.me/Makhzandata",
-  "cta": "انضم للقناة 🚀"
- },
- "branches": [
-  {
-   "t": "Goiter: Definition & Types",
-   "i": "🦋",
-   "cat": "Pathology",
-   "s": "Enlargement of the thyroid gland which is neither inflammatory nor neoplastic. It is classified as simple (non-toxic), diffuse or nodular, and toxic, primary (Graves' disease) or secondary (toxic nodular goiter).",
-   "m": [
-    "Enlargement of the thyroid gland",
-    "Neither inflammatory nor neoplastic",
-    "Simple: diffuse or nodular",
-    "Toxic: primary or secondary"
-   ],
-   "f": [
-    {
-     "q": "Define goiter.",
-     "a": "Enlargement of the thyroid gland which is neither inflammatory nor neoplastic."
-    }
-   ],
-   "k": [
-    {
-     "t": "Definition",
-     "i": "📖",
-     "s": "Enlargement of the thyroid gland which is neither inflammatory nor neoplastic.",
-     "m": [
-      "Enlargement of the gland",
-      "Not inflammatory",
-      "Not neoplastic"
-     ],
-     "k": [
-      {
-       "t": "What the Definition Excludes",
-       "i": "🚫",
-       "s": "Inflammation of the gland and neoplasia are excluded at the outset, so thyroiditis and carcinoma are not goiters.",
-       "m": [
-        "Not inflammatory",
-        "Not neoplastic"
-       ],
-       "k": [
-        {
-         "t": "Enlargement Is the Only Criterion",
-         "i": "📏",
-         "s": "Once inflammation and neoplasia are excluded, enlargement itself defines the condition.",
-         "m": [
-          "Enlargement alone"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Exam Wording",
-       "i": "✍️",
-       "s": "The definition is asked as a quiz question in the lecture, so the two exclusions must be stated.",
-       "m": [
-        "Quote both exclusions"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Classification",
-     "i": "🗂️",
-     "s": "Simple goiter is non-toxic and either diffuse or nodular; toxic goiter is either primary (Graves' disease) or secondary (toxic nodular goiter).",
-     "m": [
-      "Simple goiter: non-toxic",
-      "Toxic goiter",
-      "Primary: Graves' disease",
-      "Secondary: toxic nodular goiter"
-     ],
-     "k": [
-      {
-       "t": "Simple Goiter",
-       "i": "🌱",
-       "s": "Non-toxic enlargement, classified as diffuse or nodular.",
-       "m": [
-        "Non-toxic",
-        "Diffuse or nodular"
-       ]
-      },
-      {
-       "t": "Toxic Goiter",
-       "i": "🔥",
-       "s": "Enlargement with overproduction of thyroid hormone, primary or secondary.",
-       "m": [
-        "Primary",
-        "Secondary"
-       ],
-       "k": [
-        {
-         "t": "Primary Toxic Goiter",
-         "i": "1️⃣",
-         "s": "Graves' disease, an autoimmune hyperthyroidism with diffuse enlargement.",
-         "m": [
-          "Graves' disease"
-         ]
-        },
-        {
-         "t": "Secondary Toxic Goiter",
-         "i": "2️⃣",
-         "s": "Toxic nodular goiter, arising on a background of nodular goiter.",
-         "m": [
-          "Toxic nodular goiter"
-         ]
-        }
-       ]
-      }
-     ]
-    }
-   ]
+  "slug": "pathology-thyroid-parathyroid-1",
+  "title": "Thyroid & Parathyroid Pathology I",
+  "kicker": "ERD-313 · Mind Map",
+  "lectureLine": "ERD-313 · LECTURE 15 · PATHOLOGY",
+  "subject": "Pathology",
+  "summary": "Goiter is enlargement of the thyroid that is neither inflammatory nor neoplastic: simple (diffuse or nodular) from iodine deficiency, or toxic (primary Graves' disease, secondary toxic nodular goiter). Graves' is autoimmune, driven by TSI against the TSH receptor, with hyperthyroidism, diffuse goiter, exophthalmos and pretibial myxedema. Hypothyroidism gives cretinism in infancy and myxedema in adults.",
+  "banner": {
+    "text": "ادخل القناة و خليك متابع عشان تشوف كل حاجة مفيدة بإذن الله",
+    "url": "https://t.me/Makhzandata",
+    "cta": "انضم للقناة 🚀"
   },
-  {
-   "t": "Simple Goiter: Cause & Mechanism",
-   "i": "🧂",
-   "cat": "Pathology",
-   "s": "Caused by iodine deficiency, absolute in endemic areas away from the sea or relative from increased demand in puberty, pregnancy and lactation. Lack of iodine lowers hormone production, TSH rises, the gland undergoes hyperplasia and enlarges.",
-   "m": [
-    "Iodine deficiency is the cause",
-    "Absolute: endemic areas",
-    "Relative: puberty, pregnancy, lactation",
-    "Low hormone output raises TSH",
-    "Hyperplasia enlarges the gland"
-   ],
-   "f": [
+  "branches": [
     {
-     "q": "What causes simple goiter?",
-     "a": "Iodine deficiency, absolute in endemic areas away from the sea, or relative from increased demand in puberty, pregnancy and lactation."
+      "t": "Goiter: Definition & Types",
+      "i": "🦋",
+      "cat": "Pathology",
+      "s": "Enlargement of the thyroid gland which is neither inflammatory nor neoplastic. It is classified as simple (non-toxic), diffuse or nodular, and toxic, primary (Graves' disease) or secondary (toxic nodular goiter).",
+      "m": [
+        "Enlargement of the thyroid gland",
+        "Neither inflammatory nor neoplastic",
+        "Simple: diffuse or nodular",
+        "Toxic: primary or secondary"
+      ],
+      "f": [
+        {
+          "q": "Define goiter.",
+          "a": "Enlargement of the thyroid gland which is neither inflammatory nor neoplastic."
+        }
+      ],
+      "k": [
+        {
+          "t": "Definition",
+          "i": "📖",
+          "s": "Enlargement of the thyroid gland which is neither inflammatory nor neoplastic.",
+          "m": [
+            "Enlargement of the gland",
+            "Not inflammatory",
+            "Not neoplastic",
+            "Exam Wording: Quote both exclusions"
+          ],
+          "k": [
+            {
+              "t": "What the Definition Excludes",
+              "i": "🚫",
+              "s": "Inflammation of the gland and neoplasia are excluded at the outset, so thyroiditis and carcinoma are not goiters.",
+              "m": [
+                "Not inflammatory",
+                "Not neoplastic",
+                "Enlargement Is the Only Criterion: Enlargement alone"
+              ],
+              "k": []
+            }
+          ]
+        },
+        {
+          "t": "Classification",
+          "i": "🗂️",
+          "s": "Simple goiter is non-toxic and either diffuse or nodular; toxic goiter is either primary (Graves' disease) or secondary (toxic nodular goiter).",
+          "m": [
+            "Simple goiter: non-toxic",
+            "Toxic goiter",
+            "Primary: Graves' disease",
+            "Secondary: toxic nodular goiter"
+          ],
+          "k": [
+            {
+              "t": "Simple Goiter",
+              "i": "🌱",
+              "s": "Non-toxic enlargement, classified as diffuse or nodular.",
+              "m": [
+                "Non-toxic",
+                "Diffuse or nodular"
+              ]
+            },
+            {
+              "t": "Toxic Goiter",
+              "i": "🔥",
+              "s": "Enlargement with overproduction of thyroid hormone, primary or secondary.",
+              "m": [
+                "Primary",
+                "Secondary",
+                "Primary Toxic Goiter: Graves' disease",
+                "Secondary Toxic Goiter: Toxic nodular goiter"
+              ],
+              "k": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Simple Goiter: Cause & Mechanism",
+      "i": "🧂",
+      "cat": "Pathology",
+      "s": "Caused by iodine deficiency, absolute in endemic areas away from the sea or relative from increased demand in puberty, pregnancy and lactation. Lack of iodine lowers hormone production, TSH rises, the gland undergoes hyperplasia and enlarges.",
+      "m": [
+        "Iodine deficiency is the cause",
+        "Absolute: endemic areas",
+        "Relative: puberty, pregnancy, lactation",
+        "Low hormone output raises TSH",
+        "Hyperplasia enlarges the gland"
+      ],
+      "f": [
+        {
+          "q": "What causes simple goiter?",
+          "a": "Iodine deficiency, absolute in endemic areas away from the sea, or relative from increased demand in puberty, pregnancy and lactation."
+        }
+      ],
+      "k": [
+        {
+          "t": "Etiology",
+          "i": "🧂",
+          "s": "Iodine deficiency, either absolute in endemic areas or relative from increased demand.",
+          "m": [
+            "Absolute deficiency",
+            "Relative deficiency"
+          ],
+          "k": [
+            {
+              "t": "Absolute Deficiency",
+              "i": "🏔️",
+              "s": "In endemic areas away from the sea, due to lack of iodine in food.",
+              "m": [
+                "Endemic areas",
+                "Away from the sea",
+                "Lack of iodine in food",
+                "Endemic Geography: Away from sea",
+                "Dietary Source: Lack of iodine in food"
+              ],
+              "k": []
+            },
+            {
+              "t": "Relative Deficiency",
+              "i": "📈",
+              "s": "Increased demand in puberty, pregnancy and lactation makes the usual intake insufficient.",
+              "m": [
+                "Puberty",
+                "Pregnancy",
+                "Lactation"
+              ],
+              "k": []
+            }
+          ]
+        },
+        {
+          "t": "Mechanism",
+          "i": "⛓️",
+          "s": "Lack of iodine leads to deficient production of thyroid hormones, increased TSH, hyperplasia of the gland and enlargement.",
+          "m": [
+            "Lack of iodine",
+            "Deficient hormone production",
+            "Increased TSH production",
+            "Hyperplasia of the gland",
+            "Enlargement"
+          ],
+          "k": [
+            {
+              "t": "Iodine Lack",
+              "i": "🧂",
+              "s": "Without iodine the gland cannot make its hormones in adequate amounts.",
+              "m": [
+                "Deficient production of thyroid hormones",
+                "Deficient Hormone Output: Low T3 and T4 output"
+              ],
+              "k": []
+            },
+            {
+              "t": "TSH Rise",
+              "i": "⬆️",
+              "s": "The fall in thyroid hormones raises TSH, which drives the gland to grow.",
+              "m": [
+                "Increased production of TSH",
+                "Hyperplasia and Enlargement: Hyperplasia of the thyroid gland"
+              ],
+              "k": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Colloid Goiter: Diffuse & Nodular",
+      "i": "🫧",
+      "cat": "Pathology",
+      "s": "Diffuse colloid goiter follows correction of the deficiency: follicles involute and colloid increases, giving a symmetrical brownish gland with cystic gelatinous spaces. Nodular colloid goiter follows repeated cycles of hyperplasia and involution, giving asymmetrical nodules separated by fibrous bands.",
+      "m": [
+        "Diffuse: iodine correction, involution, colloid increase",
+        "Nodular: repeated deficiency and correction",
+        "Nodules compress tissue, fibrous bands form"
+      ],
+      "k": [
+        {
+          "t": "Diffuse Colloid Goiter",
+          "i": "⭕",
+          "s": "When the iodine deficiency is corrected by increased iodine in the diet, follicles involute with an increase in colloid.",
+          "m": [
+            "Iodine deficiency corrected by diet",
+            "Involution of follicles",
+            "Increase in colloid"
+          ],
+          "k": [
+            {
+              "t": "Trigger",
+              "i": "🧂",
+              "s": "Correction of the deficiency by more iodine in the diet starts the involution.",
+              "m": [
+                "Increased iodine in diet",
+                "Involution: Follicles involute",
+                "Colloid Increase: Colloid accumulates"
+              ],
+              "k": []
+            },
+            {
+              "t": "Gross Picture",
+              "i": "👁️",
+              "s": "Diffuse symmetrical enlargement of the gland; the cut section is brownish with cystic spaces containing gelatinous colloid.",
+              "m": [
+                "Diffuse symmetrical enlargement",
+                "Brownish cut section",
+                "Cystic spaces with gelatinous colloid",
+                "Cut Section: Brownish colour"
+              ],
+              "k": []
+            },
+            {
+              "t": "Microscopic Picture",
+              "i": "🔬",
+              "s": "Markedly enlarged follicles of variable size, distended with deeply stained colloid and lined by flat epithelium.",
+              "m": [
+                "Markedly enlarged follicles",
+                "Variable size",
+                "Deeply stained colloid",
+                "Flat epithelium",
+                "Follicle Size: Variable diameter"
+              ],
+              "k": []
+            }
+          ]
+        },
+        {
+          "t": "Nodular Colloid Goiter",
+          "i": "🪨",
+          "s": "Multinodular goiter from repeated cycles of hyperplasia and involution due to repeated iodine deficiency and correction; some areas respond excessively and others are refractory.",
+          "m": [
+            "Repeated deficiency and correction",
+            "Repeated hyperplasia and involution",
+            "Some areas respond excessively",
+            "Others refractory"
+          ],
+          "k": [
+            {
+              "t": "Cause",
+              "i": "🔁",
+              "s": "Repeated cycles of hyperplasia and involution, driven by repeated iodine deficiency and its correction.",
+              "m": [
+                "Repeated iodine deficiency",
+                "Repeated correction"
+              ],
+              "k": []
+            },
+            {
+              "t": "Uneven Gland Response",
+              "i": "🎲",
+              "s": "Some areas of the gland respond excessively to the stimulus while others are refractory.",
+              "m": [
+                "Excessive response in some areas",
+                "Refractory in others"
+              ],
+              "k": []
+            },
+            {
+              "t": "Nodules and Fibrous Bands",
+              "i": "🧱",
+              "s": "The nodules compress nearby tissues and fibrous bands form between them.",
+              "m": [
+                "Nodules compress nearby tissues",
+                "Fibrous bands separate nodules",
+                "Fibrous Bands: Fibrous septa"
+              ],
+              "k": []
+            },
+            {
+              "t": "Gross Picture",
+              "i": "👁️",
+              "s": "Asymmetrical enlargement with variable sized nodules separated by fibrous tissue; the cut section mixes firm greyish pink and gelatinous cystic brownish nodules, with hemorrhage and calcification common.",
+              "m": [
+                "Asymmetrical enlargement",
+                "Variable sized nodules",
+                "Fibrous tissue between nodules",
+                "Hemorrhage and calcification common"
+              ],
+              "k": [
+                {
+                  "t": "Outer Surface",
+                  "i": "🌰",
+                  "s": "Variable sized nodules separated by fibrous tissue.",
+                  "m": [
+                    "Variable sized nodules",
+                    "Fibrous septa"
+                  ]
+                },
+                {
+                  "t": "Cut Section",
+                  "i": "🔪",
+                  "s": "Some nodules are firm greyish pink, others gelatinous, cystic and brownish.",
+                  "m": [
+                    "Firm greyish pink nodules",
+                    "Gelatinous cystic brownish nodules"
+                  ]
+                },
+                {
+                  "t": "Hemorrhage",
+                  "i": "🩸",
+                  "s": "Areas of hemorrhage are common in the nodules.",
+                  "m": [
+                    "Hemorrhage common"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "Microscopic Picture",
+              "i": "🔬",
+              "s": "Multiple nodules of thyroid follicles separated by fibrous tissue; some follicles hold abundant colloid, others are lined by tall columnar cells with little colloid.",
+              "m": [
+                "Multiple nodules",
+                "Separated by fibrous tissue",
+                "Some follicles colloid-rich",
+                "Others tall columnar with little colloid"
+              ],
+              "k": [
+                {
+                  "t": "Active Follicles",
+                  "i": "🔺",
+                  "s": "Others are lined by tall columnar cells and contain little colloid.",
+                  "m": [
+                    "Tall columnar lining",
+                    "Little colloid"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Complications of Simple Goiter",
+      "i": "⚠️",
+      "cat": "Pathology",
+      "s": "Pressure symptoms on trachea, esophagus, neck veins and recurrent laryngeal nerve, cosmetic deformity, and change to secondary toxic goiter with hyperthyroidism.",
+      "m": [
+        "Pressure symptoms",
+        "Cosmetic deformity",
+        "Secondary toxic change",
+        "Mnemonic: Trachea, Esophagus, Veins, Voice: Trachea",
+        "Mnemonic: Trachea, Esophagus, Veins, Voice: The four structures the enlarged gland presses on in the neck, in that order."
+      ],
+      "k": [
+        {
+          "t": "Pressure Symptoms",
+          "i": "🗜️",
+          "s": "Trachea gives dyspnea, esophagus dysphagia, neck veins head congestion, and the recurrent laryngeal nerve hoarseness of voice.",
+          "m": [
+            "Trachea: dyspnea",
+            "Esophagus: dysphagia",
+            "Neck veins: head congestion",
+            "Recurrent laryngeal nerve: hoarseness"
+          ],
+          "k": []
+        },
+        {
+          "t": "Cosmetic Deformity",
+          "i": "🪞",
+          "s": "The visible neck swelling is a complication in its own right.",
+          "m": [
+            "Visible swelling"
+          ]
+        },
+        {
+          "t": "Secondary Toxic Change",
+          "i": "🔥",
+          "s": "Change to secondary toxic goiter leads to hyperthyroidism.",
+          "m": [
+            "Gland becomes toxic",
+            "Hyperthyroidism follows",
+            "Hyperthyroidism: Excess T3 and T4"
+          ],
+          "k": []
+        }
+      ]
+    },
+    {
+      "t": "Hyperthyroidism: Definition & Causes",
+      "i": "⬆️",
+      "cat": "Pathology",
+      "s": "Hyperfunction of the thyroid gland with increased circulating T3 and T4. Five causes: Graves' disease, toxic nodular goiter, toxic thyroid adenoma, thyroiditis, and TSH-secreting pituitary tumors.",
+      "m": [
+        "Hyperfunction of the gland",
+        "Increased circulating T3 and T4"
+      ],
+      "f": [
+        {
+          "q": "List the causes of hyperthyroidism in the lecture.",
+          "a": "Graves' disease, toxic nodular goiter, toxic thyroid adenoma, thyroiditis, and TSH-secreting pituitary tumors."
+        }
+      ],
+      "k": [
+        {
+          "t": "Definition",
+          "i": "📖",
+          "s": "Hyperfunction of the thyroid gland with increased levels of circulating thyroid hormones.",
+          "m": [
+            "Hyperfunction",
+            "Increased circulating thyroid hormones"
+          ],
+          "k": [
+            {
+              "t": "Hormones Involved",
+              "i": "🧪",
+              "s": "The hormones that rise are T3 and T4.",
+              "m": [
+                "T3",
+                "T4"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Causes",
+          "i": "🗂️",
+          "s": "Graves' disease, toxic nodular goiter, toxic thyroid adenoma, thyroiditis and TSH-secreting pituitary tumors.",
+          "m": [
+            "Graves' disease (primary toxic goiter)",
+            "Toxic nodular goiter (secondary)",
+            "Toxic thyroid adenoma",
+            "Thyroiditis",
+            "TSH-secreting pituitary tumors"
+          ],
+          "k": [
+            {
+              "t": "Graves' Disease",
+              "i": "1️⃣",
+              "s": "Primary toxic goiter, the autoimmune cause.",
+              "m": [
+                "Primary toxic goiter"
+              ]
+            },
+            {
+              "t": "Toxic Nodular Goiter",
+              "i": "2️⃣",
+              "s": "Secondary toxic goiter arising in a nodular gland.",
+              "m": [
+                "Secondary toxic goiter"
+              ]
+            },
+            {
+              "t": "Toxic Thyroid Adenoma",
+              "i": "3️⃣",
+              "s": "A single functioning adenoma that overproduces hormone.",
+              "m": [
+                "Functioning adenoma"
+              ]
+            },
+            {
+              "t": "Thyroiditis",
+              "i": "4️⃣",
+              "s": "Spilling of preformed hormones gives transient hyperthyroidism.",
+              "m": [
+                "Spilling of preformed hormones",
+                "Transient hyperthyroidism"
+              ],
+              "k": [
+                {
+                  "t": "Why It Is Transient",
+                  "i": "⏳",
+                  "s": "The hormone is preformed and already stored, so the excess is transient rather than sustained.",
+                  "m": [
+                    "Preformed hormone",
+                    "Transient course"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "TSH-Secreting Pituitary Tumor",
+              "i": "5️⃣",
+              "s": "A pituitary tumor drives the gland through excess TSH.",
+              "m": [
+                "TSH excess"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Graves' Disease",
+      "i": "👁️",
+      "cat": "Pathology",
+      "s": "Primary toxic goiter: a common autoimmune disease with peak incidence at 20-40 years and female predominance, caused by autoantibodies that stimulate the TSH receptor, the most important being TSI. It gives hyperthyroidism, diffuse goiter, exophthalmos and pretibial myxedema.",
+      "m": [
+        "Autoimmune against the TSH receptor",
+        "TSI is the key antibody",
+        "Peak 20-40 years, women more",
+        "Hyperthyroidism + diffuse goiter",
+        "Ophthalmopathy and dermopathy"
+      ],
+      "f": [
+        {
+          "q": "Which antibody is most important in Graves' disease?",
+          "a": "Thyroid-stimulating immunoglobulin (TSI), an antibody to the TSH receptor that mimics TSH and is relatively specific for the disease."
+        }
+      ],
+      "k": [
+        {
+          "t": "Epidemiology",
+          "i": "📊",
+          "s": "Peak incidence between 20 and 40 years; women are affected more frequently than men.",
+          "m": [
+            "Peak 20-40 years",
+            "Women more than men"
+          ],
+          "k": [
+            {
+              "t": "Age Peak",
+              "i": "🎯",
+              "s": "Peak incidence between the ages of 20 and 40.",
+              "m": [
+                "20-40 years"
+              ]
+            },
+            {
+              "t": "Sex",
+              "i": "♀️",
+              "s": "Women are affected more frequently than men.",
+              "m": [
+                "Female predominance"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Pathogenesis",
+          "i": "🛡️",
+          "s": "Autoimmune, with multiple autoantibodies to TSH receptors that stimulate them and mimic the action of TSH.",
+          "m": [
+            "Autoimmune",
+            "Multiple autoantibodies to TSH receptors",
+            "Antibodies stimulate the receptor",
+            "Mimic TSH action"
+          ],
+          "k": [
+            {
+              "t": "TSH Receptor Antibodies",
+              "i": "🔑",
+              "s": "Multiple autoantibodies bind the TSH receptor and stimulate it.",
+              "m": [
+                "Multiple antibodies",
+                "Receptor stimulation"
+              ]
+            },
+            {
+              "t": "TSI",
+              "i": "⭐",
+              "s": "Thyroid-stimulating immunoglobulin is the most important antibody, detectable in almost all patients and relatively specific for Graves' disease.",
+              "m": [
+                "Most important antibody",
+                "Detectable in almost all patients",
+                "Relatively specific for Graves'"
+              ],
+              "k": [
+                {
+                  "t": "Detectability",
+                  "i": "🧪",
+                  "s": "Almost all patients with Graves' disease have detectable levels of this autoantibody to the TSH receptor.",
+                  "m": [
+                    "Almost all patients"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Hyperthyroid Features",
+          "i": "🔥",
+          "s": "Tachycardia and palpitation, nervousness, excessive sweating, heat intolerance, tremors, diarrhea and weight loss in spite of good appetite.",
+          "m": [
+            "Tachycardia and palpitation",
+            "Nervousness",
+            "Excessive sweating",
+            "Heat intolerance",
+            "Tremors",
+            "Diarrhea",
+            "Weight loss with good appetite",
+            "Cardiac: Tachycardia",
+            "Neurologic: Nervousness",
+            "Thermoregulatory: Excessive sweating"
+          ],
+          "k": [
+            {
+              "t": "Gastrointestinal",
+              "i": "🍽️",
+              "s": "Diarrhea, and weight loss in spite of a good appetite.",
+              "m": [
+                "Diarrhea",
+                "Weight loss despite good appetite"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Goiter",
+          "i": "🦋",
+          "s": "Diffuse enlargement of the gland.",
+          "m": [
+            "Diffuse goiter"
+          ]
+        },
+        {
+          "t": "Ophthalmopathy",
+          "i": "👁️",
+          "s": "Exophthalmos: swelling of the retro-orbital tissues from accumulation of extracellular matrix mucopolysaccharides and oedema, with marked lymphocytic infiltration.",
+          "m": [
+            "Swelling of retro-orbital tissues",
+            "Mucopolysaccharides accumulate",
+            "Oedema",
+            "Marked lymphocytic infiltration"
+          ],
+          "k": [
+            {
+              "t": "Mechanism",
+              "i": "💧",
+              "s": "Accumulation of extracellular matrix components and oedema swells the retro-orbital tissue.",
+              "m": [
+                "Extracellular matrix components",
+                "Oedema"
+              ]
+            },
+            {
+              "t": "Infiltrate",
+              "i": "🔬",
+              "s": "Marked infiltration by lymphocytes accompanies the swelling.",
+              "m": [
+                "Lymphocytes"
+              ]
+            },
+            {
+              "t": "Appearance",
+              "i": "😳",
+              "s": "Bilateral forward protrusion of the eyeballs.",
+              "m": [
+                "Bilateral",
+                "Forward protrusion"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Dermopathy",
+          "i": "🦵",
+          "s": "Pretibial myxedema, when present: thickening of the dermis from deposition of extracellular matrix components and lymphocyte infiltration.",
+          "m": [
+            "Pretibial site",
+            "Dermal thickening",
+            "Extracellular matrix deposition",
+            "Lymphocyte infiltration"
+          ]
+        },
+        {
+          "t": "Gross Morphology",
+          "i": "👁️",
+          "s": "The gland is symmetrically enlarged, usually smooth and soft with an intact capsule; the cut section is reddish and fleshy.",
+          "m": [
+            "Symmetrically enlarged",
+            "Smooth and soft",
+            "Capsule intact",
+            "Reddish and fleshy cut section"
+          ],
+          "k": [
+            {
+              "t": "Capsule",
+              "i": "🛡️",
+              "s": "The capsule is intact, unlike an invasive process.",
+              "m": [
+                "Intact capsule"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Microscopic Picture",
+          "i": "🔬",
+          "s": "Marked diffuse epithelial hyperplasia, closely packed follicles lined by columnar cells with pseudopapillae, scanty pale colloid with scalloped margins, and a vascular stroma with lymphoid infiltrates and germinal centers.",
+          "m": [
+            "Diffuse epithelial hyperplasia",
+            "Columnar cells",
+            "Pseudopapillae",
+            "Scanty pale scalloped colloid",
+            "Vascular stroma with lymphoid infiltrates",
+            "Germinal centers common"
+          ],
+          "k": [
+            {
+              "t": "Epithelium",
+              "i": "🔺",
+              "s": "Marked diffuse epithelial hyperplasia with closely packed follicles lined by columnar cells.",
+              "m": [
+                "Diffuse hyperplasia",
+                "Closely packed follicles",
+                "Columnar cells"
+              ]
+            },
+            {
+              "t": "Pseudopapillae",
+              "i": "🌿",
+              "s": "Papillae formed by infoldings of hyperplastic follicular cells lack fibrovascular cores.",
+              "m": [
+                "Papillae without fibrovascular cores",
+                "Infoldings of hyperplastic cells"
+              ]
+            },
+            {
+              "t": "Colloid",
+              "i": "💧",
+              "s": "Scanty, pale stained, with scalloped margins vacuolated at the periphery.",
+              "m": [
+                "Scanty",
+                "Pale stained",
+                "Scalloped margins"
+              ],
+              "k": [
+                {
+                  "t": "Scalloping",
+                  "i": "🌊",
+                  "s": "Peripheral vacuolation where active epithelium resorbs colloid.",
+                  "m": [
+                    "Peripheral vacuoles"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "Stroma",
+              "i": "🩸",
+              "s": "Increased vascularity with lymphoid infiltrates; germinal center formation is common.",
+              "m": [
+                "Increased vascularity",
+                "Lymphoid infiltrates",
+                "Germinal centers"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Toxic Nodular Goiter",
+      "i": "🪨",
+      "cat": "Pathology",
+      "s": "Secondary toxic goiter: follows nodular goiter, more common in the elderly especially women, with a nontender nodular gland, patchy uptake on scan, no exophthalmos and common cardiovascular manifestations.",
+      "m": [
+        "Secondary to nodular goiter",
+        "Elderly, especially women",
+        "No exophthalmos",
+        "Cardiovascular manifestations common",
+        "Background: Follows nodular goiter",
+        "Patient: Elderly"
+      ],
+      "f": [
+        {
+          "q": "How does toxic nodular goiter differ from Graves' disease at the eye?",
+          "a": "Exophthalmos is absent in toxic nodular goiter, while cardiovascular manifestations are common."
+        }
+      ],
+      "k": [
+        {
+          "t": "Morphology",
+          "i": "🔬",
+          "s": "Nontender goiter with one or more nodules separated by fibrous tissue; asymmetrical enlargement gives patchy or localized uptake on scan.",
+          "m": [
+            "Nontender goiter",
+            "One or more nodules",
+            "Fibrous septa",
+            "Asymmetrical enlargement"
+          ],
+          "k": [
+            {
+              "t": "Asymmetry",
+              "i": "⚖️",
+              "s": "Asymmetrical enlargement of the gland causes patchy or localized uptake on thyroid scan.",
+              "m": [
+                "Asymmetrical enlargement"
+              ],
+              "k": [
+                {
+                  "t": "Scan Finding",
+                  "i": "📷",
+                  "s": "Patchy or localized uptake on thyroid scan.",
+                  "m": [
+                    "Patchy uptake",
+                    "Localized uptake"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Eye and Skin",
+          "i": "👁️",
+          "s": "Exophthalmos is absent, but cardiovascular manifestations are common.",
+          "m": [
+            "No exophthalmos",
+            "Cardiovascular manifestations common"
+          ],
+          "k": [
+            {
+              "t": "No Exophthalmos",
+              "i": "🚫",
+              "s": "Absence of exophthalmos is the clinical separator from Graves' disease.",
+              "m": [
+                "Absent"
+              ]
+            },
+            {
+              "t": "Cardiovascular",
+              "i": "❤️",
+              "s": "Cardiovascular manifestations are common in this older group.",
+              "m": [
+                "Common"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Versus Graves' Disease",
+          "i": "⚖️",
+          "s": "Background, patient, gland, eye and skin, and scan or microscopy all differ between primary and secondary toxic goiter.",
+          "m": [
+            "Autoimmune vs secondary to nodular goiter",
+            "20-40 women vs elderly women",
+            "Smooth symmetrical vs nodular asymmetrical",
+            "Exophthalmos and myxedema vs neither",
+            "Diffuse hyperplasia vs patchy uptake"
+          ],
+          "k": [
+            {
+              "t": "Gland",
+              "i": "🦋",
+              "s": "Graves' is symmetrically enlarged, smooth and soft; toxic nodular is asymmetrical with nodules separated by fibrous tissue.",
+              "m": [
+                "Smooth symmetrical",
+                "Nodular asymmetrical"
+              ]
+            },
+            {
+              "t": "Microscopy or Scan",
+              "i": "🔬",
+              "s": "Graves' shows diffuse hyperplasia with pseudopapillae and scalloped colloid and germinal centers; toxic nodular shows patchy or localized uptake.",
+              "m": [
+                "Diffuse hyperplasia",
+                "Patchy uptake"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Hypothyroidism: Cretinism & Myxedema",
+      "i": "⬇️",
+      "cat": "Pathology",
+      "s": "Hypofunction of the thyroid with insufficient production of its hormones. Cretinism in infants and early childhood comes from intrauterine iodine deficiency or aplasia/hypoplasia; myxedema in adults follows thyroiditis, surgery, radioactive iodine or antithyroid drugs.",
+      "m": [
+        "Insufficient production of thyroid hormones",
+        "Cretinism in infants and early childhood",
+        "Myxedema in adults"
+      ],
+      "f": [
+        {
+          "q": "Give two causes of cretinism.",
+          "a": "Iodine deficiency during intrauterine life in endemic areas, and aplasia or hypoplasia of the thyroid gland."
+        }
+      ],
+      "k": [
+        {
+          "t": "Definition",
+          "i": "📖",
+          "s": "A state of hypofunction of the thyroid gland with insufficient production of thyroid hormones.",
+          "m": [
+            "Hypofunction",
+            "Insufficient hormone production"
+          ],
+          "k": [
+            {
+              "t": "Age Forms",
+              "i": "👶",
+              "s": "It causes cretinism in infants and early childhood and myxedema in adults.",
+              "m": [
+                "Cretinism: infants and early childhood",
+                "Myxedema: adults"
+              ],
+              "k": [
+                {
+                  "t": "Cretinism",
+                  "i": "👶",
+                  "s": "The form seen in infants and early childhood.",
+                  "m": [
+                    "Infants",
+                    "Early childhood"
+                  ]
+                },
+                {
+                  "t": "Myxedema",
+                  "i": "🧓",
+                  "s": "The adult form of hypothyroidism.",
+                  "m": [
+                    "Adults"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Cretinism Causes",
+          "i": "🧂",
+          "s": "Iodine deficiency during intrauterine life in endemic areas, or aplasia or hypoplasia of the thyroid gland.",
+          "m": [
+            "Intrauterine iodine deficiency",
+            "Endemic areas",
+            "Aplasia or hypoplasia of the gland",
+            "Gland Defect: Aplasia"
+          ],
+          "k": []
+        },
+        {
+          "t": "Cretinism Features",
+          "i": "👶",
+          "s": "Physical and mental retardation, dwarfism with short arms, an enlarged protruding tongue and a protruding abdomen.",
+          "m": [
+            "Physical and mental retardation",
+            "Dwarfism with short arms",
+            "Enlarged protruding tongue",
+            "Protruding abdomen"
+          ],
+          "k": []
+        },
+        {
+          "t": "Myxedema Causes",
+          "i": "🧪",
+          "s": "Thyroiditis especially Hashimoto's, surgery, radioactive iodine and antithyroid drugs.",
+          "m": [
+            "Thyroiditis, especially Hashimoto's",
+            "Following surgical removal",
+            "Radioactive iodine therapy",
+            "Antithyroid drugs",
+            "Iatrogenic: Surgery"
+          ],
+          "k": []
+        },
+        {
+          "t": "Myxedema Features",
+          "i": "🧓",
+          "s": "Rough dry skin with nonpitting edema of face and extremities, cold intolerance, bradycardia, apathy, reduced appetite and constipation, atherosclerosis from hypercholesterolemia, and low T3/T4 with high TSH.",
+          "m": [
+            "Rough dry skin",
+            "Nonpitting edema of face and extremities",
+            "Cold intolerance",
+            "Bradycardia",
+            "Apathy",
+            "Reduced appetite and constipation",
+            "Hypercholesterolemia",
+            "Low T3 and T4 with high TSH",
+            "Systemic: Cold intolerance"
+          ],
+          "k": [
+            {
+              "t": "Skin",
+              "i": "🧴",
+              "s": "Rough and dry with nonpitting edema, mainly in face and extremities, from accumulation of extracellular matrix mucopolysaccharides.",
+              "m": [
+                "Rough and dry",
+                "Nonpitting edema",
+                "Face and extremities",
+                "Mucopolysaccharides"
+              ]
+            },
+            {
+              "t": "Lipids",
+              "i": "🩸",
+              "s": "Increased incidence of atherosclerosis due to hypercholesterolemia.",
+              "m": [
+                "Hypercholesterolemia",
+                "Atherosclerosis"
+              ]
+            },
+            {
+              "t": "Labs",
+              "i": "🧪",
+              "s": "Decreased T3 and T4 with an increased TSH level.",
+              "m": [
+                "Low T3 and T4",
+                "High TSH"
+              ]
+            }
+          ]
+        }
+      ]
     }
-   ],
-   "k": [
-    {
-     "t": "Etiology",
-     "i": "🧂",
-     "s": "Iodine deficiency, either absolute in endemic areas or relative from increased demand.",
-     "m": [
-      "Absolute deficiency",
-      "Relative deficiency"
-     ],
-     "k": [
-      {
-       "t": "Absolute Deficiency",
-       "i": "🏔️",
-       "s": "In endemic areas away from the sea, due to lack of iodine in food.",
-       "m": [
-        "Endemic areas",
-        "Away from the sea",
-        "Lack of iodine in food"
-       ],
-       "k": [
-        {
-         "t": "Endemic Geography",
-         "i": "🗺️",
-         "s": "Areas away from the sea carry the deficiency, because the food grown there lacks iodine.",
-         "m": [
-          "Away from sea"
-         ]
-        },
-        {
-         "t": "Dietary Source",
-         "i": "🍽️",
-         "s": "The deficiency is dietary: food in those areas does not supply enough iodine.",
-         "m": [
-          "Lack of iodine in food"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Relative Deficiency",
-       "i": "📈",
-       "s": "Increased demand in puberty, pregnancy and lactation makes the usual intake insufficient.",
-       "m": [
-        "Puberty",
-        "Pregnancy",
-        "Lactation"
-       ],
-       "k": [
-        {
-         "t": "Puberty",
-         "i": "🧑",
-         "s": "Growth in puberty raises the demand for thyroid hormone beyond the iodine available.",
-         "m": [
-          "Increased demand"
-         ]
-        },
-        {
-         "t": "Pregnancy and Lactation",
-         "i": "🤱",
-         "s": "Both states raise demand, so an intake that was adequate becomes deficient.",
-         "m": [
-          "Pregnancy",
-          "Lactation"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Mechanism",
-     "i": "⛓️",
-     "s": "Lack of iodine leads to deficient production of thyroid hormones, increased TSH, hyperplasia of the gland and enlargement.",
-     "m": [
-      "Lack of iodine",
-      "Deficient hormone production",
-      "Increased TSH production",
-      "Hyperplasia of the gland",
-      "Enlargement"
-     ],
-     "k": [
-      {
-       "t": "Iodine Lack",
-       "i": "🧂",
-       "s": "Without iodine the gland cannot make its hormones in adequate amounts.",
-       "m": [
-        "Deficient production of thyroid hormones"
-       ],
-       "k": [
-        {
-         "t": "Deficient Hormone Output",
-         "i": "📉",
-         "s": "Production of thyroid hormones falls because the raw material is missing.",
-         "m": [
-          "Low T3 and T4 output"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "TSH Rise",
-       "i": "⬆️",
-       "s": "The fall in thyroid hormones raises TSH, which drives the gland to grow.",
-       "m": [
-        "Increased production of TSH"
-       ],
-       "k": [
-        {
-         "t": "Hyperplasia and Enlargement",
-         "i": "🔬",
-         "s": "TSH-driven hyperplasia of the gland is what presents as goiter.",
-         "m": [
-          "Hyperplasia of the thyroid gland",
-          "Enlargement"
-         ]
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "t": "Colloid Goiter: Diffuse & Nodular",
-   "i": "🫧",
-   "cat": "Pathology",
-   "s": "Diffuse colloid goiter follows correction of the deficiency: follicles involute and colloid increases, giving a symmetrical brownish gland with cystic gelatinous spaces. Nodular colloid goiter follows repeated cycles of hyperplasia and involution, giving asymmetrical nodules separated by fibrous bands.",
-   "m": [
-    "Diffuse: iodine correction, involution, colloid increase",
-    "Nodular: repeated deficiency and correction",
-    "Nodules compress tissue, fibrous bands form"
-   ],
-   "k": [
-    {
-     "t": "Diffuse Colloid Goiter",
-     "i": "⭕",
-     "s": "When the iodine deficiency is corrected by increased iodine in the diet, follicles involute with an increase in colloid.",
-     "m": [
-      "Iodine deficiency corrected by diet",
-      "Involution of follicles",
-      "Increase in colloid"
-     ],
-     "k": [
-      {
-       "t": "Trigger",
-       "i": "🧂",
-       "s": "Correction of the deficiency by more iodine in the diet starts the involution.",
-       "m": [
-        "Increased iodine in diet"
-       ],
-       "k": [
-        {
-         "t": "Involution",
-         "i": "↩️",
-         "s": "Follicles shrink back once the stimulus of deficiency is removed.",
-         "m": [
-          "Follicles involute"
-         ]
-        },
-        {
-         "t": "Colloid Increase",
-         "i": "💧",
-         "s": "Involution leaves the follicles filled with more colloid.",
-         "m": [
-          "Colloid accumulates"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Gross Picture",
-       "i": "👁️",
-       "s": "Diffuse symmetrical enlargement of the gland; the cut section is brownish with cystic spaces containing gelatinous colloid.",
-       "m": [
-        "Diffuse symmetrical enlargement",
-        "Brownish cut section",
-        "Cystic spaces with gelatinous colloid"
-       ],
-       "k": [
-        {
-         "t": "Symmetry",
-         "i": "⚖️",
-         "s": "The whole gland enlarges evenly, without nodules.",
-         "m": [
-          "Diffuse",
-          "Symmetrical"
-         ]
-        },
-        {
-         "t": "Cut Section",
-         "i": "🔪",
-         "s": "Brownish gland with cystic spaces holding gelatinous colloid material.",
-         "m": [
-          "Brownish colour",
-          "Cystic spaces",
-          "Gelatinous colloid"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Microscopic Picture",
-       "i": "🔬",
-       "s": "Markedly enlarged follicles of variable size, distended with deeply stained colloid and lined by flat epithelium.",
-       "m": [
-        "Markedly enlarged follicles",
-        "Variable size",
-        "Deeply stained colloid",
-        "Flat epithelium"
-       ],
-       "k": [
-        {
-         "t": "Follicle Size",
-         "i": "📐",
-         "s": "Follicles are markedly enlarged and vary in diameter.",
-         "m": [
-          "Enlarged",
-          "Variable diameter"
-         ]
-        },
-        {
-         "t": "Colloid",
-         "i": "🎨",
-         "s": "Deeply stained colloid distends each follicle.",
-         "m": [
-          "Deeply stained",
-          "Distension"
-         ]
-        },
-        {
-         "t": "Epithelium",
-         "i": "➖",
-         "s": "The lining is flat, the picture of low epithelial activity.",
-         "m": [
-          "Flat epithelium"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Nodular Colloid Goiter",
-     "i": "🪨",
-     "s": "Multinodular goiter from repeated cycles of hyperplasia and involution due to repeated iodine deficiency and correction; some areas respond excessively and others are refractory.",
-     "m": [
-      "Repeated deficiency and correction",
-      "Repeated hyperplasia and involution",
-      "Some areas respond excessively",
-      "Others refractory"
-     ],
-     "k": [
-      {
-       "t": "Cause",
-       "i": "🔁",
-       "s": "Repeated cycles of hyperplasia and involution, driven by repeated iodine deficiency and its correction.",
-       "m": [
-        "Repeated iodine deficiency",
-        "Repeated correction"
-       ],
-       "k": []
-      },
-      {
-       "t": "Uneven Gland Response",
-       "i": "🎲",
-       "s": "Some areas of the gland respond excessively to the stimulus while others are refractory.",
-       "m": [
-        "Excessive response in some areas",
-        "Refractory in others"
-       ],
-       "k": [
-        {
-         "t": "Excessive Responders",
-         "i": "📈",
-         "s": "The areas that respond excessively become the nodule-forming regions.",
-         "m": [
-          "Excessive response"
-         ]
-        },
-        {
-         "t": "Refractory Areas",
-         "i": "📉",
-         "s": "Areas that do not respond lag behind, so growth becomes patchy.",
-         "m": [
-          "Refractory"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Nodules and Fibrous Bands",
-       "i": "🧱",
-       "s": "The nodules compress nearby tissues and fibrous bands form between them.",
-       "m": [
-        "Nodules compress nearby tissues",
-        "Fibrous bands separate nodules"
-       ],
-       "k": [
-        {
-         "t": "Compression",
-         "i": "🗜️",
-         "s": "Expanding nodules press on the surrounding gland and neck structures.",
-         "m": [
-          "Compression of nearby tissues"
-         ]
-        },
-        {
-         "t": "Fibrous Bands",
-         "i": "🧵",
-         "s": "Fibrous tissue grows between the nodules and separates them.",
-         "m": [
-          "Fibrous septa"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Gross Picture",
-       "i": "👁️",
-       "s": "Asymmetrical enlargement with variable sized nodules separated by fibrous tissue; the cut section mixes firm greyish pink and gelatinous cystic brownish nodules, with hemorrhage and calcification common.",
-       "m": [
-        "Asymmetrical enlargement",
-        "Variable sized nodules",
-        "Fibrous tissue between nodules",
-        "Hemorrhage and calcification common"
-       ],
-       "k": [
-        {
-         "t": "Outer Surface",
-         "i": "🌰",
-         "s": "Variable sized nodules separated by fibrous tissue.",
-         "m": [
-          "Variable sized nodules",
-          "Fibrous septa"
-         ]
-        },
-        {
-         "t": "Cut Section",
-         "i": "🔪",
-         "s": "Some nodules are firm greyish pink, others gelatinous, cystic and brownish.",
-         "m": [
-          "Firm greyish pink nodules",
-          "Gelatinous cystic brownish nodules"
-         ]
-        },
-        {
-         "t": "Hemorrhage",
-         "i": "🩸",
-         "s": "Areas of hemorrhage are common in the nodules.",
-         "m": [
-          "Hemorrhage common"
-         ]
-        },
-        {
-         "t": "Calcification",
-         "i": "🪨",
-         "s": "Calcification is common in the nodules.",
-         "m": [
-          "Calcification common"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Microscopic Picture",
-       "i": "🔬",
-       "s": "Multiple nodules of thyroid follicles separated by fibrous tissue; some follicles hold abundant colloid, others are lined by tall columnar cells with little colloid.",
-       "m": [
-        "Multiple nodules",
-        "Separated by fibrous tissue",
-        "Some follicles colloid-rich",
-        "Others tall columnar with little colloid"
-       ],
-       "k": [
-        {
-         "t": "Colloid-Rich Follicles",
-         "i": "💧",
-         "s": "Some follicles are filled with abundant colloid.",
-         "m": [
-          "Abundant colloid"
-         ]
-        },
-        {
-         "t": "Active Follicles",
-         "i": "🔺",
-         "s": "Others are lined by tall columnar cells and contain little colloid.",
-         "m": [
-          "Tall columnar lining",
-          "Little colloid"
-         ]
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "t": "Complications of Simple Goiter",
-   "i": "⚠️",
-   "cat": "Pathology",
-   "s": "Pressure symptoms on trachea, esophagus, neck veins and recurrent laryngeal nerve, cosmetic deformity, and change to secondary toxic goiter with hyperthyroidism.",
-   "m": [
-    "Pressure symptoms",
-    "Cosmetic deformity",
-    "Secondary toxic change"
-   ],
-   "k": [
-    {
-     "t": "Pressure Symptoms",
-     "i": "🗜️",
-     "s": "Trachea gives dyspnea, esophagus dysphagia, neck veins head congestion, and the recurrent laryngeal nerve hoarseness of voice.",
-     "m": [
-      "Trachea: dyspnea",
-      "Esophagus: dysphagia",
-      "Neck veins: head congestion",
-      "Recurrent laryngeal nerve: hoarseness"
-     ],
-     "k": [
-      {
-       "t": "Trachea",
-       "i": "🫁",
-       "s": "Compression of the trachea causes dyspnea.",
-       "m": [
-        "Dyspnea"
-       ]
-      },
-      {
-       "t": "Esophagus",
-       "i": "🍽️",
-       "s": "Compression of the esophagus causes dysphagia.",
-       "m": [
-        "Dysphagia"
-       ]
-      },
-      {
-       "t": "Neck Veins",
-       "i": "🩸",
-       "s": "Compression of the neck veins congests the head.",
-       "m": [
-        "Congestion in head"
-       ]
-      },
-      {
-       "t": "Recurrent Laryngeal Nerve",
-       "i": "🗣️",
-       "s": "Compression of the recurrent laryngeal nerve causes hoarseness of voice.",
-       "m": [
-        "Hoarseness of voice"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Mnemonic: Trachea, Esophagus, Veins, Voice",
-     "i": "🧠",
-     "s": "The four structures the enlarged gland presses on in the neck, in that order.",
-     "m": [
-      "Trachea",
-      "Esophagus",
-      "Veins",
-      "Voice"
-     ]
-    },
-    {
-     "t": "Cosmetic Deformity",
-     "i": "🪞",
-     "s": "The visible neck swelling is a complication in its own right.",
-     "m": [
-      "Visible swelling"
-     ]
-    },
-    {
-     "t": "Secondary Toxic Change",
-     "i": "🔥",
-     "s": "Change to secondary toxic goiter leads to hyperthyroidism.",
-     "m": [
-      "Gland becomes toxic",
-      "Hyperthyroidism follows"
-     ],
-     "k": [
-      {
-       "t": "Hyperthyroidism",
-       "i": "⬆️",
-       "s": "The long-standing nodular gland begins to overproduce thyroid hormones.",
-       "m": [
-        "Excess T3 and T4"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "t": "Hyperthyroidism: Definition & Causes",
-   "i": "⬆️",
-   "cat": "Pathology",
-   "s": "Hyperfunction of the thyroid gland with increased circulating T3 and T4. Five causes: Graves' disease, toxic nodular goiter, toxic thyroid adenoma, thyroiditis, and TSH-secreting pituitary tumors.",
-   "m": [
-    "Hyperfunction of the gland",
-    "Increased circulating T3 and T4"
-   ],
-   "f": [
-    {
-     "q": "List the causes of hyperthyroidism in the lecture.",
-     "a": "Graves' disease, toxic nodular goiter, toxic thyroid adenoma, thyroiditis, and TSH-secreting pituitary tumors."
-    }
-   ],
-   "k": [
-    {
-     "t": "Definition",
-     "i": "📖",
-     "s": "Hyperfunction of the thyroid gland with increased levels of circulating thyroid hormones.",
-     "m": [
-      "Hyperfunction",
-      "Increased circulating thyroid hormones"
-     ],
-     "k": [
-      {
-       "t": "Hormones Involved",
-       "i": "🧪",
-       "s": "The hormones that rise are T3 and T4.",
-       "m": [
-        "T3",
-        "T4"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Causes",
-     "i": "🗂️",
-     "s": "Graves' disease, toxic nodular goiter, toxic thyroid adenoma, thyroiditis and TSH-secreting pituitary tumors.",
-     "m": [
-      "Graves' disease (primary toxic goiter)",
-      "Toxic nodular goiter (secondary)",
-      "Toxic thyroid adenoma",
-      "Thyroiditis",
-      "TSH-secreting pituitary tumors"
-     ],
-     "k": [
-      {
-       "t": "Graves' Disease",
-       "i": "1️⃣",
-       "s": "Primary toxic goiter, the autoimmune cause.",
-       "m": [
-        "Primary toxic goiter"
-       ]
-      },
-      {
-       "t": "Toxic Nodular Goiter",
-       "i": "2️⃣",
-       "s": "Secondary toxic goiter arising in a nodular gland.",
-       "m": [
-        "Secondary toxic goiter"
-       ]
-      },
-      {
-       "t": "Toxic Thyroid Adenoma",
-       "i": "3️⃣",
-       "s": "A single functioning adenoma that overproduces hormone.",
-       "m": [
-        "Functioning adenoma"
-       ]
-      },
-      {
-       "t": "Thyroiditis",
-       "i": "4️⃣",
-       "s": "Spilling of preformed hormones gives transient hyperthyroidism.",
-       "m": [
-        "Spilling of preformed hormones",
-        "Transient hyperthyroidism"
-       ],
-       "k": [
-        {
-         "t": "Why It Is Transient",
-         "i": "⏳",
-         "s": "The hormone is preformed and already stored, so the excess is transient rather than sustained.",
-         "m": [
-          "Preformed hormone",
-          "Transient course"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "TSH-Secreting Pituitary Tumor",
-       "i": "5️⃣",
-       "s": "A pituitary tumor drives the gland through excess TSH.",
-       "m": [
-        "TSH excess"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "t": "Graves' Disease",
-   "i": "👁️",
-   "cat": "Pathology",
-   "s": "Primary toxic goiter: a common autoimmune disease with peak incidence at 20-40 years and female predominance, caused by autoantibodies that stimulate the TSH receptor, the most important being TSI. It gives hyperthyroidism, diffuse goiter, exophthalmos and pretibial myxedema.",
-   "m": [
-    "Autoimmune against the TSH receptor",
-    "TSI is the key antibody",
-    "Peak 20-40 years, women more",
-    "Hyperthyroidism + diffuse goiter",
-    "Ophthalmopathy and dermopathy"
-   ],
-   "f": [
-    {
-     "q": "Which antibody is most important in Graves' disease?",
-     "a": "Thyroid-stimulating immunoglobulin (TSI), an antibody to the TSH receptor that mimics TSH and is relatively specific for the disease."
-    }
-   ],
-   "k": [
-    {
-     "t": "Epidemiology",
-     "i": "📊",
-     "s": "Peak incidence between 20 and 40 years; women are affected more frequently than men.",
-     "m": [
-      "Peak 20-40 years",
-      "Women more than men"
-     ],
-     "k": [
-      {
-       "t": "Age Peak",
-       "i": "🎯",
-       "s": "Peak incidence between the ages of 20 and 40.",
-       "m": [
-        "20-40 years"
-       ]
-      },
-      {
-       "t": "Sex",
-       "i": "♀️",
-       "s": "Women are affected more frequently than men.",
-       "m": [
-        "Female predominance"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Pathogenesis",
-     "i": "🛡️",
-     "s": "Autoimmune, with multiple autoantibodies to TSH receptors that stimulate them and mimic the action of TSH.",
-     "m": [
-      "Autoimmune",
-      "Multiple autoantibodies to TSH receptors",
-      "Antibodies stimulate the receptor",
-      "Mimic TSH action"
-     ],
-     "k": [
-      {
-       "t": "TSH Receptor Antibodies",
-       "i": "🔑",
-       "s": "Multiple autoantibodies bind the TSH receptor and stimulate it.",
-       "m": [
-        "Multiple antibodies",
-        "Receptor stimulation"
-       ]
-      },
-      {
-       "t": "TSI",
-       "i": "⭐",
-       "s": "Thyroid-stimulating immunoglobulin is the most important antibody, detectable in almost all patients and relatively specific for Graves' disease.",
-       "m": [
-        "Most important antibody",
-        "Detectable in almost all patients",
-        "Relatively specific for Graves'"
-       ],
-       "k": [
-        {
-         "t": "Detectability",
-         "i": "🧪",
-         "s": "Almost all patients with Graves' disease have detectable levels of this autoantibody to the TSH receptor.",
-         "m": [
-          "Almost all patients"
-         ]
-        },
-        {
-         "t": "Specificity",
-         "i": "🎯",
-         "s": "TSI is relatively specific for Graves' disease.",
-         "m": [
-          "Relatively specific"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Hyperthyroid Features",
-     "i": "🔥",
-     "s": "Tachycardia and palpitation, nervousness, excessive sweating, heat intolerance, tremors, diarrhea and weight loss in spite of good appetite.",
-     "m": [
-      "Tachycardia and palpitation",
-      "Nervousness",
-      "Excessive sweating",
-      "Heat intolerance",
-      "Tremors",
-      "Diarrhea",
-      "Weight loss with good appetite"
-     ],
-     "k": [
-      {
-       "t": "Cardiac",
-       "i": "❤️",
-       "s": "Tachycardia and palpitation.",
-       "m": [
-        "Tachycardia",
-        "Palpitation"
-       ]
-      },
-      {
-       "t": "Neurologic",
-       "i": "🧠",
-       "s": "Nervousness and tremors.",
-       "m": [
-        "Nervousness",
-        "Tremors"
-       ]
-      },
-      {
-       "t": "Thermoregulatory",
-       "i": "🌡️",
-       "s": "Excessive sweating and heat intolerance.",
-       "m": [
-        "Excessive sweating",
-        "Heat intolerance"
-       ]
-      },
-      {
-       "t": "Gastrointestinal",
-       "i": "🍽️",
-       "s": "Diarrhea, and weight loss in spite of a good appetite.",
-       "m": [
-        "Diarrhea",
-        "Weight loss despite good appetite"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Goiter",
-     "i": "🦋",
-     "s": "Diffuse enlargement of the gland.",
-     "m": [
-      "Diffuse goiter"
-     ]
-    },
-    {
-     "t": "Ophthalmopathy",
-     "i": "👁️",
-     "s": "Exophthalmos: swelling of the retro-orbital tissues from accumulation of extracellular matrix mucopolysaccharides and oedema, with marked lymphocytic infiltration.",
-     "m": [
-      "Swelling of retro-orbital tissues",
-      "Mucopolysaccharides accumulate",
-      "Oedema",
-      "Marked lymphocytic infiltration"
-     ],
-     "k": [
-      {
-       "t": "Mechanism",
-       "i": "💧",
-       "s": "Accumulation of extracellular matrix components and oedema swells the retro-orbital tissue.",
-       "m": [
-        "Extracellular matrix components",
-        "Oedema"
-       ]
-      },
-      {
-       "t": "Infiltrate",
-       "i": "🔬",
-       "s": "Marked infiltration by lymphocytes accompanies the swelling.",
-       "m": [
-        "Lymphocytes"
-       ]
-      },
-      {
-       "t": "Appearance",
-       "i": "😳",
-       "s": "Bilateral forward protrusion of the eyeballs.",
-       "m": [
-        "Bilateral",
-        "Forward protrusion"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Dermopathy",
-     "i": "🦵",
-     "s": "Pretibial myxedema, when present: thickening of the dermis from deposition of extracellular matrix components and lymphocyte infiltration.",
-     "m": [
-      "Pretibial site",
-      "Dermal thickening",
-      "Extracellular matrix deposition",
-      "Lymphocyte infiltration"
-     ]
-    },
-    {
-     "t": "Gross Morphology",
-     "i": "👁️",
-     "s": "The gland is symmetrically enlarged, usually smooth and soft with an intact capsule; the cut section is reddish and fleshy.",
-     "m": [
-      "Symmetrically enlarged",
-      "Smooth and soft",
-      "Capsule intact",
-      "Reddish and fleshy cut section"
-     ],
-     "k": [
-      {
-       "t": "Capsule",
-       "i": "🛡️",
-       "s": "The capsule is intact, unlike an invasive process.",
-       "m": [
-        "Intact capsule"
-       ]
-      },
-      {
-       "t": "Cut Section",
-       "i": "🔪",
-       "s": "Reddish and fleshy on section.",
-       "m": [
-        "Reddish",
-        "Fleshy"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Microscopic Picture",
-     "i": "🔬",
-     "s": "Marked diffuse epithelial hyperplasia, closely packed follicles lined by columnar cells with pseudopapillae, scanty pale colloid with scalloped margins, and a vascular stroma with lymphoid infiltrates and germinal centers.",
-     "m": [
-      "Diffuse epithelial hyperplasia",
-      "Columnar cells",
-      "Pseudopapillae",
-      "Scanty pale scalloped colloid",
-      "Vascular stroma with lymphoid infiltrates",
-      "Germinal centers common"
-     ],
-     "k": [
-      {
-       "t": "Epithelium",
-       "i": "🔺",
-       "s": "Marked diffuse epithelial hyperplasia with closely packed follicles lined by columnar cells.",
-       "m": [
-        "Diffuse hyperplasia",
-        "Closely packed follicles",
-        "Columnar cells"
-       ]
-      },
-      {
-       "t": "Pseudopapillae",
-       "i": "🌿",
-       "s": "Papillae formed by infoldings of hyperplastic follicular cells lack fibrovascular cores.",
-       "m": [
-        "Papillae without fibrovascular cores",
-        "Infoldings of hyperplastic cells"
-       ]
-      },
-      {
-       "t": "Colloid",
-       "i": "💧",
-       "s": "Scanty, pale stained, with scalloped margins vacuolated at the periphery.",
-       "m": [
-        "Scanty",
-        "Pale stained",
-        "Scalloped margins"
-       ],
-       "k": [
-        {
-         "t": "Scalloping",
-         "i": "🌊",
-         "s": "Peripheral vacuolation where active epithelium resorbs colloid.",
-         "m": [
-          "Peripheral vacuoles"
-         ]
-        }
-       ]
-      },
-      {
-       "t": "Stroma",
-       "i": "🩸",
-       "s": "Increased vascularity with lymphoid infiltrates; germinal center formation is common.",
-       "m": [
-        "Increased vascularity",
-        "Lymphoid infiltrates",
-        "Germinal centers"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "t": "Toxic Nodular Goiter",
-   "i": "🪨",
-   "cat": "Pathology",
-   "s": "Secondary toxic goiter: follows nodular goiter, more common in the elderly especially women, with a nontender nodular gland, patchy uptake on scan, no exophthalmos and common cardiovascular manifestations.",
-   "m": [
-    "Secondary to nodular goiter",
-    "Elderly, especially women",
-    "No exophthalmos",
-    "Cardiovascular manifestations common"
-   ],
-   "f": [
-    {
-     "q": "How does toxic nodular goiter differ from Graves' disease at the eye?",
-     "a": "Exophthalmos is absent in toxic nodular goiter, while cardiovascular manifestations are common."
-    }
-   ],
-   "k": [
-    {
-     "t": "Background",
-     "i": "🔁",
-     "s": "Secondary to nodular goiter.",
-     "m": [
-      "Follows nodular goiter"
-     ]
-    },
-    {
-     "t": "Patient",
-     "i": "🧓",
-     "s": "More common in the elderly, especially women.",
-     "m": [
-      "Elderly",
-      "Women"
-     ]
-    },
-    {
-     "t": "Morphology",
-     "i": "🔬",
-     "s": "Nontender goiter with one or more nodules separated by fibrous tissue; asymmetrical enlargement gives patchy or localized uptake on scan.",
-     "m": [
-      "Nontender goiter",
-      "One or more nodules",
-      "Fibrous septa",
-      "Asymmetrical enlargement"
-     ],
-     "k": [
-      {
-       "t": "Nodules",
-       "i": "🪨",
-       "s": "One or more nodules separated by fibrous tissue.",
-       "m": [
-        "One or more nodules",
-        "Fibrous tissue"
-       ]
-      },
-      {
-       "t": "Asymmetry",
-       "i": "⚖️",
-       "s": "Asymmetrical enlargement of the gland causes patchy or localized uptake on thyroid scan.",
-       "m": [
-        "Asymmetrical enlargement"
-       ],
-       "k": [
-        {
-         "t": "Scan Finding",
-         "i": "📷",
-         "s": "Patchy or localized uptake on thyroid scan.",
-         "m": [
-          "Patchy uptake",
-          "Localized uptake"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Eye and Skin",
-     "i": "👁️",
-     "s": "Exophthalmos is absent, but cardiovascular manifestations are common.",
-     "m": [
-      "No exophthalmos",
-      "Cardiovascular manifestations common"
-     ],
-     "k": [
-      {
-       "t": "No Exophthalmos",
-       "i": "🚫",
-       "s": "Absence of exophthalmos is the clinical separator from Graves' disease.",
-       "m": [
-        "Absent"
-       ]
-      },
-      {
-       "t": "Cardiovascular",
-       "i": "❤️",
-       "s": "Cardiovascular manifestations are common in this older group.",
-       "m": [
-        "Common"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Versus Graves' Disease",
-     "i": "⚖️",
-     "s": "Background, patient, gland, eye and skin, and scan or microscopy all differ between primary and secondary toxic goiter.",
-     "m": [
-      "Autoimmune vs secondary to nodular goiter",
-      "20-40 women vs elderly women",
-      "Smooth symmetrical vs nodular asymmetrical",
-      "Exophthalmos and myxedema vs neither",
-      "Diffuse hyperplasia vs patchy uptake"
-     ],
-     "k": [
-      {
-       "t": "Gland",
-       "i": "🦋",
-       "s": "Graves' is symmetrically enlarged, smooth and soft; toxic nodular is asymmetrical with nodules separated by fibrous tissue.",
-       "m": [
-        "Smooth symmetrical",
-        "Nodular asymmetrical"
-       ]
-      },
-      {
-       "t": "Microscopy or Scan",
-       "i": "🔬",
-       "s": "Graves' shows diffuse hyperplasia with pseudopapillae and scalloped colloid and germinal centers; toxic nodular shows patchy or localized uptake.",
-       "m": [
-        "Diffuse hyperplasia",
-        "Patchy uptake"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "t": "Hypothyroidism: Cretinism & Myxedema",
-   "i": "⬇️",
-   "cat": "Pathology",
-   "s": "Hypofunction of the thyroid with insufficient production of its hormones. Cretinism in infants and early childhood comes from intrauterine iodine deficiency or aplasia/hypoplasia; myxedema in adults follows thyroiditis, surgery, radioactive iodine or antithyroid drugs.",
-   "m": [
-    "Insufficient production of thyroid hormones",
-    "Cretinism in infants and early childhood",
-    "Myxedema in adults"
-   ],
-   "f": [
-    {
-     "q": "Give two causes of cretinism.",
-     "a": "Iodine deficiency during intrauterine life in endemic areas, and aplasia or hypoplasia of the thyroid gland."
-    }
-   ],
-   "k": [
-    {
-     "t": "Definition",
-     "i": "📖",
-     "s": "A state of hypofunction of the thyroid gland with insufficient production of thyroid hormones.",
-     "m": [
-      "Hypofunction",
-      "Insufficient hormone production"
-     ],
-     "k": [
-      {
-       "t": "Age Forms",
-       "i": "👶",
-       "s": "It causes cretinism in infants and early childhood and myxedema in adults.",
-       "m": [
-        "Cretinism: infants and early childhood",
-        "Myxedema: adults"
-       ],
-       "k": [
-        {
-         "t": "Cretinism",
-         "i": "👶",
-         "s": "The form seen in infants and early childhood.",
-         "m": [
-          "Infants",
-          "Early childhood"
-         ]
-        },
-        {
-         "t": "Myxedema",
-         "i": "🧓",
-         "s": "The adult form of hypothyroidism.",
-         "m": [
-          "Adults"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Cretinism Causes",
-     "i": "🧂",
-     "s": "Iodine deficiency during intrauterine life in endemic areas, or aplasia or hypoplasia of the thyroid gland.",
-     "m": [
-      "Intrauterine iodine deficiency",
-      "Endemic areas",
-      "Aplasia or hypoplasia of the gland"
-     ],
-     "k": [
-      {
-       "t": "Iodine Deficiency",
-       "i": "🧂",
-       "s": "Deficiency during intrauterine life in endemic areas.",
-       "m": [
-        "Intrauterine",
-        "Endemic"
-       ]
-      },
-      {
-       "t": "Gland Defect",
-       "i": "🫥",
-       "s": "Aplasia or hypoplasia of the thyroid gland.",
-       "m": [
-        "Aplasia",
-        "Hypoplasia"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Cretinism Features",
-     "i": "👶",
-     "s": "Physical and mental retardation, dwarfism with short arms, an enlarged protruding tongue and a protruding abdomen.",
-     "m": [
-      "Physical and mental retardation",
-      "Dwarfism with short arms",
-      "Enlarged protruding tongue",
-      "Protruding abdomen"
-     ],
-     "k": [
-      {
-       "t": "Retardation",
-       "i": "🧠",
-       "s": "Physical and mental retardation.",
-       "m": [
-        "Physical",
-        "Mental"
-       ]
-      },
-      {
-       "t": "Dwarfism",
-       "i": "📏",
-       "s": "Dwarfism with short arms.",
-       "m": [
-        "Short arms"
-       ]
-      },
-      {
-       "t": "Tongue",
-       "i": "👅",
-       "s": "Enlarged protruding tongue.",
-       "m": [
-        "Enlarged",
-        "Protruding"
-       ]
-      },
-      {
-       "t": "Abdomen",
-       "i": "🫃",
-       "s": "Protruding abdomen.",
-       "m": [
-        "Protruding"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Myxedema Causes",
-     "i": "🧪",
-     "s": "Thyroiditis especially Hashimoto's, surgery, radioactive iodine and antithyroid drugs.",
-     "m": [
-      "Thyroiditis, especially Hashimoto's",
-      "Following surgical removal",
-      "Radioactive iodine therapy",
-      "Antithyroid drugs"
-     ],
-     "k": [
-      {
-       "t": "Thyroiditis",
-       "i": "🛡️",
-       "s": "Especially Hashimoto's thyroiditis.",
-       "m": [
-        "Hashimoto's"
-       ]
-      },
-      {
-       "t": "Iatrogenic",
-       "i": "⚕️",
-       "s": "Following surgical removal, therapy with radioactive iodine, and antithyroid drugs.",
-       "m": [
-        "Surgery",
-        "Radioactive iodine",
-        "Antithyroid drugs"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "Myxedema Features",
-     "i": "🧓",
-     "s": "Rough dry skin with nonpitting edema of face and extremities, cold intolerance, bradycardia, apathy, reduced appetite and constipation, atherosclerosis from hypercholesterolemia, and low T3/T4 with high TSH.",
-     "m": [
-      "Rough dry skin",
-      "Nonpitting edema of face and extremities",
-      "Cold intolerance",
-      "Bradycardia",
-      "Apathy",
-      "Reduced appetite and constipation",
-      "Hypercholesterolemia",
-      "Low T3 and T4 with high TSH"
-     ],
-     "k": [
-      {
-       "t": "Skin",
-       "i": "🧴",
-       "s": "Rough and dry with nonpitting edema, mainly in face and extremities, from accumulation of extracellular matrix mucopolysaccharides.",
-       "m": [
-        "Rough and dry",
-        "Nonpitting edema",
-        "Face and extremities",
-        "Mucopolysaccharides"
-       ]
-      },
-      {
-       "t": "Systemic",
-       "i": "🐢",
-       "s": "Cold intolerance, bradycardia, apathy, reduced appetite and constipation.",
-       "m": [
-        "Cold intolerance",
-        "Bradycardia",
-        "Apathy",
-        "Reduced appetite",
-        "Constipation"
-       ]
-      },
-      {
-       "t": "Lipids",
-       "i": "🩸",
-       "s": "Increased incidence of atherosclerosis due to hypercholesterolemia.",
-       "m": [
-        "Hypercholesterolemia",
-        "Atherosclerosis"
-       ]
-      },
-      {
-       "t": "Labs",
-       "i": "🧪",
-       "s": "Decreased T3 and T4 with an increased TSH level.",
-       "m": [
-        "Low T3 and T4",
-        "High TSH"
-       ]
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }
