@@ -679,7 +679,7 @@ function buildCard(n){
   }
   el.addEventListener('click', function(ev){ ev.stopPropagation(); openDrawer(n); centerCard(n); });
   el.addEventListener('keydown', function(ev){
-    if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openDrawer(n); }
+    if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openDrawer(n); centerCard(n); }
     if (ev.key === 'ArrowRight' && n.children.length && n.__collapsed) toggleNode(n);
     if (ev.key === 'ArrowLeft' && n.children.length && !n.__collapsed) toggleNode(n);
   });
@@ -979,6 +979,7 @@ function frameInsets(){
   };
 }
 function fitView(animate){
+  clearKeep();
   root.children.forEach(function(b){ if (b.children.length) { b.__collapsed = true; syncBadge(b); } });
   computeLayout();
   render(true);
@@ -997,6 +998,7 @@ function fitView(animate){
   chip('Branch overview · tap a number to open that branch');
 }
 function goToBox(b, pad, lo, hi){
+  clearKeep();
   var r = vpRect();
   var bw = Math.max(1, b.maxX-b.minX), bh = Math.max(1, b.maxY-b.minY);
   var s = Math.min((r.width-(pad||80))/bw, (r.height-(pad||120))/bh);
@@ -1023,6 +1025,7 @@ function bboxOf(pred){
   return {minX:minX,maxX:maxX,minY:minY,maxY:maxY,cx:(minX+maxX)/2,cy:(minY+maxY)/2};
 }
 function fitToBox(b, pad, lo, hi){
+  clearKeep();
   var r = vpRect(), bw = Math.max(1,b.maxX-b.minX), bh = Math.max(1,b.maxY-b.minY);
   var s = Math.min((r.width-pad)/bw, (r.height-pad)/bh);
   s = Math.max(lo||0.3, Math.min(s, hi||1.0));
@@ -1032,15 +1035,17 @@ function fitToBox(b, pad, lo, hi){
   applyView();
 }
 function centerRoot(s){
+  clearKeep();
   var r = vpRect();
   view.s = s;
   view.x = r.width/2 - root.__x*s;
   view.y = r.height/2 - root.__y*s;
   applyView();
 }
-var animId = null;
+var animId = null, animTarget = null;
 function animateTo(target, dur){
   if (animId) cancelAnimationFrame(animId);
+  animTarget = {s:target.s, x:target.x, y:target.y};
   var from = {x:view.x, y:view.y, s:view.s}, t0 = performance.now();
   function step(now){
     var p = Math.min(1, (now-t0)/(dur||800));
@@ -1049,7 +1054,8 @@ function animateTo(target, dur){
     view.y = from.y + (target.y-from.y)*e;
     view.s = from.s + (target.s-from.s)*e;
     applyView();
-    if (p < 1) animId = requestAnimationFrame(step); else animId = null;
+    if (p < 1) animId = requestAnimationFrame(step);
+    else { animId = null; animTarget = null; enforceKeep(); }
   }
   animId = requestAnimationFrame(step);
 }
@@ -1073,7 +1079,13 @@ function endInteracting(){ if (interactTimer) clearTimeout(interactTimer); inter
 var vp = $('#viewport');
 vp.addEventListener('pointerdown', function(e){
   if (e.target && e.target.closest && e.target.closest('#legend, #hud')) return;
-  if (animId) { cancelAnimationFrame(animId); animId = null; }
+  /* a touch ends the camera's flight where it was going, not wherever it had got to, so what the last
+     tap opened is on screen before this one lands */
+  if (animId) {
+    cancelAnimationFrame(animId); animId = null;
+    if (animTarget){ view.s = animTarget.s; view.x = animTarget.x; view.y = animTarget.y; animTarget = null; applyView(); }
+    enforceKeep();
+  }
   startInteracting();
   pointers[e.pointerId] = {x:e.clientX, y:e.clientY};
   var ids = Object.keys(pointers);
@@ -1095,6 +1107,7 @@ vp.addEventListener('pointermove', function(e){
     var a = pointers[ids[0]], b = pointers[ids[1]];
     var d = Math.hypot(a.x-b.x, a.y-b.y);
     var mid = {x:(a.x+b.x)/2, y:(a.y+b.y)/2};
+    clearKeep();
     var r = vpRect();
     var ratio = Math.max(0.88, Math.min(1.14, d/pinch.d));
     pinch.d = d;
@@ -1106,6 +1119,7 @@ vp.addEventListener('pointermove', function(e){
     return;
   }
   if (!dragging) return;
+  clearKeep();
   moved += Math.abs(dx)+Math.abs(dy);
   view.x += dx; view.y += dy; applyView();
 });
@@ -1166,6 +1180,7 @@ function syncBadge(n){
 }
 function toggleNode(n){
   if (!n.children.length) return;
+  clearKeep();
   n.__collapsed = !n.__collapsed;
   syncBadge(n);
   computeLayout();
@@ -1193,18 +1208,73 @@ function freeRect(){
   }
   return {x:left, y:top, w:Math.max(140, right-left), h:Math.max(150, bottom-top)};
 }
+/* ── the card a tap opened has to land on screen ──
+   Framing is worked out from canvas geometry, but the camera flies there and any touch cuts the flight
+   short, so a computed frame is not a promise. Every open therefore leaves a keep list - the cards that
+   tap revealed - and the camera is measured against it: when the flight ends, and again when a touch
+   stops it, each card on the list is checked against the free area and the camera is moved, and if need
+   be eased out, until all of them sit inside it. A card you opened is never left clipped, off-screen or
+   behind the drawer. */
+var KEEP_PAD = 12;
+var keepList = null;
+function boxOf(nodes){
+  var b = null;
+  for (var i=0;i<nodes.length;i++){
+    var n = nodes[i];
+    if (!n || !n.__w) continue;
+    var l = n.__x - n.__w/2, t = n.__y - n.__h/2, r = l + n.__w, bo = t + n.__h;
+    if (!b) b = {l:l, t:t, r:r, b:bo};
+    else { if (l<b.l) b.l=l; if (t<b.t) b.t=t; if (r>b.r) b.r=r; if (bo>b.b) b.b=bo; }
+  }
+  return b;
+}
+function keepCards(nodes){
+  keepList = (nodes || []).filter(function(n){ return n && n.__w; });
+  if (!keepList.length) keepList = null;
+}
+function clearKeep(){ keepList = null; }
+function keepTarget(pad){
+  if (!keepList) return null;
+  var b = boxOf(keepList);
+  if (!b) return null;
+  var fr = freeRect();
+  pad = Math.max(4, Math.min(pad, Math.min(fr.w, fr.h)/2 - 8));
+  var w = Math.max(1, b.r-b.l), h = Math.max(1, b.b-b.t);
+  var s = Math.min(view.s, (fr.w - pad*2)/w, (fr.h - pad*2)/h);
+  s = Math.max(MINZOOM, Math.min(s, MAXZOOM));
+  var x = fr.x + fr.w/2 - (b.l+b.r)/2*s, y = fr.y + fr.h/2 - (b.t+b.b)/2*s;
+  var L = x + b.l*s, R = x + b.r*s, T = y + b.t*s, B = y + b.b*s;
+  if (L < fr.x + pad) x += (fr.x + pad) - L;
+  else if (R > fr.x + fr.w - pad) x -= R - (fr.x + fr.w - pad);
+  if (T < fr.y + pad) y += (fr.y + pad) - T;
+  else if (B > fr.y + fr.h - pad) y -= B - (fr.y + fr.h - pad);
+  return {s:s, x:x, y:y};
+}
+function enforceKeep(){
+  var t = keepTarget(KEEP_PAD);
+  keepList = null;
+  if (!t) return;
+  if (Math.abs(t.x-view.x) < 0.75 && Math.abs(t.y-view.y) < 0.75 && Math.abs(t.s-view.s) < 0.002) return;
+  view.s = t.s; view.x = t.x; view.y = t.y;
+  applyView();
+}
 function frameGroup(n){
   var group = [n].concat(n.children || []);
-  var bx = bboxOf(function(x){ return group.indexOf(x) >= 0; });
-  var fr = freeRect(), pad = 26;
-  var s = Math.min((fr.w - pad*2)/Math.max(1, bx.maxX-bx.minX), (fr.h - pad*2)/Math.max(1, bx.maxY-bx.minY));
-  s = Math.max(0.46, Math.min(s, 1.05));
-  animateTo({s:s, x: fr.x + fr.w/2 - bx.cx*s, y: fr.y + fr.h/2 - bx.cy*s}, 460);
+  var b = boxOf(group), fr = freeRect(), pad = 26;
+  if (!b) return;
+  var s = Math.min((fr.w - pad*2)/Math.max(1, b.r-b.l), (fr.h - pad*2)/Math.max(1, b.b-b.t));
+  s = Math.max(0.34, Math.min(s, 1.05));
+  animateTo({s:s, x: fr.x + fr.w/2 - (b.l+b.r)/2*s, y: fr.y + fr.h/2 - (b.t+b.b)/2*s}, 460);
+  keepCards(group);
 }
 function centerCard(n){
-  if (!n || n.__depth === 0) return;
-  var fr = freeRect(), s = Math.max(0.5, Math.min(view.s, 1.05));
+  if (!n || !n.__w) return;
+  var fr = freeRect(), b = boxOf([n]);
+  var s = Math.max(0.5, Math.min(view.s, 1.05));
+  var fit = Math.min((fr.w - 44)/Math.max(1, b.r-b.l), (fr.h - 44)/Math.max(1, b.b-b.t));
+  s = Math.min(s, Math.max(0.34, fit));
   animateTo({s:s, x: fr.x + fr.w/2 - n.__x*s, y: fr.y + fr.h/2 - n.__y*s}, 380);
+  keepCards([n]);
 }
 /* the count badge always takes you into the node: it opens if folded, flies if the children are out of view,
    and only folds once you are already looking at them */
@@ -1322,6 +1392,7 @@ function stepHit(d){
 function focusHit(i, openIt){
   var n = hitList[i];
   if (!n) return;
+  clearKeep();
   hitPos = i;
   expandAncestors(n);
   computeLayout();
@@ -1439,8 +1510,8 @@ $('#dwClose').addEventListener('click', closeDrawer);
 vp.addEventListener('pointerdown', function(){
   if (drawer.classList.contains('on')){ closeDrawer(); window.__drawerAway = Date.now(); }
 }, true);
-$('#dwPrev').addEventListener('click', function(){ var i = flat.indexOf(currentN); if (i>0) openDrawer(flat[i-1]); });
-$('#dwNext').addEventListener('click', function(){ var i = flat.indexOf(currentN); if (i>=0 && i<flat.length-1) openDrawer(flat[i+1]); });
+$('#dwPrev').addEventListener('click', function(){ var i = flat.indexOf(currentN); if (i>0) { openDrawer(flat[i-1]); centerCard(flat[i-1]); } });
+$('#dwNext').addEventListener('click', function(){ var i = flat.indexOf(currentN); if (i>=0 && i<flat.length-1) { openDrawer(flat[i+1]); centerCard(flat[i+1]); } });
 function setTab(name){
   $$('.tabs button').forEach(function(b){ b.setAttribute('aria-selected', String(b.dataset.tab === name)); });
   $('#pNotes').classList.toggle('on', name === 'notes');
