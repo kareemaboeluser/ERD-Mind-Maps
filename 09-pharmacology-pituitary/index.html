@@ -537,6 +537,12 @@ var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySele
 
 /* ── geometry ── */
 var COL = 214, ROW = 72, SIB_GAP = 6, BR_GAP = 40, TRUNK = 14;
+/* the first column has to clear the root card and leave room for the order numeral on the connector */
+function colX(d){
+  if (d <= 0) return 0;
+  var c1 = Math.max(COL, sizeFor(0).w/2 + sizeFor(1).w/2 + 96);
+  return c1 + (d-1)*COL;
+}
 var SIZE = { 0:{w:252,h:94}, 1:{w:200,h:64}, 2:{w:196,h:60}, 3:{w:190,h:58}, 4:{w:186,h:58} };
 var MINZOOM = 0.22, MAXZOOM = 2.6;
 function sizeFor(d){ return SIZE[Math.min(d,4)]; }
@@ -656,7 +662,7 @@ function measure(n){
 }
 function place(n, depth, top, dir){
   var kids = visibleChildren(n), sz = sizeFor(depth);
-  n.__x = dir * depth * COL;
+  n.__x = dir * colX(depth);
   n.__y = top + n.__sh/2;
   n.__w = sz.w; n.__h = sz.h;
   var cursor = top;
@@ -746,6 +752,7 @@ function render(animate){
   requestAnimationFrame(step);
 }
 
+var ORD_R = 15, ORD_IDEAL = 104;
 function drawEdges(vis){
   var parts = [];
   if (isMobileOverview()){
@@ -764,6 +771,27 @@ function drawEdges(vis){
     edgesEl.setAttribute('height', (bbox.maxY-bbox.minY+200));
     return;
   }
+  var rects = [], placed = [];
+  vis.forEach(function(n){ rects.push({x:n.__x-n.__w/2, y:n.__y-n.__h/2, w:n.__w, h:n.__h}); });
+  function rectClear(px, py){
+    var g = 1e9;
+    for (var i=0;i<rects.length;i++){
+      var r = rects[i];
+      var dx = Math.max(r.x - px, 0, px - (r.x + r.w));
+      var dy = Math.max(r.y - py, 0, py - (r.y + r.h));
+      var d = Math.sqrt(dx*dx + dy*dy);
+      if (d < g) g = d;
+    }
+    return g;
+  }
+  function markClear(px, py){
+    var g = 1e9;
+    for (var i=0;i<placed.length;i++){
+      var d = Math.sqrt((px-placed[i].x)*(px-placed[i].x) + (py-placed[i].y)*(py-placed[i].y));
+      if (d < g) g = d;
+    }
+    return g;
+  }
   vis.forEach(function(n){
     var kids = visibleChildren(n);
     if (!kids.length) return;
@@ -779,21 +807,54 @@ function drawEdges(vis){
       var d = 'M '+tx.toFixed(1)+' '+py.toFixed(1)+' C '+c1.toFixed(1)+' '+py.toFixed(1)+', '+c2.toFixed(1)+' '+ky.toFixed(1)+', '+kx.toFixed(1)+' '+ky.toFixed(1);
       parts.push('<path d="'+d+'" stroke="'+col+'" stroke-width="'+(k.__depth<=1?2.4:1.9)+'" stroke-linecap="round" fill="none" opacity="'+(k.__depth<=1?0.72:0.5)+'"/>');
       if (n.__depth === 0 && k.__depth === 1){
-        /* stagger the numerals down the fan so each sits on its own stretch of curve */
-        var sgn = ky === py ? 1 : (ky > py ? 1 : -1);
-        var targetY = py + sgn * (86 + ki * 34);
-        var best = null;
-        for (var t = 0.02; t <= 0.92; t += 0.01){
+        /* near the root, on its own line, never on a card and never on another numeral */
+        /* put each numeral a quarter of the way to its own card, so a stacked column spreads out */
+        var span = Math.sqrt((kx-root.__x)*(kx-root.__x)+(ky-root.__y)*(ky-root.__y));
+        var target = Math.max(92, Math.min(230, span * 0.26));
+        var cands = [];
+        for (var t = 0.03; t <= 0.97; t += 0.005){
           var mt = 1 - t;
           var bx = mt*mt*mt*tx + 3*mt*mt*t*c1 + 3*mt*t*t*c2 + t*t*t*kx;
           var by = mt*mt*mt*py + 3*mt*mt*t*py + 3*mt*t*t*ky + t*t*t*ky;
-          var dist = Math.abs(by - targetY);
-          if (!best || dist < best.d) best = {d: dist, x: bx, y: by};
+          var drx = bx - root.__x, dry = by - root.__y;
+          cands.push({x:bx, y:by, t:t, d:Math.sqrt(drx*drx+dry*dry), rc:rectClear(bx,by), mc:markClear(bx,by)});
         }
+        var pick = function(minRc, minMc){
+          var b = null, bs = Infinity;
+          for (var i=0;i<cands.length;i++){
+            var c = cands[i];
+            if (c.rc < minRc || c.mc < minMc) continue;
+            var sc = Math.abs(c.d - target);
+            if (sc < bs){ bs = sc; b = c; }
+          }
+          return b;
+        };
+        var best = pick(ORD_R + 11, 2*ORD_R + 8) || pick(ORD_R + 6, 2*ORD_R + 6) || pick(ORD_R + 6, 0);
+        if (!best){
+          best = cands[0];
+          for (var i=0;i<cands.length;i++){ if (Math.min(cands[i].rc, cands[i].mc) > Math.min(best.rc, best.mc)) best = cands[i]; }
+        }
+        if (best.rc < ORD_R + 11 || best.mc < 2*ORD_R + 8){
+          /* the fan is too tight here: step off the line rather than sit on another numeral */
+          var t2 = Math.min(0.97, best.t + 0.02), m2 = 1 - t2;
+          var ex = m2*m2*m2*tx + 3*m2*m2*t2*c1 + 3*m2*t2*t2*c2 + t2*t2*t2*kx;
+          var ey = m2*m2*m2*py + 3*m2*m2*t2*py + 3*m2*t2*t2*ky + t2*t2*t2*ky;
+          var ttx = ex - best.x, tty = ey - best.y, tl = Math.sqrt(ttx*ttx + tty*tty) || 1;
+          var nxv = -tty/tl, nyv = ttx/tl;
+          for (var oi = 0; oi < 6 && (best.rc < ORD_R + 11 || best.mc < 2*ORD_R + 8); oi++){
+            var off = 16 + oi*8;
+            for (var sg = 1; sg >= -1; sg -= 2){
+              var px2 = best.x + nxv*off*sg, py2 = best.y + nyv*off*sg;
+              var rc2 = rectClear(px2, py2), mc2 = markClear(px2, py2);
+              if (rc2 >= ORD_R + 11 && mc2 >= 2*ORD_R + 8){ best = {x:px2, y:py2, rc:rc2, mc:mc2}; break; }
+            }
+          }
+        }
+        placed.push(best);
         var num = k.__branch + 1;
         var col2 = branchColor(k.__branch);
-        parts.push('<g class="ord-mark"><circle cx="'+best.x.toFixed(1)+'" cy="'+best.y.toFixed(1)+'" r="14" fill="'+col2+'" stroke="var(--card)" stroke-width="2.5"/>'+
-          '<text x="'+best.x.toFixed(1)+'" y="'+(best.y+0.5).toFixed(1)+'" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700" fill="#fff" font-family="Inter,system-ui,sans-serif">'+num+'</text></g>');
+        parts.push('<g class="ord-mark"><circle cx="'+best.x.toFixed(1)+'" cy="'+best.y.toFixed(1)+'" r="'+ORD_R+'" fill="'+col2+'" stroke="var(--card)" stroke-width="2.5"/>'+
+          '<text x="'+best.x.toFixed(1)+'" y="'+(best.y+0.5).toFixed(1)+'" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="700" fill="#fff" font-family="Inter,system-ui,sans-serif">'+num+'</text></g>');
       }
     });
   });
