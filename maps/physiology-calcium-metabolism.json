@@ -254,10 +254,9 @@
           "s": "The kidney is where the calcium-in, phosphate-out split happens, at two different tubular sites.",
           "k": [],
           "m": [
-            "Calcium Reabsorption: Distal tubules",
-            "Phosphate Reabsorption: Proximal tubules",
-            "Phosphate Reabsorption: PO4 reabsorption ↓",
-            "Vitamin D Activation: 1,25-DHCC formation ↑"
+            "Calcium Reabsorption: distal tubules",
+            "Phosphate Reabsorption: falls in the proximal tubules",
+            "Vitamin D Activation: 1,25-DHCC formation up"
           ]
         },
         {
@@ -270,16 +269,11 @@
               "i": "⚡",
               "s": "Osteolysis, occurring within minutes, run through the osteocytic membrane system.",
               "m": [
-                "Osteolysis",
-                "Within minutes",
-                "Osteocytic Membrane: Osteoblasts and osteocytes",
-                "Osteocytic Membrane: Interconnected network",
-                "Osteocytic Membrane: Separates bone from ECF",
-                "Osteocytic Membrane: Osteoblasts and osteocytes form interconnected cells spreading through the bone, a membrane believed to separate the bone itself from the extracellular fluid.",
-                "Bone Fluid: Small volume",
-                "Bone Fluid: Holds the labile pool",
-                "Calcium Pump: Bone fluid → ECF",
-                "PTH Activates Pump: Pump switched on by PTH"
+                "Osteolysis, within minutes",
+                "Osteocytic Membrane: osteoblasts and osteocytes form interconnected cells spreading through the bone, a membrane believed to separate the bone itself from the extracellular fluid",
+                "Bone Fluid: a small volume between membrane and bone, holding the labile pool",
+                "Calcium Pump: bone fluid to ECF",
+                "PTH Activates Pump: the pump is switched on by PTH"
               ],
               "k": []
             },

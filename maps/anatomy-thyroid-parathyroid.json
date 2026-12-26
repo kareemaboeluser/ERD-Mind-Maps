@@ -114,8 +114,7 @@
               "s": "C cells secrete thyrocalcitonin, lowering blood calcium.",
               "m": [
                 "Calcium down",
-                "Opposite Direction: Calcitonin",
-                "Opposite Direction: Opposes PTH"
+                "Opposite Direction: calcitonin opposes PTH"
               ],
               "k": []
             },
@@ -572,11 +571,9 @@
           "cat": "Anatomy",
           "s": "Channels drain to prelaryngeal nodes superiorly and pretracheal and paratracheal nodes inferiorly, then to the deep cervical nodes.",
           "m": [
-            "Pretracheal and paratracheal nodes",
-            "Superior Route: Prelaryngeal",
-            "Superior Route: Upper drainage",
-            "Final Destination: Deep cervical",
-            "Final Destination: Two groups"
+            "Prelaryngeal nodes via the superior route",
+            "Pretracheal and paratracheal nodes via the inferior route",
+            "Deep cervical nodes ultimately, in two groups"
           ],
           "k": []
         }
@@ -622,8 +619,7 @@
               "m": [
                 "External laryngeal nerve",
                 "Runs with the artery",
-                "Identify First: Identify nerve",
-                "Identify First: Then ligate"
+                "Identify First: identify the nerve, then ligate"
               ],
               "k": []
             },
@@ -945,10 +941,8 @@
               "cat": "Embryology",
               "s": "Parafollicular C cells derive from the ultimobranchial body of the ventral fifth pharyngeal pouch.",
               "m": [
-                "Ultimobranchial body",
-                "Fifth pouch",
-                "Neural Crest Contribution: Neural crest cells",
-                "Neural Crest Contribution: Calcitonin secretion"
+                "Ultimobranchial body of the fifth pouch",
+                "Neural Crest Contribution: neural crest cells give the C cells that secrete calcitonin"
               ],
               "f": [
                 {
@@ -1045,9 +1039,7 @@
                 "Fluid-filled remnant",
                 "Midline, smooth, painless",
                 "Moves on swallowing and tongue protrusion",
-                "May become a sinus or fistula",
-                "Sinus and Fistula: Sinus: blind tract",
-                "Sinus and Fistula: Fistula: skin to foramen caecum"
+                "Sinus and Fistula: a sinus is a blind tract, a fistula runs from skin to foramen caecum"
               ],
               "c": [
                 "Movement on tongue protrusion is the diagnostic sign."

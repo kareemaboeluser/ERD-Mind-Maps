@@ -312,17 +312,10 @@
               "cat": "Pharmacology",
               "s": "Four: GH deficiency or growth failure in children, GH deficiency in adults, off-label anti-aging and athletic use, and AIDS wasting.",
               "m": [
-                "Childhood deficiency",
-                "Adult deficiency",
-                "Anti-aging off-label",
-                "AIDS wasting",
-                "Childhood Deficiency: Somatropin or somatrem",
-                "Adult Deficiency: Adult replacement",
-                "Anti-Aging Use: Lean mass up",
-                "Anti-Aging Use: Fat down",
-                "Anti-Aging Use: Athletes and older adults",
-                "Anti-Aging Use: Off-label use by older people and athletes: lean mass up, adipose down, bone density and skin thickness up.",
-                "AIDS Wasting: Weight gain"
+                "Childhood Deficiency: somatropin or somatrem",
+                "Adult Deficiency: adult replacement",
+                "AIDS Wasting: weight gain",
+                "Anti-Aging Use: off-label in older people and athletes - lean mass up, adipose down, bone density and skin thickness up"
               ],
               "c": [
                 "In adults GH raises lean mass, bone density and skin thickness and lowers adipose tissue — the basis of the off-label use."
@@ -541,9 +534,7 @@
           "s": "A dopamine agonist effective in acromegaly, given orally — the only oral drug in this group.",
           "m": [
             "Dopamine agonist",
-            "Oral route",
-            "Oral Advantage: Tablet",
-            "Oral Advantage: Adherence"
+            "Oral Advantage: a tablet, which helps adherence"
           ],
           "c": [
             "Oral is the discriminator: octreotide and pegvisomant are injected, cabergoline is a tablet."
@@ -617,15 +608,11 @@
           "cat": "Pharmacology",
           "s": "Dopamine receptor antagonists and drugs inhibiting dopamine synthesis or secretion: metoclopramide, amphetamine, some antipsychotics such as risperidone, the antidepressant amoxapine, and cimetidine.",
           "m": [
-            "Metoclopramide",
-            "Amphetamine",
+            "Metoclopramide: an antiemetic that blocks D2",
+            "Amphetamine: interferes with dopamine",
             "Risperidone and other antipsychotics",
             "Amoxapine",
-            "Cimetidine",
-            "Metoclopramide: D2 blockade",
-            "Metoclopramide: Antiemetic",
-            "Amphetamine: Dopamine interference",
-            "Cimetidine: Prolactin up"
+            "Cimetidine: raises prolactin"
           ],
           "c": [
             "Five named culprits — learn them as a list, because the question asks which drug does NOT cause it."
@@ -1017,13 +1004,10 @@
           "cat": "Pharmacology",
           "s": "Menotropins (hMG) from postmenopausal urine contain both FSH and LH; urofollitropin is FSH without LH; follitropin alfa and beta are recombinant FSH; hCG from pregnancy urine has effects identical to LH.",
           "m": [
-            "Menotropins hMG: FSH + LH",
-            "Urofollitropin: FSH only",
+            "Menotropins hMG: FSH plus LH",
+            "Urofollitropin: FSH only, with no LH",
             "Follitropin alfa and beta: recombinant FSH",
-            "Menotropins: FSH plus LH",
-            "Urofollitropin: No LH",
-            "hCG: Placental hormone",
-            "hCG: LH-like action"
+            "hCG: a placental hormone with LH-like action"
           ],
           "c": [
             "hCG equals LH; urofollitropin is the one devoid of LH."

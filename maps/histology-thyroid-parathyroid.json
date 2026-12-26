@@ -225,11 +225,7 @@
               "i": "1️⃣",
               "s": "One layer of cells only, so every cell touches the lumen or the basement membrane.",
               "m": [
-                "Single layer",
-                "Simple epithelium",
-                "Single Layer: Follicular cells span the layer",
-                "Single Layer: C cells basal only",
-                "Single Layer: One layer of cells: follicular cells span from basement membrane to lumen, while C cells are confined to the base and never reach the lumen."
+                "Single Layer: one layer of cells - follicular cells span from basement membrane to lumen, while C cells are confined to the base and never reach the lumen"
               ],
               "c": [],
               "v": [],
@@ -489,8 +485,7 @@
               "i": "💧",
               "s": "Lipid droplets and colloid resorption droplets appear in the cytoplasm.",
               "m": [
-                "Resorption Evidence: Droplets",
-                "Resorption Evidence: Active resorption"
+                "Resorption Evidence: droplets show active resorption"
               ],
               "c": [],
               "v": [],
@@ -606,8 +601,7 @@
               "s": "Iodide is taken up at the basal surface from capillaries.",
               "m": [
                 "Blood side",
-                "Iodide Pump: Active transport",
-                "Iodide Pump: Concentration"
+                "Iodide Pump: active transport that concentrates iodide"
               ],
               "c": [],
               "v": [],
@@ -1028,7 +1022,6 @@
           "i": "🎨",
           "s": "Basophilic cytoplasm with lipid and colloid resorption droplets against lightly stained cytoplasm with dense granules.",
           "m": [
-            "Lightly stained",
             "Staining Difference: Basophilic",
             "Staining Difference: Pale"
           ],

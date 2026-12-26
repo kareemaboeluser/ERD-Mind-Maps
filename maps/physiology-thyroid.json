@@ -403,8 +403,7 @@
           "s": "Prolonged fasting lowers plasma leptin, and the fall in leptin inhibits TRH, so TSH and thyroid hormone drop and metabolic rate falls to conserve energy.",
           "k": [],
           "m": [
-            "Energy Saved: TSH ↓",
-            "Energy Saved: TSH and thyroid hormones fall, lowering metabolic rate and conserving energy when food is scarce."
+            "Energy Saved: TSH and thyroid hormones fall, lowering metabolic rate and conserving energy when food is scarce"
           ]
         },
         {
@@ -674,8 +673,7 @@
               "k": [],
               "m": [
                 "Physical growth normal",
-                "Mental Growth: Treated within weeks of birth",
-                "Mental Growth: Otherwise permanent"
+                "Mental Growth: normal only if treated within weeks of birth, otherwise permanently retarded"
               ]
             }
           ]
@@ -803,10 +801,8 @@
               "s": "The mind and the reflexes slow down.",
               "k": [],
               "m": [
-                "Memory & Reflexes: Poor memory",
-                "Memory & Reflexes: Reflexes depressed",
-                "Somnolence: Extreme sleepiness",
-                "Somnolence: Long sleep"
+                "Memory & Reflexes: poor memory with depressed reflexes",
+                "Somnolence: extreme sleepiness with long sleeping hours"
               ]
             },
             {
@@ -815,9 +811,7 @@
               "s": "All cardiac properties fall, and the gut slows.",
               "k": [],
               "m": [
-                "Gut & Appetite: Motility ↓",
-                "Gut & Appetite: Constipation",
-                "Gut & Appetite: Decreased intestinal movement, loss of appetite and constipation."
+                "Gut & Appetite: decreased intestinal movement, loss of appetite and constipation"
               ]
             },
             {
@@ -863,10 +857,7 @@
         "Graves' disease: TSI mimics TSH with a prolonged effect",
         "Thyroid tumour: high T3/T4 with low TSH",
         "TSH-secreting pituitary tumour: high TSH with high T3/T4",
-        "Thermoregulation: Hot intolerance",
-        "Thermoregulation: BMR ↑",
-        "Thermoregulation: Excessive sweating",
-        "Thermoregulation: The patient is hot and sweats excessively, and the metabolic rate is raised."
+        "Thermoregulation: the patient is hot and sweats excessively, and the metabolic rate is raised"
       ],
       "c": [
         "Exophthalmos damages the eyes because the lids do not close, so the cornea dries, ulcerates and infects."
