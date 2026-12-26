@@ -687,6 +687,14 @@
                   ]
                 },
                 {
+                  "t": "Laryngeal Spasm",
+                  "i": "🫁",
+                  "s": "Spasmodic contraction of the laryngeal muscles obstructs the airway; this is the mechanism behind the respiratory distress, stridor and asphyxia.",
+                  "m": [
+                    "Laryngeal muscle spasm"
+                  ]
+                },
+                {
                   "t": "Respiratory Distress",
                   "i": "😮‍💨",
                   "s": "The spasm causes respiratory distress and cyanosis.",
@@ -709,14 +717,6 @@
                   "s": "If severe or prolonged, the spasm kills by asphyxia.",
                   "m": [
                     "Asphyxia"
-                  ]
-                },
-                {
-                  "t": "Laryngeal Spasm",
-                  "i": "🫁",
-                  "s": "Spasmodic contraction of the laryngeal muscles obstructs the airway; this is the mechanism behind the respiratory distress, stridor and asphyxia.",
-                  "m": [
-                    "Laryngeal muscle spasm"
                   ]
                 }
               ]

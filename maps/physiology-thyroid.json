@@ -614,7 +614,7 @@
         {
           "t": "Fasting & Leptin",
           "i": "🍽️",
-          "s": "Prolonged fasting lowers leptin, which releases the brake on nothing: it inhibits TRH and so shuts the axis down to save energy.",
+          "s": "Prolonged fasting lowers plasma leptin, and the fall in leptin inhibits TRH, so TSH and thyroid hormone drop and metabolic rate falls to conserve energy.",
           "k": [
             {
               "t": "Leptin Falls",
@@ -698,7 +698,7 @@
         },
         {
           "q": "Why do antithyroid substances cause a goitre?",
-          "a": "They inhibit thyroid function, hormone falls, TSH rises, and TSH overgrows the gland."
+          "a": "They inhibit thyroid function, so hormone falls, TSH rises, and the raised TSH overgrows the gland."
         }
       ],
       "k": [
@@ -1293,7 +1293,7 @@
                 {
                   "t": "Prolonged Effect",
                   "i": "⏳",
-                  "s": "TSI has a prolonged stimulating effect on the gland, unlike the short pulses of TSH.",
+                  "s": "TSI has a prolonged stimulating effect on the gland.",
                   "m": [
                     "Long-lasting stimulation"
                   ]
@@ -1381,7 +1381,7 @@
         {
           "t": "Thermoregulation",
           "i": "🥵",
-          "s": "The patient is hot and sweating despite a raised metabolic rate.",
+          "s": "The patient is hot and sweats excessively, and the metabolic rate is raised.",
           "m": [
             "Hot intolerance",
             "BMR ↑",
