@@ -780,6 +780,22 @@ function fitScale(pad){
   var r = vpRect(), bw = bbox.maxX-bbox.minX, bh = bbox.maxY-bbox.minY;
   return Math.min((r.width-(pad||70))/bw, (r.height-(pad||70))/bh);
 }
+function frameInsets(){
+  var hdr = document.getElementById('hdr');
+  var leg = document.getElementById('legend');
+  var hint = document.getElementById('hint');
+  var ban = document.getElementById('banner');
+  var hdrH = hdr ? hdr.getBoundingClientRect().height : 56;
+  var legH = (leg && getComputedStyle(leg).display !== 'none') ? leg.getBoundingClientRect().height : 0;
+  var hintH = hint ? hint.getBoundingClientRect().height : 0;
+  var banH = ban ? ban.getBoundingClientRect().height : 0;
+  var wide = window.innerWidth > 640;
+  return {
+    top: hdrH + (wide ? 18 : legH + 14),
+    bottom: Math.max(hintH + 18, 58) + banH + (wide ? 18 : 12),
+    side: wide ? 34 : 14
+  };
+}
 function fitView(animate){
   root.children.forEach(function(b){ if (b.children.length) b.__collapsed = true; });
   computeLayout();
@@ -787,11 +803,14 @@ function fitView(animate){
   var r = vpRect();
   var b = bboxOf(function(n){ return n.__depth <= 1; });
   var bw = Math.max(1, b.maxX-b.minX), bh = Math.max(1, b.maxY-b.minY);
-  var s = Math.min((r.width-70)/bw, (r.height-150)/bh);
+  var ins = frameInsets();
+  var availW = Math.max(120, r.width - ins.side*2);
+  var availH = Math.max(160, r.height - ins.top - ins.bottom);
+  var s = Math.min(availW/bw, availH/bh);
   s = Math.max(0.42, Math.min(s, 1.15));
   view.s = s;
   view.x = r.width/2 - b.cx*s;
-  view.y = r.height/2 - b.cy*s - 4;
+  view.y = ins.top + availH/2 - b.cy*s;
   applyView();
   chip('Branch overview · tap a branch chip or pinch for the whole map');
 }
