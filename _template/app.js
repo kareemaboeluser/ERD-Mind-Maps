@@ -342,8 +342,34 @@ function drawEdges(vis){
 }
 
 /* ── view transform ── */
+/* The number button is DOM inside the scaled canvas, so at 69% its circle is only 23-27px on screen.
+   The circle itself stays exactly as designed; the tap box around it is an invisible overlay whose
+   insets are computed here in canvas units, so on screen it is at least 44px while the zoom is at or
+   above 45%. It grows up, right and down (70% of the extra height below), never left into the card
+   body, so a tap on the title still opens the card. Below 45% it shrinks with the map. */
+var HIT_FLOOR = 48, HIT_FULL_ZOOM = 0.45;
+var BADGE_BOX = { 1: {w:40,h:40}, 2: {w:34,h:34} };
+function hitInsets(box){
+  var s = view.s > 0 ? view.s : 1;
+  var target = Math.max(HIT_FLOOR * Math.min(1, s / HIT_FULL_ZOOM), box.w * s);
+  var ex = Math.max(0, target/s - box.w), ey = Math.max(0, target/s - box.h);
+  return { r:ex, t:ey*0.7, b:ey*0.3 };
+}
+var lastHitS = null;
+function applyBadgeHit(){
+  if (lastHitS === view.s) return;
+  lastHitS = view.s;
+  var a = hitInsets(BADGE_BOX[1]), b = hitInsets(BADGE_BOX[2]);
+  worldEl.style.setProperty('--h1r', a.r.toFixed(2)+'px');
+  worldEl.style.setProperty('--h1t', a.t.toFixed(2)+'px');
+  worldEl.style.setProperty('--h1b', a.b.toFixed(2)+'px');
+  worldEl.style.setProperty('--h2r', b.r.toFixed(2)+'px');
+  worldEl.style.setProperty('--h2t', b.t.toFixed(2)+'px');
+  worldEl.style.setProperty('--h2b', b.b.toFixed(2)+'px');
+}
 function applyView(){
   worldEl.style.transform = 'translate3d('+view.x+'px,'+view.y+'px,0) scale('+view.s+')';
+  applyBadgeHit();
   $('#zoomPct').textContent = Math.round(view.s*100)+'%';
 }
 function vpRect(){ return $('#viewport').getBoundingClientRect(); }

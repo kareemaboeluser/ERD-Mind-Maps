@@ -129,7 +129,19 @@ html[data-theme="dark"] .seg button[aria-pressed="true"]{background:#1d2942;box-
   box-shadow:0 2px 7px -2px rgba(11,18,32,.3);
   cursor:pointer;transition:transform .16s ease,background-color .18s ease,color .18s ease,border-color .18s ease;
 }
-.node .cnt::after{content:"";position:absolute;inset:-7px;border-radius:17px}
+/* the button keeps the size it has always had on screen. The tap box around it is an invisible
+   overlay whose insets app.js drives from the camera zoom, so the target stays >=44px on screen
+   without the circle growing over the card's text. It opens up, right and down; never left into
+   the card body, so a tap on the title still opens the card. */
+.node .cnt::after{
+  content:"";position:absolute;left:0;top:0;width:100%;height:100%;
+  border-radius:12px;pointer-events:auto;
+  --hr:7px;--ht:7px;--hb:7px;
+  width:calc(100% + var(--hr));height:calc(100% + var(--ht) + var(--hb));
+  top:calc(-1 * var(--ht));
+}
+.node.d1 .cnt::after{--hr:var(--h1r,7px);--ht:var(--h1t,7px);--hb:var(--h1b,7px)}
+.node:not(.d1):not(.root) .cnt::after{--hr:var(--h2r,7px);--ht:var(--h2t,7px);--hb:var(--h2b,7px)}
 .node .cnt:hover{transform:scale(1.08);border-color:var(--bc)}
 .node .cnt[data-open="true"]{
   background:color-mix(in srgb,var(--bc) 12%,var(--card));border:1.5px solid color-mix(in srgb,var(--bc) 70%,transparent);

@@ -51,6 +51,10 @@ with no summary/detail/children, a child whose title repeats its parent, or dept
 - Every card with children carries a 38-40 px number button on its corner: dashed ring when folded,
   solid when open. Tapping it unfolds one level and moves the camera so that node and its children fill
   the free area. Tapping it again, once its children are already on screen, folds it.
+- The circle keeps that size on screen. The tap box around it is an invisible overlay driven by the
+  camera zoom, so the target is at least 44 px on screen at the load zoom and at every zoom above it,
+  and shrinks with the map below 45%. It opens up, right and down, so it never covers the card's text
+  and never takes a tap meant for a neighbouring card.
 - Tapping the card body opens the reading drawer. On a phone the drawer tops out at 62% of the viewport
   height, and the map above it stays live.
 - No scrim anywhere. A tap on the map while the drawer is open dismisses the drawer and the same tap
@@ -81,7 +85,10 @@ with no summary/detail/children, a child whose title repeats its parent, or dept
 ## QA checklist before publishing
 
 1. Tap count from load to a fourth-level node: 3 or fewer, on a 390 px viewport, taps only.
-2. Number button measures at least 38 px on screen at the load zoom.
+2. The number circle looks exactly as designed, and its tap box measures at least 44 px at the load
+   zoom and above, checked on the rendered element in a browser at 390x844, never from the CSS. A tap
+   on the card's title still opens the card; a tap just outside the circle opens the branch; no tap box
+   covers card text or takes a neighbouring card's tap.
 3. No card title truncated and no word broken mid-word at 390 px.
 4. The drawer never covers the card being read, and the map responds while it is open.
 5. Node count recorded, and no child repeats its parent.
