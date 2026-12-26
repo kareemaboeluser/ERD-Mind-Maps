@@ -39,7 +39,9 @@ no CDN, no external request when a student opens it.
   lecture did not say.
 
 The generator refuses to build when: fewer than 6 or more than 8 branches, a node with no title, a node
-with no summary/detail/children, a child whose title repeats its parent, or depth beyond 4.
+with no summary/detail/children, a child whose title repeats its parent, or depth past 8 levels. That
+depth guard is a runaway guard only, not a shape rule: it catches a map that has grown into a chain,
+and any depth up to 8 is allowed because depth follows the content.
 
 ## Study order
 
@@ -88,7 +90,8 @@ with no summary/detail/children, a child whose title repeats its parent, or dept
 
 ## QA checklist before publishing
 
-1. Tap count from load to a fourth-level node: 3 or fewer, on a 390 px viewport, taps only.
+1. Tap count from load to the deepest node: 3 or fewer, on a 390 px viewport, taps only - and to a
+   fourth-level node where the map has one.
 2. The number circle looks exactly as designed, and its tap box measures at least 44 px at the load
    zoom and above, checked on the rendered element in a browser at 390x844, never from the CSS. A tap
    on the card's title still opens the card; a tap just outside the circle opens the branch; no tap box

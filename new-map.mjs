@@ -67,7 +67,9 @@ function expand(node, ctx, depth, branchIdx) {
   const parentTitle = (ctx.parentTitle || '').toLowerCase().trim();
   if (depth > 1 && out.title.toLowerCase().trim() === parentTitle)
     problems.push(`child restates its parent: "${out.title}"`);
-  kids.forEach((k) => { if (depth + 1 > 4) problems.push(`deeper than 4 levels: ${k.t}`); });
+  /* runaway guard only: depth follows the content (STANDARD.md), this just catches a map that has
+     grown into a chain instead of a map. */
+  kids.forEach((k) => { if (depth + 1 > 8) problems.push(`runaway depth past 8 levels (a guard, not a shape rule): ${k.t}`); });
   return { node: out, kids };
 }
 
