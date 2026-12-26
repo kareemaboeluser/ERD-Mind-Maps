@@ -63,10 +63,14 @@ and any depth up to 8 is allowed because depth follows the content.
   never takes a tap meant for a neighbouring card.
 - Tapping the card body opens the reading drawer. On a phone the drawer tops out at 62% of the viewport
   height, and the map above it stays live.
+- Every tap that opens something brings what it opened fully on screen, at every level: after a branch
+  opens, that card and the children that just appeared sit inside the visible area with a margin, and a
+  touch that cuts the camera's move short completes it instead of leaving it half-way. Nothing that was
+  opened is ever clipped or off-screen, and nothing needs a pan to reach.
 - No scrim anywhere. A tap on the map while the drawer is open dismisses the drawer and the same tap
   lands on whatever was under the finger.
 - The card being read is never left behind the drawer: opening a card re-centres it in the space the
-  drawer leaves.
+  drawer leaves, and stepping through cards with Previous/Next does the same.
 - Titles never truncate mid-word.
 - Pinch to zoom, drag to pan, double-tap empty canvas to fit, buttons for zoom in/out/fit.
 - Acceptance bar: any fourth-level node is reachable in at most 3 taps from load, measured on a 390 px
@@ -91,13 +95,15 @@ and any depth up to 8 is allowed because depth follows the content.
 ## QA checklist before publishing
 
 1. Tap count from load to the deepest node: 3 or fewer, on a 390 px viewport, taps only - and to a
-   fourth-level node where the map has one.
+   fourth-level node where the map has one. After each opening tap, the card that appeared is fully
+   inside the viewport with a margin, measured on the rendered element at 390x844.
 2. The number circle looks exactly as designed, and its tap box measures at least 44 px at the load
    zoom and above, checked on the rendered element in a browser at 390x844, never from the CSS. A tap
    on the card's title still opens the card; a tap just outside the circle opens the branch; no tap box
    covers card text or takes a neighbouring card's tap.
 3. No card title truncated and no word broken mid-word at 390 px.
-4. The drawer never covers the card being read, and the map responds while it is open.
+4. The drawer never covers the card being read - including every card reached with Previous/Next - and
+   the map responds while it is open.
 5. Node count recorded, and no child repeats its parent.
 6. Both themes checked.
 7. Index page: every link resolves, no dead entries.
