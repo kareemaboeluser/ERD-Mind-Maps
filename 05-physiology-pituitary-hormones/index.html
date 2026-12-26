@@ -115,7 +115,7 @@ html[data-theme="dark"] .seg button[aria-pressed="true"]{background:#1d2942;box-
 .node{
   position:absolute;top:0;left:0;display:flex;align-items:center;gap:8px;
   background:var(--card);border:1px solid var(--card-brd);border-radius:12px;
-  box-shadow:var(--shadow);padding:0 9px 0 12px;overflow:hidden;
+  box-shadow:var(--shadow);padding:0 9px 0 12px;overflow:visible;
   cursor:pointer;user-select:none;-webkit-user-select:none;
   transition:box-shadow .22s ease,border-color .22s ease,opacity .3s ease,filter .3s ease;
   will-change:transform;
@@ -125,16 +125,24 @@ html[data-theme="dark"] .seg button[aria-pressed="true"]{background:#1d2942;box-
 .node .ttl{
   font-size:12.4px;font-weight:580;letter-spacing:-.008em;line-height:1.22;color:var(--txt);
   flex:1 1 auto;min-width:0;overflow:hidden;white-space:normal;
+  overflow-wrap:break-word;word-break:normal;hyphens:none;padding-right:22px;
   display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;
 }
 .node.tight .ttl{font-size:11.2px;letter-spacing:-.012em}
+/* child count = the expand control: a real button, sitting on the card's right edge */
 .node .cnt{
-  flex:none;font-size:10px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.01em;
-  color:var(--bc);background:color-mix(in srgb,var(--bc) 13%,transparent);
-  border-radius:999px;padding:2px 6px;line-height:1.35;transition:transform .2s ease,background-color .2s ease;
+  position:absolute;right:-13px;bottom:-13px;
+  width:38px;height:38px;border-radius:13px;display:grid;place-items:center;
+  font-size:11.5px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.01em;
+  color:var(--bc);background:var(--card);border:1.5px dashed color-mix(in srgb,var(--bc) 70%,transparent);
+  box-shadow:0 2px 7px -2px rgba(11,18,32,.3);
+  cursor:pointer;transition:transform .16s ease,background-color .18s ease,color .18s ease,border-color .18s ease;
 }
-.node .cnt:hover{background:color-mix(in srgb,var(--bc) 22%,transparent)}
-.node .cnt[data-open="false"]{color:var(--txt3);background:var(--chip)}
+.node .cnt::after{content:"";position:absolute;inset:-7px;border-radius:17px}
+.node .cnt:hover{transform:scale(1.08);border-color:var(--bc)}
+.node .cnt[data-open="true"]{
+  background:color-mix(in srgb,var(--bc) 12%,var(--card));border:1.5px solid color-mix(in srgb,var(--bc) 70%,transparent);
+}
 .node:hover{box-shadow:var(--shadow-hi);border-color:color-mix(in srgb,var(--bc) 42%,var(--card-brd))}
 .node.sel{border-color:var(--bc);box-shadow:0 0 0 2px color-mix(in srgb,var(--bc) 30%,transparent),var(--shadow-hi)}
 .node.dim{opacity:.22;filter:saturate(.5)}
@@ -166,9 +174,18 @@ html[data-theme="dark"] .node.root{box-shadow:0 1px 2px rgba(0,0,0,.5),0 26px 70
 
 .node.d1{border-radius:13px}
 .node.d1 .ico{
-  width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:13px;
+  width:22px;height:22px;border-radius:7px;display:grid;place-items:center;font-size:12px;
   background:color-mix(in srgb,var(--bc) 12%,transparent);border:1px solid color-mix(in srgb,var(--bc) 22%,transparent);
 }
+.node.d1 .ord{width:18px;height:18px;font-size:10.5px}
+.node.d1 .cnt{width:40px;height:40px;border-radius:14px;font-size:12px}
+.node:not(.d1):not(.root) .cnt{width:34px;height:34px;border-radius:11px;font-size:11px;right:-11px;bottom:-11px}
+.node.root .cnt{
+  position:static;transform:none;width:auto;height:auto;padding:2px 7px;border-radius:999px;
+  font-size:10px;color:var(--bc);background:color-mix(in srgb,var(--bc) 13%,transparent);
+  border:0;box-shadow:none;cursor:default;
+}
+.node.root .cnt::before,.node.root .cnt::after{display:none}
 .node.d1 .ttl{font-size:12.9px;font-weight:640;letter-spacing:-.014em}
 .node.d1 .acc{width:4px}
 
@@ -359,7 +376,7 @@ body.ol-mode #hud,body.ol-mode #legend{display:none}
   #banner .b-txt{font-size:10px;max-width:44vw}
   #banner a{font-size:10px;padding:5px 9px}
   #drawer{
-    top:auto;bottom:0;right:0;left:0;width:100%;height:auto;max-height:88dvh;
+    top:auto;bottom:0;right:0;left:0;width:100%;height:auto;max-height:62dvh;
     border-left:0;border-top:1px solid var(--line);border-radius:18px 18px 0 0;
     transform:translateY(102%);
   }
@@ -485,7 +502,7 @@ body.ol-mode #hud,body.ol-mode #legend{display:none}
   </div>
 </div>
 
-<div id="hint"><span>Branches are numbered in study order</span><span style="opacity:.4">·</span><span>Tap a card to open</span></div>
+<div id="hint"><span>Branches are numbered in study order</span><span style="opacity:.4">·</span><span>Tap a card to read, tap its number to open</span></div>
 
 <div id="banner">
   <img id="bannerImg" alt="" src="data:image/jpeg;base64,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">
@@ -540,10 +557,10 @@ var COL = 214, ROW = 72, SIB_GAP = 6, BR_GAP = 40, TRUNK = 14;
 /* the first column has to clear the root card and leave room for the order numeral on the connector */
 function colX(d){
   if (d <= 0) return 0;
-  var c1 = Math.max(COL, sizeFor(0).w/2 + sizeFor(1).w/2 + 96);
+  var c1 = Math.max(COL, sizeFor(0).w/2 + sizeFor(1).w/2 + 88);
   return c1 + (d-1)*COL;
 }
-var SIZE = { 0:{w:252,h:94}, 1:{w:200,h:64}, 2:{w:196,h:60}, 3:{w:190,h:58}, 4:{w:186,h:58} };
+var SIZE = { 0:{w:252,h:94}, 1:{w:224,h:64}, 2:{w:196,h:60}, 3:{w:190,h:58}, 4:{w:186,h:58} };
 var MINZOOM = 0.22, MAXZOOM = 2.6;
 function sizeFor(d){ return SIZE[Math.min(d,4)]; }
 
@@ -629,11 +646,19 @@ function buildCard(n){
   nodesEl.appendChild(el);
   els[n.id] = el;
   if (d > 0 && n.children.length) {
-    el.querySelector('.cnt').addEventListener('click', function(ev){
-      ev.stopPropagation(); toggleNode(n);
+    var cntEl = el.querySelector('.cnt');
+    cntEl.setAttribute('role','button');
+    cntEl.setAttribute('tabindex','0');
+    cntEl.title = 'Open sub-branches';
+    cntEl.addEventListener('click', function(ev){
+      ev.stopPropagation();
+      if (n.__depth === 0) fitView(true); else badgeTap(n);
+    });
+    cntEl.addEventListener('keydown', function(ev){
+      if (ev.key === 'Enter' || ev.key === ' '){ ev.preventDefault(); ev.stopPropagation(); if (n.__depth === 0) fitView(true); else badgeTap(n); }
     });
   }
-  el.addEventListener('click', function(ev){ ev.stopPropagation(); openDrawer(n); });
+  el.addEventListener('click', function(ev){ ev.stopPropagation(); openDrawer(n); centerCard(n); });
   el.addEventListener('keydown', function(ev){
     if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openDrawer(n); }
     if (ev.key === 'ArrowRight' && n.children.length && n.__collapsed) toggleNode(n);
@@ -890,7 +915,7 @@ function frameInsets(){
   };
 }
 function fitView(animate){
-  root.children.forEach(function(b){ if (b.children.length) b.__collapsed = true; });
+  root.children.forEach(function(b){ if (b.children.length) { b.__collapsed = true; syncBadge(b); } });
   computeLayout();
   render(true);
   var r = vpRect();
@@ -905,7 +930,7 @@ function fitView(animate){
   view.x = r.width/2 - b.cx*s;
   view.y = ins.top + availH/2 - b.cy*s;
   applyView();
-  chip('Branch overview · tap a branch chip or pinch for the whole map');
+  chip('Branch overview · tap a number to open that branch');
 }
 function goToBox(b, pad, lo, hi){
   var r = vpRect();
@@ -1028,8 +1053,14 @@ function openFromPoint(x, y){
     if (!card) continue;
     var n = byId[card.dataset.id];
     if (!n) continue;
-    if (el.classList && el.classList.contains('cnt')) { toggleNode(n); return true; }
-    openDrawer(n); return true;
+    if (el.classList && el.classList.contains('cnt')) {
+      if (n.__depth === 0) fitView(true);
+      else badgeTap(n);
+      return true;
+    }
+    openDrawer(n);
+    centerCard(n);
+    return true;
   }
   return false;
 }
@@ -1062,23 +1093,81 @@ $('#zOut').addEventListener('click', function(){ var r = vpRect(); zoomAt(r.widt
 $('#zFit').addEventListener('click', function(){ fitView(true); });
 
 /* ── collapse / expand ── */
+function syncBadge(n){
+  var el = els[n.id]; if (!el) return;
+  var c = el.querySelector('.cnt'); if (!c) return;
+  c.textContent = n.children.length;
+  c.dataset.open = String(!n.__collapsed);
+  c.title = (n.__collapsed ? 'Open ' : 'Close ') + n.children.length + ' sub-branches';
+}
 function toggleNode(n){
   if (!n.children.length) return;
   n.__collapsed = !n.__collapsed;
-  var el = els[n.id];
-  if (el){
-    var c = el.querySelector('.cnt');
-    if (c) { c.textContent = (n.__collapsed ? '+' : '') + n.children.length; c.dataset.open = String(!n.__collapsed); }
-  }
+  syncBadge(n);
   computeLayout();
   render(true);
 }
 function expandAll(){
-  ALL.forEach(function(n){ n.__collapsed = false; var el = els[n.id]; if (el){ var c = el.querySelector('.cnt'); if (c){ c.textContent = n.children.length; c.dataset.open='true'; } } });
+  ALL.forEach(function(n){ n.__collapsed = false; syncBadge(n); });
 }
 function expandAncestors(n){
   var p = n.__parent;
-  while (p){ if (p.__collapsed) { p.__collapsed = false; var el = els[p.id]; if (el){ var c = el.querySelector('.cnt'); if (c){ c.textContent = p.children.length; c.dataset.open='true'; } } } p = p.__parent; }
+  while (p){ if (p.__collapsed) { p.__collapsed = false; syncBadge(p); } p = p.__parent; }
+}
+/* the tap path that matters: one tap on a branch's count opens it and puts its children on screen */
+function freeRect(){
+  var r = vpRect(), ins = frameInsets();
+  var left = ins.side, top = ins.top, right = r.width - ins.side, bottom = r.height - ins.bottom;
+  if (drawer.classList.contains('on')){
+    if (window.innerWidth <= 640){
+      var dh = drawer.offsetHeight || r.height * 0.62;
+      bottom = Math.min(bottom, r.height - Math.min(dh, r.height * 0.62) - 6);
+    } else {
+      var dw = drawer.offsetWidth || Math.min(440, r.width);
+      right = Math.min(right, r.width - dw - 10);
+    }
+  }
+  return {x:left, y:top, w:Math.max(140, right-left), h:Math.max(150, bottom-top)};
+}
+function frameGroup(n){
+  var group = [n].concat(n.children || []);
+  var bx = bboxOf(function(x){ return group.indexOf(x) >= 0; });
+  var fr = freeRect(), pad = 26;
+  var s = Math.min((fr.w - pad*2)/Math.max(1, bx.maxX-bx.minX), (fr.h - pad*2)/Math.max(1, bx.maxY-bx.minY));
+  s = Math.max(0.46, Math.min(s, 1.05));
+  animateTo({s:s, x: fr.x + fr.w/2 - bx.cx*s, y: fr.y + fr.h/2 - bx.cy*s}, 460);
+}
+function centerCard(n){
+  if (!n || n.__depth === 0) return;
+  var fr = freeRect(), s = Math.max(0.5, Math.min(view.s, 1.05));
+  animateTo({s:s, x: fr.x + fr.w/2 - n.__x*s, y: fr.y + fr.h/2 - n.__y*s}, 380);
+}
+/* the count badge always takes you into the node: it opens if folded, flies if the children are out of view,
+   and only folds once you are already looking at them */
+function badgeTap(n){
+  if (!n.children.length) return;
+  /* a tap that also dismissed the drawer is a "take me in" tap, never a fold */
+  if (n.__collapsed || (window.__drawerAway && Date.now() - window.__drawerAway < 800)){ openBranch(n); return; }
+  var fr = freeRect(), allOn = n.children.length > 0;
+  for (var i=0;i<n.children.length;i++){
+    var el = els[n.children[i].id];
+    if (!el || el.style.display === 'none'){ allOn = false; break; }
+    var r = el.getBoundingClientRect();
+    if (r.left < fr.x-2 || r.right > fr.x+fr.w+2 || r.top < fr.y-2 || r.bottom > fr.y+fr.h+2){ allOn = false; break; }
+  }
+  if (allOn) toggleNode(n); else openBranch(n);
+}
+/* one tap = one level: open the node, fold its grandchildren so the children sit close together,
+   then put the node and its children on screen at a readable size */
+function openBranch(n){
+  if (!n.children.length) return;
+  n.__collapsed = false;
+  n.children.forEach(function(c){ if (c.children.length && !c.__collapsed) c.__collapsed = true; syncBadge(c); });
+  syncBadge(n);
+  computeLayout();
+  render(true);
+  frameGroup(n);
+  chip('Tap a card to read it · tap its number to open the next level');
 }
 
 /* ── legend ── */
@@ -1099,7 +1188,7 @@ function focusBranch(i, el){
   dimExcept(function(n){ return n.__branch === i; });
   var b = BRANCHES[i];
   if (b){
-    if (b.node.__collapsed){ b.node.__collapsed = false; computeLayout(); render(true); }
+    if (b.node.__collapsed){ b.node.__collapsed = false; syncBadge(b.node); computeLayout(); render(true); }
     goToBox(bboxOf(function(n){ return n.__branch === i; }), 70, 0.5, 1.0);
   }
 }
@@ -1173,8 +1262,7 @@ function focusHit(i, openIt){
   expandAncestors(n);
   computeLayout();
   render(true);
-  var r = vpRect(), s = Math.max(view.s, 0.9);
-  animateTo({s:s, x:r.width/2 - n.__x*s, y:r.height/2 - n.__y*s}, 420);
+  var wasOpen = drawer.classList.contains('on');
   $$('.node.pulse').forEach(function(el){ el.classList.remove('pulse'); });
   var el = els[n.id];
   if (el){ el.classList.add('pulse'); setTimeout(function(){ el.classList.remove('pulse'); }, 1500); }
@@ -1182,6 +1270,8 @@ function focusHit(i, openIt){
   var cur = $('.res-item.cur');
   if (cur && cur.scrollIntoView) cur.scrollIntoView({block:'nearest'});
   if (openIt) openDrawer(n);
+  var fr = freeRect(), s = Math.max(0.62, Math.min(view.s, 1.15));
+  animateTo({s:s, x: fr.x + fr.w/2 - n.__x*s, y: fr.y + fr.h/2 - n.__y*s}, 420);
 }
 function applySearch(){ runSearch(); }
 function clearDim(){
@@ -1271,7 +1361,6 @@ function openDrawer(n){
   $('#dwNext').disabled = i < 0 || i >= flat.length-1;
 
   drawer.classList.add('on'); drawer.setAttribute('aria-hidden','false');
-  scrim.classList.add('on');
   $('.dw-body').scrollTop = 0;
   setTab('notes');
 }
@@ -1282,7 +1371,10 @@ function closeDrawer(){
   currentN = null;
 }
 $('#dwClose').addEventListener('click', closeDrawer);
-scrim.addEventListener('click', function(){ if (Date.now() - (window.__drawerAt || 0) < 450) return; closeDrawer(); });
+/* the map stays live while the drawer is open: touching the map puts the drawer away */
+vp.addEventListener('pointerdown', function(){
+  if (drawer.classList.contains('on')){ closeDrawer(); window.__drawerAway = Date.now(); }
+}, true);
 $('#dwPrev').addEventListener('click', function(){ var i = flat.indexOf(currentN); if (i>0) openDrawer(flat[i-1]); });
 $('#dwNext').addEventListener('click', function(){ var i = flat.indexOf(currentN); if (i>=0 && i<flat.length-1) openDrawer(flat[i+1]); });
 function setTab(name){
@@ -1392,7 +1484,7 @@ function workingScale(){
 }
 function collapseToOverview(){
   if (window.innerWidth > 640) return;
-  root.children.forEach(function(b){ if (b.children.length) b.__collapsed = true; });
+  root.children.forEach(function(b){ if (b.children.length) b.__collapsed = true; syncBadge(b); });
   computeLayout();
   render(false);
 }
