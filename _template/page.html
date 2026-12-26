@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=5">
+<meta name="color-scheme" content="light dark">
+<title>{{PAGE_TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<style>
+{{STYLES}}
+</style>
+
+</head>
+<body>
+<header id="hdr">
+  <div class="brand">
+    <div class="mark">E</div>
+    <div class="brand-txt">
+      <div class="brand-kicker">{{KICKER}}</div>
+      <div class="brand-title" id="brandTitle">{{TITLE}}</div>
+    </div>
+  </div>
+  <div class="hdr-sep"></div>
+  <div class="search-wrap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+    <input id="search" type="search" placeholder="Search concepts &amp; pearls…" autocomplete="off" spellcheck="false" aria-label="Search the mind map">
+    <span id="searchCount">0</span>
+    <span class="search-kbd"><kbd>/</kbd></span>
+    <div id="results" hidden></div>
+  </div>
+  <div class="hdr-spacer"></div>
+  <button class="icon-btn" id="mSearch" aria-label="Search" title="Search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+  </button>
+  <div class="seg" role="group" aria-label="View mode">
+    <button id="vMap" aria-pressed="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><circle cx="5" cy="6" r="2"></circle><circle cx="19" cy="6" r="2"></circle><circle cx="5" cy="18" r="2"></circle><circle cx="19" cy="18" r="2"></circle><path d="M7 7l3 3M17 7l-3 3M7 17l3-3M17 17l-3-3"></path></svg>
+      <span class="lbl">Map</span>
+    </button>
+    <button id="vOutline" aria-pressed="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h11M4 18h14"></path></svg>
+      <span class="lbl">Outline</span>
+    </button>
+  </div>
+  <button class="icon-btn" id="hyBtn" aria-pressed="false" aria-label="High-yield only" title="Highlight high-yield concepts">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.2 1.1 5.9L12 17l-5.3 2.8 1.1-5.9L3.5 9.7l5.9-.8z"></path></svg>
+  </button>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle theme" title="Light / dark">
+    <svg id="icoSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"></path></svg>
+    <svg id="icoMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><path d="M20 14.5A8.5 8.5 0 019.5 4a7 7 0 1010.5 10.5z"></path></svg>
+  </button>
+</header>
+
+<main id="viewport" aria-label="Mind map canvas">
+  <div id="world">
+    <svg id="edges" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div id="nodes"></div>
+  </div>
+  <div id="legend" aria-label="Branches"></div>
+</main>
+
+<section id="outline" aria-label="Outline view">
+  <div class="ol-inner">
+    <div class="ol-head">
+      <div>
+        <h2 id="olTitle">Outline</h2>
+        <p id="olSub"></p>
+      </div>
+      <div style="font-size:11px;color:var(--txt3);font-weight:600" id="olCount"></div>
+    </div>
+    <div id="olBody"></div>
+  </div>
+</section>
+
+<div id="hud">
+  <span id="zoomPct">100%</span>
+  <div class="hud-group">
+    <button id="zIn" aria-label="Zoom in" title="Zoom in">+</button>
+    <button id="zOut" aria-label="Zoom out" title="Zoom out">−</button>
+    <button id="zFit" aria-label="Center and fit" title="Center &amp; fit">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"></circle><circle cx="12" cy="12" r="2.2"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path></svg>
+    </button>
+  </div>
+</div>
+
+<div id="hint"><span>Branches are numbered in study order</span><span style="opacity:.4">·</span><span>Tap a card to read, tap its number to open</span></div>
+
+<div id="banner">
+  <img id="bannerImg" alt="" src="{{AVATAR_SRC}}">
+  <div class="b-txt">{{BANNER_TEXT}}</div>
+  <a href="{{BANNER_URL}}" target="_blank" rel="noopener noreferrer">{{BANNER_CTA}}</a>
+</div>
+
+<div id="scrim"></div>
+<aside id="drawer" aria-label="Study drawer" aria-hidden="true">
+  <div class="dw-head">
+    <div class="dw-top">
+      <div class="dw-ico" id="dwIco">🧠</div>
+      <div class="dw-titles">
+        <div class="dw-title" id="dwTitle">Concept</div>
+        <div class="dw-path" id="dwPath"></div>
+      </div>
+      <button class="icon-btn" id="dwClose" aria-label="Close" style="width:30px;height:30px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </div>
+    <div class="dw-chips" id="dwChips"></div>
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="notes" aria-selected="true">Notes</button>
+      <button role="tab" data-tab="clinical" aria-selected="false">Clinical</button>
+      <button role="tab" data-tab="recall" aria-selected="false">Recall</button>
+    </div>
+  </div>
+  <div class="dw-body">
+    <div class="dw-panel on" id="pNotes" role="tabpanel"></div>
+    <div class="dw-panel" id="pClinical" role="tabpanel"></div>
+    <div class="dw-panel" id="pRecall" role="tabpanel"></div>
+  </div>
+  <div class="dw-foot">
+    <button id="dwPrev">← Previous</button>
+    <button id="dwNext">Next →</button>
+  </div>
+</aside>
+
+<script>
+window.MIND_MAP_DATA = {{DATA}};
+</script>
+<script>
+{{APP_JS}}
+</script>
+
+</body>
+</html>

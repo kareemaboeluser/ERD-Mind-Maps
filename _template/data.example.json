@@ -1,0 +1,69 @@
+{
+  "slug": "example-map",
+  "title": "Example Map",
+  "kicker": "COURSE-101 · Mind Map",
+  "lectureLine": "COURSE-101 · LECTURE 01 · SUBJECT",
+  "subject": "Subject",
+  "banner": {
+    "text": "Follow the channel for more study maps",
+    "url": "https://t.me/example",
+    "cta": "Join 🚀"
+  },
+  "branches": [
+    {
+      "t": "First Branch",
+      "i": "🧠",
+      "cat": "Category",
+      "s": "One sentence that says what this branch covers.",
+      "m": [
+        "Mechanism step one",
+        "Mechanism step two"
+      ],
+      "c": [
+        "A clinical pearl worth remembering."
+      ],
+      "v": [
+        {
+          "l": "Value label",
+          "v": "42 units"
+        }
+      ],
+      "f": [
+        {
+          "q": "Question?",
+          "a": "Answer."
+        }
+      ],
+      "k": [
+        {
+          "t": "Child concept",
+          "s": "What this child adds that the parent does not say.",
+          "m": [
+            "Detail"
+          ],
+          "k": [
+            {
+              "t": "Grandchild concept",
+              "s": "A distinct testable fact.",
+              "m": [
+                "Detail"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "t": "Second Branch",
+      "i": "🧪",
+      "cat": "Category",
+      "s": "One sentence that says what this branch covers.",
+      "k": [
+        {
+          "t": "Child concept",
+          "s": "A distinct testable fact."
+        }
+      ]
+    }
+  ]
+}
